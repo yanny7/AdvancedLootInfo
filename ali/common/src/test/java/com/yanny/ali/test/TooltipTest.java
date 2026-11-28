@@ -159,6 +159,15 @@ public class TooltipTest {
                 "  -> Looting II: 3 to 9  ~4 to 8 (17%)",
                 "  -> Looting III: 4 to 12  ~12 (17%)"
         ));
+        assertTooltip(getCountTooltip(getCount(UTILS, List.of(
+                SetItemCountFunction.setCount(UniformGenerator.between(2, 4)).build(),
+                LootingEnchantFunction.lootingMultiplier(ConstantValue.exactly(1)).setLimit(3).build()
+        )), null).build(), List.of(
+                "Count: 2 to 4",
+                "  -> Looting I: 3",
+                "  -> Looting II: 3",
+                "  -> Looting III: 3"
+        ));
     }
 
     @Test

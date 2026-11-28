@@ -105,10 +105,15 @@ public class TooltipUtils {
 
     @NotNull
     public static NumberExpr applyLootingEnchant(IServerUtils utils, LootingEnchantFunction function, NumberExpr count, List<TooltipNode> conditions) {
-        NumberExpr bonus = NumberExpr.fn(NumberFunctions.ROUND, NumberExpr.mul(level(Enchantments.MOB_LOOTING), utils.convertNumber(utils, function.value, conditions)));
+        NumberExpr level = level(Enchantments.MOB_LOOTING);
+        NumberExpr bonus = NumberExpr.fn(NumberFunctions.ROUND, NumberExpr.mul(level, utils.convertNumber(utils, function.value, conditions)));
         NumberExpr result = NumberExpr.add(count, bonus);
 
-        return function.limit > 0 ? NumberExpr.min(result, NumberExpr.constant(function.limit)) : result;
+        if (function.limit > 0) {
+            return NumberExpr.lookup(level, List.of(count), NumberExpr.min(result, NumberExpr.constant(function.limit)));
+        }
+
+        return result;
     }
 
     @NotNull
