@@ -271,10 +271,10 @@ public class TradeUtils {
     public static ItemsToItemsNode getNode(IServerUtils utils, VillagerTrades.ItemsAndEmeraldsToItems listing, TooltipNode condition) {
         return new ItemsToItemsNode(
                 utils,
-                Either.left(listing.fromItem),
-                NumberExpr.constant(listing.fromCount),
                 Either.left(Items.EMERALD.getDefaultInstance()),
                 NumberExpr.constant(listing.emeraldCost),
+                Either.left(listing.fromItem),
+                NumberExpr.constant(listing.fromCount),
                 Either.left(listing.toItem),
                 NumberExpr.constant(listing.toCount),
                 listing.maxUses,
@@ -331,10 +331,10 @@ public class TradeUtils {
     public static ItemsToItemsNode getNode(IServerUtils utils, VillagerTrades.TippedArrowForItemsAndEmeralds listing, TooltipNode condition) {
         return new ItemsToItemsNode(
                 utils,
-                Either.left(listing.fromItem.getDefaultInstance()),
-                NumberExpr.constant(listing.fromCount),
                 Either.left(Items.EMERALD.getDefaultInstance()),
                 NumberExpr.constant(listing.emeraldCost),
+                Either.left(listing.fromItem.getDefaultInstance()),
+                NumberExpr.constant(listing.fromCount),
                 Either.left(listing.toItem),
                 NumberExpr.constant(listing.toCount),
                 listing.maxUses,

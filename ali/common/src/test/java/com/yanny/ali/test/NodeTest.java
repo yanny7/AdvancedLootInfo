@@ -342,6 +342,15 @@ public class NodeTest {
         Assertions.assertEquals(List.of(Items.ENCHANTED_BOOK), trade.getOutputItems().stream().map(ItemStack::getItem).toList());
     }
 
+    @Test
+    public void testTwoCostTradesCostEmeraldsFirst() {
+        ITradeNode fish = TradeUtils.getNode(UTILS, new VillagerTrades.ItemsAndEmeraldsToItems(Items.COD, 6, Items.COOKED_COD, 6, 16, 1), TooltipNode.empty());
+        ITradeNode arrow = TradeUtils.getNode(UTILS, new VillagerTrades.TippedArrowForItemsAndEmeralds(Items.ARROW, 5, Items.TIPPED_ARROW, 5, 2, 12, 30), TooltipNode.empty());
+
+        Assertions.assertEquals(List.of(Items.EMERALD, Items.COD), fish.getInputItems().stream().map(ItemStack::getItem).toList());
+        Assertions.assertEquals(List.of(Items.EMERALD, Items.ARROW), arrow.getInputItems().stream().map(ItemStack::getItem).toList());
+    }
+
     private static List<ResourceLocation> ids(ListNode node) {
         return node.nodes().stream().map(IDataNode::getId).toList();
     }
