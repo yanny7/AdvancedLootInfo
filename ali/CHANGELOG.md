@@ -2,6 +2,7 @@
 
 - Fixed item count ranges on slots drawn with uneven strokes at odd GUI scales
 - Fixed shortening of too wide page titles failing for short titles and measuring the wrong text
+- Fixed a loot category naming only unknown blocks or entities matching every block or entity
 
 ## [2.6.0]
 
