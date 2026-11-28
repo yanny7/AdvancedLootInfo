@@ -1,5 +1,6 @@
 package com.yanny.ali.test;
 
+import com.google.gson.JsonObject;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.world.item.enchantment.Enchantments;
@@ -23,6 +24,27 @@ import static com.yanny.ali.plugin.server.TooltipUtils.getCountTooltip;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 
 public class TooltipTest {
+    @Test
+    public void testJsonTooltipKeepsNestedKeys() {
+        JsonObject inner = new JsonObject();
+        JsonObject data = new JsonObject();
+        JsonObject json = new JsonObject();
+
+        inner.addProperty("c", true);
+        data.addProperty("a", "text");
+        data.add("b", inner);
+        json.addProperty("function", "x:y");
+        json.add("data", data);
+
+        assertTooltip(TooltipUtils.getJsonTooltip(UTILS, json).build(), List.of(
+                "function: x:y",
+                "data:",
+                "  -> a: text",
+                "  -> b:",
+                "    -> c: True"
+        ));
+    }
+
     @Test
     public void testChanceTooltip() {
         assertTooltip(getChanceTooltip(getChance(UTILS, List.of(), 1)).build(), List.of());

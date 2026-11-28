@@ -8,9 +8,8 @@ ali:loot_table
   ali:glm
     | Auto-detected: ali_gametest:unadapted
     |   -> conditions:
-    |     -> loot_table_id:
-    |       -> forge:loot_table_id
-    |       -> ali_gametest:glm/target
+    |     -> condition: forge:loot_table_id
+    |     -> loot_table_id: ali_gametest:glm/target
     |   -> item: minecraft:stick
   ali:item minecraft:gold_nugget x1
     | Chance: 50%
