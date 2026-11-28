@@ -1,6 +1,7 @@
 package com.yanny.awi.plugin.common.nodes;
 
 import com.mojang.datafixers.util.Either;
+import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.awi.Utils;
@@ -10,12 +11,16 @@ import com.yanny.awi.api.ListNode;
 import com.yanny.awi.language.Lang;
 import com.yanny.awi.plugin.server.FeatureCollectorUtils;
 import com.yanny.awi.plugin.server.summary.ColumnContext;
+import com.yanny.awi.plugin.server.summary.HeightSpan;
+import com.yanny.awi.plugin.server.summary.PlacementSummary;
 import com.yanny.awi.plugin.server.summary.PlacementSummaryUtils;
+import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.levelgen.feature.AbstractOreFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import net.minecraft.world.level.levelgen.placement.PlacementModifier;
@@ -31,6 +36,8 @@ public class PlacedFeatureNode extends ListNode {
     private final TooltipNode tooltip;
     @Nullable
     private final Identifier featureId;
+    @Nullable
+    private final Stats stats;
 
     public PlacedFeatureNode(IServerUtils utils, PlacedFeature placedFeature, ColumnContext columnContext, @Nullable Identifier featureId) {
         // -> PlacedFeatureNode
@@ -42,9 +49,11 @@ public class PlacedFeatureNode extends ListNode {
 
         Feature feature = placedFeature.feature().value();
         Set<Either<Block, TagKey<Block>>> blocks = new LinkedHashSet<>(FeatureCollectorUtils.collectFeatureBlocks(utils, feature));
+        PlacementSummary summary = PlacementSummaryUtils.trySummarize(utils, placedFeature.placement(), columnContext);
 
+        stats = summary != null ? Stats.of(summary, feature) : null;
         tooltip = TooltipBuilder.branch((b) -> {
-            PlacementSummaryUtils.appendSummary(b, utils, placedFeature.placement(), columnContext);
+            PlacementSummaryUtils.appendSummary(b, utils, summary);
 
             b.add(TooltipBuilder.array((c) -> {
                 c.add(utils.getFeatureTooltip(utils, feature));
@@ -73,6 +82,7 @@ public class PlacedFeatureNode extends ListNode {
         super(utils, buf);
         tooltip = utils.getTooltipCache().getNodeById(buf.readVarInt());
         featureId = buf.readBoolean() ? buf.readIdentifier() : null;
+        stats = buf.readNullable(Stats::decode);
     }
 
     @Override
@@ -83,6 +93,13 @@ public class PlacedFeatureNode extends ListNode {
         if (featureId != null) {
             buf.writeIdentifier(featureId);
         }
+
+        buf.writeNullable(stats, (b, s) -> s.encode(b));
+    }
+
+    @Nullable
+    public Stats getStats() {
+        return stats;
     }
 
     @Nullable
@@ -100,5 +117,42 @@ public class PlacedFeatureNode extends ListNode {
     @Override
     public Identifier getId() {
         return ID;
+    }
+
+    /** A {@code null} count or chance means 1, not unknown. */
+    public record Stats(@Nullable NumberExpr count, @Nullable NumberExpr chance, @Nullable NumberExpr height, boolean surface, int veinSize,
+                        float airDiscard) {
+        @NotNull
+        static Stats of(PlacementSummary summary, Feature feature) {
+            HeightSpan height = summary.height();
+            int veinSize = 0;
+            float airDiscard = 0;
+
+            if (feature instanceof AbstractOreFeature ore) {
+                veinSize = ore.size();
+                airDiscard = ore.discardChanceOnAirExposure();
+            }
+
+            if (height == null) {
+                return new Stats(summary.count(), summary.chance(), null, false, veinSize, airDiscard);
+            }
+
+            return new Stats(summary.count(), summary.chance(), height.height(), height.heightmap() != null, veinSize, airDiscard);
+        }
+
+        @NotNull
+        static Stats decode(FriendlyByteBuf buf) {
+            return new Stats(buf.readNullable(NumberExpr::decode), buf.readNullable(NumberExpr::decode), buf.readNullable(NumberExpr::decode), buf.readBoolean(),
+                    buf.readVarInt(), buf.readFloat());
+        }
+
+        void encode(FriendlyByteBuf buf) {
+            buf.writeNullable(count, (b, e) -> e.encode(b));
+            buf.writeNullable(chance, (b, e) -> e.encode(b));
+            buf.writeNullable(height, (b, e) -> e.encode(b));
+            buf.writeBoolean(surface);
+            buf.writeVarInt(veinSize);
+            buf.writeFloat(airDiscard);
+        }
     }
 }
