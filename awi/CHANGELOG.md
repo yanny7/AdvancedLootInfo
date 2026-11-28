@@ -4,6 +4,7 @@
 - Fixed block count ranges on slots drawn with uneven strokes at odd GUI scales
 - Fixed attempts per chunk of features with several count modifiers
 - Fixed feature height shown from the first height modifier instead of the last
+- Fixed blocks modded features place through vanilla code missing on Fabric
 
 ## [1.3.3]
 

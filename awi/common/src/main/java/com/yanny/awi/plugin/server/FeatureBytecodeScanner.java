@@ -72,6 +72,8 @@ import java.util.stream.Collectors;
  */
 public final class FeatureBytecodeScanner {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
+    // Fabric production (intermediary) names every Minecraft class net/minecraft/class_NNNN; tests never run with it
+    private static final String INTERMEDIARY_PREFIX = "net/minecraft/class_";
     // Runaway guard, not a tuning knob: lowering it silently drops blocks rather than failing.
     private static final int MAX_METHODS = 1000;
     private static final int MAX_RESOLVE_DEPTH = 12;
@@ -130,7 +132,6 @@ public final class FeatureBytecodeScanner {
     /** Method keys reached from a call site that runs regardless of any config-dependent test. */
     private final Set<String> reachedUnguarded = new HashSet<>();
 
-    /** Two leading package segments of the scanned class, see {@link #shouldRecurse}. */
     private String rootPkg;
 
     /** Key of the method being analyzed, so a parameter can be matched against {@link #parameterCandidates}. */
@@ -1462,17 +1463,10 @@ public final class FeatureBytecodeScanner {
         }
     }
 
-    /**
-     * Whether a call is followed transitively.
-     *
-     * <p><b>The {@code rootPkg} clause must not be narrowed.</b> Under production (intermediary) mappings every
-     * Minecraft class is flat {@code net/minecraft/class_NNNN}, so the two explicit package prefixes match
-     * <i>nothing</i> there and only {@code rootPkg} keeps the walk alive. Those prefixes apply on loaders that keep
-     * Mojang package names, and tests run against named mappings, so they cannot catch that regression.
-     */
     private boolean shouldRecurse(String owner) {
         return owner.startsWith("net/minecraft/world/level/levelgen/")
                 || owner.startsWith("net/minecraft/world/level/block/")
+                || owner.startsWith(INTERMEDIARY_PREFIX)
                 || (rootPkg != null && owner.startsWith(rootPkg));
     }
 
