@@ -130,6 +130,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     public void clearCaches() {
         super.clearCaches();
         lootTableMap.clear();
+        hitMap.clear();
     }
 
     public List<ILootModifier<?>> getLootModifiers() {
