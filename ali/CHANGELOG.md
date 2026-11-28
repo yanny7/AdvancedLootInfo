@@ -1,6 +1,7 @@
 ## []
 
 - Fixed item count ranges on slots drawn with uneven strokes at odd GUI scales
+- Fixed shortening of too wide page titles failing for short titles and measuring the wrong text
 
 ## [2.6.0]
 
