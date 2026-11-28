@@ -175,7 +175,7 @@ public class NodeUtils {
 
     @NotNull
     public static LootPoolNode getLootPoolNode(IServerUtils utils, LootPool entry, NumberExpr rawChance, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = Stream.concat(functions.stream(), Arrays.stream(entry.functions)).toList();
+        List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(entry.functions), functions.stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), Arrays.stream(entry.conditions)).toList();
         List<TooltipNode> poolConditions = new ArrayList<>(chanceConditions);
         NumberExpr sumWeight = getTotalWeight(utils, Arrays.asList(entry.entries), poolConditions);
@@ -205,7 +205,7 @@ public class NodeUtils {
     @NotNull
     public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, NumberExpr rawChance, List<TooltipNode> chanceConditions,
                                                  List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = Stream.concat(functions.stream(), Arrays.stream(entry.functions)).toList();
+        List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(entry.functions), functions.stream()).toList();
         TooltipNode tooltip = TooltipUtils.getLootTableTooltip().build();
         List<IDataNode> children = utils.getLootPools(entry).stream().map((lootPool) -> (IDataNode) getLootPoolNode(utils, lootPool, rawChance, chanceConditions, allFunctions, conditions)).toList();
         LootTableNode node = new LootTableNode(children, tooltip);
@@ -412,7 +412,7 @@ public class NodeUtils {
     @Unmodifiable
     @NotNull
     public static List<LootItemFunction> getAllFunctions(LootPoolSingletonContainer entry, List<LootItemFunction> functions) {
-        return Stream.concat(functions.stream(), Arrays.stream(entry.functions)).toList();
+        return Stream.concat(Arrays.stream(entry.functions), functions.stream()).toList();
     }
 
     @NotNull

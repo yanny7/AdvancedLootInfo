@@ -5,6 +5,7 @@
 - Fixed a loot category naming only unknown blocks or entities matching every block or entity
 - Fixed an unknown category catalyst resetting the whole configuration to defaults
 - Fixed category icons and catalysts from other mods missing on Fabric
+- Fixed loot functions applied in reverse order
 
 ## [2.6.0]
 
