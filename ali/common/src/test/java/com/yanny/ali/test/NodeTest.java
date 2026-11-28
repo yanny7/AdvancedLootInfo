@@ -5,6 +5,7 @@ import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IClientUtils;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IOperation;
+import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
@@ -317,6 +318,19 @@ public class NodeTest {
         EmeraldsForVillagerTypeItemNode node = new EmeraldsForVillagerTypeItemNode(UTILS, listing, TooltipNode.empty());
 
         Assertions.assertEquals(Registry.VILLAGER_TYPE.size(), node.nodes().size());
+    }
+
+    @Test
+    public void testVillagerTypeTradesBuyTheItem() {
+        Map<VillagerType, Item> trades = new HashMap<>();
+
+        Registry.VILLAGER_TYPE.forEach((type) -> trades.put(type, Items.OAK_BOAT));
+
+        EmeraldsForVillagerTypeItemNode node = new EmeraldsForVillagerTypeItemNode(UTILS, new VillagerTrades.EmeraldsForVillagerTypeItem(3, 12, 5, trades), TooltipNode.empty());
+        ITradeNode trade = (ITradeNode) node.nodes().get(0);
+
+        Assertions.assertEquals(List.of(Items.OAK_BOAT), trade.getInputItems().stream().map(ItemStack::getItem).toList());
+        Assertions.assertEquals(List.of(Items.EMERALD), trade.getOutputItems().stream().map(ItemStack::getItem).toList());
     }
 
     private static List<ResourceLocation> ids(ListNode node) {

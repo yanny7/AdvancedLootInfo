@@ -6,6 +6,7 @@
 - Fixed an unknown category catalyst resetting the whole configuration to defaults
 - Fixed category icons and catalysts from other mods missing on Fabric
 - Fixed loot functions applied in reverse order
+- Fixed the fisherman's boat trade shown as selling boats instead of buying them
 
 ## [2.6.0]
 
