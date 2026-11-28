@@ -9,6 +9,7 @@
 - Fixed the fisherman's boat trade shown as selling boats instead of buying them
 - Fixed the librarian's enchanted book trade missing the book it costs
 - Fixed the looting limit capping drops killed without looting
+- Fixed mobs on loot pages keeping the previous world in memory on Fabric
 
 ## [2.6.0]
 
