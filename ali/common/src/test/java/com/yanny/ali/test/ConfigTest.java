@@ -9,6 +9,7 @@ import com.yanny.ali.configuration.BlockLootCategory;
 import com.yanny.ali.configuration.ConfigUtils;
 import com.yanny.ali.platform.TestPlatformHelper;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -143,6 +144,17 @@ public class ConfigTest {
         assertFalse(crops.validate(Blocks.DIRT));
         assertTrue(all.validate(Blocks.DIRT));
         assertEquals(JsonParser.parseString("[\"mymod:ore\"]"), typo.toJson().getAsJsonObject().get("blocks"));
+    }
+
+    @Test
+    public void testCategoryResolvesIconAndCatalystsWhenUsed() {
+        String json = "{\"key\": \"ali:test\", \"type\": \"BLOCK\", \"icon\": \"mymod:icon\", \"hide\": false, \"blocks\": [], \"catalysts\": [{\"item\": \"mymod:tool\"}, {\"item\": \"minecraft:stone\"}]}";
+        BlockLootCategory category = new BlockLootCategory(JsonParser.parseString(json).getAsJsonObject());
+
+        assertEquals(1, category.getCatalysts().size());
+        assertTrue(category.getCatalysts().get(0).test(Blocks.STONE.asItem().getDefaultInstance()));
+        assertEquals(Items.AIR, category.getIcon());
+        assertEquals(JsonParser.parseString(json), category.toJson());
     }
 
     private static BlockLootCategory blockCategory(String blocks) {
