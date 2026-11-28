@@ -228,7 +228,7 @@ public class TradeUtils {
                 Either.left(Items.EMERALD.getDefaultInstance()),
                 NumberExpr.range(5, 64),
                 TooltipNode.empty(),
-                Either.left(ItemStack.EMPTY),
+                Either.left(Items.BOOK.getDefaultInstance()),
                 NumberExpr.constant(1),
                 TooltipNode.empty(),
                 Either.left(Items.ENCHANTED_BOOK.getDefaultInstance()),

@@ -10,6 +10,7 @@ import com.yanny.ali.api.ListNode;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.common.trades.EmeraldsForVillagerTypeItemNode;
+import com.yanny.ali.plugin.common.trades.TradeUtils;
 import io.netty.buffer.Unpooled;
 import net.minecraft.core.Registry;
 import net.minecraft.network.FriendlyByteBuf;
@@ -331,6 +332,14 @@ public class NodeTest {
 
         Assertions.assertEquals(List.of(Items.OAK_BOAT), trade.getInputItems().stream().map(ItemStack::getItem).toList());
         Assertions.assertEquals(List.of(Items.EMERALD), trade.getOutputItems().stream().map(ItemStack::getItem).toList());
+    }
+
+    @Test
+    public void testEnchantedBookTradeCostsABook() {
+        ITradeNode trade = TradeUtils.getNode(UTILS, new VillagerTrades.EnchantBookForEmeralds(1), TooltipNode.empty());
+
+        Assertions.assertEquals(List.of(Items.EMERALD, Items.BOOK), trade.getInputItems().stream().map(ItemStack::getItem).toList());
+        Assertions.assertEquals(List.of(Items.ENCHANTED_BOOK), trade.getOutputItems().stream().map(ItemStack::getItem).toList());
     }
 
     private static List<ResourceLocation> ids(ListNode node) {
