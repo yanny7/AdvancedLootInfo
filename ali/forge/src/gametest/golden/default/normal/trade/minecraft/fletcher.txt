@@ -104,3 +104,4 @@ ali:trade
       ali:item minecraft:emerald x2
       ali:item minecraft:arrow x5
       ali:item minecraft:tipped_arrow x5
+        | Random Potion
