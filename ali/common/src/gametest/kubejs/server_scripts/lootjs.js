@@ -40,6 +40,13 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/conditional_function")
+        .addLoot(LootEntry.of("minecraft:emerald", 5))
+        .randomChance(0.5)
+        .limitCount(0, 3);
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/pool_functions")
         .pool((pool) => {
             pool.addLoot(LootEntry.of("minecraft:emerald", 5));

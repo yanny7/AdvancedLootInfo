@@ -16,6 +16,7 @@
 - Fixed the minimum recipe viewer version not being checked
 - Fixed LootJS loot functions missing from counts and from loot the modifier leaves unchanged
 - Fixed LootJS replaced loot taking over the loot functions of the item it replaces
+- Fixed LootJS loot functions ignoring the conditions between them and the loot they change
 
 ## [2.6.0]
 

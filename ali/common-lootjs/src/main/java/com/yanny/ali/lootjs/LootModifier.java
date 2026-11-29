@@ -14,6 +14,7 @@ import com.yanny.ali.lootjs.mixin.MixinCompositeLootAction;
 import com.yanny.ali.lootjs.mixin.MixinModifyLootAction;
 import com.yanny.ali.lootjs.mixin.MixinRemoveLootAction;
 import com.yanny.ali.lootjs.mixin.MixinReplaceLootAction;
+import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.ModifiedItemFunction;
 import com.yanny.ali.lootjs.node.*;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
@@ -168,7 +169,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
 
     private void processFunction(IServerUtils utils, LootItemFunction function, List<LootItemCondition> conditions) {
         Function<IDataNode, List<IDataNode>> factory = (c) -> {
-            if (!(c instanceof ItemNode i) || i.getFunctions().contains(function)) {
+            if (!(c instanceof ItemNode i) || i.getFunctions().stream().anyMatch((f) -> f == function || f instanceof ConditionalFunction conditional && conditional.function == function)) {
                 return Collections.singletonList(c);
             }
 

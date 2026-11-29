@@ -8,12 +8,14 @@ import com.almostreliable.lootjs.loot.action.ExplodeAction;
 import com.almostreliable.lootjs.loot.action.LightningStrikeAction;
 import com.almostreliable.lootjs.loot.action.LootItemFunctionWrapperAction;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.lootjs.mixin.MixinDropExperienceAction;
 import com.yanny.ali.lootjs.mixin.MixinExplodeAction;
 import com.yanny.ali.lootjs.mixin.MixinLightningStrikeAction;
 import com.yanny.ali.lootjs.mixin.MixinLootEntry;
+import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
 import com.yanny.ali.lootjs.modifier.ExplodeFunction;
@@ -72,12 +74,26 @@ public class Utils {
     }
 
     @NotNull
+    public static NumberExpr applyConditionalFunction(IServerUtils utils, ConditionalFunction function, NumberExpr count, List<TooltipNode> conditions) {
+        return utils.applyCountModifier(utils, function.function, count, conditions);
+    }
+
+    @NotNull
     public static List<LootItemFunction> withLaterFunctions(List<LootItemFunction> functions, List<ILootHandler> handlers, int index) {
         List<LootItemFunction> result = new ArrayList<>(functions);
+        List<LootItemCondition> conditions = new ArrayList<>();
 
         for (ILootHandler handler : handlers.subList(index + 1, handlers.size())) {
-            if (handler instanceof LootItemFunctionWrapperAction lootFunctionAction) {
-                result.add(lootFunctionAction.getLootItemFunction());
+            if (handler instanceof LootItemCondition condition) {
+                conditions.add(condition);
+            } else if (handler instanceof LootItemFunctionWrapperAction lootFunctionAction) {
+                LootItemFunction function = lootFunctionAction.getLootItemFunction();
+
+                if (conditions.isEmpty()) {
+                    result.add(function);
+                } else {
+                    result.add(new ConditionalFunction(function, conditions.toArray(LootItemCondition[]::new)));
+                }
             }
         }
 

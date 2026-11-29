@@ -3,6 +3,7 @@ package com.yanny.ali.lootjs.server;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.language.Lang;
+import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
 import com.yanny.ali.lootjs.modifier.ExplodeFunction;
@@ -11,6 +12,11 @@ import com.yanny.ali.lootjs.modifier.ModifiedItemFunction;
 import org.jetbrains.annotations.NotNull;
 
 public class LootJsFunctionTooltipUtils {
+    @NotNull
+    public static TooltipBuilder conditionalTooltip(IServerUtils utils, ConditionalFunction function) {
+        return utils.getFunctionTooltip(utils, function.function).add(utils.getValueTooltip(utils, function.conditions).build(Lang.Branch.PREDICATES));
+    }
+
     @NotNull
     public static TooltipBuilder customPlayerTooltip(IServerUtils ignoredUtils, CustomPlayerFunction ignoredFunction) {
         return TooltipBuilder.array((b) -> b.add(TooltipBuilder.error(TooltipBuilder.translate(Lang.Error.DETAIL_NOT_AVAILABLE.singular()))), Lang.Functions.CUSTOM_PLAYER);
