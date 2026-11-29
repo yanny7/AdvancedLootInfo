@@ -11,6 +11,7 @@
     "MixinAnyStructure",
     "MixinBiomeCheck",
     "MixinCompositeLootAction",
+    "MixinCompositeLootItemFunction",
     "MixinContainsLootCondition",
     "MixinCustomParamPredicate",
     "MixinDropExperienceAction",

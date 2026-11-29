@@ -69,6 +69,13 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/filtered_functions")
+        .addLoot(LootEntry.of("minecraft:arrow", 5))
+        .addLoot(LootEntry.of("minecraft:emerald", 5))
+        .functions("minecraft:arrow", (functions) => functions.limitCount(0, 2));
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/more_conditions").and((and) => and.randomChance(0.5).killedByPlayer()).addLoot("minecraft:coal");
 });
 

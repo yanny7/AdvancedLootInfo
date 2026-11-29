@@ -11,6 +11,8 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.*;
 import com.yanny.ali.lootjs.mixin.MixinCompositeLootAction;
+import com.yanny.ali.lootjs.mixin.MixinCompositeLootItemFunction;
+import com.yanny.ali.lootjs.mixin.MixinLootEntry;
 import com.yanny.ali.lootjs.mixin.MixinModifyLootAction;
 import com.yanny.ali.lootjs.mixin.MixinRemoveLootAction;
 import com.yanny.ali.lootjs.mixin.MixinReplaceLootAction;
@@ -34,6 +36,7 @@ import org.slf4j.Logger;
 
 import java.util.*;
 import java.util.function.Function;
+import java.util.function.Predicate;
 import java.util.stream.Stream;
 
 import static com.yanny.ali.plugin.common.NodeUtils.getChance;
@@ -122,7 +125,8 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 List<IDataNode> nodes = new ArrayList<>();
                 IItemNode node = (IItemNode) c;
                 LootEntry entry = lootAction.getLootEntry();
-                NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, node.getCount(), functions).value() : null;
+                List<LootItemFunction> entryFunctions = Utils.resolveFilteredFunctions(functions, Either.left(((MixinLootEntry) entry).getItemStack()));
+                NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, node.getCount(), entryFunctions).value() : null;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
                 if (!conditions.isEmpty()) {
@@ -147,7 +151,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
                 List<LootItemFunction> allFunctions = new ArrayList<>(node.getFunctions());
                 Either<ItemStack, TagKey<? extends ItemLike>> either = node.getItem();
-                NumberExpr count = getCount(utils, node.getCount(), functions).value();
+                NumberExpr count = getCount(utils, node.getCount(), Utils.resolveFilteredFunctions(functions, either)).value();
 
                 allFunctions.add(new ModifiedItemFunction());
                 allFunctions.addAll(functions);
@@ -168,8 +172,23 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
     }
 
     private void processFunction(IServerUtils utils, LootItemFunction function, List<LootItemCondition> conditions) {
+        List<LootItemFunction> functions;
+        Predicate<ItemStack> predicate;
+
+        if (function instanceof LootItemFunctionWrapperAction.CompositeLootItemFunction composite) {
+            functions = ((MixinCompositeLootItemFunction) composite).getLootItemFunctions();
+            predicate = ((MixinCompositeLootItemFunction) composite).getFilter();
+        } else {
+            functions = List.of(function);
+            predicate = (itemStack) -> true;
+        }
+
+        if (functions.isEmpty()) {
+            return;
+        }
+
         Function<IDataNode, List<IDataNode>> factory = (c) -> {
-            if (!(c instanceof ItemNode i) || i.getFunctions().stream().anyMatch((f) -> f == function || f instanceof ConditionalFunction conditional && conditional.function == function)) {
+            if (!(c instanceof ItemNode i) || i.getFunctions().stream().anyMatch((f) -> f == functions.get(0) || f instanceof ConditionalFunction conditional && conditional.function == functions.get(0))) {
                 return Collections.singletonList(c);
             }
 
@@ -178,10 +197,10 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
             LootCount chance = getChance(utils, allConditions, i.getChance());
             LootCount count;
 
-            allFunctions.add(function);
+            allFunctions.addAll(functions);
 
             if (i.getFunctions().isEmpty()) {
-                count = getCount(utils, i.getCount(), List.of(function));
+                count = getCount(utils, i.getCount(), functions);
             } else {
                 count = getCount(utils, allFunctions);
             }
@@ -196,7 +215,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
             return Collections.singletonList(new ModifiedNode(utils, c, node));
         };
 
-        operations.add(new IOperation.ReplaceOperation((itemStack) -> true, factory));
+        operations.add(new IOperation.ReplaceOperation(predicate, factory));
     }
 
     private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, float chance, NumberExpr preservedCount, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
