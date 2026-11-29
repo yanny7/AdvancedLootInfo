@@ -189,7 +189,7 @@ public class EntryWeightTest {
                 "  -> Probability: 0.3"
         ));
         assertTooltip(alternatives.get(1).getTooltip(), List.of(
-                "Chance: 55.56%",
+                "Chance: 38.89%",
                 "Count: 1"
         ));
         assertTooltip(nodes.get(1).getTooltip(), List.of(

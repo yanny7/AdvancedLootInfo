@@ -85,12 +85,21 @@ public class NodeUtils {
     public static AlternativesNode getAlternativesNode(IServerUtils utils, AlternativesEntry entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
         NumberExpr weight = utils.getEntryWeight(utils, entry, new ArrayList<>());
-        List<IDataNode> children = Arrays.stream(entry.children).map((c) -> {
+        List<IDataNode> children = new ArrayList<>();
+        NumberExpr reached = rawChance;
+
+        for (LootPoolEntryContainer c : entry.children) {
             List<TooltipNode> childConditions = new ArrayList<>(chanceConditions);
             NumberExpr childSum = replaceWeight(sumWeight, weight, utils.getEntryWeight(utils, c, childConditions));
+            ConditionProbability probability = getConditionProbability(utils, c, childConditions);
 
-            return utils.getEntryFactory(utils, c).create(utils, c, rawChance, childSum, List.copyOf(childConditions), functions, allConditions);
-        }).toList();
+            children.add(utils.getEntryFactory(utils, c).create(utils, c, reached, childSum, List.copyOf(childConditions), functions, allConditions));
+
+            if (probability.random()) {
+                reached = NumberExpr.mul(reached, NumberExpr.sub(NumberExpr.constant(1), probability.value()));
+            }
+        }
+
         TooltipNode tooltip = TooltipUtils.getAlternativesTooltip().build();
 
         return new AlternativesNode(children, tooltip);
@@ -577,28 +586,15 @@ public class NodeUtils {
         }
 
         for (int i = 0; i < entries.size(); i++) {
-            List<LootItemCondition> predicates = List.of(entries.get(i).conditions);
-            NumberExpr probability = NumberExpr.constant(1);
-            boolean decided = true;
+            ConditionProbability probability = getConditionProbability(utils, entries.get(i), conditions);
+            NumberExpr term = chanceWeight(probability.value(), weights.get(i));
 
-            for (LootItemCondition leaf : predicates.stream().flatMap((c) -> utils.unwrapCondition(utils, c).stream()).toList()) {
-                NumberExpr modified = utils.applyChanceModifier(utils, leaf, probability, conditions);
-
-                if (modified.equals(probability) && !(leaf instanceof LootItemRandomChanceCondition)) {
-                    decided = false;
-                }
-
-                probability = modified;
-            }
-
-            NumberExpr term = chanceWeight(probability, weights.get(i));
-
-            if (decided) {
+            if (probability.random()) {
                 terms.add(term);
                 branches.add(null);
             } else {
                 terms.add(null);
-                branches.add(new NumberExpr.Branch(TooltipUtils.addConditionTooltip(utils, predicates, conditions), term));
+                branches.add(new NumberExpr.Branch(TooltipUtils.addConditionTooltip(utils, List.of(entries.get(i).conditions), conditions), term));
             }
         }
 
@@ -626,6 +622,24 @@ public class NodeUtils {
         }
 
         return sums;
+    }
+
+    @NotNull
+    private static ConditionProbability getConditionProbability(IServerUtils utils, LootPoolEntryContainer entry, List<TooltipNode> conditions) {
+        NumberExpr probability = NumberExpr.constant(1);
+        boolean random = true;
+
+        for (LootItemCondition leaf : Arrays.stream(entry.conditions).flatMap((c) -> utils.unwrapCondition(utils, c).stream()).toList()) {
+            NumberExpr modified = utils.applyChanceModifier(utils, leaf, probability, conditions);
+
+            if (modified.equals(probability) && !(leaf instanceof LootItemRandomChanceCondition)) {
+                random = false;
+            }
+
+            probability = modified;
+        }
+
+        return new ConditionProbability(probability, random);
     }
 
     @NotNull
@@ -827,4 +841,6 @@ public class NodeUtils {
                     }
                 });
     }
+
+    private record ConditionProbability(NumberExpr value, boolean random) {}
 }
