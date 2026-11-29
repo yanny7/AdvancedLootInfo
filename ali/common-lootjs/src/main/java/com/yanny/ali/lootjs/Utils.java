@@ -47,7 +47,7 @@ public class Utils {
 
     public static IDataNode getEntry(IServerUtils utils, LootEntry entry, float rawChance, int sumWeight, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
-        List<LootItemFunction> allFunctions = Stream.concat(functions.stream(), mixinLootEntry.getPostModifications().stream()).toList();
+        List<LootItemFunction> allFunctions = Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), mixinLootEntry.getConditions().stream()).toList();
         LootEntry.Generator generator = mixinLootEntry.getGenerator();
         int weight = mixinLootEntry.getWeight();

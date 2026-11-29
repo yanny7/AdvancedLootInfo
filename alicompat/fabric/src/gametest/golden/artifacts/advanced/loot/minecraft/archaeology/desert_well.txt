@@ -52,11 +52,6 @@ ali:loot_table
       | Chance: 12.5%
       | Count: 1
       | ----- Modifiers -----
-      | Replace With Loot Table:
-      |   -> Loot Table: artifacts:inject/archaeology/desert_well
-      |   -> Predicates:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
       | Set Stew Effect:
       |   -> Blindness
       |     -> Duration: 5 to 7
@@ -70,3 +65,8 @@ ali:loot_table
       |     -> Duration: 7 to 10
       |   -> Weakness
       |     -> Duration: 6 to 8
+      | Replace With Loot Table:
+      |   -> Loot Table: artifacts:inject/archaeology/desert_well
+      |   -> Predicates:
+      |     -> Config Value Chance:
+      |       -> Config: archaeology

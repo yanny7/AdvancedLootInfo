@@ -342,6 +342,7 @@
   "ali.type.function.lightning_strike": "Lightning Strike:",
   "ali.type.function.limit_count": "Limit Count:",
   "ali.type.function.looting_enchant": "Looting Enchant:",
+  "ali.type.function.potion_randomly": "Random Potion",
   "ali.type.function.reference": "Reference:",
   "ali.type.function.set_attributes": "Set Attributes:",
   "ali.type.function.set_banner_pattern": "Set Banner Pattern:",

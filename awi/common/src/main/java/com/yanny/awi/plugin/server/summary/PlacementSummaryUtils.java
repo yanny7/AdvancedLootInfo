@@ -21,8 +21,8 @@ public class PlacementSummaryUtils {
     @NotNull
     public static PlacementSummary summarize(IServerUtils utils, List<PlacementModifier> modifiers, ColumnContext ctx) {
         NumberExpr count = null;
-        List<TooltipNode> countConditions = List.of();
-        TooltipNode countDetails = null;
+        List<TooltipNode> countConditions = new ArrayList<>();
+        List<TooltipNode> countDetails = new ArrayList<>();
         NumberExpr chance = null;
         List<TooltipNode> chanceConditions = new ArrayList<>();
         HeightSpan height = null;
@@ -30,10 +30,15 @@ public class PlacementSummaryUtils {
         for (PlacementModifier modifier : modifiers) {
             PlacementContribution contribution = utils.getPlacementContribution(utils, modifier, ctx);
 
-            if (contribution.count() != null && count == null) {
-                count = contribution.count();
-                countConditions = contribution.countConditions();
-                countDetails = contribution.countDetails();
+            if (contribution.count() != null) {
+                NumberExpr shifted = contribution.count().shiftConditions(countConditions.size());
+
+                count = count == null ? shifted : NumberExpr.mul(count, shifted);
+                countConditions.addAll(contribution.countConditions());
+
+                if (contribution.countDetails() != null) {
+                    countDetails.add(contribution.countDetails());
+                }
             }
             if (contribution.chance() != null) {
                 NumberExpr shifted = contribution.chance().shiftConditions(chanceConditions.size());
@@ -41,7 +46,7 @@ public class PlacementSummaryUtils {
                 chance = chance == null ? shifted : NumberExpr.mul(chance, shifted);
                 chanceConditions.addAll(contribution.chanceConditions());
             }
-            if (contribution.height() != null && height == null) {
+            if (contribution.height() != null) {
                 height = contribution.height();
             }
         }
@@ -71,9 +76,7 @@ public class PlacementSummaryUtils {
         if (summary.count() != null) {
             TooltipBuilder count = TooltipBuilder.number(summary.count(), summary.countConditions());
 
-            if (summary.countDetails() != null) {
-                count.add(summary.countDetails());
-            }
+            summary.countDetails().forEach(count::add);
 
             b.add(count.build(Lang.Value.ATTEMPTS_PER_CHUNK));
         }

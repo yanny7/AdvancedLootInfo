@@ -3,14 +3,19 @@ ali:loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
-    ali:item gtceu:tiny_chromite_dust x3-5
+    ali:item gtceu:tiny_chromite_dust x3-8
       | Count: max(0; U[3; 5])
+      |   -> Fortune LVL: max(0; U[3; 5]) + U[0; LVL]
+      |   -> Fortune I: 3 to 6  ~4 to 5 (33%)
+      |   -> Fortune II: 3 to 7  ~5 (33%)
+      |   -> Fortune III: 3 to 8  ~5 to 6 (25%)
+      |   [chart 0..2 3-5 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 3-6 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 3-7 base=false modes=[false, false, true, false, false, false] heights=0.3333,0.6667,1.0000,0.6667,0.3333,0.0000 | 0..5 3-8 base=false modes=[false, false, true, true, false, false] heights=0.2500,0.5000,0.7500,0.7500,0.5000,0.2500]
       | ----- Modifiers -----
-      | Apply Bonus:
-      |   -> Enchantment: Fortune
-      |   -> Formula: minecraft:uniform_bonus_count
-      |     -> Bonus Multiplier: 1
       | Set Count:
       |   -> Count: 3 to 5
       |   -> Add: False
       | Explosion Decay
+      | Apply Bonus:
+      |   -> Enchantment: Fortune
+      |   -> Formula: minecraft:uniform_bonus_count
+      |     -> Bonus Multiplier: 1

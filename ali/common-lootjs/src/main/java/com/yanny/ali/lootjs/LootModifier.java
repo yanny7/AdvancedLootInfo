@@ -118,7 +118,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 LootEntry entry = lootAction.getLootEntry();
                 NumberExpr preservedCount = lootAction.getPreserveCount() ? node.getCount() : null;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
-                List<LootItemFunction> allFunctions = Stream.concat(functions.stream(), node.getFunctions().stream()).toList();
+                List<LootItemFunction> allFunctions = Stream.concat(node.getFunctions().stream(), functions.stream()).toList();
 
                 if (!conditions.isEmpty()) {
                     nodes.add(new ModifiedNode(utils, c, Utils.getEntry(utils, entry, node.getChance(), entry.getWeight(), allFunctions, allConditions, preservedCount)));
@@ -140,11 +140,11 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 List<IDataNode> nodes = new ArrayList<>();
                 IItemNode node = (IItemNode) c;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
-                List<LootItemFunction> allFunctions = new ArrayList<>();
+                List<LootItemFunction> allFunctions = new ArrayList<>(node.getFunctions());
                 Either<ItemStack, TagKey<? extends ItemLike>> either = node.getItem();
 
                 allFunctions.add(new ModifiedItemFunction());
-                allFunctions.addAll(Stream.concat(functions.stream(), node.getFunctions().stream()).toList());
+                allFunctions.addAll(functions);
 
                 if (!conditions.isEmpty()) {
                     nodes.add(new ModifiedNode(utils, c, constructEither(utils, either, node.getChance(), node.getCount(), allFunctions, allConditions)));

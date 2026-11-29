@@ -14,7 +14,7 @@ ali:trade
       | XP: 1
       | Price Multiplier: 0.2
       ali:item minecraft:emerald x5-64
-      ali:item minecraft:air x0
+      ali:item minecraft:book x1
       ali:item minecraft:enchanted_book x1
         | Enchant Randomly:
     ali:items_to_items
@@ -39,7 +39,7 @@ ali:trade
       | XP: 5
       | Price Multiplier: 0.2
       ali:item minecraft:emerald x5-64
-      ali:item minecraft:air x0
+      ali:item minecraft:book x1
       ali:item minecraft:enchanted_book x1
         | Enchant Randomly:
     ali:items_to_items
@@ -71,7 +71,7 @@ ali:trade
       | XP: 10
       | Price Multiplier: 0.2
       ali:item minecraft:emerald x5-64
-      ali:item minecraft:air x0
+      ali:item minecraft:book x1
       ali:item minecraft:enchanted_book x1
         | Enchant Randomly:
     ali:items_to_items
@@ -96,7 +96,7 @@ ali:trade
       | XP: 15
       | Price Multiplier: 0.2
       ali:item minecraft:emerald x5-64
-      ali:item minecraft:air x0
+      ali:item minecraft:book x1
       ali:item minecraft:enchanted_book x1
         | Enchant Randomly:
     ali:items_to_items

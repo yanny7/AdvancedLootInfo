@@ -1,6 +1,19 @@
 ## []
 
 - Fixed item count ranges on slots drawn with uneven strokes at odd GUI scales
+- Fixed shortening of too wide page titles failing for short titles and measuring the wrong text
+- Fixed a loot category naming only unknown blocks or entities matching every block or entity
+- Fixed an unknown category catalyst resetting the whole configuration to defaults
+- Fixed category icons and catalysts from other mods missing on Fabric
+- Fixed loot functions applied in reverse order
+- Fixed the fisherman's boat trade shown as selling boats instead of buying them
+- Fixed the librarian's enchanted book trade missing the book it costs
+- Fixed the looting limit capping drops killed without looting
+- Fixed mobs on loot pages keeping the previous world in memory on Fabric
+- Fixed auto-detected tooltips losing the names of nested values
+- Fixed auto-detected global loot modifiers listing conditions the page already fulfils
+- Fletcher's tipped arrow trade says its potion is random
+- Fixed the minimum recipe viewer version not being checked
 
 ## [2.6.0]
 

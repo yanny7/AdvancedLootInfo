@@ -259,17 +259,17 @@ ali:entity_loot_table
                 | Selects random entry
                 | Rolls: 1
                 ali:item hybrid_aquatic:crab_pot x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -290,17 +290,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:hybrid_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -321,17 +321,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:oak_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -352,17 +352,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:spruce_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -383,17 +383,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:birch_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -414,17 +414,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:dark_oak_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -445,17 +445,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:acacia_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -476,17 +476,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:jungle_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -507,17 +507,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:bamboo_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -538,17 +538,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:mangrove_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -569,17 +569,17 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
                 ali:item hybrid_aquatic:cherry_crate x1
-                  | Chance: 0.02%
+                  | Chance: 0.018%
                   |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
-                  |   -> Bad Luck: 0.02%
+                  |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
-                  |   -> Luck 2: 0.02%
-                  |   -> Luck 3: 0.02%
-                  |   -> Luck 4: 0.02%
+                  |   -> Luck 2: 0.022%
+                  |   -> Luck 3: 0.023%
+                  |   -> Luck 4: 0.025%
                   |   -> Looting LVL: 0.72% × (2.5% + LVL × 1%)
-                  |   -> Looting I: 0.03%
-                  |   -> Looting II: 0.03%
-                  |   -> Looting III: 0.04%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -626,17 +626,17 @@ ali:entity_loot_table
             |         -> Entity Flags:
             |           -> Is On Fire: True
           ali:item minecraft:tropical_fish x1
-            | Chance: 0.03%
+            | Chance: 0.026%
             |   -> luck: 200% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
-            |   -> Bad Luck: 0.03%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.03%
-            |   -> Luck 3: 0.02%
-            |   -> Luck 4: 0.02%
+            |   -> Bad Luck: 0.027%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.025%
+            |   -> Luck 3: 0.024%
+            |   -> Luck 4: 0.024%
             |   -> Looting LVL: 1.05% × (2.5% + LVL × 1%)
-            |   -> Looting I: 0.04%
-            |   -> Looting II: 0.05%
-            |   -> Looting III: 0.06%
+            |   -> Looting I: 0.037%
+            |   -> Looting II: 0.047%
+            |   -> Looting III: 0.058%
             | Count: 1
             | ----- Predicates -----
             | Killed by player

@@ -20,8 +20,8 @@ ali:loot_table
       ali:item aether:white_apple x1
         | Count: 1
         | ----- Modifiers -----
-        | Double Drops
         | Explosion Decay
+        | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -49,8 +49,8 @@ ali:loot_table
       |     -> Fortune II: 2.5%
       |     -> Fortune III: 3.33%
       | ----- Modifiers -----
-      | Double Drops
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
       | Explosion Decay
+      | Double Drops

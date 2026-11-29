@@ -17,10 +17,10 @@ ali:loot_table
         |   -> Properties:
         |     -> half: lower
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:pitcher_pod x1
         | Count: 1
         | ----- Predicates -----
@@ -33,10 +33,10 @@ ali:loot_table
         |   -> Properties:
         |     -> half: lower
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:pitcher_pod x1
         | Count: 1
         | ----- Predicates -----
@@ -49,10 +49,10 @@ ali:loot_table
         |   -> Properties:
         |     -> half: lower
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:pitcher_pod x1
         | Count: 1
         | ----- Predicates -----
@@ -65,10 +65,10 @@ ali:loot_table
         |   -> Properties:
         |     -> half: lower
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:pitcher_plant x1
         | Count: 1
         | ----- Predicates -----
@@ -81,10 +81,10 @@ ali:loot_table
         |   -> Properties:
         |     -> half: lower
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
+        | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1
