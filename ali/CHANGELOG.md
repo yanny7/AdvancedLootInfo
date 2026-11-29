@@ -20,6 +20,7 @@
 - Fixed LootJS random chances inside `and` missing from the drop chance
 - Fixed LootJS `randomChanceWithEnchantment` missing from the drop chance
 - Fixed LootJS `functions` with an item filter not applied to the loot it matches
+- Fixed LootJS `addLoot` with several entries splitting the drop chance between them
 
 ## [2.6.0]
 

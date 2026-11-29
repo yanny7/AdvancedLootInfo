@@ -7,6 +7,12 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/add_entries")
+        .addLoot(LootEntry.of("minecraft:diamond"), LootEntry.of("minecraft:emerald").withWeight(3))
+        .addSequenceLoot(LootEntry.of("minecraft:apple").withWeight(5), LootEntry.of("minecraft:stick"));
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/remove").removeLoot("minecraft:flint");
 });
 
