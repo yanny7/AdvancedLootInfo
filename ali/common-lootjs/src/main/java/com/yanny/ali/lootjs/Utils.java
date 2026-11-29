@@ -1,5 +1,6 @@
 package com.yanny.ali.lootjs;
 
+import com.almostreliable.lootjs.core.ILootCondition;
 import com.almostreliable.lootjs.core.ILootHandler;
 import com.almostreliable.lootjs.core.LootEntry;
 import com.almostreliable.lootjs.loot.action.CustomPlayerAction;
@@ -7,14 +8,18 @@ import com.almostreliable.lootjs.loot.action.DropExperienceAction;
 import com.almostreliable.lootjs.loot.action.ExplodeAction;
 import com.almostreliable.lootjs.loot.action.LightningStrikeAction;
 import com.almostreliable.lootjs.loot.action.LootItemFunctionWrapperAction;
+import com.almostreliable.lootjs.loot.condition.AndCondition;
+import com.almostreliable.lootjs.loot.condition.MainHandTableBonus;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.lootjs.mixin.MixinAndCondition;
 import com.yanny.ali.lootjs.mixin.MixinDropExperienceAction;
 import com.yanny.ali.lootjs.mixin.MixinExplodeAction;
 import com.yanny.ali.lootjs.mixin.MixinLightningStrikeAction;
 import com.yanny.ali.lootjs.mixin.MixinLootEntry;
+import com.yanny.ali.lootjs.mixin.MixinMainHandTableBonus;
 import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
@@ -76,6 +81,37 @@ public class Utils {
     @NotNull
     public static NumberExpr applyConditionalFunction(IServerUtils utils, ConditionalFunction function, NumberExpr count, List<TooltipNode> conditions) {
         return utils.applyCountModifier(utils, function.function, count, conditions);
+    }
+
+    @NotNull
+    public static NumberExpr applyMainHandTableBonus(IServerUtils ignoredUtils, MainHandTableBonus condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
+        MixinMainHandTableBonus tableBonus = (MixinMainHandTableBonus) condition;
+        List<NumberExpr> values = new ArrayList<>();
+
+        if (tableBonus.getValues().length == 0) {
+            return chance;
+        }
+
+        for (float value : tableBonus.getValues()) {
+            values.add(NumberExpr.constant(value));
+        }
+
+        return NumberExpr.mul(chance, NumberExpr.lookup(TooltipUtils.level(tableBonus.getEnchantment()), values, null));
+    }
+
+    @Nullable
+    public static List<LootItemCondition> unwrapAndCondition(IServerUtils ignoredUtils, AndCondition condition) {
+        List<LootItemCondition> conditions = new ArrayList<>();
+
+        for (ILootCondition term : ((MixinAndCondition) condition).getConditions()) {
+            if (!(term instanceof LootItemCondition lootItemCondition)) {
+                return null;
+            }
+
+            conditions.add(lootItemCondition);
+        }
+
+        return conditions;
     }
 
     @NotNull

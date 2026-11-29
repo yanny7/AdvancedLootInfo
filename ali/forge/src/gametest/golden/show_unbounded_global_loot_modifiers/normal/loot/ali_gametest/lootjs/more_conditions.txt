@@ -1,0 +1,91 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:cod x1
+      | Count: 1
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:coal x1
+      | Chance: 50%
+      | Count: 1
+      | ----- Predicates -----
+      | And:
+      |   -> Killed by player
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:charcoal x1
+      | Count: 1
+      | ----- Predicates -----
+      | Any Biome:
+      |   -> Biomes:
+      |     -> Desert
+      |   -> Tags:
+      |     -> minecraft:is_forest
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:salmon x1
+      | Count: 1
+      | ----- Predicates -----
+      | Match Loot:
+      |   -> Item Filter: Ingredient
+      |     -> Item: Raw Cod
+      |     -> Count: 1
+      |   -> Exact: False
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:leather x1
+      | Count: 1
+      | ----- Predicates -----
+      | Match Player:
+      |   -> Predicate:
+      |     -> Entity Flags:
+      |       -> Is Crouching: True
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:lapis_lazuli x1
+      | Chance: 10%
+      |   -> Fortune I: 30%
+      |   -> Fortune II: 30%
+      |   -> Fortune III: 30%
+      | Count: 1
+      | ----- Predicates -----
+      | Random Chance With Enchantment:
+      |   -> Enchantment: Fortune
+      |   -> Values: [0.1, 0.3]
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:arrow x1
+      | Count: 1
+      | ----- Predicates -----
+      | Distance To Killer:
+      |   -> Predicate:
+      |     -> Absolute: 2 to 10
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:bone_meal x1
+      | Count: 1
+      | ----- Predicates -----
+      | Match Damage Source:
+      |   -> Predicate:
+      |     -> Is Projectile: True
+      |   -> Source Names:
+      |     -> player
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:paper x1
+      | Count: 1
+      | ----- Predicates -----
+      | Player Predicate:
+      |   -> Detail Not Available
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:book x1
+      | Count: 1
+      | ----- Predicates -----
+      | Entity Predicate:
+      |   -> Detail Not Available
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1

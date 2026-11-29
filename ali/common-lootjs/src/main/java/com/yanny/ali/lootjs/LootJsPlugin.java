@@ -109,7 +109,9 @@ public class LootJsPlugin implements IPlugin {
 
         registry.registerValueTooltip(AnyStructure.StructureLocator.class, LootJsGenericTooltipUtils::getStructureLocatorTooltip);
 
+        registry.registerChanceModifier(MainHandTableBonus.class, Utils::applyMainHandTableBonus);
         registry.registerCountModifier(ConditionalFunction.class, Utils::applyConditionalFunction);
+        registry.registerConditionUnwrapper(AndCondition.class, Utils::unwrapAndCondition);
 
         registry.registerLootModifiers(LootJsPlugin::registerModifiers);
     }

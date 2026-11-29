@@ -69,6 +69,42 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").and((and) => and.randomChance(0.5).killedByPlayer()).addLoot("minecraft:coal");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").anyBiome("minecraft:desert", "#minecraft:is_forest").addLoot("minecraft:charcoal");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").matchLoot("minecraft:cod").addLoot("minecraft:salmon");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").matchPlayer((player) => player.isCrouching(true)).addLoot("minecraft:leather");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").randomChanceWithEnchantment("minecraft:fortune", [0.1, 0.3]).addLoot("minecraft:lapis_lazuli");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").distanceToKiller([2, 10]).addLoot("minecraft:arrow");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").matchDamageSource((source) => source.anyType("player").isProjectile(true)).addLoot("minecraft:bone_meal");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").playerPredicate((player) => true).addLoot("minecraft:paper");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").entityPredicate((entity) => true).addLoot("minecraft:book");
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/composite_conditions")
         .or((or) => or.anyDimension("minecraft:the_nether").lightLevel(0, 7))
         .not((not) => not.anyStructure(["minecraft:village_plains"], false))

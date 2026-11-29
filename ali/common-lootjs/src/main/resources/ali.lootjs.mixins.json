@@ -28,7 +28,6 @@
     "MixinLootModificationsAPI",
     "MixinMainHandTableBonus",
     "MixinMatchEquipmentSlot",
-    "MixinMatchFluid",
     "MixinMatchKillerDistance",
     "MixinMatchPlayer",
     "MixinModifyLootAction",
