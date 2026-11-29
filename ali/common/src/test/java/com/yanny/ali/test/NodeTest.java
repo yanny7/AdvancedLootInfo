@@ -14,6 +14,7 @@ import com.yanny.ali.plugin.common.trades.TradeUtils;
 import io.netty.buffer.Unpooled;
 import net.minecraft.core.Registry;
 import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
@@ -349,6 +350,17 @@ public class NodeTest {
 
         Assertions.assertEquals(List.of(Items.EMERALD, Items.COD), fish.getInputItems().stream().map(ItemStack::getItem).toList());
         Assertions.assertEquals(List.of(Items.EMERALD, Items.ARROW), arrow.getInputItems().stream().map(ItemStack::getItem).toList());
+    }
+
+    @Test
+    public void testItemsForEmeraldsSellsThePlainItem() {
+        ItemStack named = new ItemStack(Items.STICK);
+
+        named.setHoverName(Component.literal("Named"));
+
+        ITradeNode trade = TradeUtils.getNode(UTILS, new VillagerTrades.ItemsForEmeralds(named, 1, 1, 12, 1), TooltipNode.empty());
+
+        Assertions.assertFalse(trade.getOutputItems().get(0).hasTag());
     }
 
     private static List<ResourceLocation> ids(ListNode node) {

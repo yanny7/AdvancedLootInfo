@@ -290,7 +290,7 @@ public class TradeUtils {
                 utils,
                 Either.left(Items.EMERALD.getDefaultInstance()),
                 NumberExpr.constant(listing.emeraldCost),
-                Either.left(listing.itemStack),
+                Either.left(new ItemStack(listing.itemStack.getItem())),
                 NumberExpr.constant(listing.numberOfItems),
                 listing.maxUses,
                 listing.villagerXp,
