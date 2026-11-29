@@ -219,6 +219,16 @@ public class NodeTest {
     }
 
     @Test
+    public void testReplaceWithNothingRemoves() {
+        LootTableNode table = table(pool(item(Items.DIAMOND)), pool(item(Items.DIAMOND), item(Items.EMERALD)));
+
+        NodeUtils.processOperations(List.of(new IOperation.ReplaceOperation((i) -> i.is(Items.DIAMOND), (n) -> List.of())), table);
+
+        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
+        Assertions.assertEquals(List.of(ItemNode.ID), ids(child(table, 0)));
+    }
+
+    @Test
     public void testRemoveDropsEmptiedComposites() {
         LootTableNode table = table(pool(
                 new GroupNode(List.of(item(Items.DIAMOND)), TooltipNode.empty()),

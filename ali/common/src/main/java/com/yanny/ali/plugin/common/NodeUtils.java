@@ -565,28 +565,40 @@ public class NodeUtils {
         }
     }
 
-    private static void replaceItem(IDataNode node, Function<IDataNode, List<IDataNode>> factory, Predicate<ItemStack> predicate) {
+    private static boolean replaceItem(IDataNode node, Function<IDataNode, List<IDataNode>> factory, Predicate<ItemStack> predicate) {
         if (node instanceof ListNode listNode) {
             List<IDataNode> nodes = new ArrayList<>();
+            var iterator = listNode.nodes().listIterator();
+            boolean removed = false;
 
-            listNode.nodes().replaceAll((n) -> {
+            while (iterator.hasNext()) {
+                IDataNode n = iterator.next();
+
                 if (n instanceof IItemNode itemNode && predicateEither(itemNode, predicate)) {
                     List<IDataNode> result = factory.apply(n);
 
-                    if (result.size() > 1) {
+                    if (result == null || result.isEmpty()) {
+                        iterator.remove();
+                        removed = true;
+                    } else {
+                        iterator.set(result.get(0));
                         nodes.addAll(result.subList(1, result.size()));
                     }
-
-                    return result.get(0);
-                } else if (n instanceof ListNode) {
-                    replaceItem(n, factory, predicate);
+                } else if (n instanceof ListNode && replaceItem(n, factory, predicate)) {
+                    removed = true;
                 }
-
-                return n;
-            });
+            }
 
             nodes.forEach(listNode::addChildren);
+
+            if (removed) {
+                removeEmptyNodes(node);
+            }
+
+            return removed;
         }
+
+        return false;
     }
 
     private static boolean hasContent(IDataNode node) {
