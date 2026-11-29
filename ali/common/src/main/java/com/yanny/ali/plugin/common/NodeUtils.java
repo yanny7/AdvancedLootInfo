@@ -175,7 +175,7 @@ public class NodeUtils {
 
     @NotNull
     public static LootPoolNode getLootPoolNode(IServerUtils utils, LootPool entry, NumberExpr rawChance, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = Stream.concat(functions.stream(), entry.functions.stream()).toList();
+        List<LootItemFunction> allFunctions = Stream.concat(entry.functions.stream(), functions.stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), entry.conditions.stream()).toList();
         List<TooltipNode> poolConditions = new ArrayList<>(chanceConditions);
         NumberExpr sumWeight = getTotalWeight(utils, entry.entries, poolConditions);
@@ -205,7 +205,7 @@ public class NodeUtils {
     @NotNull
     public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, NumberExpr rawChance, List<TooltipNode> chanceConditions,
                                                  List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = Stream.concat(functions.stream(), entry.functions.stream()).toList();
+        List<LootItemFunction> allFunctions = Stream.concat(entry.functions.stream(), functions.stream()).toList();
         TooltipNode tooltip = TooltipUtils.getLootTableTooltip().build();
         List<IDataNode> children = entry.pools.stream().map((lootPool) -> (IDataNode) getLootPoolNode(utils, lootPool, rawChance, chanceConditions, allFunctions, conditions)).toList();
         LootTableNode node = new LootTableNode(children, tooltip);
@@ -412,7 +412,7 @@ public class NodeUtils {
     @Unmodifiable
     @NotNull
     public static List<LootItemFunction> getAllFunctions(LootPoolSingletonContainer entry, List<LootItemFunction> functions) {
-        return Stream.concat(functions.stream(), entry.functions.stream()).toList();
+        return Stream.concat(entry.functions.stream(), functions.stream()).toList();
     }
 
     @Unmodifiable
@@ -560,28 +560,40 @@ public class NodeUtils {
         }
     }
 
-    private static void replaceItem(IDataNode node, Function<IDataNode, List<IDataNode>> factory, Predicate<ItemStack> predicate) {
+    private static boolean replaceItem(IDataNode node, Function<IDataNode, List<IDataNode>> factory, Predicate<ItemStack> predicate) {
         if (node instanceof ListNode listNode) {
             List<IDataNode> nodes = new ArrayList<>();
+            var iterator = listNode.nodes().listIterator();
+            boolean removed = false;
 
-            listNode.nodes().replaceAll((n) -> {
+            while (iterator.hasNext()) {
+                IDataNode n = iterator.next();
+
                 if (n instanceof IItemNode itemNode && predicateEither(itemNode, predicate)) {
                     List<IDataNode> result = factory.apply(n);
 
-                    if (result.size() > 1) {
+                    if (result == null || result.isEmpty()) {
+                        iterator.remove();
+                        removed = true;
+                    } else {
+                        iterator.set(result.getFirst());
                         nodes.addAll(result.subList(1, result.size()));
                     }
-
-                    return result.getFirst();
-                } else if (n instanceof ListNode) {
-                    replaceItem(n, factory, predicate);
+                } else if (n instanceof ListNode && replaceItem(n, factory, predicate)) {
+                    removed = true;
                 }
-
-                return n;
-            });
+            }
 
             nodes.forEach(listNode::addChildren);
+
+            if (removed) {
+                removeEmptyNodes(node);
+            }
+
+            return removed;
         }
+
+        return false;
     }
 
     private static boolean hasContent(IDataNode node) {

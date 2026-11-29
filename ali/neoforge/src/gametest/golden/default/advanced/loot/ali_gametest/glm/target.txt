@@ -8,10 +8,6 @@ ali:loot_table
   ali:glm
     | Auto-detected: ali:gametest_unadapted
     |   -> Class: com.yanny.ali.neoforge.gametest.GameTestLootModifiers$Unadapted
-    |   -> conditions:
-    |     -> condition:
-    |       -> ali_gametest:glm/target
-    |       -> neoforge:loot_table_id
     |   -> item: minecraft:stick
   ali:item minecraft:gold_nugget x1
     | Chance: 50%

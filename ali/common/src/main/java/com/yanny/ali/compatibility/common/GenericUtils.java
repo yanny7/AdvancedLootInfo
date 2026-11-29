@@ -74,7 +74,7 @@ public class GenericUtils {
     private static final int SLOT_SIZE = 18;
     private static final int TEXT_HEIGHT = 8;
     private static final int HEADER_GAP = 2;
-    private static final int DOTS_WIDTH = Minecraft.getInstance().font.width("...");
+    private static final String DOTS = "...";
     private static final Set<EntityType<?>> BROKEN_ENTITY_RENDERERS = new HashSet<>(); // entity types whose renderer crashed, do not retry every frame
 
     public static void renderEntity(Entity entity, Rect bounds, int fullWidth, GuiGraphics guiGraphics, int mouseX, int mouseY) {
@@ -193,13 +193,7 @@ public class GenericUtils {
         text = Language.getInstance().getOrDefault(text, getFallbackText(fallback));
 
         if (font.width(text) > maxWidth) {
-            int index = 20;
-
-            while (font.width(text.substring(0, index + 1) + DOTS_WIDTH) <= maxWidth) {
-                index += 1;
-            }
-
-            return Component.literal(text.substring(0, index) + "...");
+            return Component.literal(font.plainSubstrByWidth(text, maxWidth - font.width(DOTS)) + DOTS);
         }
 
         return Component.literal(text);

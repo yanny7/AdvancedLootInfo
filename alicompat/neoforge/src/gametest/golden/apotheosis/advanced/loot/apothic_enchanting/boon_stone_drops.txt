@@ -17,8 +17,8 @@ ali:loot_table
       |   -> Luck 2: 27.7%
       |   -> Luck 3: 27.1%
       |   -> Luck 4: 26.53%
-      | Count: U[3; 5] + binom(0; 8%) + binom(0; 15%)
-      |   -> Fortune LVL: U[3; 5] + binom(LVL; 8%) + binom(LVL; 15%)
+      | Count: U[3; 5] + binom(0; 15%) + binom(0; 8%)
+      |   -> Fortune LVL: U[3; 5] + binom(LVL; 15%) + binom(LVL; 8%)
       |   -> Fortune I: 3 to 7  ~5 (33%)
       |   -> Fortune II: 3 to 9  ~5 (33%)
       |   -> Fortune III: 3 to 11  ~5 (33%)
@@ -35,12 +35,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.08
+      |     -> Probability: 0.15
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.15
+      |     -> Probability: 0.08
     ali:item minecraft:raw_iron x3-11
       | Quality: 1
       | Chance: 28.99%
@@ -50,8 +50,8 @@ ali:loot_table
       |   -> Luck 2: 28.25%
       |   -> Luck 3: 27.91%
       |   -> Luck 4: 27.59%
-      | Count: U[3; 5] + binom(0; 8%) + binom(0; 15%)
-      |   -> Fortune LVL: U[3; 5] + binom(LVL; 8%) + binom(LVL; 15%)
+      | Count: U[3; 5] + binom(0; 15%) + binom(0; 8%)
+      |   -> Fortune LVL: U[3; 5] + binom(LVL; 15%) + binom(LVL; 8%)
       |   -> Fortune I: 3 to 7  ~5 (33%)
       |   -> Fortune II: 3 to 9  ~5 (33%)
       |   -> Fortune III: 3 to 11  ~5 (33%)
@@ -68,12 +68,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.08
+      |     -> Probability: 0.15
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.15
+      |     -> Probability: 0.08
     ali:item minecraft:coal x2-16
       | Chance: 28.99%
       |   -> luck: 10000% ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
@@ -82,8 +82,8 @@ ali:loot_table
       |   -> Luck 2: 27.7%
       |   -> Luck 3: 27.1%
       |   -> Luck 4: 26.53%
-      | Count: U[2; 10] + binom(0; 8%) + binom(0; 20%)
-      |   -> Fortune LVL: U[2; 10] + binom(LVL; 8%) + binom(LVL; 20%)
+      | Count: U[2; 10] + binom(0; 20%) + binom(0; 8%)
+      |   -> Fortune LVL: U[2; 10] + binom(LVL; 20%) + binom(LVL; 8%)
       |   -> Fortune I: 2 to 12  ~4 to 10 (11%)
       |   -> Fortune II: 2 to 14  ~6 to 10 (11%)
       |   -> Fortune III: 2 to 16  ~8 to 10 (11%)
@@ -100,12 +100,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.08
+      |     -> Probability: 0.2
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.2
+      |     -> Probability: 0.08
     ali:item minecraft:raw_gold x2-11
       | Quality: 2
       | Chance: 5.8%
@@ -115,8 +115,8 @@ ali:loot_table
       |   -> Luck 2: 6.65%
       |   -> Luck 3: 7.05%
       |   -> Luck 4: 7.43%
-      | Count: U[2; 5] + binom(0; 8%) + binom(0; 15%)
-      |   -> Fortune LVL: U[2; 5] + binom(LVL; 8%) + binom(LVL; 15%)
+      | Count: U[2; 5] + binom(0; 15%) + binom(0; 8%)
+      |   -> Fortune LVL: U[2; 5] + binom(LVL; 15%) + binom(LVL; 8%)
       |   -> Fortune I: 2 to 7  ~4 to 5 (25%)
       |   -> Fortune II: 2 to 9  ~5 (25%)
       |   -> Fortune III: 2 to 11  ~5 (25%)
@@ -133,12 +133,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.08
+      |     -> Probability: 0.15
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.15
+      |     -> Probability: 0.08
     ali:item minecraft:lapis_lazuli x2-13
       | Quality: 2
       | Chance: 5.8%
@@ -148,8 +148,8 @@ ali:loot_table
       |   -> Luck 2: 6.65%
       |   -> Luck 3: 7.05%
       |   -> Luck 4: 7.43%
-      | Count: U[2; 7] + binom(0; 8%) + binom(0; 15%)
-      |   -> Fortune LVL: U[2; 7] + binom(LVL; 8%) + binom(LVL; 15%)
+      | Count: U[2; 7] + binom(0; 15%) + binom(0; 8%)
+      |   -> Fortune LVL: U[2; 7] + binom(LVL; 15%) + binom(LVL; 8%)
       |   -> Fortune I: 2 to 9  ~4 to 7 (17%)
       |   -> Fortune II: 2 to 11  ~6 to 7 (17%)
       |   -> Fortune III: 2 to 13  ~7 (17%)
@@ -166,12 +166,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.08
+      |     -> Probability: 0.15
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.15
+      |     -> Probability: 0.08
     ali:item minecraft:diamond x1-5
       | Quality: 3
       | Chance: 1.45%

@@ -229,45 +229,45 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.01%
+                      | Chance: 0.012%
                       | Count: 1
             ali:item minecraft:fishing_rod x1 {Damage:0}
               | Chance: 0.18%
               |   -> Bad Luck: 0.22%
               |   -> Luck 1: 0.15%
               |   -> Luck 2: 0.11%
-              |   -> Luck 3: 0.07%
-              |   -> Luck 4: 0.04%
+              |   -> Luck 3: 0.075%
+              |   -> Luck 4: 0.038%
               | Count: 1
               | ----- Modifiers -----
               | Set Damage:
@@ -369,7 +369,7 @@ ali:loot_table
             |   -> Luck 1: 0.37%
             |   -> Luck 2: 0.28%
             |   -> Luck 3: 0.19%
-            |   -> Luck 4: 0.09%
+            |   -> Luck 4: 0.095%
             | Count: 1
           ali:item minecraft:stick x1
             | Chance: 0.45%
@@ -377,15 +377,15 @@ ali:loot_table
             |   -> Luck 1: 0.37%
             |   -> Luck 2: 0.28%
             |   -> Luck 3: 0.19%
-            |   -> Luck 4: 0.09%
+            |   -> Luck 4: 0.095%
             | Count: 1
           ali:item minecraft:ink_sac x10
-            | Chance: 0.09%
+            | Chance: 0.091%
             |   -> Bad Luck: 0.11%
-            |   -> Luck 1: 0.07%
-            |   -> Luck 2: 0.06%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.02%
+            |   -> Luck 1: 0.073%
+            |   -> Luck 2: 0.056%
+            |   -> Luck 3: 0.037%
+            |   -> Luck 4: 0.019%
             | Count: 10
     ali:reference
       | Selects all entries
@@ -421,7 +421,7 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -430,7 +430,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -439,7 +439,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -448,7 +448,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -457,7 +457,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -466,7 +466,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -475,7 +475,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -484,7 +484,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -493,7 +493,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -502,7 +502,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -511,7 +511,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -553,7 +553,7 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -562,7 +562,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -571,7 +571,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -580,7 +580,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -589,7 +589,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -598,7 +598,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -607,7 +607,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -616,7 +616,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -625,7 +625,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -634,7 +634,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -643,7 +643,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -685,7 +685,7 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -694,7 +694,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -703,7 +703,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -712,7 +712,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -721,7 +721,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -730,7 +730,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -739,7 +739,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -748,7 +748,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -757,7 +757,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -766,7 +766,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -775,7 +775,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -824,7 +824,7 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -833,7 +833,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -842,7 +842,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -851,7 +851,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -860,7 +860,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -869,7 +869,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -878,7 +878,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -887,7 +887,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -896,7 +896,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -905,7 +905,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -914,7 +914,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -963,7 +963,7 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -972,7 +972,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -981,7 +981,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -990,7 +990,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -999,7 +999,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1008,7 +1008,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1017,7 +1017,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1026,7 +1026,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1035,7 +1035,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1044,7 +1044,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1053,7 +1053,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1099,7 +1099,7 @@ ali:loot_table
                     | Selects random entry
                     | Rolls: 1
                     ali:item hybrid_aquatic:crab_pot x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1108,7 +1108,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:hybrid_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1117,7 +1117,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1126,7 +1126,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:spruce_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1135,7 +1135,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:birch_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1144,7 +1144,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:dark_oak_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1153,7 +1153,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:acacia_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1162,7 +1162,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:jungle_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1171,7 +1171,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:bamboo_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1180,7 +1180,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:mangrove_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:
@@ -1189,7 +1189,7 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                     ali:item hybrid_aquatic:cherry_crate x1
-                      | Chance: 0.06%
+                      | Chance: 0.057%
                       | Count: 1
                       | ----- Predicates -----
                       | Entity Properties:

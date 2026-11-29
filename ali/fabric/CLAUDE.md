@@ -20,7 +20,7 @@ Guidance for `ali/fabric` (`com.yanny.ali.fabric`) — ALI's Fabric loader entry
 `ali.fabric.mixins.json` — two `client` mixins and the common ones:
 
 - `MixinClientPlayNetworkAddon` (client) — injects `ClientPlayNetworkAddon.receive` HEAD and re-dispatches `StartMessage`/`LootDataChunkMessage`/`DoneMessage` **on the networking thread** (hand-building the `ClientPlayNetworking.Context`, then cancelling), to avoid the deadlock Fabric's default main-thread hand-off causes for the bulk data sync. It touches Fabric's `impl` package, so it is the most upgrade-fragile piece in this module. `awi/fabric` carries a copy.
-- `MixinMinecraft` (client) — `setLevel` HEAD → `EntityStorage.onUnloadLevel()` when a level is already loaded. Forge/NeoForge do this with `LevelEvent.Unload` in their client bus subscriber instead.
+- `MixinMinecraft` (client) — `setLevel` HEAD → `EntityStorage.onUnloadLevel()` when a level is already loaded, and unconditionally at `disconnect(Screen, boolean)` and `clearClientLevel` HEAD, the paths that drop the level without a new one. Forge/NeoForge do this with `LevelEvent.Unload` in their client bus subscriber instead.
 - `ReloadableServerResourceMixin` — `loadResources` HEAD → captures `layeredRegistryAccess.compositeAccess()` into `FabricPlatformHelper.PROVIDER`; the Fabric stand-in for Forge/NeoForge's `AddReloadListenerEvent`.
 - `MixinCombinedIngredient`/`MixinComponentsIngredient`/`MixinCustomDataIngredient`/`MixinDifferenceIngredient` — pure `@Accessor` interfaces onto Fabric API's builtin custom ingredients (`impl.recipe.ingredient.builtin`), read by `plugin/FabricIngredientTooltipUtils`. `CombinedIngredient` is package-private, hence the string `targets` form.
 

@@ -1,10 +1,13 @@
 package com.yanny.ali.test;
 
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.language.Lang;
+import com.yanny.ali.manager.AliServerRegistry;
 import com.yanny.ali.manager.PluginManager;
 import com.yanny.ali.plugin.server.LootConditionTypes;
 import com.yanny.ali.plugin.server.LootFunctionTypes;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -12,6 +15,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.storage.loot.LootContext;
+import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.functions.*;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemConditionType;
@@ -30,9 +34,26 @@ import java.util.List;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class ServerUtilsTest {
+    @Test
+    public void testSubTableHitsLastOneScan() {
+        AliServerRegistry registry = PluginManager.getInstance().serverRegistry;
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath("ali", "test/sub_table");
+
+        registry.addLootTable(id, LootTable.lootTable().build());
+        registry.getLootTable(Either.left(id));
+        assertTrue(registry.isSubTable(id));
+
+        registry.clearCaches();
+        registry.addLootTable(id, LootTable.lootTable().build());
+        assertFalse(registry.isSubTable(id));
+        registry.clearCaches();
+    }
+
     @Test
     public void testGetFunctionTooltip() {
         assertTooltip(UTILS.getFunctionTooltip(UTILS, SetItemCountFunction.setCount(BinomialDistributionGenerator.binomial(5, 0.5f)).build()).build(), List.of(

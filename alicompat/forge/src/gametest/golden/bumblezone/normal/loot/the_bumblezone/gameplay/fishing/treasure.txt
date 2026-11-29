@@ -206,12 +206,12 @@ ali:loot_table
             | Player carries an Essence of the Bees
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 0.01%
+            | Chance: 0.015%
             |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.035%
+            |   -> Luck 3: 0.043%
+            |   -> Luck 4: 0.049%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -228,12 +228,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 0.01%
+            | Chance: 0.015%
             |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.035%
+            |   -> Luck 3: 0.043%
+            |   -> Luck 4: 0.049%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -250,12 +250,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 0.01%
+            | Chance: 0.015%
             |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.035%
+            |   -> Luck 3: 0.043%
+            |   -> Luck 4: 0.049%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -272,12 +272,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 0.01%
+            | Chance: 0.015%
             |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.035%
+            |   -> Luck 3: 0.043%
+            |   -> Luck 4: 0.049%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -294,12 +294,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 0.01%
+            | Chance: 0.015%
             |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.035%
+            |   -> Luck 3: 0.043%
+            |   -> Luck 4: 0.049%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -316,12 +316,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 0.01%
+            | Chance: 0.015%
             |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            |   -> Luck 1: 0.026%
+            |   -> Luck 2: 0.035%
+            |   -> Luck 3: 0.043%
+            |   -> Luck 4: 0.049%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees

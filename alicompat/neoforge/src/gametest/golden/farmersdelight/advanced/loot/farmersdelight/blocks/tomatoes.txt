@@ -16,7 +16,6 @@ ali:loot_table
       |   -> Properties:
       |     -> age: 3
       | ----- Modifiers -----
-      | Explosion Decay
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
@@ -24,6 +23,7 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 1
+      | Explosion Decay
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
