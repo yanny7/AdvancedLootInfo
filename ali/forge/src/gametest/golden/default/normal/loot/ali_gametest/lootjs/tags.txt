@@ -1,0 +1,9 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    lootjs:item_tag #minecraft:anvil x1
+      | Count: 1
+      | ----- Modifiers -----
+      | Modified dynamically!

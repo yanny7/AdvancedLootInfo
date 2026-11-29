@@ -66,10 +66,10 @@ public class LootJsUtilsTest {
                 null
         );
 
-        Assertions.assertEquals("7", slot(node));
+        Assertions.assertEquals("2", slot(node));
         assertTooltip(node.getTooltip(), List.of(
                 "Chance: 12.5%",
-                "Count: 7",
+                "Count: 2",
                 "----- Predicates -----",
                 "Random Chance:",
                 "  -> Probability: 0.25",
@@ -77,11 +77,11 @@ public class LootJsUtilsTest {
                 "  -> Probability: 0.5",
                 "----- Modifiers -----",
                 "Set Count:",
-                "  -> Count: 2",
-                "  -> Add: False",
-                "Set Count:",
                 "  -> Count: 5",
-                "  -> Add: True"
+                "  -> Add: True",
+                "Set Count:",
+                "  -> Count: 2",
+                "  -> Add: False"
         ));
     }
 

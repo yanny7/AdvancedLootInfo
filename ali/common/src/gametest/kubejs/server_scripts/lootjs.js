@@ -24,12 +24,41 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/modifier_functions")
+        .modifyLoot("minecraft:arrow", (stack) => stack)
+        .replaceLoot("minecraft:iron_ingot", "minecraft:gold_ingot", true)
+        .limitCount(0, 3);
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/conditions")
         .randomChance(0.5)
         .killedByPlayer()
         .matchMainHand("minecraft:diamond_sword")
         .biome("minecraft:desert")
         .addLoot("minecraft:bone");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/pool_functions")
+        .pool((pool) => {
+            pool.addLoot(LootEntry.of("minecraft:emerald", 5));
+            pool.limitCount(0, 3);
+        })
+        .limitCount(0, 4);
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/conditional_actions")
+        .randomChance(0.5)
+        .replaceLoot("minecraft:iron_ingot", "minecraft:gold_ingot")
+        .modifyLoot("minecraft:arrow", (stack) => stack);
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/tags")
+        .modifyLoot("#minecraft:anvil", (stack) => stack)
+        .removeLoot("#minecraft:wool");
 });
 
 LootJS.modifiers((event) => {
