@@ -6,6 +6,7 @@ import com.yanny.aci.CommonLogUtils;
 import com.yanny.ali.api.*;
 import com.yanny.ali.lootjs.mixin.MixinAbstractLootModification;
 import com.yanny.ali.lootjs.mixin.MixinLootModificationsAPI;
+import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
 import com.yanny.ali.lootjs.modifier.ExplodeFunction;
@@ -99,6 +100,7 @@ public class LootJsPlugin implements IPlugin {
         registry.registerConditionTooltip(PlayerParamPredicate.class, LootJsConditionTooltipUtils::playerParamPredicateTooltip);
         registry.registerConditionTooltip(WrappedDamageSourceCondition.class, LootJsConditionTooltipUtils::wrapperDamageSourceConditionTooltip);
 
+        registry.registerFunctionTooltip(ConditionalFunction.class, LootJsFunctionTooltipUtils::conditionalTooltip);
         registry.registerFunctionTooltip(CustomPlayerFunction.class, LootJsFunctionTooltipUtils::customPlayerTooltip);
         registry.registerFunctionTooltip(DropExperienceFunction.class, LootJsFunctionTooltipUtils::dropExperienceTooltip);
         registry.registerFunctionTooltip(ExplodeFunction.class, LootJsFunctionTooltipUtils::explodeTooltip);
@@ -106,6 +108,10 @@ public class LootJsPlugin implements IPlugin {
         registry.registerFunctionTooltip(ModifiedItemFunction.class, LootJsFunctionTooltipUtils::modifiedItemTooltip);
 
         registry.registerValueTooltip(AnyStructure.StructureLocator.class, LootJsGenericTooltipUtils::getStructureLocatorTooltip);
+
+        registry.registerChanceModifier(MainHandTableBonus.class, Utils::applyMainHandTableBonus);
+        registry.registerCountModifier(ConditionalFunction.class, Utils::applyConditionalFunction);
+        registry.registerConditionUnwrapper(AndCondition.class, Utils::unwrapAndCondition);
 
         registry.registerLootModifiers(LootJsPlugin::registerModifiers);
     }

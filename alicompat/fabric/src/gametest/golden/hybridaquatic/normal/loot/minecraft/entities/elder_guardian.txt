@@ -63,15 +63,30 @@ ali:entity_loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:cod x1
-            | Chance: 0.79%
-            |   -> Bad Luck: 0.81%
-            |   -> Luck 1: 0.77%
-            |   -> Luck 2: 0.75%
-            |   -> Luck 3: 0.73%
-            |   -> Luck 4: 0.71%
-            |   -> Looting I: 1.11%
-            |   -> Looting II: 1.42%
-            |   -> Looting III: 1.74%
+            | Chance:
+            |   -> 0.79%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 0.81%
+            |     -> Luck 1: 0.77%
+            |     -> Luck 2: 0.75%
+            |     -> Luck 3: 0.73%
+            |     -> Luck 4: 0.71%
+            |     -> Looting I: 1.11%
+            |     -> Looting II: 1.42%
+            |     -> Looting III: 1.74%
+            |   -> otherwise 0.86%
+            |     -> Bad Luck: 0.87%
+            |     -> Luck 1: 0.84%
+            |     -> Luck 2: 0.83%
+            |     -> Luck 3: 0.82%
+            |     -> Luck 4: 0.8%
+            |     -> Looting I: 1.2%
+            |     -> Looting II: 1.54%
+            |     -> Looting III: 1.89%
             | Count: 1
             | ----- Predicates -----
             | Killed by player
@@ -86,27 +101,54 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 1
-            | Chance: 15.79%
-            |   -> Bad Luck: 15.68%
-            |   -> Luck 1: 15.9%
-            |   -> Luck 2: 16%
-            |   -> Luck 3: 16.1%
-            |   -> Luck 4: 16.19%
+            | Chance:
+            |   -> 15.79%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 15.68%
+            |     -> Luck 1: 15.9%
+            |     -> Luck 2: 16%
+            |     -> Luck 3: 16.1%
+            |     -> Luck 4: 16.19%
+            |   -> otherwise 17.14%
+            |     -> Bad Luck: 16.86%
+            |     -> Luck 1: 17.42%
+            |     -> Luck 2: 17.68%
+            |     -> Luck 3: 17.93%
+            |     -> Luck 4: 18.18%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:item #hybrid_aquatic:small_fish x1
-                  | Chance: 0.39%
-                  |   -> Bad Luck: 0.39%
-                  |   -> Luck 1: 0.4%
-                  |   -> Luck 2: 0.4%
-                  |   -> Luck 3: 0.4%
-                  |   -> Luck 4: 0.4%
-                  |   -> Looting I: 0.55%
-                  |   -> Looting II: 0.71%
-                  |   -> Looting III: 0.87%
+                  | Chance:
+                  |   -> 0.39%
+                  |     -> Entity Properties:
+                  |       -> Target: This Entity
+                  |       -> Predicate:
+                  |         -> Entity Sub Predicate:
+                  |           -> Is In Open Water: True
+                  |     -> Bad Luck: 0.39%
+                  |     -> Luck 1: 0.4%
+                  |     -> Luck 2: 0.4%
+                  |     -> Luck 3: 0.4%
+                  |     -> Luck 4: 0.4%
+                  |     -> Looting I: 0.55%
+                  |     -> Looting II: 0.71%
+                  |     -> Looting III: 0.87%
+                  |   -> otherwise 0.43%
+                  |     -> Bad Luck: 0.42%
+                  |     -> Luck 1: 0.44%
+                  |     -> Luck 2: 0.44%
+                  |     -> Luck 3: 0.45%
+                  |     -> Luck 4: 0.45%
+                  |     -> Looting I: 0.6%
+                  |     -> Looting II: 0.77%
+                  |     -> Looting III: 0.94%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -119,15 +161,30 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
           ali:item minecraft:salmon x1
-            | Chance: 0.33%
-            |   -> Bad Luck: 0.34%
-            |   -> Luck 1: 0.32%
-            |   -> Luck 2: 0.31%
-            |   -> Luck 3: 0.3%
-            |   -> Luck 4: 0.3%
-            |   -> Looting I: 0.46%
-            |   -> Looting II: 0.59%
-            |   -> Looting III: 0.72%
+            | Chance:
+            |   -> 0.33%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 0.34%
+            |     -> Luck 1: 0.32%
+            |     -> Luck 2: 0.31%
+            |     -> Luck 3: 0.3%
+            |     -> Luck 4: 0.3%
+            |     -> Looting I: 0.46%
+            |     -> Looting II: 0.59%
+            |     -> Looting III: 0.72%
+            |   -> otherwise 0.36%
+            |     -> Bad Luck: 0.36%
+            |     -> Luck 1: 0.35%
+            |     -> Luck 2: 0.35%
+            |     -> Luck 3: 0.34%
+            |     -> Luck 4: 0.33%
+            |     -> Looting I: 0.5%
+            |     -> Looting II: 0.64%
+            |     -> Looting III: 0.79%
             | Count: 1
             | ----- Predicates -----
             | Killed by player
@@ -142,27 +199,54 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 1
-            | Chance: 13.16%
-            |   -> Bad Luck: 12.97%
-            |   -> Luck 1: 13.33%
-            |   -> Luck 2: 13.5%
-            |   -> Luck 3: 13.66%
-            |   -> Luck 4: 13.81%
+            | Chance:
+            |   -> 13.16%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 12.97%
+            |     -> Luck 1: 13.33%
+            |     -> Luck 2: 13.5%
+            |     -> Luck 3: 13.66%
+            |     -> Luck 4: 13.81%
+            |   -> otherwise 14.29%
+            |     -> Bad Luck: 13.95%
+            |     -> Luck 1: 14.61%
+            |     -> Luck 2: 14.92%
+            |     -> Luck 3: 15.22%
+            |     -> Luck 4: 15.51%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:item #hybrid_aquatic:medium_fish x1
-                  | Chance: 0.33%
-                  |   -> Bad Luck: 0.32%
-                  |   -> Luck 1: 0.33%
-                  |   -> Luck 2: 0.34%
-                  |   -> Luck 3: 0.34%
-                  |   -> Luck 4: 0.35%
-                  |   -> Looting I: 0.46%
-                  |   -> Looting II: 0.59%
-                  |   -> Looting III: 0.72%
+                  | Chance:
+                  |   -> 0.33%
+                  |     -> Entity Properties:
+                  |       -> Target: This Entity
+                  |       -> Predicate:
+                  |         -> Entity Sub Predicate:
+                  |           -> Is In Open Water: True
+                  |     -> Bad Luck: 0.32%
+                  |     -> Luck 1: 0.33%
+                  |     -> Luck 2: 0.34%
+                  |     -> Luck 3: 0.34%
+                  |     -> Luck 4: 0.35%
+                  |     -> Looting I: 0.46%
+                  |     -> Looting II: 0.59%
+                  |     -> Looting III: 0.72%
+                  |   -> otherwise 0.36%
+                  |     -> Bad Luck: 0.35%
+                  |     -> Luck 1: 0.37%
+                  |     -> Luck 2: 0.37%
+                  |     -> Luck 3: 0.38%
+                  |     -> Luck 4: 0.39%
+                  |     -> Looting I: 0.5%
+                  |     -> Looting II: 0.64%
+                  |     -> Looting III: 0.79%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -177,27 +261,54 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 1
-            | Chance: 10.53%
-            |   -> Bad Luck: 10.27%
-            |   -> Luck 1: 10.77%
-            |   -> Luck 2: 11%
-            |   -> Luck 3: 11.22%
-            |   -> Luck 4: 11.43%
+            | Chance:
+            |   -> 10.53%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 10.27%
+            |     -> Luck 1: 10.77%
+            |     -> Luck 2: 11%
+            |     -> Luck 3: 11.22%
+            |     -> Luck 4: 11.43%
+            |   -> otherwise 11.43%
+            |     -> Bad Luck: 11.05%
+            |     -> Luck 1: 11.8%
+            |     -> Luck 2: 12.15%
+            |     -> Luck 3: 12.5%
+            |     -> Luck 4: 12.83%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:item #hybrid_aquatic:large_fish x1
-                  | Chance: 0.26%
-                  |   -> Bad Luck: 0.26%
-                  |   -> Luck 1: 0.27%
-                  |   -> Luck 2: 0.28%
-                  |   -> Luck 3: 0.28%
-                  |   -> Luck 4: 0.29%
-                  |   -> Looting I: 0.37%
-                  |   -> Looting II: 0.47%
-                  |   -> Looting III: 0.58%
+                  | Chance:
+                  |   -> 0.26%
+                  |     -> Entity Properties:
+                  |       -> Target: This Entity
+                  |       -> Predicate:
+                  |         -> Entity Sub Predicate:
+                  |           -> Is In Open Water: True
+                  |     -> Bad Luck: 0.26%
+                  |     -> Luck 1: 0.27%
+                  |     -> Luck 2: 0.28%
+                  |     -> Luck 3: 0.28%
+                  |     -> Luck 4: 0.29%
+                  |     -> Looting I: 0.37%
+                  |     -> Looting II: 0.47%
+                  |     -> Looting III: 0.58%
+                  |   -> otherwise 0.29%
+                  |     -> Bad Luck: 0.28%
+                  |     -> Luck 1: 0.29%
+                  |     -> Luck 2: 0.3%
+                  |     -> Luck 3: 0.31%
+                  |     -> Luck 4: 0.32%
+                  |     -> Looting I: 0.4%
+                  |     -> Looting II: 0.51%
+                  |     -> Looting III: 0.63%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -510,15 +621,30 @@ ali:entity_loot_table
                   |         -> Entity Flags:
                   |           -> Is On Fire: True
           ali:item minecraft:pufferfish x1
-            | Chance: 0.17%
-            |   -> Bad Luck: 0.18%
-            |   -> Luck 1: 0.17%
-            |   -> Luck 2: 0.16%
-            |   -> Luck 3: 0.16%
-            |   -> Luck 4: 0.15%
-            |   -> Looting I: 0.24%
-            |   -> Looting II: 0.31%
-            |   -> Looting III: 0.38%
+            | Chance:
+            |   -> 0.17%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 0.18%
+            |     -> Luck 1: 0.17%
+            |     -> Luck 2: 0.16%
+            |     -> Luck 3: 0.16%
+            |     -> Luck 4: 0.15%
+            |     -> Looting I: 0.24%
+            |     -> Looting II: 0.31%
+            |     -> Looting III: 0.38%
+            |   -> otherwise 0.19%
+            |     -> Bad Luck: 0.19%
+            |     -> Luck 1: 0.18%
+            |     -> Luck 2: 0.18%
+            |     -> Luck 3: 0.18%
+            |     -> Luck 4: 0.17%
+            |     -> Looting I: 0.26%
+            |     -> Looting II: 0.33%
+            |     -> Looting III: 0.41%
             | Count: 1
             | ----- Predicates -----
             | Killed by player
@@ -531,15 +657,30 @@ ali:entity_loot_table
             |         -> Entity Flags:
             |           -> Is On Fire: True
           ali:item minecraft:tropical_fish x1
-            | Chance: 0.026%
-            |   -> Bad Luck: 0.027%
-            |   -> Luck 1: 0.026%
-            |   -> Luck 2: 0.025%
-            |   -> Luck 3: 0.024%
-            |   -> Luck 4: 0.024%
-            |   -> Looting I: 0.037%
-            |   -> Looting II: 0.047%
-            |   -> Looting III: 0.058%
+            | Chance:
+            |   -> 0.026%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> Bad Luck: 0.027%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.025%
+            |     -> Luck 3: 0.024%
+            |     -> Luck 4: 0.024%
+            |     -> Looting I: 0.037%
+            |     -> Looting II: 0.047%
+            |     -> Looting III: 0.058%
+            |   -> otherwise 0.029%
+            |     -> Bad Luck: 0.029%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.028%
+            |     -> Luck 3: 0.027%
+            |     -> Luck 4: 0.027%
+            |     -> Looting I: 0.04%
+            |     -> Looting II: 0.051%
+            |     -> Looting III: 0.063%
             | Count: 1
             | ----- Predicates -----
             | Killed by player

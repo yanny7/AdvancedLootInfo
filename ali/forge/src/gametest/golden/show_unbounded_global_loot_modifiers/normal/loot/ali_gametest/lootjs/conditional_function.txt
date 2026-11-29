@@ -1,0 +1,22 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:arrow x2-3
+        | Chance: 50%
+        | Count: 2 to 3  ~3 (67%)
+        |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
+      ali:item minecraft:arrow x2-4
+        | Count: 2 to 4
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:emerald x3-5
+      | Count: 3 to 5
+      |   -> 3 (50%)
+      |   -> 5 (50%)
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1

@@ -12,7 +12,6 @@ import com.yanny.ali.lootjs.mixin.MixinAddLootAction;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
@@ -27,20 +26,9 @@ public class AddLootNode extends ListNode {
 
     public AddLootNode(IServerUtils utils, AddLootAction lootAction, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         MixinAddLootAction mixinAddLootAction = (MixinAddLootAction) lootAction;
-        int sumWeight;
-
-        if (mixinAddLootAction.getType() == AddLootAction.AddType.DEFAULT) {
-            sumWeight = 0;
-
-            for (LootEntry entry : mixinAddLootAction.getEntries()) {
-                sumWeight += entry.getWeight();
-            }
-        } else {
-            sumWeight = LootPoolSingletonContainer.DEFAULT_WEIGHT;
-        }
 
         for (LootEntry entry : mixinAddLootAction.getEntries()) {
-            addChildren(Utils.getEntry(utils, entry, 1, sumWeight, functions, conditions, null));
+            addChildren(Utils.getEntry(utils, entry, 1, entry.getWeight(), functions, conditions, null));
         }
 
         addType = mixinAddLootAction.getType();

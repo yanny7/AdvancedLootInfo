@@ -8,6 +8,7 @@ import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.lootjs.LootJsPlugin;
+import com.yanny.ali.lootjs.Utils;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
@@ -47,7 +48,7 @@ public class ItemTagNode implements IDataNode, IItemNode {
 
     public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, float chance, boolean modified, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         this.conditions = conditions;
-        this.functions = functions;
+        this.functions = Utils.resolveFilteredFunctions(functions, Either.right(entry));
         this.tag = entry;
         this.items = NodeUtils.resolveItems(Either.right(entry));
         this.chance = chance;
@@ -59,10 +60,10 @@ public class ItemTagNode implements IDataNode, IItemNode {
         if (preservedCount != null) {
             lootCount = LootCount.of(preservedCount);
         } else {
-            lootCount = NodeUtils.getCount(utils, functions);
+            lootCount = NodeUtils.getCount(utils, this.functions);
         }
 
-        tooltip = getItemTooltip(utils, lootCount, getItem(), chance, functions, conditions);
+        tooltip = getItemTooltip(utils, lootCount, getItem(), chance, this.functions, conditions);
         count = lootCount.value();
     }
 
