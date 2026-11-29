@@ -139,33 +139,52 @@ public class TooltipUtils {
 
     @NotNull
     public static NumberExpr conditional(IServerUtils utils, NumberExpr original, NumberExpr modified, List<LootItemCondition> predicates, List<TooltipNode> conditions) {
+        OptionalDouble probability = randomProbability(utils, predicates);
+
+        if (probability.isPresent()) {
+            return weighted(probability.getAsDouble(), modified, original);
+        }
+
+        return NumberExpr.cond(List.of(new NumberExpr.Branch(addConditionTooltip(utils, predicates, conditions), modified)), original);
+    }
+
+    @NotNull
+    public static OptionalDouble randomProbability(IServerUtils utils, List<LootItemCondition> predicates) {
         List<LootItemCondition> leaves = predicates.stream().flatMap((c) -> utils.unwrapCondition(utils, c).stream()).toList();
 
-        if (leaves.stream().allMatch(LootItemRandomChanceCondition.class::isInstance)) {
-            double probability = 1;
-
-            for (LootItemCondition leaf : leaves) {
-                probability *= ((LootItemRandomChanceCondition) leaf).probability;
-            }
-
-            if (probability >= 1) {
-                return modified;
-            } else if (probability <= 0) {
-                return original;
-            }
-
-            return NumberExpr.weighted(List.of(new NumberExpr.WeightedEntry(probability, modified), new NumberExpr.WeightedEntry(1 - probability, original)));
+        if (!leaves.stream().allMatch(LootItemRandomChanceCondition.class::isInstance)) {
+            return OptionalDouble.empty();
         }
 
+        double probability = 1;
+
+        for (LootItemCondition leaf : leaves) {
+            probability *= ((LootItemRandomChanceCondition) leaf).probability;
+        }
+
+        return OptionalDouble.of(probability);
+    }
+
+    @NotNull
+    public static NumberExpr weighted(double probability, NumberExpr passed, NumberExpr failed) {
+        if (probability >= 1) {
+            return passed;
+        } else if (probability <= 0) {
+            return failed;
+        }
+
+        return NumberExpr.weighted(List.of(new NumberExpr.WeightedEntry(probability, passed), new NumberExpr.WeightedEntry(1 - probability, failed)));
+    }
+
+    public static int addConditionTooltip(IServerUtils utils, List<LootItemCondition> predicates, List<TooltipNode> conditions) {
         TooltipNode condition = TooltipBuilder.array((b) -> predicates.forEach((p) -> b.add(utils.getConditionTooltip(utils, p)))).build();
-        int index = -1;
 
-        if (condition != TooltipNode.empty()) {
-            index = conditions.size();
-            conditions.add(condition);
+        if (condition == TooltipNode.empty()) {
+            return -1;
         }
 
-        return NumberExpr.cond(List.of(new NumberExpr.Branch(index, modified)), original);
+        conditions.add(condition);
+        return conditions.size() - 1;
     }
 
     public static boolean isConditional(LootItemConditionalFunction function) {
