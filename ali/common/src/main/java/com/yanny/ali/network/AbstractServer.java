@@ -42,8 +42,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.*;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
-import net.minecraft.world.level.storage.loot.entries.LootTableReference;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
@@ -766,18 +764,24 @@ public abstract class AbstractServer {
         Set<ResourceLocation> referenced = new HashSet<>(serverRegistry.getLootTableReferences());
 
         Stream.concat(lootTables.values().stream(), fakeLootTables.values().stream())
-                .forEach((lootTable) -> serverRegistry.getLootPools(lootTable).forEach((pool) -> collectReferences(serverRegistry, Arrays.asList(pool.entries), referenced)));
+                .forEach((lootTable) -> collectReferences(NodeUtils.getTableModel(serverRegistry, lootTable, List.of(), List.of()), referenced));
 
         return referenced;
     }
 
-    private static void collectReferences(AliServerRegistry serverRegistry, List<LootPoolEntryContainer> entries, Set<ResourceLocation> referenced) {
-        for (LootPoolEntryContainer entry : entries) {
-            if (entry instanceof LootTableReference reference) {
-                referenced.add(reference.name);
+    private static void collectReferences(LootModel.Table table, Set<ResourceLocation> referenced) {
+        table.pools().forEach((pool) -> pool.entries().forEach((entry) -> collectReferences(entry, referenced)));
+    }
+
+    private static void collectReferences(LootModel entry, Set<ResourceLocation> referenced) {
+        if (entry instanceof LootModel.SubTable subTable) {
+            if (subTable.id() != null) {
+                referenced.add(subTable.id());
             }
 
-            collectReferences(serverRegistry, serverRegistry.getEntryChildren(serverRegistry, entry), referenced);
+            collectReferences(subTable.table(), referenced);
+        } else if (entry instanceof LootModel.Composite composite) {
+            composite.children().forEach((child) -> collectReferences(child, referenced));
         }
     }
 

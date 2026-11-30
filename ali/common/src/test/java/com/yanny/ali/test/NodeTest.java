@@ -7,6 +7,8 @@ import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.plugin.common.ChanceEvaluator;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.common.trades.EmeraldsForVillagerTypeItemNode;
@@ -40,7 +42,6 @@ import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -53,17 +54,12 @@ import static org.mockito.Mockito.mock;
 public class NodeTest {
     @Test
     public void testSpiderStringDrop() {
-        IDataNode node = NodeUtils.getItemNode(
+        IDataNode node = NodeUtils.getEntryNode(
                 UTILS,
-                (LootItem) LootItem.lootTableItem(Items.STRING)
+                LootItem.lootTableItem(Items.STRING)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(0, 2)))
                         .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0, 1)))
-                        .build(),
-                NumberExpr.constant(1),
-                NumberExpr.constant(1),
-                List.of(),
-                Collections.emptyList(),
-                Collections.emptyList()
+                        .build()
         );
 
         assertTooltip(node.getTooltip(), List.of(
@@ -87,7 +83,7 @@ public class NodeTest {
                 .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2), true))
                 .build();
         LootItemFunction tableFunction = LimitCount.limitCount(IntRange.upperBound(2)).build();
-        LootPoolNode node = NodeUtils.getLootPoolNode(UTILS, pool, NumberExpr.constant(1), List.of(), List.of(tableFunction), List.of());
+        LootPoolNode node = (LootPoolNode) ChanceEvaluator.build(new LootModel.Table(List.of(NodeUtils.getPoolModel(UTILS, pool, List.of(tableFunction), List.of())), (p) -> p.get(0)));
 
         Assertions.assertEquals(List.of(SetItemCountFunction.class, SetItemCountFunction.class, LimitCount.class),
                 ((ItemNode) node.nodes().get(0)).getFunctions().stream().map(Object::getClass).toList());
@@ -107,18 +103,13 @@ public class NodeTest {
 
     @Test
     public void testSpiderEyeDrop() {
-        IDataNode node = NodeUtils.getItemNode(
+        IDataNode node = NodeUtils.getEntryNode(
                 UTILS,
-                (LootItem) LootItem.lootTableItem(Items.SPIDER_EYE)
+                LootItem.lootTableItem(Items.SPIDER_EYE)
                         .when(LootItemKilledByPlayerCondition.killedByPlayer())
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(-1, 1)))
                         .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0, 1)))
-                        .build(),
-                NumberExpr.constant(1),
-                NumberExpr.constant(1),
-                List.of(),
-                Collections.emptyList(),
-                Collections.emptyList()
+                        .build()
         );
 
         assertTooltip(node.getTooltip(), List.of(
@@ -139,17 +130,12 @@ public class NodeTest {
 
     @Test
     public void testSaplingDrop() {
-        IDataNode node = NodeUtils.getItemNode(
+        IDataNode node = NodeUtils.getEntryNode(
                 UTILS,
-                (LootItem) LootItem.lootTableItem(Items.SPRUCE_SAPLING)
+                LootItem.lootTableItem(Items.SPRUCE_SAPLING)
                         .when(ExplosionCondition.survivesExplosion())
                         .when(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.05f, 0.0625f, 0.083333336f, 0.1f))
-                        .build(),
-                NumberExpr.constant(1),
-                NumberExpr.constant(1),
-                List.of(),
-                Collections.emptyList(),
-                Collections.emptyList()
+                        .build()
         );
 
         assertTooltip(node.getTooltip(), List.of(

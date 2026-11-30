@@ -3,8 +3,6 @@ package com.yanny.ali.plugin.common;
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.aci.api.NumberFunction;
-import com.yanny.aci.api.NumberFunctions;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.number.NumberEvaluator;
@@ -17,6 +15,7 @@ import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.core.Holder;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
@@ -29,7 +28,6 @@ import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.*;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
-import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.jetbrains.annotations.Unmodifiable;
@@ -44,176 +42,6 @@ public class NodeUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
     private static final Set<String> FAILED_OPERATIONS = new HashSet<>();
     private static final ThreadLocal<Set<ResourceLocation>> EXPANDING_TABLES = ThreadLocal.withInitial(HashSet::new);
-    private static final int MAX_EXPANDED_WEIGHTED = 8;
-    private static final ResourceLocation CHANCE_WEIGHT = Utils.modLoc("chance_weight");
-
-    static {
-        NumberFunctions.register(NumberFunction.builder(CHANCE_WEIGHT).arity(2)
-                .evaluate((a) -> a[0] * a[1])
-                .expand((a) -> NumberExpr.mul(a.get(0), a.get(1)))
-                .build());
-    }
-
-    @NotNull
-    public static IDataNode getItemNode(IServerUtils utils, LootItem entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return getItemNode(utils, entry, (f) -> Either.left(TooltipUtils.getItemStack(utils, entry.item.getDefaultInstance(), f)), rawChance, sumWeight, chanceConditions, functions, conditions);
-    }
-
-    @NotNull
-    public static IDataNode getTagNode(IServerUtils utils, TagEntry entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return getItemNode(utils, entry, (f) -> Either.right(entry.tag), rawChance, sumWeight, chanceConditions, functions, conditions);
-    }
-
-    @NotNull
-    public static IDataNode getItemNode(IServerUtils utils, LootPoolSingletonContainer entry, Function<List<LootItemFunction>, Either<ItemStack, TagKey<? extends ItemLike>>> itemGetter,
-                                        NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
-        LootCount chance = getChance(utils, entry, rawChance, sumWeight, chanceConditions);
-        Either<ItemStack, TagKey<? extends ItemLike>> either = itemGetter.apply(allFunctions);
-        LootCount count = getCount(utils, allFunctions);
-        TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, getChance(utils, allConditions, chance), count, getCountLimit(either), allFunctions, allConditions).build();
-
-        if (either.left().isPresent() && either.left().get().isEmpty()) {
-            return new EmptyNode(toFloat(chance.value()), tooltip);
-        } else {
-            return new ItemNode(toFloat(chance.value()), count.value(), either, tooltip, allFunctions, allConditions);
-        }
-    }
-
-    @NotNull
-    public static AlternativesNode getAlternativesNode(IServerUtils utils, AlternativesEntry entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        NumberExpr weight = utils.getEntryWeight(utils, entry, new ArrayList<>());
-        List<IDataNode> children = new ArrayList<>();
-        NumberExpr reached = rawChance;
-
-        for (LootPoolEntryContainer c : entry.children) {
-            List<TooltipNode> childConditions = new ArrayList<>(chanceConditions);
-            NumberExpr childSum = replaceWeight(sumWeight, weight, utils.getEntryWeight(utils, c, childConditions));
-            ConditionProbability probability = getConditionProbability(utils, c, childConditions);
-
-            children.add(utils.getEntryFactory(utils, c).create(utils, c, reached, childSum, List.copyOf(childConditions), functions, allConditions));
-
-            if (probability.random()) {
-                reached = NumberExpr.mul(reached, NumberExpr.sub(NumberExpr.constant(1), probability.value()));
-            }
-        }
-
-        TooltipNode tooltip = TooltipUtils.getAlternativesTooltip().build();
-
-        return new AlternativesNode(children, tooltip);
-    }
-
-    @NotNull
-    public static DynamicNode getDynamicNode(IServerUtils utils, DynamicLoot entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        LootCount chance = getChance(utils, entry, rawChance, sumWeight, chanceConditions);
-        TooltipNode tooltip = TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build();
-
-        return new DynamicNode(toFloat(chance.value()), tooltip);
-    }
-
-    @NotNull
-    public static EmptyNode getEmptyNode(IServerUtils utils, EmptyLootItem entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        LootCount chance = getChance(utils, entry, rawChance, sumWeight, chanceConditions);
-        TooltipNode tooltip = TooltipUtils.getEmptyTooltip(utils, entry.quality, getChance(utils, allConditions, chance), allFunctions, allConditions).build();
-
-        return new EmptyNode(toFloat(chance.value()), tooltip);
-    }
-
-    @NotNull
-    public static GroupNode getGroupNode(IServerUtils utils, EntryGroup entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        List<IDataNode> children = getChildren(utils, entry.children, rawChance, sumWeight, chanceConditions, functions, allConditions);
-        TooltipNode tooltip = TooltipUtils.getGroupTooltip().build();
-
-        return new GroupNode(children, tooltip);
-    }
-
-    @NotNull
-    public static SequenceNode getSequenceNode(IServerUtils utils, SequentialEntry entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        List<IDataNode> children = getChildren(utils, entry.children, rawChance, sumWeight, chanceConditions, functions, allConditions);
-        TooltipNode tooltip = TooltipUtils.getSequentialTooltip().build();
-
-        return new SequenceNode(children, tooltip);
-    }
-
-    @NotNull
-    public static IDataNode getReferenceNode(IServerUtils utils, LootTableReference entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
-        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
-        LootCount chance = getChance(utils, entry, rawChance, sumWeight, chanceConditions);
-
-        if (BuiltInLootTables.EMPTY.equals(entry.name)) {
-            TooltipNode tooltip = TooltipUtils.getEmptyTooltip(utils, entry.quality, getChance(utils, allConditions, chance), allFunctions, allConditions).build();
-
-            return new EmptyNode(toFloat(chance.value()), tooltip);
-        }
-
-        TooltipNode tooltip = TooltipUtils.getReferenceTooltip(entry, chance).build();
-        List<IDataNode> children = getReferencedTable(utils, entry.name,
-                (lootTable) -> getLootTableNode(Collections.emptyList(), utils, lootTable, chance.value(), chance.conditions(), allFunctions, allConditions));
-
-        return new ReferenceNode(children, toFloat(chance.value()), tooltip);
-    }
-
-    @NotNull
-    public static ReferenceNode getReferenceNode(IServerUtils utils, ResourceLocation table, List<LootItemCondition> conditions, TooltipNode tooltip) {
-        List<IDataNode> children = getReferencedTable(utils, table,
-                (lootTable) -> getLootTableNode(Collections.emptyList(), utils, lootTable, 1, Collections.emptyList(), conditions));
-
-        return new ReferenceNode(children, 1, tooltip);
-    }
-
-    @Unmodifiable
-    @NotNull
-    private static List<IDataNode> getReferencedTable(IServerUtils utils, ResourceLocation table, Function<LootTable, IDataNode> factory) {
-        LootTable lootTable = utils.getLootTable(table);
-
-        if (lootTable == null) {
-            return Collections.singletonList(new MissingNode(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)));
-        }
-
-        Set<ResourceLocation> expanding = EXPANDING_TABLES.get();
-
-        if (!expanding.add(table)) {
-            TooltipNode tooltip = TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)), Lang.Error.RECURSIVE_REFERENCE).build();
-
-            return Collections.singletonList(new MissingNode(tooltip));
-        }
-
-        try {
-            return Collections.singletonList(factory.apply(lootTable));
-        } finally {
-            expanding.remove(table);
-        }
-    }
-
-    @NotNull
-    public static LootPoolNode getLootPoolNode(IServerUtils utils, LootPool entry, NumberExpr rawChance, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(entry.functions), functions.stream()).toList();
-        List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), Arrays.stream(entry.conditions)).toList();
-        List<TooltipNode> poolConditions = new ArrayList<>(chanceConditions);
-        List<NumberExpr> sumWeights = getEntrySumWeights(utils, Arrays.asList(entry.entries), poolConditions);
-        List<TooltipNode> rollConditions = new ArrayList<>();
-        NumberExpr rolls = TooltipUtils.rolls(utils, entry.rolls, entry.bonusRolls, rollConditions);
-        TooltipNode tooltip = TooltipUtils.getLootPoolTooltip(new LootCount(rolls, rollConditions)).build();
-        List<TooltipNode> shared = List.copyOf(poolConditions);
-        List<IDataNode> children = new ArrayList<>();
-
-        for (int i = 0; i < entry.entries.length; i++) {
-            LootPoolEntryContainer child = entry.entries[i];
-
-            children.add(utils.getEntryFactory(utils, child).create(utils, child, rawChance, sumWeights.get(i), shared, allFunctions, allConditions));
-        }
-
-        return new LootPoolNode(children, tooltip);
-    }
 
     @NotNull
     public static LootTableNode getLootTableNode(List<IOperation> operations) {
@@ -225,219 +53,170 @@ public class NodeUtils {
         return node;
     }
 
-    @NotNull
-    public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, float rawChance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return getLootTableNode(operations, utils, entry, NumberExpr.constant(rawChance), List.of(), functions, conditions);
-    }
-
-    @NotNull
-    public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, NumberExpr rawChance, List<TooltipNode> chanceConditions,
-                                                 List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(entry.functions), functions.stream()).toList();
-        TooltipNode tooltip = TooltipUtils.getLootTableTooltip().build();
-        List<IDataNode> children = utils.getLootPools(entry).stream().map((lootPool) -> (IDataNode) getLootPoolNode(utils, lootPool, rawChance, chanceConditions, allFunctions, conditions)).toList();
-        LootTableNode node = new LootTableNode(children, tooltip);
+    public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        LootTableNode node = (LootTableNode) ChanceEvaluator.build(getTableModel(utils, entry, functions, conditions));
 
         processOperations(operations, node);
         return node;
     }
 
     @NotNull
-    public static LootCount getChance(IServerUtils utils, LootPoolEntryContainer entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions) {
-        List<TooltipNode> conditions = new ArrayList<>(chanceConditions);
-        List<TooltipNode> weightConditions = new ArrayList<>();
-        NumberExpr weight = utils.getEntryWeight(utils, entry, weightConditions);
-        NumberExpr found = findWeight(sumWeight, weight);
+    public static LootModel.Table getTableModel(IServerUtils utils, LootTable table, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(table.functions), functions.stream()).toList();
+        List<LootModel.Pool> pools = utils.getLootPools(table).stream().map((p) -> getPoolModel(utils, p, allFunctions, conditions)).toList();
 
-        if (found != null) {
-            weight = found;
-        } else {
-            weight = weight.shiftConditions(conditions.size());
-            conditions.addAll(weightConditions);
-        }
-
-        if (sumWeight instanceof NumberExpr.Const c && c.value() == 0) {
-            return new LootCount(NumberExpr.constant(0), List.of());
-        }
-
-        return withUsedConditions(expectWeighted(liftCondition(NumberExpr.mul(rawChance, NumberExpr.div(weight, sumWeight)))), conditions);
+        return new LootModel.Table(pools, (children) -> new LootTableNode(children, TooltipUtils.getLootTableTooltip().build()));
     }
 
     @NotNull
-    private static NumberExpr chanceWeight(NumberExpr probability, NumberExpr weight) {
-        if (probability instanceof NumberExpr.Const c) {
-            return TooltipUtils.weighted(c.value(), weight, NumberExpr.constant(0));
-        }
+    public static LootModel.Pool getPoolModel(IServerUtils utils, LootPool pool, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(pool.functions), functions.stream()).toList();
+        List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), Arrays.stream(pool.conditions)).toList();
+        List<LootModel> entries = Arrays.stream(pool.entries).map((e) -> utils.expandEntry(utils, e, allFunctions, allConditions)).toList();
 
-        return NumberExpr.fn(CHANCE_WEIGHT, probability, weight);
-    }
+        return new LootModel.Pool(getProbability(utils, Arrays.asList(pool.conditions)), entries, (children) -> {
+            List<TooltipNode> rollConditions = new ArrayList<>();
+            NumberExpr rolls = TooltipUtils.rolls(utils, pool.rolls, pool.bonusRolls, rollConditions);
 
-    @NotNull
-    private static NumberExpr expectWeighted(NumberExpr expr) {
-        if (expr instanceof NumberExpr.Cond cond) {
-            return NumberExpr.cond(cond.branches().stream().map((b) -> new NumberExpr.Branch(b.condition(), expectWeighted(b.value()))).toList(), expectWeighted(cond.otherwise()));
-        }
-
-        List<NumberExpr> found = new ArrayList<>();
-
-        expr.transform((e) -> {
-            if (e instanceof NumberExpr.Weighted || e instanceof NumberExpr.Fn f && f.id().equals(CHANCE_WEIGHT)) {
-                found.add(e);
-            }
-            return e;
-        });
-
-        if (found.isEmpty() || found.size() > MAX_EXPANDED_WEIGHTED) {
-            return expr;
-        }
-
-        NumberExpr target = found.get(0);
-        NumberExpr result = NumberExpr.constant(0);
-
-        if (target instanceof NumberExpr.Weighted weighted) {
-            double total = weighted.totalWeight();
-
-            for (NumberExpr.WeightedEntry entry : weighted.entries()) {
-                result = NumberExpr.add(result, NumberExpr.mul(NumberExpr.constant(entry.weight() / total), expectWeighted(substituteFirst(expr, weighted, entry.value()))));
-            }
-        } else {
-            NumberExpr probability = ((NumberExpr.Fn) target).args().get(0);
-            NumberExpr weight = ((NumberExpr.Fn) target).args().get(1);
-            NumberExpr passed = NumberExpr.mul(probability, expectWeighted(substituteFirst(expr, target, weight)));
-            NumberExpr failed = NumberExpr.mul(NumberExpr.sub(NumberExpr.constant(1), probability), expectWeighted(substituteFirst(expr, target, NumberExpr.constant(0))));
-
-            result = NumberExpr.add(passed, failed);
-        }
-
-        return result;
-    }
-
-    @NotNull
-    private static NumberExpr substituteFirst(NumberExpr expr, NumberExpr target, NumberExpr replacement) {
-        boolean[] replaced = {false};
-
-        return expr.transform((e) -> {
-            if (!replaced[0] && e.equals(target)) {
-                replaced[0] = true;
-                return replacement;
-            }
-            return e;
+            return new LootPoolNode(children, TooltipUtils.getLootPoolTooltip(new LootCount(rolls, rollConditions)).build());
         });
     }
 
     @NotNull
-    private static NumberExpr liftCondition(NumberExpr expr) {
-        if (expr instanceof NumberExpr.Cond) {
-            return expr;
-        }
+    public static IDataNode getEntryNode(IServerUtils utils, LootPoolEntryContainer entry) {
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(utils.expandEntry(utils, entry, List.of(), List.of())), (children) -> children.get(0));
 
-        NumberExpr.Cond[] found = {null};
-
-        expr.transform((e) -> {
-            if (found[0] == null && e instanceof NumberExpr.Cond c) {
-                found[0] = c;
-            }
-            return e;
-        });
-
-        if (found[0] == null) {
-            return expr;
-        }
-
-        NumberExpr.Cond cond = found[0];
-        List<NumberExpr.Branch> branches = cond.branches().stream().map((b) -> new NumberExpr.Branch(b.condition(), substitute(expr, cond, b.value()))).toList();
-
-        return NumberExpr.cond(branches, substitute(expr, cond, cond.otherwise()));
+        return ChanceEvaluator.build(new LootModel.Table(List.of(pool), (pools) -> pools.get(0)));
     }
 
     @NotNull
-    private static NumberExpr substitute(NumberExpr expr, NumberExpr target, NumberExpr replacement) {
-        return expr.transform((e) -> e.equals(target) ? replacement : e);
+    public static ReferenceNode getReferenceNode(IServerUtils utils, ResourceLocation table, List<LootItemCondition> conditions, TooltipNode tooltip) {
+        IDataNode child = getReferencedTable(utils, table, List.of(), conditions).map(ChanceEvaluator::build, (missing) -> missing);
+
+        return new ReferenceNode(List.of(child), 1, tooltip);
     }
 
     @NotNull
-    private static LootCount withUsedConditions(NumberExpr value, List<TooltipNode> conditions) {
-        if (!(value instanceof NumberExpr.Cond cond)) {
-            return new LootCount(value.transform(NodeUtils::dropConditions), List.of());
-        }
-
-        List<TooltipNode> used = new ArrayList<>();
-        List<NumberExpr.Branch> branches = new ArrayList<>();
-
-        for (NumberExpr.Branch branch : cond.branches()) {
-            int index = -1;
-
-            if (branch.condition() >= 0) {
-                index = used.size();
-                used.add(conditions.get(branch.condition()));
-            }
-
-            branches.add(new NumberExpr.Branch(index, branch.value().transform(NodeUtils::dropConditions)));
-        }
-
-        return new LootCount(NumberExpr.cond(branches, cond.otherwise().transform(NodeUtils::dropConditions)), used);
+    public static LootModel getItemModel(IServerUtils utils, LootItem entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getItemModel(utils, entry, 1, (f) -> Either.left(TooltipUtils.getItemStack(utils, entry.item.getDefaultInstance(), f)), functions, conditions);
     }
 
     @NotNull
-    private static NumberExpr dropConditions(NumberExpr expr) {
-        if (expr instanceof NumberExpr.Cond c) {
-            return NumberExpr.cond(c.branches().stream().map((b) -> new NumberExpr.Branch(-1, b.value())).toList(), c.otherwise());
-        }
+    public static LootModel getTagModel(IServerUtils utils, TagEntry entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        int multiplicity = entry.expand ? Registry.ITEM.getTag(entry.tag).map(HolderSet.Named::size).orElse(0) : 1;
 
-        return expr;
+        return getItemModel(utils, entry, multiplicity, (f) -> Either.right(entry.tag), functions, conditions);
     }
 
     @NotNull
-    private static NumberExpr replaceWeight(NumberExpr sumWeight, NumberExpr weight, NumberExpr replacement) {
-        if (weight.equals(replacement)) {
-            return sumWeight;
-        }
+    public static LootModel getItemModel(IServerUtils utils, LootPoolSingletonContainer entry, int multiplicity, Function<List<LootItemFunction>, Either<ItemStack, TagKey<? extends ItemLike>>> itemGetter,
+                                         List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
+        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
 
-        NumberExpr found = findWeight(sumWeight, weight);
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), multiplicity, (chance, each) -> {
+            Either<ItemStack, TagKey<? extends ItemLike>> either = itemGetter.apply(allFunctions);
+            LootCount count = getCount(utils, allFunctions);
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, multiplicity > 1 ? each : null, count, getCountLimit(either), allFunctions, allConditions).build();
 
-        if (found == null) {
-            return NumberExpr.add(NumberExpr.sub(sumWeight, weight), replacement);
-        }
-
-        boolean[] replaced = {false};
-
-        return sumWeight.transform((e) -> {
-            if (!replaced[0] && e.equals(found)) {
-                replaced[0] = true;
-                return replacement;
+            if (either.left().isPresent() && either.left().get().isEmpty()) {
+                return new EmptyNode(toFloat(chance.value()), tooltip);
             }
-            return e;
+
+            return new ItemNode(toFloat(chance.value()), count.value(), either, tooltip, allFunctions, allConditions);
         });
     }
 
-    @Nullable
-    private static NumberExpr findWeight(NumberExpr sumWeight, NumberExpr weight) {
-        if (weight instanceof NumberExpr.Const) {
-            return null;
-        }
+    @NotNull
+    public static LootModel getDynamicModel(IServerUtils utils, DynamicLoot entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
+        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
 
-        int base = firstCondition(weight);
-        NumberExpr[] found = {null};
-
-        sumWeight.transform((e) -> {
-            if (found[0] == null && e.getClass() == weight.getClass() && weight.shiftConditions(firstCondition(e) - base).equals(e)) {
-                found[0] = e;
-            }
-            return e;
-        });
-        return found[0];
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1,
+                (chance, each) -> new DynamicNode(toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
-    private static int firstCondition(NumberExpr expr) {
-        int[] first = {-1};
+    @NotNull
+    public static LootModel getEmptyModel(IServerUtils utils, EmptyLootItem entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getEmptyLeaf(utils, entry, getAllFunctions(entry, functions), getAllConditions(entry, conditions));
+    }
 
-        expr.transform((e) -> {
-            if (first[0] < 0 && e instanceof NumberExpr.Cond c) {
-                c.branches().stream().mapToInt(NumberExpr.Branch::condition).filter((i) -> i >= 0).findFirst().ifPresent((i) -> first[0] = i);
-            }
-            return e;
-        });
-        return first[0];
+    @NotNull
+    public static LootModel getGroupModel(IServerUtils utils, EntryGroup entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getCompositeModel(utils, entry, LootModel.Mode.ALL, functions, conditions, (children) -> new GroupNode(children, TooltipUtils.getGroupTooltip().build()));
+    }
+
+    @NotNull
+    public static LootModel getSequenceModel(IServerUtils utils, SequentialEntry entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getCompositeModel(utils, entry, LootModel.Mode.SEQUENCE, functions, conditions, (children) -> new SequenceNode(children, TooltipUtils.getSequentialTooltip().build()));
+    }
+
+    @NotNull
+    public static LootModel getAlternativesModel(IServerUtils utils, AlternativesEntry entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getCompositeModel(utils, entry, LootModel.Mode.FIRST, functions, conditions, (children) -> new AlternativesNode(children, TooltipUtils.getAlternativesTooltip().build()));
+    }
+
+    @NotNull
+    public static LootModel getReferenceModel(IServerUtils utils, LootTableReference entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
+        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
+
+        if (BuiltInLootTables.EMPTY.equals(entry.name)) {
+            return getEmptyLeaf(utils, entry, allFunctions, allConditions);
+        }
+
+        Prob guard = getProbability(utils, Arrays.asList(entry.conditions));
+        NumberExpr weight = getWeight(entry);
+
+        return getReferencedTable(utils, entry.name, allFunctions, allConditions).map(
+                (table) -> new LootModel.SubTable(guard, weight, table, entry.name,
+                        (chance, node) -> new ReferenceNode(List.of(node), toFloat(chance.value()), TooltipUtils.getReferenceTooltip(entry, chance).build())),
+                (missing) -> new LootModel.Leaf(guard, weight, 1,
+                        (chance, each) -> new ReferenceNode(List.of(missing), toFloat(chance.value()), TooltipUtils.getReferenceTooltip(entry, chance).build()))
+        );
+    }
+
+    @NotNull
+    public static NumberExpr getWeight(LootPoolSingletonContainer entry) {
+        return TooltipUtils.luckBased(NumberExpr.constant(entry.weight), NumberExpr.constant(entry.quality));
+    }
+
+    @NotNull
+    private static LootModel getEmptyLeaf(IServerUtils utils, LootPoolSingletonContainer entry, List<LootItemFunction> allFunctions, List<LootItemCondition> allConditions) {
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1,
+                (chance, each) -> new EmptyNode(toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
+    }
+
+    @NotNull
+    private static LootModel getCompositeModel(IServerUtils utils, CompositeEntryBase entry, LootModel.Mode mode, List<LootItemFunction> functions, List<LootItemCondition> conditions,
+                                               Function<List<IDataNode>, IDataNode> factory) {
+        List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
+        List<LootModel> children = Arrays.stream(entry.children).map((c) -> utils.expandEntry(utils, c, functions, allConditions)).toList();
+
+        return new LootModel.Composite(mode, getProbability(utils, Arrays.asList(entry.conditions)), children, factory);
+    }
+
+    @NotNull
+    private static Either<LootModel.Table, IDataNode> getReferencedTable(IServerUtils utils, ResourceLocation table, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        LootTable lootTable = utils.getLootTable(table);
+
+        if (lootTable == null) {
+            return Either.right(new MissingNode(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)));
+        }
+
+        Set<ResourceLocation> expanding = EXPANDING_TABLES.get();
+
+        if (!expanding.add(table)) {
+            TooltipNode tooltip = TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)), Lang.Error.RECURSIVE_REFERENCE).build();
+
+            return Either.right(new MissingNode(tooltip));
+        }
+
+        try {
+            return Either.left(getTableModel(utils, lootTable, functions, conditions));
+        } finally {
+            expanding.remove(table);
+        }
     }
 
     public static float toFloat(NumberExpr chance) {
@@ -452,47 +231,6 @@ public class NodeUtils {
         return bounds.isBounded() ? (float) ((bounds.lo() + bounds.hi()) / 2) : 0;
     }
 
-    @NotNull
-    public static NumberExpr getSingletonWeight(IServerUtils ignoredUtils, LootPoolSingletonContainer entry, List<TooltipNode> ignoredConditions) {
-        return TooltipUtils.luckBased(NumberExpr.constant(entry.weight), NumberExpr.constant(entry.quality));
-    }
-
-    @NotNull
-    public static NumberExpr getCompositeWeight(IServerUtils utils, CompositeEntryBase entry, List<TooltipNode> conditions) {
-        return getTotalWeight(utils, Arrays.asList(entry.children), conditions);
-    }
-
-    @NotNull
-    public static NumberExpr getAlternativesWeight(IServerUtils utils, AlternativesEntry entry, List<TooltipNode> conditions) {
-        int reachable = 0;
-
-        while (reachable < entry.children.length && entry.children[reachable].conditions.length > 0) {
-            reachable++;
-        }
-
-        NumberExpr weight = NumberExpr.constant(0);
-
-        if (reachable < entry.children.length) {
-            weight = utils.getEntryWeight(utils, entry.children[reachable], conditions);
-        }
-
-        for (int i = reachable - 1; i >= 0; i--) {
-            LootPoolEntryContainer child = entry.children[i];
-            NumberExpr childWeight = utils.getEntryWeight(utils, child, conditions);
-
-            if (!childWeight.equals(weight)) {
-                weight = TooltipUtils.conditional(utils, weight, childWeight, List.of(child.conditions), conditions);
-            }
-        }
-
-        return weight;
-    }
-
-    @NotNull
-    public static List<LootPoolEntryContainer> getCompositeChildren(IServerUtils ignoredUtils, CompositeEntryBase entry) {
-        return List.of(entry.children);
-    }
-
     @Unmodifiable
     @NotNull
     public static List<LootItemCondition> getAllConditions(LootPoolEntryContainer entry, List<LootItemCondition> conditions) {
@@ -503,14 +241,6 @@ public class NodeUtils {
     @NotNull
     public static List<LootItemFunction> getAllFunctions(LootPoolSingletonContainer entry, List<LootItemFunction> functions) {
         return Stream.concat(Arrays.stream(entry.functions), functions.stream()).toList();
-    }
-
-    @NotNull
-    public static List<IDataNode> getChildren(IServerUtils utils, LootPoolEntryContainer[] children, NumberExpr chance, NumberExpr sumWeight, List<TooltipNode> chanceConditions,
-                                              List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<TooltipNode> shared = List.copyOf(chanceConditions);
-
-        return Arrays.stream(children).map((c) -> utils.getEntryFactory(utils, c).create(utils, c, chance, sumWeight, shared, functions, conditions)).toList();
     }
 
     /** Condition types listed in {@code ignoredPredicateConditions} don't count as predicates. */
@@ -576,86 +306,8 @@ public class NodeUtils {
     }
 
     @NotNull
-    public static List<NumberExpr> getEntrySumWeights(IServerUtils utils, List<LootPoolEntryContainer> entries, List<TooltipNode> conditions) {
-        List<NumberExpr> weights = new ArrayList<>();
-        List<NumberExpr> terms = new ArrayList<>();
-        List<NumberExpr.Branch> branches = new ArrayList<>();
-
-        for (LootPoolEntryContainer entry : entries) {
-            weights.add(utils.getEntryWeight(utils, entry, conditions));
-        }
-
-        for (int i = 0; i < entries.size(); i++) {
-            ConditionProbability probability = getConditionProbability(utils, entries.get(i), conditions);
-            NumberExpr term = chanceWeight(probability.value(), weights.get(i));
-
-            if (probability.random()) {
-                terms.add(term);
-                branches.add(null);
-            } else {
-                terms.add(null);
-                branches.add(new NumberExpr.Branch(TooltipUtils.addConditionTooltip(utils, List.of(entries.get(i).conditions), conditions), term));
-            }
-        }
-
-        List<NumberExpr> sums = new ArrayList<>();
-
-        for (int i = 0; i < entries.size(); i++) {
-            NumberExpr sum = NumberExpr.constant(0);
-            List<NumberExpr.Branch> siblingBranches = new ArrayList<>();
-
-            for (int j = 0; j < entries.size(); j++) {
-                if (j == i) {
-                    sum = NumberExpr.add(sum, weights.get(j));
-                } else if (terms.get(j) != null) {
-                    sum = NumberExpr.add(sum, terms.get(j));
-                } else if (terms.get(i) != null) {
-                    siblingBranches.add(branches.get(j));
-                }
-            }
-
-            if (!siblingBranches.isEmpty()) {
-                sum = NumberExpr.add(sum, NumberExpr.cond(siblingBranches, NumberExpr.constant(0)));
-            }
-
-            sums.add(sum);
-        }
-
-        return sums;
-    }
-
-    @NotNull
-    private static ConditionProbability getConditionProbability(IServerUtils utils, LootPoolEntryContainer entry, List<TooltipNode> conditions) {
-        NumberExpr probability = NumberExpr.constant(1);
-        boolean random = true;
-
-        for (LootItemCondition leaf : Arrays.stream(entry.conditions).flatMap((c) -> utils.unwrapCondition(utils, c).stream()).toList()) {
-            NumberExpr modified = utils.applyChanceModifier(utils, leaf, probability, conditions);
-
-            if (modified.equals(probability) && !(leaf instanceof LootItemRandomChanceCondition)) {
-                random = false;
-            }
-
-            probability = modified;
-        }
-
-        return new ConditionProbability(probability, random);
-    }
-
-    @NotNull
     public static Prob getProbability(IServerUtils utils, List<LootItemCondition> conditions) {
         return Prob.and(conditions.stream().map((c) -> utils.getConditionProbability(utils, c)).toList());
-    }
-
-    @NotNull
-    public static NumberExpr getTotalWeight(IServerUtils utils, List<LootPoolEntryContainer> entries, List<TooltipNode> conditions) {
-        NumberExpr sum = NumberExpr.constant(0);
-
-        for (LootPoolEntryContainer entry : entries) {
-            sum = NumberExpr.add(sum, utils.getEntryWeight(utils, entry, conditions));
-        }
-
-        return sum;
     }
 
     public static void processOperations(List<IOperation> operations, LootTableNode node) {
@@ -847,5 +499,4 @@ public class NodeUtils {
                 });
     }
 
-    private record ConditionProbability(NumberExpr value, boolean random) {}
 }

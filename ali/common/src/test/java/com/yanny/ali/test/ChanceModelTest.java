@@ -105,7 +105,10 @@ public class ChanceModelTest {
     public void tagExpand() {
         LootTable table = tagExpandTable();
 
-        assertChance(table, ItemTags.ANVIL, "Chance: 16.67%");
+        assertChance(table, ItemTags.ANVIL,
+                "Chance: 50%",
+                "Chance per item: 16.67%"
+        );
         assertChance(table, Items.STONE, "Chance: 50%");
     }
 
@@ -282,8 +285,8 @@ public class ChanceModelTest {
                 "Chance:",
                 "  -> 50%",
                 "    -> Match Tool:",
-                "      -> Item: Shears",
-                "  -> 0%",
+                "      -> Item: minecraft:shears",
+                "  -> otherwise 0%",
                 "    -> Killed by player",
                 "  -> otherwise 35%"
         );
@@ -291,8 +294,8 @@ public class ChanceModelTest {
                 "Chance:",
                 "  -> 50%",
                 "    -> Match Tool:",
-                "      -> Item: Shears",
-                "  -> 100%",
+                "      -> Item: minecraft:shears",
+                "  -> otherwise 100%",
                 "    -> Killed by player",
                 "  -> otherwise 65%"
         );
@@ -475,7 +478,7 @@ public class ChanceModelTest {
     }
 
     private static void assertChance(LootTable table, Either<Item, TagKey<Item>> target, String name, String... expected) {
-        IDataNode node = NodeUtils.getLootTableNode(List.of(), UTILS, table, 1, List.of(), List.of());
+        IDataNode node = NodeUtils.getLootTableNode(List.of(), UTILS, table, List.of(), List.of());
         List<IDataNode> found = new ArrayList<>();
 
         collect(node, target, found);
@@ -513,7 +516,7 @@ public class ChanceModelTest {
         List<String> chance = new ArrayList<>();
 
         for (String line : lines) {
-            if (chance.isEmpty() && line.startsWith("Chance")) {
+            if (line.startsWith("Chance")) {
                 chance.add(line);
             } else if (!chance.isEmpty() && line.startsWith(" ")) {
                 chance.add(line);

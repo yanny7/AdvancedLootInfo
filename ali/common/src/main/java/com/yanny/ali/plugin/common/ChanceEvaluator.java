@@ -2,33 +2,47 @@ package com.yanny.ali.plugin.common;
 
 import com.yanny.aci.api.NumberDistribution;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
+import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.server.LootCount;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.*;
 
 public final class ChanceEvaluator {
     private static final double PRECISION = 1e12;
+    private static final double TOLERANCE = 1e-9;
+    private static final int MAX_COMBINED_ATOMS = 4;
+    private static final int MAX_FORMULA_STATES = 4;
     private static final String UNKNOWN = Utils.modLoc("unknown_chance").toString();
 
     private final List<TooltipNode> atoms = new ArrayList<>();
     private final List<NumberExpr.Var> variables = new ArrayList<>();
     private final Map<LootModel, Prob> paths = new IdentityHashMap<>();
+    private final Map<LootModel, Set<TooltipNode>> owned = new IdentityHashMap<>();
+    private final Map<LootModel, Set<TooltipNode>> siblings = new IdentityHashMap<>();
+    private final Map<LootModel, List<Step>> steps = new IdentityHashMap<>();
     private final Map<Key, Map<LootModel, Double>> evaluated = new HashMap<>();
     private final Map<LootModel, LootCount> results = new IdentityHashMap<>();
+    private final Map<LootModel, LootCount> totals = new IdentityHashMap<>();
     private final LootModel.Table table;
 
     private ChanceEvaluator(LootModel.Table table) {
         this.table = table;
-        collectTable(table, List.of());
+        collectTable(table, List.of(), List.of(), List.of());
 
         for (LootModel target : paths.keySet()) {
-            results.put(target, result(target));
+            results.put(target, result(target, 1));
+
+            if (target instanceof LootModel.Leaf leaf && leaf.multiplicity() > 1) {
+                totals.put(target, result(target, leaf.multiplicity()));
+            }
         }
     }
 
@@ -44,45 +58,60 @@ public final class ChanceEvaluator {
         return Collections.unmodifiableMap(new ChanceEvaluator(table).results);
     }
 
-    private void collectTable(LootModel.Table table, List<Prob> path) {
+    private void collectTable(LootModel.Table table, List<Prob> path, List<Object> chain, List<Step> preceding) {
         for (LootModel.Pool pool : table.pools()) {
             collectProb(pool.guard());
 
             List<Prob> poolPath = append(path, pool.guard());
+            List<Object> poolChain = append(chain, pool);
+
+            Set<TooltipNode> poolAtoms = new LinkedHashSet<>();
+
+            pool.entries().forEach((e) -> poolAtoms(e, poolAtoms));
 
             for (LootModel entry : pool.entries()) {
-                collectEntry(entry, poolPath);
+                collectEntry(entry, poolPath, poolChain, preceding, poolAtoms);
             }
         }
     }
 
-    private void collectEntry(LootModel entry, List<Prob> path) {
+    private void collectEntry(LootModel entry, List<Prob> path, List<Object> chain, List<Step> preceding, Set<TooltipNode> poolAtoms) {
         collectProb(entry.guard());
 
         List<Prob> entryPath = append(path, entry.guard());
+        List<Object> entryChain = append(chain, entry);
 
         if (entry instanceof LootModel.Leaf leaf) {
             collectVariables(leaf.weight());
             paths.put(leaf, Prob.and(entryPath));
+            owned.put(leaf, atomsIn(guards(entryChain)));
+            steps.put(leaf, steps(entryChain, preceding));
+            siblings.put(leaf, poolAtoms);
         } else if (entry instanceof LootModel.SubTable subTable) {
             collectVariables(subTable.weight());
             paths.put(subTable, Prob.and(entryPath));
-            collectTable(subTable.table(), entryPath);
+            owned.put(subTable, atomsIn(guards(entryChain)));
+            steps.put(subTable, steps(entryChain, preceding));
+            siblings.put(subTable, poolAtoms);
+            collectTable(subTable.table(), entryPath, entryChain, preceding);
         } else if (entry instanceof LootModel.Composite composite) {
             List<LootModel> children = composite.children();
 
             for (int i = 0; i < children.size(); i++) {
                 List<Prob> childPath = new ArrayList<>(entryPath);
+                List<Step> childPreceding = new ArrayList<>(preceding);
 
                 for (int j = 0; j < i; j++) {
                     if (composite.mode() == LootModel.Mode.FIRST) {
                         childPath.add(Prob.not(passes(children.get(j))));
+                        childPreceding.add(new Step(children.get(j), false, true));
                     } else if (composite.mode() == LootModel.Mode.SEQUENCE) {
                         childPath.add(passes(children.get(j)));
+                        childPreceding.add(new Step(children.get(j), true, true));
                     }
                 }
 
-                collectEntry(children.get(i), childPath);
+                collectEntry(children.get(i), childPath, entryChain, childPreceding, poolAtoms);
             }
         }
     }
@@ -117,6 +146,56 @@ public final class ChanceEvaluator {
         }
     }
 
+    private static void poolAtoms(LootModel entry, Set<TooltipNode> found) {
+        atomsIn(entry.guard(), found);
+
+        if (entry instanceof LootModel.Composite composite) {
+            composite.children().forEach((c) -> poolAtoms(c, found));
+        }
+    }
+
+    @NotNull
+    private static List<Prob> guards(List<Object> chain) {
+        return chain.stream().map(ChanceEvaluator::guard).toList();
+    }
+
+    @NotNull
+    private static Prob guard(Object owner) {
+        return owner instanceof LootModel.Pool pool ? pool.guard() : ((LootModel) owner).guard();
+    }
+
+    @NotNull
+    private static List<Step> steps(List<Object> chain, List<Step> preceding) {
+        List<Step> result = new ArrayList<>(preceding);
+
+        chain.forEach((o) -> result.add(new Step(o, true, false)));
+        return result;
+    }
+
+    @NotNull
+    private static Set<TooltipNode> atomsIn(List<Prob> probs) {
+        Set<TooltipNode> found = new LinkedHashSet<>();
+
+        probs.forEach((p) -> atomsIn(p, found));
+        return found;
+    }
+
+    private static void atomsIn(Prob prob, Set<TooltipNode> found) {
+        if (prob instanceof Prob.Atom atom) {
+            found.add(atom.condition());
+        } else if (prob instanceof Prob.Not not) {
+            atomsIn(not.term(), found);
+        } else if (prob instanceof Prob.And and) {
+            and.terms().forEach((t) -> atomsIn(t, found));
+        } else if (prob instanceof Prob.Or or) {
+            or.terms().forEach((t) -> atomsIn(t, found));
+        } else if (prob instanceof Prob.If ifProb) {
+            atomsIn(ifProb.test(), found);
+            atomsIn(ifProb.onTrue(), found);
+            atomsIn(ifProb.onFalse(), found);
+        }
+    }
+
     @NotNull
     private static Prob passes(LootModel entry) {
         if (entry instanceof LootModel.Composite composite) {
@@ -136,31 +215,93 @@ public final class ChanceEvaluator {
     }
 
     @NotNull
-    private LootCount result(LootModel target) {
-        Literals literals = literals(paths.get(target), true);
+    private LootCount result(LootModel target, int factor) {
+        Literals literals = derive(paths.get(target));
+        Set<Integer> required = indexes(literals.required());
+        NumberExpr otherwise = expr(target, required, factor);
+        Set<TooltipNode> own = owned.get(target);
+        List<Integer> relevant = new ArrayList<>();
 
-        if (!literals.required().isEmpty()) {
-            return LootCount.of(expr(target, indexes(literals.required())));
+        for (int i = 0; i < atoms.size(); i++) {
+            TooltipNode atom = atoms.get(i);
+
+            if (!required.contains(i) && !literals.forbidden().contains(atom) && (own.isEmpty() || own.contains(atom) || !siblings.get(target).contains(atom))) {
+                relevant.add(i);
+            }
         }
 
-        NumberExpr otherwise = expr(target, Set.of());
+        int largest = relevant.size() <= MAX_COMBINED_ATOMS ? relevant.size() : 1;
+        List<Scenario> scenarios = new ArrayList<>();
+
+        for (int size = 1; size <= largest; size++) {
+            for (Set<Integer> subset : subsets(relevant, size)) {
+                Set<Integer> scenario = new TreeSet<>(required);
+
+                scenario.addAll(subset);
+
+                NumberExpr value = expr(target, scenario, factor);
+
+                if (!value.equals(decide(scenarios, subset, otherwise))) {
+                    scenarios.add(new Scenario(subset, value));
+                }
+            }
+        }
+
         List<NumberExpr.Branch> branches = new ArrayList<>();
         List<TooltipNode> conditions = new ArrayList<>();
 
-        for (int i = 0; i < atoms.size(); i++) {
-            if (literals.forbidden().contains(atoms.get(i))) {
-                continue;
-            }
-
-            NumberExpr value = expr(target, Set.of(i));
-
-            if (!value.equals(otherwise)) {
-                branches.add(new NumberExpr.Branch(conditions.size(), value));
-                conditions.add(atoms.get(i));
-            }
+        for (Scenario scenario : ordered(scenarios)) {
+            branches.add(new NumberExpr.Branch(conditions.size(), scenario.value()));
+            conditions.add(condition(scenario.atoms()));
         }
 
         return new LootCount(NumberExpr.cond(branches, otherwise), conditions);
+    }
+
+    @NotNull
+    private static NumberExpr decide(List<Scenario> scenarios, Set<Integer> subset, NumberExpr otherwise) {
+        for (Scenario scenario : ordered(scenarios)) {
+            if (subset.containsAll(scenario.atoms())) {
+                return scenario.value();
+            }
+        }
+
+        return otherwise;
+    }
+
+    @NotNull
+    private static List<Scenario> ordered(List<Scenario> scenarios) {
+        return scenarios.stream().sorted(Comparator.comparingInt((Scenario s) -> s.atoms().size()).reversed()).toList();
+    }
+
+    @NotNull
+    private static List<Set<Integer>> subsets(List<Integer> items, int size) {
+        List<Set<Integer>> result = new ArrayList<>();
+
+        subsets(items, size, 0, new TreeSet<>(), result);
+        return result;
+    }
+
+    private static void subsets(List<Integer> items, int size, int start, TreeSet<Integer> current, List<Set<Integer>> result) {
+        if (current.size() == size) {
+            result.add(new TreeSet<>(current));
+            return;
+        }
+
+        for (int i = start; i < items.size(); i++) {
+            current.add(items.get(i));
+            subsets(items, size, i + 1, current, result);
+            current.remove(items.get(i));
+        }
+    }
+
+    @NotNull
+    private TooltipNode condition(Set<Integer> scenario) {
+        if (scenario.size() == 1) {
+            return atoms.get(scenario.iterator().next());
+        }
+
+        return TooltipBuilder.array((b) -> scenario.forEach((i) -> b.add(atoms.get(i))), Lang.Conditions.ALL_OF).build();
     }
 
     @NotNull
@@ -175,14 +316,147 @@ public final class ChanceEvaluator {
     }
 
     @NotNull
-    private NumberExpr expr(LootModel target, Set<Integer> scenario) {
-        return expr(target, scenario, new double[variables.size()], 0);
+    private NumberExpr expr(LootModel target, Set<Integer> scenario, int factor) {
+        NumberExpr formula = formula(target, scenario, factor);
+
+        return formula != null ? formula : expr(target, scenario, factor, null, new double[variables.size()], 0);
+    }
+
+    @Nullable
+    private NumberExpr formula(LootModel target, Set<Integer> scenario, int factor) {
+        NumberExpr own = NumberExpr.constant(1);
+        Map<Object, Double> forced = new IdentityHashMap<>();
+
+        for (Step step : steps.get(target)) {
+            if (step.sibling() && step.owner() instanceof LootModel.Composite) {
+                return null;
+            }
+
+            NumberExpr chance = symbolic(guard(step.owner()), scenario);
+
+            if (chance == null) {
+                return null;
+            }
+
+            own = NumberExpr.mul(own, step.passes() ? chance : NumberExpr.sub(NumberExpr.constant(1), chance));
+            forced.put(step.owner(), step.passes() ? 1.0 : 0.0);
+        }
+
+        NumberExpr picked = new Symbolic(scenario, forced).conditional(target);
+
+        if (picked != null) {
+            NumberExpr formula = product(own, factor == 1 ? picked : NumberExpr.mul(NumberExpr.constant(factor), picked));
+
+            if (hasVariables(formula) && matches(target, scenario, factor, formula, new double[variables.size()], 0)) {
+                return formula;
+            }
+        }
+
+        if (!hasVariables(own)) {
+            return null;
+        }
+
+        NumberExpr conditional = expr(target, scenario, factor, forced, new double[variables.size()], 0);
+
+        if (conditional instanceof NumberExpr.Opaque) {
+            return null;
+        }
+
+        NumberExpr formula = product(own, conditional);
+
+        return matches(target, scenario, factor, formula, new double[variables.size()], 0) ? formula : null;
     }
 
     @NotNull
-    private NumberExpr expr(LootModel target, Set<Integer> scenario, double[] values, int index) {
+    private NumberExpr product(NumberExpr own, NumberExpr conditional) {
+        if (conditional.equals(NumberExpr.constant(0))) {
+            return conditional;
+        } else if (!(conditional instanceof NumberExpr.Const) && firstVariable(own) < firstVariable(conditional)) {
+            return NumberExpr.mul(own, conditional);
+        }
+
+        return NumberExpr.mul(conditional, own);
+    }
+
+    private boolean hasVariables(NumberExpr expr) {
+        return expr.vars().stream().anyMatch(variables::contains);
+    }
+
+    private int firstVariable(NumberExpr expr) {
+        return expr.vars().stream().mapToInt(variables::indexOf).filter((i) -> i >= 0).min().orElse(Integer.MAX_VALUE);
+    }
+
+    private boolean matches(LootModel target, Set<Integer> scenario, int factor, NumberExpr formula, double[] values, int index) {
         if (index == variables.size()) {
-            double chance = evaluate(scenario, values).getOrDefault(target, 0.0);
+            double chance = Math.min(1, factor * evaluate(scenario, values).getOrDefault(target, 0.0));
+            double value = Run.value(new Run(scenario, values, Map.of()).bind(formula));
+
+            return Math.abs(chance - value) <= TOLERANCE;
+        }
+
+        NumberExpr.Var variable = variables.get(index);
+
+        for (int value = (int) variable.min(); value <= variable.max(); value++) {
+            values[index] = value;
+
+            if (!matches(target, scenario, factor, formula, values, index + 1)) {
+                return false;
+            }
+        }
+
+        values[index] = 0;
+        return true;
+    }
+
+    @Nullable
+    private NumberExpr symbolic(Prob prob, Set<Integer> scenario) {
+        if (prob instanceof Prob.Const c) {
+            return NumberExpr.constant(c.value());
+        } else if (prob instanceof Prob.Atom atom) {
+            return NumberExpr.constant(scenario.contains(atoms.indexOf(atom.condition())) ? 1 : 0);
+        } else if (prob instanceof Prob.Not not) {
+            NumberExpr term = symbolic(not.term(), scenario);
+
+            return term == null ? null : NumberExpr.sub(NumberExpr.constant(1), term);
+        } else if (prob instanceof Prob.And and) {
+            NumberExpr product = NumberExpr.constant(1);
+
+            for (Prob term : and.terms()) {
+                NumberExpr chance = symbolic(term, scenario);
+
+                if (chance == null) {
+                    return null;
+                }
+
+                product = NumberExpr.mul(product, chance);
+            }
+
+            return product;
+        } else if (prob instanceof Prob.Or or) {
+            NumberExpr none = NumberExpr.constant(1);
+
+            for (Prob term : or.terms()) {
+                NumberExpr chance = symbolic(term, scenario);
+
+                if (chance == null) {
+                    return null;
+                }
+
+                none = NumberExpr.mul(none, NumberExpr.sub(NumberExpr.constant(1), chance));
+            }
+
+            return NumberExpr.sub(NumberExpr.constant(1), none);
+        } else if (prob instanceof Prob.Chance chance) {
+            return chance.value();
+        }
+
+        return null;
+    }
+
+    @NotNull
+    private NumberExpr expr(LootModel target, Set<Integer> scenario, int factor, @Nullable Map<Object, Double> forced, double[] values, int index) {
+        if (index == variables.size()) {
+            double chance = Math.min(1, factor * chance(target, scenario, forced, values));
 
             if (Double.isNaN(chance)) {
                 return NumberExpr.opaque(UNKNOWN);
@@ -196,7 +470,7 @@ public final class ChanceEvaluator {
 
         for (int value = (int) variable.min(); value <= variable.max(); value++) {
             values[index] = value;
-            rows.add(expr(target, scenario, values, index + 1));
+            rows.add(expr(target, scenario, factor, forced, values, index + 1));
         }
 
         values[index] = 0;
@@ -210,6 +484,17 @@ public final class ChanceEvaluator {
         return NumberExpr.lookup(position, rows, null);
     }
 
+    private double chance(LootModel target, Set<Integer> scenario, @Nullable Map<Object, Double> forced, double[] values) {
+        if (forced == null) {
+            return evaluate(scenario, values).getOrDefault(target, 0.0);
+        }
+
+        Map<LootModel, Double> chances = new IdentityHashMap<>();
+
+        new Run(scenario, values, forced).table(table, 1, chances);
+        return chances.getOrDefault(target, 0.0);
+    }
+
     @NotNull
     private Map<LootModel, Double> evaluate(Set<Integer> scenario, double[] values) {
         Key key = new Key(scenario, Arrays.stream(values).boxed().toList());
@@ -217,7 +502,7 @@ public final class ChanceEvaluator {
         return evaluated.computeIfAbsent(key, (k) -> {
             Map<LootModel, Double> chances = new IdentityHashMap<>();
 
-            new Run(scenario, values).table(table, 1, chances);
+            new Run(scenario, values, Map.of()).table(table, 1, chances);
             return chances;
         });
     }
@@ -236,7 +521,7 @@ public final class ChanceEvaluator {
     @NotNull
     private IDataNode buildEntry(LootModel entry) {
         if (entry instanceof LootModel.Leaf leaf) {
-            return leaf.factory().apply(results.get(leaf));
+            return leaf.factory().apply(totals.getOrDefault(leaf, results.get(leaf)), results.get(leaf));
         } else if (entry instanceof LootModel.SubTable subTable) {
             return subTable.factory().apply(results.get(subTable), buildTable(subTable.table()));
         }
@@ -244,6 +529,46 @@ public final class ChanceEvaluator {
         LootModel.Composite composite = (LootModel.Composite) entry;
 
         return composite.factory().apply(composite.children().stream().map(this::buildEntry).toList());
+    }
+
+    @NotNull
+    private static Literals derive(Prob path) {
+        Set<TooltipNode> required = new LinkedHashSet<>();
+        Set<TooltipNode> forbidden = new LinkedHashSet<>();
+
+        while (true) {
+            Literals literals = literals(assign(path, required, forbidden), true);
+
+            if (required.containsAll(literals.required()) && forbidden.containsAll(literals.forbidden())) {
+                return new Literals(required, forbidden);
+            }
+
+            required.addAll(literals.required());
+            forbidden.addAll(literals.forbidden());
+
+            if (required.stream().anyMatch(forbidden::contains)) {
+                return new Literals(required, forbidden);
+            }
+        }
+    }
+
+    @NotNull
+    private static Prob assign(Prob prob, Set<TooltipNode> required, Set<TooltipNode> forbidden) {
+        if (prob instanceof Prob.Atom atom) {
+            if (required.contains(atom.condition())) {
+                return Prob.ALWAYS;
+            }
+
+            return forbidden.contains(atom.condition()) ? Prob.NEVER : prob;
+        } else if (prob instanceof Prob.Not not) {
+            return Prob.not(assign(not.term(), required, forbidden));
+        } else if (prob instanceof Prob.And and) {
+            return Prob.and(and.terms().stream().map((t) -> assign(t, required, forbidden)).toList());
+        } else if (prob instanceof Prob.Or or) {
+            return Prob.or(or.terms().stream().map((t) -> assign(t, required, forbidden)).toList());
+        }
+
+        return prob;
     }
 
     @NotNull
@@ -312,15 +637,17 @@ public final class ChanceEvaluator {
     private final class Run {
         private final Set<Integer> scenario;
         private final double[] values;
+        private final Map<Object, Double> forced;
 
-        private Run(Set<Integer> scenario, double[] values) {
+        private Run(Set<Integer> scenario, double[] values, Map<Object, Double> forced) {
             this.scenario = scenario;
             this.values = values;
+            this.forced = forced;
         }
 
         private void table(LootModel.Table table, double factor, Map<LootModel, Double> chances) {
             for (LootModel.Pool pool : table.pools()) {
-                double guard = probability(pool.guard());
+                double guard = forced.containsKey(pool) ? forced.get(pool) : probability(pool.guard());
 
                 if (guard == 0) {
                     continue;
@@ -378,7 +705,7 @@ public final class ChanceEvaluator {
 
         @NotNull
         private Map<State, Double> offers(LootModel entry, LootModel target) {
-            double guard = probability(entry.guard());
+            double guard = forced.containsKey(entry) ? forced.get(entry) : probability(entry.guard());
             Map<State, Double> result = new HashMap<>();
 
             if (guard < 1) {
@@ -530,6 +857,208 @@ public final class ChanceEvaluator {
     }
 
     private record Key(Set<Integer> scenario, List<Double> values) {
+    }
+
+    private final class Symbolic {
+        private final Set<Integer> scenario;
+        private final Map<Object, Double> forced;
+
+        private Symbolic(Set<Integer> scenario, Map<Object, Double> forced) {
+            this.scenario = scenario;
+            this.forced = forced;
+        }
+
+        @Nullable
+        private NumberExpr conditional(LootModel target) {
+            List<Object> chain = steps.get(target).stream().filter((s) -> !s.sibling()).map(Step::owner).toList();
+            NumberExpr result = NumberExpr.constant(1);
+
+            for (int i = 0; i < chain.size(); i++) {
+                if (chain.get(i) instanceof LootModel.Pool pool) {
+                    LootModel marked = target;
+
+                    for (int j = i + 1; j < chain.size(); j++) {
+                        if (chain.get(j) instanceof LootModel.SubTable subTable) {
+                            marked = subTable;
+                            break;
+                        }
+                    }
+
+                    NumberExpr pick = pick(pool.entries(), marked);
+
+                    if (pick == null) {
+                        return null;
+                    }
+
+                    result = NumberExpr.mul(result, pick);
+                }
+            }
+
+            return result;
+        }
+
+        @Nullable
+        private NumberExpr pick(List<LootModel> entries, LootModel target) {
+            List<SymbolicState> states = List.of(new SymbolicState(NumberExpr.constant(1), true, false, List.of()));
+
+            for (LootModel entry : entries) {
+                List<SymbolicState> offers = offers(entry, target);
+
+                if (offers == null) {
+                    return null;
+                }
+
+                states = combine(states, offers);
+
+                if (states.size() > MAX_FORMULA_STATES) {
+                    return null;
+                }
+            }
+
+            NumberExpr weight = target instanceof LootModel.Leaf leaf ? leaf.weight() : ((LootModel.SubTable) target).weight();
+            List<NumberExpr> terms = new ArrayList<>();
+
+            for (SymbolicState state : states) {
+                if (!state.marked()) {
+                    continue;
+                }
+
+                if (state.others().isEmpty()) {
+                    terms.add(state.probability());
+                } else {
+                    List<NumberExpr> total = new ArrayList<>();
+
+                    total.add(weight);
+                    total.addAll(state.others());
+                    terms.add(NumberExpr.mul(state.probability(), NumberExpr.ratio(weight, NumberExpr.add(total.toArray(NumberExpr[]::new)))));
+                }
+            }
+
+            if (terms.isEmpty()) {
+                return NumberExpr.constant(0);
+            }
+
+            return terms.size() == 1 ? terms.get(0) : NumberExpr.add(terms.toArray(NumberExpr[]::new));
+        }
+
+        @Nullable
+        private List<SymbolicState> offers(LootModel entry, LootModel target) {
+            NumberExpr guard = forced.containsKey(entry) ? NumberExpr.constant(forced.get(entry)) : symbolic(entry.guard(), scenario);
+
+            if (guard == null) {
+                return null;
+            }
+            if (guard.equals(NumberExpr.constant(0))) {
+                return List.of(new SymbolicState(NumberExpr.constant(1), false, false, List.of()));
+            }
+
+            List<SymbolicState> passed;
+
+            if (entry instanceof LootModel.Leaf leaf) {
+                passed = List.of(candidate(entry == target, leaf.weight(), leaf.multiplicity()));
+            } else if (entry instanceof LootModel.SubTable subTable) {
+                passed = List.of(candidate(entry == target, subTable.weight(), 1));
+            } else {
+                passed = composite((LootModel.Composite) entry, target);
+            }
+
+            if (passed == null || guard.equals(NumberExpr.constant(1))) {
+                return passed;
+            }
+
+            List<SymbolicState> result = new ArrayList<>();
+
+            result.add(new SymbolicState(NumberExpr.sub(NumberExpr.constant(1), guard), false, false, List.of()));
+            passed.forEach((p) -> result.add(new SymbolicState(NumberExpr.mul(guard, p.probability()), p.passed(), p.marked(), p.others())));
+            return result;
+        }
+
+        @NotNull
+        private static SymbolicState candidate(boolean marked, NumberExpr weight, int multiplicity) {
+            int others = marked ? multiplicity - 1 : multiplicity;
+            List<NumberExpr> weights = new ArrayList<>();
+
+            if (others > 0 && !weight.equals(NumberExpr.constant(0))) {
+                weights.add(others == 1 ? weight : NumberExpr.mul(NumberExpr.constant(others), weight));
+            }
+
+            return new SymbolicState(NumberExpr.constant(1), true, marked, weights);
+        }
+
+        @Nullable
+        private List<SymbolicState> composite(LootModel.Composite composite, LootModel target) {
+            List<SymbolicState> states = List.of(new SymbolicState(NumberExpr.constant(1), composite.mode() != LootModel.Mode.FIRST, false, List.of()));
+
+            for (LootModel child : composite.children()) {
+                List<SymbolicState> offers = offers(child, target);
+
+                if (offers == null) {
+                    return null;
+                }
+
+                if (composite.mode() == LootModel.Mode.ALL) {
+                    states = combine(states, offers);
+                } else {
+                    states = fold(states, offers, composite.mode() == LootModel.Mode.SEQUENCE);
+                }
+
+                if (states.size() > MAX_FORMULA_STATES) {
+                    return null;
+                }
+            }
+
+            return states;
+        }
+
+        @NotNull
+        private static List<SymbolicState> fold(List<SymbolicState> states, List<SymbolicState> offers, boolean continueWhilePassed) {
+            List<SymbolicState> result = new ArrayList<>();
+
+            for (SymbolicState state : states) {
+                if (state.passed() != continueWhilePassed) {
+                    result.add(state);
+                    continue;
+                }
+
+                for (SymbolicState offer : offers) {
+                    result.add(new SymbolicState(NumberExpr.mul(state.probability(), offer.probability()), offer.passed(), state.marked() || offer.marked(),
+                            append(state.others(), offer.others())));
+                }
+            }
+
+            return result;
+        }
+
+        @NotNull
+        private static List<SymbolicState> combine(List<SymbolicState> states, List<SymbolicState> offers) {
+            List<SymbolicState> result = new ArrayList<>();
+
+            for (SymbolicState state : states) {
+                for (SymbolicState offer : offers) {
+                    result.add(new SymbolicState(NumberExpr.mul(state.probability(), offer.probability()), state.passed(), state.marked() || offer.marked(),
+                            append(state.others(), offer.others())));
+                }
+            }
+
+            return result;
+        }
+
+        @NotNull
+        private static List<NumberExpr> append(List<NumberExpr> first, List<NumberExpr> second) {
+            List<NumberExpr> result = new ArrayList<>(first);
+
+            result.addAll(second);
+            return result;
+        }
+    }
+
+    private record SymbolicState(NumberExpr probability, boolean passed, boolean marked, List<NumberExpr> others) {
+    }
+
+    private record Scenario(Set<Integer> atoms, NumberExpr value) {
+    }
+
+    private record Step(Object owner, boolean passes, boolean sibling) {
     }
 
     private record Literals(Set<TooltipNode> required, Set<TooltipNode> forbidden) {

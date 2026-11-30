@@ -42,6 +42,24 @@ public sealed interface Prob {
     record If(Prob test, Prob onTrue, Prob onFalse) implements Prob {
     }
 
+    static boolean isRandom(Prob prob) {
+        if (prob instanceof Const c) {
+            return c.value() > 0 && c.value() < 1;
+        } else if (prob instanceof Atom) {
+            return false;
+        } else if (prob instanceof Not not) {
+            return isRandom(not.term());
+        } else if (prob instanceof And and) {
+            return and.terms().stream().anyMatch(Prob::isRandom);
+        } else if (prob instanceof Or or) {
+            return or.terms().stream().anyMatch(Prob::isRandom);
+        } else if (prob instanceof If ifProb) {
+            return isRandom(ifProb.test()) || isRandom(ifProb.onTrue()) || isRandom(ifProb.onFalse());
+        }
+
+        return true;
+    }
+
     @NotNull
     static Prob constant(double value) {
         return new Const(Math.min(Math.max(value, 0), 1));

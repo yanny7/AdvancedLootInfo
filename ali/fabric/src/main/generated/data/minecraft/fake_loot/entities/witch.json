@@ -22,7 +22,8 @@
                       "mainhand": {
                         "items": [
                           "minecraft:potion"
-                        ]
+                        ],
+                        "potion": "minecraft:healing"
                       }
                     }
                   }
@@ -52,7 +53,8 @@
                       "mainhand": {
                         "items": [
                           "minecraft:potion"
-                        ]
+                        ],
+                        "potion": "minecraft:fire_resistance"
                       }
                     }
                   }
@@ -82,7 +84,8 @@
                       "mainhand": {
                         "items": [
                           "minecraft:potion"
-                        ]
+                        ],
+                        "potion": "minecraft:swiftness"
                       }
                     }
                   }
@@ -112,7 +115,8 @@
                       "mainhand": {
                         "items": [
                           "minecraft:potion"
-                        ]
+                        ],
+                        "potion": "minecraft:water_breathing"
                       }
                     }
                   }

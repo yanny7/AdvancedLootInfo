@@ -2,6 +2,8 @@ package com.yanny.ali.api;
 
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.plugin.server.LootCount;
+import net.minecraft.resources.ResourceLocation;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
 import java.util.function.BiFunction;
@@ -16,7 +18,7 @@ public sealed interface LootModel {
         FIRST
     }
 
-    record Leaf(Prob guard, NumberExpr weight, int multiplicity, Function<LootCount, IDataNode> factory) implements LootModel {
+    record Leaf(Prob guard, NumberExpr weight, int multiplicity, BiFunction<LootCount, LootCount, IDataNode> factory) implements LootModel {
     }
 
     record Composite(Mode mode, Prob guard, List<LootModel> children, Function<List<IDataNode>, IDataNode> factory) implements LootModel {
@@ -25,7 +27,7 @@ public sealed interface LootModel {
         }
     }
 
-    record SubTable(Prob guard, NumberExpr weight, Table table, BiFunction<LootCount, IDataNode, IDataNode> factory) implements LootModel {
+    record SubTable(Prob guard, NumberExpr weight, Table table, @Nullable ResourceLocation id, BiFunction<LootCount, IDataNode, IDataNode> factory) implements LootModel {
     }
 
     record Pool(Prob guard, List<LootModel> entries, Function<List<IDataNode>, IDataNode> factory) {

@@ -177,6 +177,15 @@ public class NumberExprTest {
     }
 
     @Test
+    public void testRatioOperandsArePlain() {
+        NumberExpr weight = add(constant(10), mul(LOOTING, constant(-2)));
+        NumberExpr chance = mul(ratio(weight, add(weight, constant(85))), constant(0.17));
+
+        assertEquals("(10 + LVL × −2) ÷ (10 + LVL × −2 + 85) × 17%", format(chance, true, true));
+        assertEquals("1.79%", format(chance.bind(LOOTING, 0), false, true));
+    }
+
+    @Test
     public void testLookup() {
         NumberExpr chance = lookup(FORTUNE, List.of(constant(0.05), constant(0.0625), constant(0.083333336), constant(0.1)), null);
 

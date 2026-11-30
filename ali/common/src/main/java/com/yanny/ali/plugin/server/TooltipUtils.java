@@ -412,9 +412,22 @@ public class TooltipUtils {
     @NotNull
     public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootCount chance, LootCount count, @Nullable NumberInterval countLimit,
                                             List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getTooltip(utils, quality, chance, null, count, countLimit, functions, conditions);
+    }
+
+    @NotNull
+    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootCount chance, @Nullable LootCount chancePerItem, LootCount count,
+                                            @Nullable NumberInterval countLimit, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(getQualityTooltip(quality));
-            b.add(getChanceTooltip(chance));
+
+            if (chancePerItem != null) {
+                b.add(getPercentTooltip(chance, Lang.Description.CHANCE));
+                b.add(getPercentTooltip(chancePerItem, Lang.Description.CHANCE_PER_ITEM));
+            } else {
+                b.add(getChanceTooltip(chance));
+            }
+
             b.add(getCountTooltip(count, countLimit));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
@@ -445,10 +458,15 @@ public class TooltipUtils {
             return TooltipBuilder.empty();
         }
 
+        return getPercentTooltip(chance, Lang.Description.CHANCE);
+    }
+
+    @NotNull
+    private static TooltipBuilder getPercentTooltip(LootCount chance, Lang.Description key) {
         TooltipBuilder builder = TooltipBuilder.percent(chance.value());
 
         chance.conditions().forEach(builder::add);
-        return builder.key(Lang.Description.CHANCE);
+        return builder.key(key);
     }
 
     @NotNull

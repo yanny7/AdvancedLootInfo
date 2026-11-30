@@ -8,6 +8,7 @@ import com.yanny.ali.plugin.common.ChanceEvaluator;
 import com.yanny.ali.plugin.server.LootCount;
 import net.minecraft.world.level.storage.loot.predicates.ExplosionCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemKilledByPlayerCondition;
+import net.minecraft.world.level.storage.loot.predicates.WeatherCheck;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
 
@@ -56,7 +57,7 @@ public class ChanceEvaluatorTest {
         Prob killed = killed();
         LootModel.Leaf clash = leaf(Prob.not(killed), 1, 1);
         LootModel.Leaf match = leaf(killed, 1, 1);
-        LootModel.SubTable reference = new LootModel.SubTable(killed, NumberExpr.constant(1), table(pool(Prob.ALWAYS, clash, match)), (c, n) -> null);
+        LootModel.SubTable reference = new LootModel.SubTable(killed, NumberExpr.constant(1), table(pool(Prob.ALWAYS, clash, match)), null, (c, n) -> null);
         LootModel.Leaf sibling = leaf(Prob.ALWAYS, 1, 1);
         Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, reference, sibling));
 
@@ -78,8 +79,52 @@ public class ChanceEvaluatorTest {
 
         assertConstant(1.0 / 3, results.get(diamond));
         assertConstant(1.0 / 3, results.get(emerald));
-        assertBranches(results.get(stone), List.of(2.0 / 3, 2.0 / 3), 1);
-        assertEquals(List.of(atomTooltip(killed), atomTooltip(explosion)), results.get(stone).conditions());
+        assertBranches(results.get(stone), List.of(0.5, 2.0 / 3, 2.0 / 3), 1);
+        assertEquals(List.of(atomTooltip(killed), atomTooltip(explosion)), results.get(stone).conditions().subList(1, 3));
+    }
+
+    @Test
+    public void ownEventsIgnoreOnlyTheirPool() {
+        Prob jungle = raining();
+        Prob killed = killed();
+        Prob explosion = explosion();
+        LootModel.Leaf bamboo = leaf(jungle, 1, 1);
+        LootModel.Leaf sibling = leaf(killed, 1, 1);
+        LootModel.Leaf plain = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.SubTable junk = new LootModel.SubTable(Prob.ALWAYS, NumberExpr.constant(1), table(pool(Prob.ALWAYS, bamboo, sibling, plain)), null, (c, n) -> null);
+        LootModel.Leaf treasure = leaf(explosion, 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, junk, treasure));
+
+        assertBranches(results.get(bamboo), List.of(0.25), 0.5);
+        assertEquals(List.of(atomTooltip(explosion)), results.get(bamboo).conditions());
+    }
+
+    @Test
+    public void independentEventsStayUncombined() {
+        Prob killed = killed();
+        Prob explosion = explosion();
+        LootModel.Leaf diamond = leaf(killed, 1, 1);
+        LootModel.Leaf stone = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Leaf emerald = leaf(explosion, 1, 1);
+        LootModel.Leaf dirt = leaf(Prob.ALWAYS, 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, diamond, stone), pool(Prob.ALWAYS, emerald, dirt));
+
+        assertBranches(results.get(stone), List.of(0.5), 1);
+        assertBranches(results.get(dirt), List.of(0.5), 1);
+    }
+
+    @Test
+    public void requirementsFollowFromEarlierAlternatives() {
+        Prob layer = killed();
+        Prob silk = explosion();
+        LootModel.Leaf snowball = leaf(layer, 1, 1);
+        LootModel.Composite withoutSilk = new LootModel.Composite(LootModel.Mode.FIRST, Prob.not(silk), List.of(snowball), (c) -> null);
+        LootModel.Leaf snow = leaf(layer, 1, 1);
+        LootModel.Composite alternatives = new LootModel.Composite(LootModel.Mode.FIRST, Prob.ALWAYS, List.of(withoutSilk, snow), (c) -> null);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, alternatives));
+
+        assertConstant(1, results.get(snowball));
+        assertConstant(1, results.get(snow));
     }
 
     @Test
@@ -112,12 +157,72 @@ public class ChanceEvaluatorTest {
     public void variablesNestInOrderOfAppearance() {
         LootModel.Leaf looting = leaf(Prob.chance(NumberExpr.mul(LOOTING, NumberExpr.constant(0.25))), 1, 1);
         LootModel.Leaf fortune = leaf(Prob.chance(NumberExpr.mul(FORTUNE, NumberExpr.constant(0.25))), 1, 1);
-        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, looting, fortune));
-        NumberExpr.Lookup outer = assertInstanceOf(NumberExpr.Lookup.class, results.get(looting).value());
+        LootModel.Leaf coin = leaf(Prob.constant(0.5), 1, 1);
+        LootModel.Leaf plain = leaf(Prob.ALWAYS, 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, looting, fortune, coin, plain));
+        NumberExpr.Lookup outer = assertInstanceOf(NumberExpr.Lookup.class, results.get(plain).value());
 
         assertEquals(LOOTING, outer.index());
         assertEquals(FORTUNE, assertInstanceOf(NumberExpr.Lookup.class, outer.values().get(1)).index());
-        assertEquals(NumberExpr.constant(0), outer.values().get(0));
+        assertEquals(FORTUNE, assertInstanceOf(NumberExpr.Lookup.class, outer.values().get(0)).index());
+    }
+
+    @Test
+    public void ownChanceStaysFormula() {
+        NumberExpr own = NumberExpr.add(NumberExpr.constant(0.025), NumberExpr.mul(LOOTING, NumberExpr.constant(0.01)));
+        LootModel.Leaf skull = leaf(Prob.chance(own), 1, 1);
+        LootModel.Leaf sibling = leaf(Prob.ALWAYS, 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, skull, sibling));
+
+        assertEquals(NumberExpr.mul(NumberExpr.constant(0.5), own), results.get(skull).value());
+    }
+
+    @Test
+    public void earlierAlternativeStaysFormula() {
+        NumberExpr bonus = NumberExpr.lookup(FORTUNE, List.of(NumberExpr.constant(0.1), NumberExpr.constant(0.25), NumberExpr.constant(1)), null);
+        LootModel.Leaf flint = leaf(Prob.chance(bonus), 1, 1);
+        LootModel.Leaf gravel = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Composite alternatives = new LootModel.Composite(LootModel.Mode.FIRST, Prob.ALWAYS, List.of(flint, gravel), (c) -> null);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, alternatives));
+
+        assertEquals(bonus, results.get(flint).value());
+        assertEquals(NumberExpr.sub(NumberExpr.constant(1), bonus), results.get(gravel).value());
+    }
+
+    @Test
+    public void randomSiblingsStayFormula() {
+        LootModel.Leaf looting = leaf(Prob.chance(NumberExpr.mul(LOOTING, NumberExpr.constant(0.25))), 1, 1);
+        LootModel.Leaf fortune = leaf(Prob.chance(NumberExpr.mul(FORTUNE, NumberExpr.constant(0.25))), 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, looting, fortune));
+        NumberExpr formula = results.get(looting).value();
+
+        assertInstanceOf(NumberExpr.Fn.class, formula);
+        assertEquals(NumberExpr.constant(0.3125), formula.bind(LOOTING, 2).bind(FORTUNE, 3));
+    }
+
+    @Test
+    public void weightRatioStaysFormula() {
+        NumberExpr luck = NumberExpr.add(NumberExpr.constant(2), LOOTING);
+        LootModel.Leaf target = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Leaf other = new LootModel.Leaf(Prob.ALWAYS, luck, 1, (c, e) -> null);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, target, other));
+
+        assertEquals(NumberExpr.ratio(NumberExpr.constant(1), NumberExpr.add(NumberExpr.constant(1), luck)), results.get(target).value());
+    }
+
+    @Test
+    public void conditionalFactorKeepsOnlyItsVariables() {
+        NumberExpr own = NumberExpr.mul(LOOTING, NumberExpr.constant(0.25));
+        LootModel.Leaf looting = leaf(Prob.chance(own), 1, 1);
+        LootModel.Leaf fortune = leaf(Prob.chance(NumberExpr.mul(FORTUNE, NumberExpr.constant(0.25))), 1, 1);
+        LootModel.Leaf first = leaf(Prob.constant(0.5), 1, 1);
+        LootModel.Leaf second = leaf(Prob.constant(0.5), 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, looting, fortune, first, second));
+        NumberExpr.Fn product = assertInstanceOf(NumberExpr.Fn.class, results.get(looting).value());
+        NumberExpr.Lookup conditional = product.args().stream().filter(NumberExpr.Lookup.class::isInstance).map(NumberExpr.Lookup.class::cast).findFirst().orElseThrow();
+
+        assertEquals(FORTUNE, conditional.index());
+        assertEquals(NumberExpr.mul(own, conditional), product);
     }
 
     @NotNull
@@ -137,12 +242,17 @@ public class ChanceEvaluatorTest {
 
     @NotNull
     private static LootModel.Leaf leaf(Prob guard, double weight, int multiplicity) {
-        return new LootModel.Leaf(guard, NumberExpr.constant(weight), multiplicity, (c) -> null);
+        return new LootModel.Leaf(guard, NumberExpr.constant(weight), multiplicity, (c, e) -> null);
     }
 
     @NotNull
     private static Prob killed() {
         return UTILS.getConditionProbability(UTILS, LootItemKilledByPlayerCondition.killedByPlayer().build());
+    }
+
+    @NotNull
+    private static Prob raining() {
+        return UTILS.getConditionProbability(UTILS, WeatherCheck.weather().setRaining(true).build());
     }
 
     @NotNull

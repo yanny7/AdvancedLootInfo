@@ -31,6 +31,15 @@ ali:entity_loot_table
     | Rolls: 1
     ali:alternatives
       | Selects only first successful entry
+      ali:item minecraft:nautilus_shell x1
+        | Count: 1
+        | ----- Predicates -----
+        | Entity Properties:
+        |   -> Target: This Entity
+        |   -> Predicate:
+        |     -> Entity Equipment:
+        |       -> Main Hand:
+        |         -> Item: Nautilus Shell
       ali:item minecraft:trident x1 {Damage:0}
         | Chance: 8.5%
         |   -> Looting I: 9.5%
@@ -65,12 +74,3 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: 0% to 100%
         |   -> Add: False
-      ali:item minecraft:nautilus_shell x1
-        | Count: 1
-        | ----- Predicates -----
-        | Entity Properties:
-        |   -> Target: This Entity
-        |   -> Predicate:
-        |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Nautilus Shell
