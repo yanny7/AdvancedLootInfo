@@ -1,9 +1,12 @@
 package com.yanny.ali.plugin.glm;
 
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.language.CoreLang;
 import com.yanny.aci.tooltip.CoreTooltipUtils;
 import com.yanny.aci.tooltip.TooltipBuilder;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
@@ -46,7 +49,8 @@ import java.util.stream.Stream;
 
 public class GlobalLootModifierUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
-    private static final Map<IGlobalLootModifierWrapper, Optional<List<IOperation>>> SERIALIZED_OPERATIONS = Collections.synchronizedMap(new IdentityHashMap<>());
+    private static final String CONDITIONS_KEY = "conditions";
+    private static final Map<IGlobalLootModifierWrapper, Optional<TooltipNode>> SERIALIZED_TOOLTIPS = Collections.synchronizedMap(new IdentityHashMap<>());
 
     @NotNull
     public static IPageLootModifier getLootModifier(IServerUtils utils, @Nullable Object modifier, List<LootItemCondition> conditions,
@@ -96,17 +100,14 @@ public class GlobalLootModifierUtils {
     public static Optional<IPageLootModifier> getMissingGlobalLootModifier(IServerUtils utils, IGlobalLootModifierWrapper modifier) {
         if (modifier.isLootModifier()) {
             return Optional.of(new AutoDetected(getLootModifier(utils, modifier.getLootModifier(), modifier.getConditions(), (page, conditions) -> {
-                Optional<List<IOperation>> serialized = SERIALIZED_OPERATIONS.computeIfAbsent(modifier, (m) -> getSerializedOperations(utils, m));
-
-                if (serialized.isPresent()) {
-                    return serialized.get();
-                }
-
-                TooltipBuilder tooltip = TooltipBuilder.array((b) -> {
+                TooltipNode fields = SERIALIZED_TOOLTIPS.computeIfAbsent(modifier, (m) -> getSerializedTooltip(utils, m)).orElseGet(() -> {
                     TooltipBuilder fieldsTooltip = utils.getValueTooltip(utils, modifier.getName()).add(CoreTooltipUtils.getClassTooltip(modifier.getLootModifier().getClass()));
 
                     TooltipUtils.addObjectFields(utils, fieldsTooltip, modifier.getLootModifier(), modifier.getLootModifierClass());
-                    b.add(fieldsTooltip.build(CoreLang.Utils.AUTO_DETECTED));
+                    return fieldsTooltip.build(CoreLang.Utils.AUTO_DETECTED);
+                });
+                TooltipBuilder tooltip = TooltipBuilder.array((b) -> {
+                    b.add(fields);
                     b.add(utils.getValueTooltip(utils, conditions));
                 });
                 return List.of(new IOperation.AddOperation((i) -> true, new GlobalLootModifierNode(tooltip.build())));
@@ -117,7 +118,7 @@ public class GlobalLootModifierUtils {
     }
 
     public static void clearCaches() {
-        SERIALIZED_OPERATIONS.clear();
+        SERIALIZED_TOOLTIPS.clear();
     }
 
     @NotNull
@@ -219,12 +220,20 @@ public class GlobalLootModifierUtils {
     }
 
     @NotNull
-    private static Optional<List<IOperation>> getSerializedOperations(IServerUtils utils, IGlobalLootModifierWrapper modifier) {
+    private static Optional<TooltipNode> getSerializedTooltip(IServerUtils utils, IGlobalLootModifierWrapper modifier) {
         try {
             TooltipBuilder tooltip = utils.getValueTooltip(utils, modifier.getName()).add(CoreTooltipUtils.getClassTooltip(modifier.getLootModifier().getClass()));
+            JsonElement json = modifier.serialize();
 
-            tooltip.add(TooltipUtils.getJsonTooltip(utils, modifier.serialize()));
-            return Optional.of(List.of(new IOperation.AddOperation((i) -> true, new GlobalLootModifierNode(tooltip.build(CoreLang.Utils.AUTO_DETECTED)))));
+            if (json instanceof JsonObject object && object.has(CONDITIONS_KEY)) {
+                JsonObject copy = object.deepCopy();
+
+                copy.remove(CONDITIONS_KEY);
+                json = copy;
+            }
+
+            tooltip.add(TooltipUtils.getJsonTooltip(utils, json));
+            return Optional.of(tooltip.build(CoreLang.Utils.AUTO_DETECTED));
         } catch (Throwable e) {
             if (utils.getConfiguration().logMoreStatistics) {
                 LOGGER.warn("Failed to get GLM info from serialized data for {}", modifier.getName(), e);

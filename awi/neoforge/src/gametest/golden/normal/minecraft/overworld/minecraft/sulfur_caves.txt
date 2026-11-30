@@ -259,7 +259,7 @@ awi:biome minecraft:sulfur_caves
       awi:block minecraft:sulfur_spike
       awi:block minecraft:water
     awi:placed_feature minecraft:sulfur_spike
-      | Attempts Per Chunk: 192 to 256
+      | Attempts Per Chunk: 192 to 1280
       | Height: −64 to 256
       awi:block minecraft:sulfur
       awi:block minecraft:sulfur_spike

@@ -312,7 +312,7 @@ awi:biome minecraft:old_growth_spruce_taiga
       awi:block minecraft:poppy
       awi:block minecraft:dandelion
     awi:placed_feature minecraft:patch_grass_taiga
-      | Attempts Per Chunk: 7
+      | Attempts Per Chunk: 224
       | Height: Highest Block, Plants Included
       awi:block minecraft:short_grass
       awi:block minecraft:fern
@@ -321,7 +321,7 @@ awi:biome minecraft:old_growth_spruce_taiga
       | Height: Highest Block, Plants Included
       awi:block minecraft:dead_bush
     awi:placed_feature minecraft:brown_mushroom_old_growth
-      | Attempts Per Chunk: 3
+      | Attempts Per Chunk: 288
       | Chance: 25%
       | Height: Ground or Water Surface
       awi:block minecraft:brown_mushroom
@@ -351,7 +351,7 @@ awi:biome minecraft:old_growth_spruce_taiga
       | Height: Ground or Water Surface
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       awi:block minecraft:firefly_bush
     awi:placed_feature minecraft:patch_berry_common

@@ -4,24 +4,39 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:emerald x10-64
-      | Chance: 16.67%
+      | Chance:
+      |   -> 16.67%
+      |     -> Data Conditions
+      |   -> otherwise 20%
       | Count: 10 to 64
     ali:item minecraft:diamond x5-8
-      | Chance: 16.67%
+      | Chance:
+      |   -> 16.67%
+      |     -> Data Conditions
+      |   -> otherwise 20%
       | Count: 5 to 8
+    ali:item minecraft:ender_pearl x1-4
+      | Chance:
+      |   -> 16.67%
+      |     -> Data Conditions
+      |   -> otherwise 20%
+      | Count: 1 to 4
+    ali:item minecraft:slime_ball x4-12
+      | Chance:
+      |   -> 16.67%
+      |     -> Data Conditions
+      |   -> otherwise 20%
+      | Count: 4 to 12
     ali:item supplementaries:bomb_blue x1
       | Chance: 16.67%
       | Count: 1
       | ----- Predicates -----
       | Data Conditions
-    ali:item minecraft:ender_pearl x1-4
-      | Chance: 16.67%
-      | Count: 1 to 4
-    ali:item minecraft:slime_ball x4-12
-      | Chance: 16.67%
-      | Count: 4 to 12
     ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 8.33%
+      | Chance:
+      |   -> 8.33%
+      |     -> Data Conditions
+      |   -> otherwise 10%
       | Count: 1
       | ----- Modifiers -----
       | Enchant With Levels:
@@ -36,7 +51,10 @@ ali:loot_table
       |     -> Tag: minecraft:curse
       |   -> Only Compatible: True
     ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 8.33%
+      | Chance:
+      |   -> 8.33%
+      |     -> Data Conditions
+      |   -> otherwise 10%
       | Count: 1
       | ----- Modifiers -----
       | Enchant With Levels:

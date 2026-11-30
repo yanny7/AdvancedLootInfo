@@ -90,10 +90,20 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:rail x4-8
-      | Chance: 28.57%
+      | Chance:
+      |   -> 28.57%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 33.33%
       | Count: 4 to 8
     ali:item minecraft:torch x1-16
-      | Chance: 21.43%
+      | Chance:
+      |   -> 21.43%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 25%
       | Count: 1 to 16
     ali:item minecraft:music_disc_bounce x1
       | Chance: 14.29%
@@ -103,19 +113,44 @@ ali:loot_table
       |   -> Location:
       |     -> Biome: Sulfur Caves
     ali:item minecraft:powered_rail x1-4
-      | Chance: 7.14%
+      | Chance:
+      |   -> 7.14%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 8.33%
       | Count: 1 to 4
     ali:item minecraft:detector_rail x1-4
-      | Chance: 7.14%
+      | Chance:
+      |   -> 7.14%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 8.33%
       | Count: 1 to 4
     ali:item minecraft:activator_rail x1-4
-      | Chance: 7.14%
+      | Chance:
+      |   -> 7.14%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 8.33%
       | Count: 1 to 4
     ali:item minecraft:dark_oak_boat x1
-      | Chance: 7.14%
+      | Chance:
+      |   -> 7.14%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 8.33%
       | Count: 1
     ali:item minecraft:slime_ball x2-4
-      | Chance: 7.14%
+      | Chance:
+      |   -> 7.14%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biome: Sulfur Caves
+      |   -> otherwise 8.33%
       | Count: 2 to 4
   ali:loot_pool
     | Selects random entry
@@ -1376,10 +1411,20 @@ ali:loot_table
         | Selects random entry
         | Rolls: 3
         ali:item minecraft:rail x4-8
-          | Chance: 33.33%
+          | Chance:
+          |   -> 33.33%
+          |     -> Location Check:
+          |       -> Location:
+          |         -> Biome: Sulfur Caves
+          |   -> otherwise 40%
           | Count: 4 to 8
         ali:item minecraft:torch x1-16
-          | Chance: 25%
+          | Chance:
+          |   -> 25%
+          |     -> Location Check:
+          |       -> Location:
+          |         -> Biome: Sulfur Caves
+          |   -> otherwise 30%
           | Count: 1 to 16
         ali:item minecraft:music_disc_bounce x1
           | Chance: 16.67%
@@ -1389,13 +1434,28 @@ ali:loot_table
           |   -> Location:
           |     -> Biome: Sulfur Caves
         ali:item minecraft:powered_rail x1-4
-          | Chance: 8.33%
+          | Chance:
+          |   -> 8.33%
+          |     -> Location Check:
+          |       -> Location:
+          |         -> Biome: Sulfur Caves
+          |   -> otherwise 10%
           | Count: 1 to 4
         ali:item minecraft:detector_rail x1-4
-          | Chance: 8.33%
+          | Chance:
+          |   -> 8.33%
+          |     -> Location Check:
+          |       -> Location:
+          |         -> Biome: Sulfur Caves
+          |   -> otherwise 10%
           | Count: 1 to 4
         ali:item minecraft:activator_rail x1-4
-          | Chance: 8.33%
+          | Chance:
+          |   -> 8.33%
+          |     -> Location Check:
+          |       -> Location:
+          |         -> Biome: Sulfur Caves
+          |   -> otherwise 10%
           | Count: 1 to 4
       ali:loot_pool
         | Selects random entry

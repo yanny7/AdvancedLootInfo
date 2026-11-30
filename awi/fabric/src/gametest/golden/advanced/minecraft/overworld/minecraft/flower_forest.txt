@@ -1670,7 +1670,7 @@ awi:biome minecraft:flower_forest
       awi:block minecraft:oak_log
       awi:block minecraft:oak_leaves
     awi:placed_feature minecraft:flower_flower_forest
-      | Attempts Per Chunk: 3
+      | Attempts Per Chunk: 288
       | Chance: 50%
       | Height: Ground or Water Surface
       | Configured Feature:
@@ -1918,7 +1918,7 @@ awi:biome minecraft:flower_forest
       |               -> Offset: [0,-1,-1]
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       | Configured Feature:
       |   -> Feature: minecraft:simple_block

@@ -3,6 +3,13 @@ ali:entity_loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
+    ali:item minecraft:poppy x1
+      | Chance: 95%
+      |   -> Looting LVL: (10% + LVL × 1%) × 50% + 100% − (10% + LVL × 1%)
+      |   -> Looting I: 94.5%
+      |   -> Looting II: 94%
+      |   -> Looting III: 93.5%
+      | Count: 1
     ali:item minecraft:dandelion x1
       | Chance: 5%
       |   -> Looting LVL: 50% × (10% + LVL × 1%)
@@ -14,9 +21,6 @@ ali:entity_loot_table
       | Random Chance With Looting:
       |   -> Percent: 0.1
       |   -> Multiplier: 0.01
-    ali:item minecraft:poppy x1
-      | Chance: 50%
-      | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

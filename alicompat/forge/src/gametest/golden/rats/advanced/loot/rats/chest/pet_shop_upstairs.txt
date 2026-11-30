@@ -93,52 +93,52 @@ ali:loot_table
             | Drops nothing
             | Chance: 0.36%
           ali:item rats:rat_hammock_white x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_orange x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_magenta x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_light_blue x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_yellow x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_lime x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_pink x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_gray x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_light_gray x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_cyan x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_purple x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_blue x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_brown x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_green x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_red x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_hammock_black x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
     ali:reference
       | Selects all entries
@@ -152,52 +152,52 @@ ali:loot_table
             | Drops nothing
             | Chance: 0.36%
           ali:item rats:rat_igloo_white x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_orange x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_magenta x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_light_blue x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_yellow x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_lime x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_pink x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_gray x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_light_gray x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_cyan x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_purple x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_blue x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_brown x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_green x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_red x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
           ali:item rats:rat_igloo_black x1
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: 1
     ali:reference
       | Selects all entries
@@ -211,112 +211,112 @@ ali:loot_table
             | Drops nothing
             | Chance: 0.36%
           ali:item rats:rat_tube_white x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_orange x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_magenta x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_light_blue x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_yellow x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_lime x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_pink x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_gray x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_light_gray x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_cyan x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_purple x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_blue x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_brown x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_green x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_red x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item rats:rat_tube_black x1-16
-            | Chance: 0.04%
+            | Chance: 0.045%
             | Count: max(0; U[1; 16])
             | ----- Modifiers -----
             | Set Count:

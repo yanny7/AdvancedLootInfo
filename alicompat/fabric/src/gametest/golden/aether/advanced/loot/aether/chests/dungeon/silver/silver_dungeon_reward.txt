@@ -34,7 +34,7 @@ ali:loot_table
                 | Selects random entry
                 | Rolls: 1
                 ali:item aether:valkyrie_cape x1
-                  | Chance: 4.41%
+                  | Chance: 8.82%
                   | Count: 1
                   | ----- Predicates -----
                   | Config Enabled:
@@ -44,7 +44,7 @@ ali:loot_table
                   |   -> Count: 1
                   |   -> Add: False
                 ali:item aether:golden_feather x1
-                  | Chance: 4.41%
+                  | Chance: 8.82%
                   | Count: 1
                   | ----- Predicates -----
                   | Config Enabled:
@@ -107,7 +107,7 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 1
                       ali:item aether:valkyrie_cape x1
-                        | Chance: 2.21%
+                        | Chance: 4.41%
                         | Count: 1
                         | ----- Predicates -----
                         | Config Enabled:
@@ -117,7 +117,7 @@ ali:loot_table
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item aether:golden_feather x1
-                        | Chance: 2.21%
+                        | Chance: 4.41%
                         | Count: 1
                         | ----- Predicates -----
                         | Config Enabled:
@@ -209,7 +209,7 @@ ali:loot_table
                 | Selects random entry
                 | Rolls: 1
                 ali:item aether:valkyrie_cape x1
-                  | Chance: 0.49%
+                  | Chance: 0.98%
                   | Count: 1
                   | ----- Predicates -----
                   | Config Enabled:
@@ -219,7 +219,7 @@ ali:loot_table
                   |   -> Count: 1
                   |   -> Add: False
                 ali:item aether:golden_feather x1
-                  | Chance: 0.49%
+                  | Chance: 0.98%
                   | Count: 1
                   | ----- Predicates -----
                   | Config Enabled:

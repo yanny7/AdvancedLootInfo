@@ -1667,7 +1667,7 @@ awi:biome minecraft:sulfur_caves
       awi:block minecraft:sulfur_spike
       awi:block minecraft:water
     awi:placed_feature minecraft:sulfur_spike
-      | Attempts Per Chunk: 192 to 256
+      | Attempts Per Chunk: U[192; 256] × U[1; 5]
       | Height: −64 to 256
       | Configured Feature:
       |   -> Feature: minecraft:simple_random_selector
@@ -1882,7 +1882,7 @@ awi:biome minecraft:sulfur_caves
       |     -> Range: ≤ −13
       awi:block minecraft:glow_lichen
     awi:placed_feature minecraft:patch_tall_grass_2
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 0

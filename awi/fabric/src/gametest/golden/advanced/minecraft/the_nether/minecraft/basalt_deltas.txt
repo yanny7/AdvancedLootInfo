@@ -189,7 +189,7 @@ awi:biome minecraft:basalt_deltas
       |         -> Below Top: 4
       awi:block minecraft:lava
     awi:placed_feature minecraft:patch_fire
-      | Attempts Per Chunk: 0 to 5
+      | Attempts Per Chunk: U[0; 5] × 96
       | Height: 4 to 123
       | Configured Feature:
       |   -> Feature: minecraft:simple_block
@@ -236,7 +236,7 @@ awi:biome minecraft:basalt_deltas
       |           -> Offset: [0,-1,0]
       awi:block minecraft:fire
     awi:placed_feature minecraft:patch_soul_fire
-      | Attempts Per Chunk: 0 to 5
+      | Attempts Per Chunk: U[0; 5] × 96
       | Height: 4 to 123
       | Configured Feature:
       |   -> Feature: minecraft:simple_block

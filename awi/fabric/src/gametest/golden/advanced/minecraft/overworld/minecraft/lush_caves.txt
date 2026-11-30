@@ -1316,7 +1316,7 @@ awi:biome minecraft:lush_caves
       |     -> Range: ≤ −13
       awi:block minecraft:glow_lichen
     awi:placed_feature minecraft:patch_tall_grass_2
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 0

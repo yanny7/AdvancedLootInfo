@@ -52,11 +52,6 @@ ali:loot_table
       | Chance: 12.5%
       | Count: 1
       | ----- Modifiers -----
-      | Replace With Loot Table:
-      |   -> Loot Table: artifacts:inject/archaeology/desert_well
-      |   -> Predicates:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
       | Set Stew Effect:
       |   -> Night Vision
       |     -> Duration: 7 to 10
@@ -70,3 +65,8 @@ ali:loot_table
       |     -> Duration: 10 to 20
       |   -> Saturation
       |     -> Duration: 7 to 10
+      | Replace With Loot Table:
+      |   -> Loot Table: artifacts:inject/archaeology/desert_well
+      |   -> Predicates:
+      |     -> Config Value Chance:
+      |       -> Config: archaeology

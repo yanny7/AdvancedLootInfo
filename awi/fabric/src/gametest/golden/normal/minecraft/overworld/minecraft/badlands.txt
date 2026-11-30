@@ -342,7 +342,7 @@ awi:biome minecraft:badlands
       awi:block minecraft:short_dry_grass
       awi:block minecraft:tall_dry_grass
     awi:placed_feature minecraft:patch_dead_bush_badlands
-      | Attempts Per Chunk: 20
+      | Attempts Per Chunk: 80
       | Height: Highest Block, Plants Included
       awi:block minecraft:dead_bush
     awi:placed_feature minecraft:brown_mushroom_normal
@@ -372,7 +372,7 @@ awi:biome minecraft:badlands
       awi:block minecraft:cactus
       awi:block minecraft:cactus_flower
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       awi:block minecraft:firefly_bush
   awi:generation_step 10

@@ -34,7 +34,7 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1
         ali:item kaleidoscope_cookery:tomato_seed x1-7
-          | Chance: 1.56%
+          | Chance: 12.5%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -52,7 +52,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item kaleidoscope_cookery:chili_seed x1-7
-          | Chance: 1.56%
+          | Chance: 12.5%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -70,7 +70,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item kaleidoscope_cookery:lettuce_seed x1-7
-          | Chance: 1.56%
+          | Chance: 12.5%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -88,7 +88,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item kaleidoscope_cookery:wild_rice x1-7
-          | Chance: 1.56%
+          | Chance: 12.5%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -106,7 +106,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item kaleidoscope_cookery:tea_seed x1-7
-          | Chance: 1.56%
+          | Chance: 12.5%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -124,7 +124,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item minecraft:beetroot_seeds x1-7
-          | Chance: 0.25%
+          | Chance: 2%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -142,7 +142,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item minecraft:pumpkin_seeds x1-7
-          | Chance: 0.25%
+          | Chance: 2%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
@@ -160,7 +160,7 @@ ali:loot_table
           |   -> Formula: minecraft:uniform_bonus_count
           |     -> Bonus Multiplier: 2
         ali:item minecraft:melon_seeds x1-7
-          | Chance: 0.25%
+          | Chance: 2%
           | Count: 1
           |   -> Fortune LVL: 1 + U[0; 2 × LVL]
           |   -> Fortune I: 1 to 3
