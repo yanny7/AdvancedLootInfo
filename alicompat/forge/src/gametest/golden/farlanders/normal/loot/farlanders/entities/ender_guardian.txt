@@ -3,8 +3,12 @@ ali:entity_loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
-    ali:item minecraft:arrow x1-4
+    ali:item minecraft:arrow x1-10
       | Count: 1 to 4
+      |   -> Looting I: 1 to 6  ~3 to 4 (25%)
+      |   -> Looting II: 1 to 8  ~4 to 5 (22%)
+      |   -> Looting III: 1 to 10  ~5 to 6 (17%)
+      |   [chart 0..3 1-4 base=true modes=[false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..5 1-6 base=false modes=[false, false, true, true, false, false, false, false, false, false] heights=0.2500,0.7500,1.0000,1.0000,0.7500,0.2500,0.0000,0.0000,0.0000,0.0000 | 0..7 1-8 base=false modes=[false, false, false, true, true, false, false, false, false, false] heights=0.1250,0.3750,0.6250,0.8750,0.8750,0.6250,0.3750,0.1250,0.0000,0.0000 | 0..9 1-10 base=false modes=[false, false, false, false, true, true, false, false, false, false] heights=0.0833,0.2500,0.4167,0.5833,0.6667,0.6667,0.5833,0.4167,0.2500,0.0833]
       | ----- Modifiers -----
       | Looting Enchant:
       |   -> Value: 0 to 2

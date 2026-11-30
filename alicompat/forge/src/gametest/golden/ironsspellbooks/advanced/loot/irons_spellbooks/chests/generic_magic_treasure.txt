@@ -199,6 +199,13 @@ ali:loot_table
       |   -> Probability: 0.4
       | ----- Modifiers -----
       | Randomize Spell:
+      |   -> Quality: U[0.2; 0.75)
+      |   -> Applicable Spells:
+      |     -> Force: False
+      | Enchant With Levels:
+      |   -> Levels: 10 to 39
+      |   -> Treasure: False
+      | Randomize Spell:
       |   -> Quality: U[0; 0.5)
       |   -> Applicable Spells:
       |     -> Force: False
@@ -208,13 +215,6 @@ ali:loot_table
       | Set Damage:
       |   -> Damage: U[30%; 100%)
       |   -> Add: False
-      | Randomize Spell:
-      |   -> Quality: U[0.2; 0.75)
-      |   -> Applicable Spells:
-      |     -> Force: False
-      | Enchant With Levels:
-      |   -> Levels: 10 to 39
-      |   -> Treasure: False
     ali:item minecraft:iron_helmet x1 {Damage:0}
       | Chance: 5%
       | Count: 1
@@ -291,6 +291,13 @@ ali:loot_table
       |   -> Probability: 0.4
       | ----- Modifiers -----
       | Randomize Spell:
+      |   -> Quality: U[0.2; 0.75)
+      |   -> Applicable Spells:
+      |     -> Force: False
+      | Enchant With Levels:
+      |   -> Levels: 10 to 39
+      |   -> Treasure: False
+      | Randomize Spell:
       |   -> Quality: U[0; 0.5)
       |   -> Applicable Spells:
       |     -> Force: False
@@ -300,13 +307,6 @@ ali:loot_table
       | Set Damage:
       |   -> Damage: U[30%; 100%)
       |   -> Add: False
-      | Randomize Spell:
-      |   -> Quality: U[0.2; 0.75)
-      |   -> Applicable Spells:
-      |     -> Force: False
-      | Enchant With Levels:
-      |   -> Levels: 10 to 39
-      |   -> Treasure: False
     ali:item minecraft:iron_sword x1 {Damage:0}
       | Chance: 2.5%
       | Count: 1
@@ -315,6 +315,10 @@ ali:loot_table
       |   -> Probability: 0.4
       | ----- Modifiers -----
       | Randomize Spell:
+      |   -> Quality: U[0.2; 0.75)
+      |   -> Applicable Spells:
+      |     -> Force: False
+      | Randomize Spell:
       |   -> Quality: U[0; 0.5)
       |   -> Applicable Spells:
       |     -> Force: False
@@ -324,10 +328,6 @@ ali:loot_table
       | Set Damage:
       |   -> Damage: U[30%; 100%)
       |   -> Add: False
-      | Randomize Spell:
-      |   -> Quality: U[0.2; 0.75)
-      |   -> Applicable Spells:
-      |     -> Force: False
     ali:item minecraft:diamond_helmet x1 {Damage:0}
       | Chance: 2.5%
       | Count: 1

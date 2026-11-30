@@ -81,7 +81,7 @@ awi:biome minecraft:crimson_forest
       |         -> Below Top: 4
       awi:block minecraft:lava
     awi:placed_feature minecraft:patch_fire
-      | Attempts Per Chunk: 0 to 5
+      | Attempts Per Chunk: U[0; 5] × 96
       | Height: 4 to 123
       | Feature:
       |   -> Simple Block:
@@ -700,7 +700,7 @@ awi:biome minecraft:crimson_forest
       awi:block minecraft:weeping_vines
       awi:block minecraft:weeping_vines_plant
     awi:placed_feature minecraft:crimson_forest_vegetation
-      | Attempts Per Chunk: ? (minecraft:count_on_every_layer)
+      | Attempts Per Chunk: ? (minecraft:count_on_every_layer) × 64
       |   -> Count On Every Layer:
       |     -> Count:
       |       -> 6

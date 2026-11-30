@@ -6,20 +6,33 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Quality: -1
-      | Chance: 85%
-      |   -> luck: max(0%; 8500% + floor(−100% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 500% + floor(200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
-      |   -> Bad Luck: 85.15%
-      |   -> Luck 1: 84.85%
-      |   -> Luck 2: 84.69%
-      |   -> Luck 3: 84.54%
-      |   -> Luck 4: 84.38%
+      | Chance:
+      |   -> 85%
+      |     -> Entity Properties:
+      |       -> Target: This Entity
+      |       -> Predicate:
+      |         -> Entity Sub Predicate:
+      |           -> Is In Open Water: True
+      |     -> luck: max(0%; 8500% + floor(−100% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)) + max(0%; 500% + floor(200% × luck)))
+      |     -> Bad Luck: 85.15%
+      |     -> Luck 1: 84.85%
+      |     -> Luck 2: 84.69%
+      |     -> Luck 3: 84.54%
+      |     -> Luck 4: 84.38%
+      |   -> otherwise 89.47%
+      |     -> luck: max(0%; 8500% + floor(−100% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
+      |     -> Bad Luck: 87.76%
+      |     -> Luck 1: 91.3%
+      |     -> Luck 2: 93.26%
+      |     -> Luck 3: 95.35%
+      |     -> Luck 4: 97.59%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:cod x1
-            | Chance: 51%
+            | Chance: 52.34%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -28,7 +41,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:salmon x1
-            | Chance: 21.25%
+            | Chance: 21.81%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -37,7 +50,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:pufferfish x1
-            | Chance: 11.05%
+            | Chance: 11.34%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -46,7 +59,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:tropical_fish x1
-            | Chance: 1.7%
+            | Chance: 1.74%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -57,20 +70,33 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Quality: -2
-      | Chance: 10%
-      |   -> luck: max(0%; 1000% + floor(−200% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 500% + floor(200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
-      |   -> Bad Luck: 11.88%
-      |   -> Luck 1: 8.08%
-      |   -> Luck 2: 6.12%
-      |   -> Luck 3: 4.12%
-      |   -> Luck 4: 2.08%
+      | Chance:
+      |   -> 10%
+      |     -> Entity Properties:
+      |       -> Target: This Entity
+      |       -> Predicate:
+      |         -> Entity Sub Predicate:
+      |           -> Is In Open Water: True
+      |     -> luck: max(0%; 1000% + floor(−200% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)) + max(0%; 500% + floor(200% × luck)))
+      |     -> Bad Luck: 11.88%
+      |     -> Luck 1: 8.08%
+      |     -> Luck 2: 6.12%
+      |     -> Luck 3: 4.12%
+      |     -> Luck 4: 2.08%
+      |   -> otherwise 10.53%
+      |     -> luck: max(0%; 1000% + floor(−200% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
+      |     -> Bad Luck: 12.24%
+      |     -> Luck 1: 8.7%
+      |     -> Luck 2: 6.74%
+      |     -> Luck 3: 4.65%
+      |     -> Luck 4: 2.41%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:lily_pad x1
-            | Chance: 1.55%
+            | Chance: 1.67%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -79,7 +105,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:leather_boots x1 {Damage:0}
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -92,7 +118,7 @@ ali:loot_table
             |   -> Damage: U[0%; 90%)
             |   -> Add: False
           ali:item minecraft:leather x1
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -101,7 +127,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:bone x1
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -110,7 +136,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:potion x1 {Potion:"minecraft:water"}
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -122,7 +148,7 @@ ali:loot_table
             | Set Potion:
             |   -> Potion: Water Bottle
           ali:item minecraft:bowl x1
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -131,7 +157,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:tripwire_hook x1
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -140,7 +166,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:rotten_flesh x1
-            | Chance: 0.91%
+            | Chance: 0.98%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -149,7 +175,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:bamboo x1
-            | Chance: 0.91%
+            | Chance: 0.93%
             | Count: 1
             | ----- Predicates -----
             | Any Of:
@@ -168,7 +194,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:string x1
-            | Chance: 0.45%
+            | Chance: 0.49%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -177,7 +203,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:stick x1
-            | Chance: 0.45%
+            | Chance: 0.49%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -186,7 +212,7 @@ ali:loot_table
             |       -> Location:
             |         -> Dimension: The Bumblezone
           ali:item minecraft:fishing_rod x1 {Damage:0}
-            | Chance: 0.18%
+            | Chance: 0.2%
             | Count: 1
             | ----- Predicates -----
             | Inverted:
@@ -199,7 +225,7 @@ ali:loot_table
             |   -> Damage: U[0%; 90%)
             |   -> Add: False
           ali:item minecraft:ink_sac x10
-            | Chance: 0.09%
+            | Chance: 0.098%
             | Count: 10
             | ----- Predicates -----
             | Inverted:
@@ -342,20 +368,33 @@ ali:loot_table
         ali:reference
           | Selects all entries
           | Quality: -4
-          | Chance: 93.75%
-          |   -> luck: max(0%; 7500% + floor(−400% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck)))
-          |   -> Bad Luck: 96.34%
-          |   -> Luck 1: 91.03%
-          |   -> Luck 2: 88.16%
-          |   -> Luck 3: 85.14%
-          |   -> Luck 4: 81.94%
+          | Chance:
+          |   -> 93.75%
+          |     -> Entity Properties:
+          |       -> Target: This Entity
+          |       -> Predicate:
+          |         -> Entity Sub Predicate:
+          |           -> Is In Open Water: True
+          |     -> luck: max(0%; 7500% + floor(−400% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck)))
+          |     -> Bad Luck: 96.34%
+          |     -> Luck 1: 91.03%
+          |     -> Luck 2: 88.16%
+          |     -> Luck 3: 85.14%
+          |     -> Luck 4: 81.94%
+          |   -> otherwise 100%
+          |     -> luck: max(0%; 7500% + floor(−400% × luck)) ÷ max(0%; 7500% + floor(−400% × luck))
+          |     -> Bad Luck: 100%
+          |     -> Luck 1: 100%
+          |     -> Luck 2: 100%
+          |     -> Luck 3: 100%
+          |     -> Luck 4: 100%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
               | Selects random entry
               | Rolls: 1
               ali:item the_bumblezone:bee_stinger x1
-                | Chance: 13.17%
+                | Chance: 15.59%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -367,7 +406,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:dirt_pellet x1
-                | Chance: 7.75%
+                | Chance: 9.17%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -379,7 +418,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_crystal_shards x1
-                | Chance: 7.75%
+                | Chance: 9.17%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -391,7 +430,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:string x1
-                | Chance: 7.75%
+                | Chance: 9.17%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -403,7 +442,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:sugar_water_bottle x1
-                | Chance: 7.75%
+                | Chance: 9.17%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -415,7 +454,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:bowl x1
-                | Chance: 7.75%
+                | Chance: 9.17%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -427,7 +466,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:dirt_pellet x1
-                | Chance: 7.75%
+                | Chance: 8.73%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -443,7 +482,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_crystal_shards x1
-                | Chance: 7.75%
+                | Chance: 8.73%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -459,7 +498,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:tripwire_hook x1
-                | Chance: 6.2%
+                | Chance: 7.34%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -471,7 +510,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:stick x1
-                | Chance: 6.2%
+                | Chance: 7.34%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -483,7 +522,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:leather_boots x1 {Damage:0}
-                | Chance: 6.2%
+                | Chance: 7.34%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -499,7 +538,7 @@ ali:loot_table
                 |   -> Damage: U[2%; 90%)
                 |   -> Add: False
               ali:item minecraft:honeycomb x1
-                | Chance: 6.2%
+                | Chance: 7.34%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -511,7 +550,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:fishing_rod x1 {Damage:0}
-                | Chance: 1.55%
+                | Chance: 1.83%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -542,7 +581,7 @@ ali:loot_table
               | Selects random entry
               | Rolls: 1
               ali:item minecraft:name_tag x1
-                | Chance: 0.87%
+                | Chance: 0.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -559,7 +598,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item minecraft:enchanted_book x1
-                | Chance: 0.87%
+                | Chance: 0.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -580,7 +619,7 @@ ali:loot_table
                 |   -> Levels: 30
                 |   -> Treasure: True
               ali:item minecraft:fishing_rod x1 {Damage:0}
-                | Chance: 0.73%
+                | Chance: 0.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -604,7 +643,7 @@ ali:loot_table
                 |   -> Levels: 30
                 |   -> Treasure: True
               ali:item minecraft:saddle x1
-                | Chance: 0.73%
+                | Chance: 0.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -621,7 +660,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:buzzing_briefcase x1
-                | Chance: 0.73%
+                | Chance: 0.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -638,7 +677,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:bee_cannon x1 {Damage:0}
-                | Chance: 0.73%
+                | Chance: 0.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -662,7 +701,7 @@ ali:loot_table
                 |   -> Levels: 30
                 |   -> Treasure: True
               ali:item the_bumblezone:crystal_cannon x1 {Damage:0}
-                | Chance: 0.44%
+                | Chance: 0.45%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -780,7 +819,7 @@ ali:loot_table
                 |   -> Search Radius: 50
                 |   -> Skip Known Structures: False
               ali:item #the_bumblezone:music_discs x1
-                | Chance: 0.07%
+                | Chance: 0.075%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -797,7 +836,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:sentry_watcher_spawn_egg x1
-                | Chance: 0.07%
+                | Chance: 0.075%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -814,7 +853,7 @@ ali:loot_table
                 |       -> Location:
                 |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_throne_description",CustomName:"item.the_bumblezone.honey_compass_throne_structure",Locked:1b}
-                | Chance: 0.07%
+                | Chance: 0.075%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -843,13 +882,25 @@ ali:loot_table
                 |   -> Skip Known Structures: False
               ali:reference
                 | Selects all entries
-                | Chance: 0.07%
-                |   -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (8100% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck)))
-                |   -> Bad Luck: 0.04%
-                |   -> Luck 1: 0.1%
-                |   -> Luck 2: 0.13%
-                |   -> Luck 3: 0.16%
-                |   -> Luck 4: 0.18%
+                | Chance:
+                |   -> 0.073%
+                |     -> Any Of:
+                |       -> Location Check:
+                |         -> Location:
+                |           -> Biome: Crystal Canyon
+                |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (8100% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck)))
+                |     -> Bad Luck: 0.044%
+                |     -> Luck 1: 0.1%
+                |     -> Luck 2: 0.13%
+                |     -> Luck 3: 0.16%
+                |     -> Luck 4: 0.18%
+                |   -> otherwise 0.078%
+                |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (7500% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck)))
+                |     -> Bad Luck: 0.048%
+                |     -> Luck 1: 0.11%
+                |     -> Luck 2: 0.14%
+                |     -> Luck 3: 0.17%
+                |     -> Luck 4: 0.2%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -857,13 +908,25 @@ ali:loot_table
                     | Rolls: 1
                     ali:empty
                       | Drops nothing
-                      | Chance: 0.07%
-                      |   -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (8100% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck))) × 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
-                      |   -> Bad Luck: 0.04%
-                      |   -> Luck 1: 0.09%
-                      |   -> Luck 2: 0.1%
-                      |   -> Luck 3: 0.12%
-                      |   -> Luck 4: 0.13%
+                      | Chance:
+                      |   -> 0.067%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (8100% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck))) × 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+                      |     -> Bad Luck: 0.044%
+                      |     -> Luck 1: 0.087%
+                      |     -> Luck 2: 0.1%
+                      |     -> Luck 3: 0.12%
+                      |     -> Luck 4: 0.13%
+                      |   -> otherwise 0.072%
+                      |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (7500% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck))) × 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+                      |     -> Bad Luck: 0.048%
+                      |     -> Luck 1: 0.093%
+                      |     -> Luck 2: 0.11%
+                      |     -> Luck 3: 0.13%
+                      |     -> Luck 4: 0.14%
                       | ----- Predicates -----
                       | Location Check:
                       |   -> Location:
@@ -875,7 +938,7 @@ ali:loot_table
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0%
+                      | Chance: 0.00094%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -904,7 +967,7 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0%
+                      | Chance: 0.00094%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -933,7 +996,7 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0%
+                      | Chance: 0.00094%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -962,7 +1025,7 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0%
+                      | Chance: 0.00094%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -991,7 +1054,7 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0%
+                      | Chance: 0.00094%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -1020,7 +1083,7 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0%
+                      | Chance: 0.00094%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:

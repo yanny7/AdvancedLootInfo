@@ -47,7 +47,6 @@ ali:loot_table
       |         -> age: 0
       |   -> otherwise 1
       | ----- Modifiers -----
-      | Explosion Decay
       | Set Count:
       |   -> Count: 0 to 3  ~0 (81%)
       |     [chart 0..3 0-3 base=true modes=[true, false, false, false] heights=1.0000,0.2143,0.0153,0.0004]
@@ -120,6 +119,7 @@ ali:loot_table
       |       -> Block: Melon Stem
       |       -> Properties:
       |         -> age: 7
+      | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

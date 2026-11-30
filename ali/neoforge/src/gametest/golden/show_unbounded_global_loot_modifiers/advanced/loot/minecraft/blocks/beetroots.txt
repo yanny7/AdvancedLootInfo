@@ -34,12 +34,12 @@ ali:loot_table
       |   -> Properties:
       |     -> age: 3
       | ----- Modifiers -----
-      | Explosion Decay
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 3
       |     -> Probability: 0.5714286
+      | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

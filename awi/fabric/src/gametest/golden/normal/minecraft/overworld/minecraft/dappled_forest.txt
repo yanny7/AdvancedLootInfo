@@ -315,7 +315,7 @@ awi:biome minecraft:dappled_forest
       | Height: Highest Block, Plants Included
       awi:block minecraft:red_shrub
     awi:placed_feature minecraft:patch_grass_forest
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 64
       | Height: Highest Block, Plants Included
       awi:block minecraft:short_grass
   awi:generation_step 10

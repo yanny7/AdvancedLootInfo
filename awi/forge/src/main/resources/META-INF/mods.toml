@@ -72,7 +72,7 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies.awi]]
-modId="rei"
+modId="roughlyenoughitems"
 mandatory=false
 versionRange="${rei_version_range}"
 ordering="AFTER"

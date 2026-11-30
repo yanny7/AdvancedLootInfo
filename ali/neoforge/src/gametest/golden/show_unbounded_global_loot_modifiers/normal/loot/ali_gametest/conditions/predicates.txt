@@ -4,7 +4,13 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:red_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Any Of:
@@ -12,20 +18,14 @@ ali:loot_table
       |     -> Item: Shears
       |   -> All Of:
       |     -> Killed by player
-    ali:item minecraft:orange_dye x1
-      | Chance: 0.83%
-      |   -> Looting I: 1%
-      |   -> Looting II: 1.17%
-      |   -> Looting III: 1.33%
-      | Count: 1
-    ali:item minecraft:yellow_dye x1
-      | Chance: 0.83%
-      |   -> Fortune I: 1.67%
-      |   -> Fortune II: 3.33%
-      |   -> Fortune III: 3.33%
-      | Count: 1
     ali:item minecraft:lime_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Entity Properties:
@@ -39,7 +39,13 @@ ali:loot_table
       |       -> Poison
       |         -> Amplifier: ≥ 1
     ali:item minecraft:green_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Location Check:
@@ -49,7 +55,13 @@ ali:loot_table
       |     -> Biome: Desert
       |   -> Offset: [X: 0, Y: 1, Z: 0]
     ali:item minecraft:cyan_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Time Check:
@@ -57,7 +69,13 @@ ali:loot_table
       |   -> Period: 24000
       |   -> Value: 0 to 12000
     ali:item minecraft:light_blue_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Int Value Check:
@@ -67,14 +85,26 @@ ali:loot_table
       |     -> otherwise 0
       |   -> Range: ≥ 5
     ali:item minecraft:blue_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Weather Check:
       |   -> Is Raining: True
       |   -> Is Thundering: False
     ali:item minecraft:purple_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Match Block:
@@ -82,14 +112,26 @@ ali:loot_table
       |   -> Properties:
       |     -> age: 7
     ali:item minecraft:magenta_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:
       |   -> Tags:
       |     -> Is: minecraft:is_fire
     ali:item minecraft:pink_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Entity Scores:
@@ -98,10 +140,270 @@ ali:loot_table
       |     -> kills
       |       -> Limit: ≥ 3
     ali:item minecraft:white_dye x1
-      | Chance: 8.33%
+      | Chance: 90.33%
+      |   -> Looting I: 89.4%
+      |   -> Looting II: 88.47%
+      |   -> Looting III: 87.53%
+      |   -> Fortune I: 85.67%
+      |   -> Fortune II: 76.33%
+      |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Survives Explosion
+    ali:item minecraft:orange_dye x1
+      | Chance:
+      |   -> 4.83%
+      |     -> Any Of:
+      |       -> Match Tool:
+      |         -> Item: Shears
+      |       -> All Of:
+      |         -> Killed by player
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Entity Properties:
+      |       -> Target: This Entity
+      |       -> Predicate:
+      |         -> Entity Types:
+      |           -> Tag: minecraft:skeletons
+      |         -> Flags:
+      |           -> Is Baby: False
+      |         -> Effects:
+      |           -> Poison
+      |             -> Amplifier: ≥ 1
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Position:
+      |           -> Y: 60 to 80
+      |         -> Biome: Desert
+      |       -> Offset: [X: 0, Y: 1, Z: 0]
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Time Check:
+      |       -> Clock: minecraft:overworld
+      |       -> Period: 24000
+      |       -> Value: 0 to 12000
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Int Value Check:
+      |       -> Value:
+      |         -> any (score "points" (gametest))
+      |           -> Score Exists
+      |         -> otherwise 0
+      |       -> Range: ≥ 5
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Weather Check:
+      |       -> Is Raining: True
+      |       -> Is Thundering: False
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Match Block:
+      |       -> Block: Wheat Crops
+      |       -> Properties:
+      |         -> age: 7
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Damage Source Properties:
+      |       -> Tags:
+      |         -> Is: minecraft:is_fire
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Entity Scores:
+      |       -> Target: Attacker
+      |       -> Scores:
+      |         -> kills
+      |           -> Limit: ≥ 3
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 4.83%
+      |     -> Survives Explosion
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |   -> otherwise 9.5%
+      |     -> Fortune I: 9%
+      |     -> Fortune II: 8%
+      |     -> Fortune III: 8%
+      |     -> Looting I: 11.4%
+      |     -> Looting II: 13.3%
+      |     -> Looting III: 15.2%
+      | Count: 1
+    ali:item minecraft:yellow_dye x1
+      | Chance:
+      |   -> 4.83%
+      |     -> Any Of:
+      |       -> Match Tool:
+      |         -> Item: Shears
+      |       -> All Of:
+      |         -> Killed by player
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Entity Properties:
+      |       -> Target: This Entity
+      |       -> Predicate:
+      |         -> Entity Types:
+      |           -> Tag: minecraft:skeletons
+      |         -> Flags:
+      |           -> Is Baby: False
+      |         -> Effects:
+      |           -> Poison
+      |             -> Amplifier: ≥ 1
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Position:
+      |           -> Y: 60 to 80
+      |         -> Biome: Desert
+      |       -> Offset: [X: 0, Y: 1, Z: 0]
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Time Check:
+      |       -> Clock: minecraft:overworld
+      |       -> Period: 24000
+      |       -> Value: 0 to 12000
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Int Value Check:
+      |       -> Value:
+      |         -> any (score "points" (gametest))
+      |           -> Score Exists
+      |         -> otherwise 0
+      |       -> Range: ≥ 5
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Weather Check:
+      |       -> Is Raining: True
+      |       -> Is Thundering: False
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Match Block:
+      |       -> Block: Wheat Crops
+      |       -> Properties:
+      |         -> age: 7
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Damage Source Properties:
+      |       -> Tags:
+      |         -> Is: minecraft:is_fire
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Entity Scores:
+      |       -> Target: Attacker
+      |       -> Scores:
+      |         -> kills
+      |           -> Limit: ≥ 3
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 4.83%
+      |     -> Survives Explosion
+      |     -> Looting I: 4.8%
+      |     -> Looting II: 4.77%
+      |     -> Looting III: 4.73%
+      |     -> Fortune I: 9.67%
+      |     -> Fortune II: 19.33%
+      |     -> Fortune III: 19.33%
+      |   -> otherwise 9.5%
+      |     -> Looting I: 9.4%
+      |     -> Looting II: 9.3%
+      |     -> Looting III: 9.2%
+      |     -> Fortune I: 19%
+      |     -> Fortune II: 38%
+      |     -> Fortune III: 38%
+      | Count: 1
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

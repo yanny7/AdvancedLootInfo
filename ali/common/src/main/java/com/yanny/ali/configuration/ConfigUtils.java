@@ -15,10 +15,14 @@ import java.util.stream.Stream;
 public class ConfigUtils {
     @NotNull
     public static AliConfig readConfiguration() {
-        HolderLookup.Provider lookup = HolderLookup.Provider.create((Stream<HolderLookup.RegistryLookup<?>>)(Object) BuiltInRegistries.REGISTRY.stream());
-        DynamicOps<JsonElement> ops = lookup.createSerializationContext(JsonOps.INSTANCE);
-
         return CoreConfigUtils.readConfiguration(Services.getPlatform().getConfiguration(), Utils.MOD_ID, Utils.COMMON_CONFIG_NAME,
-                AliConfig.CODEC, ops, AliConfig::new);
+                AliConfig.CODEC, ops(), AliConfig::new);
+    }
+
+    @NotNull
+    public static DynamicOps<JsonElement> ops() {
+        HolderLookup.Provider lookup = HolderLookup.Provider.create((Stream<HolderLookup.RegistryLookup<?>>)(Object) BuiltInRegistries.REGISTRY.stream());
+
+        return lookup.createSerializationContext(JsonOps.INSTANCE);
     }
 }

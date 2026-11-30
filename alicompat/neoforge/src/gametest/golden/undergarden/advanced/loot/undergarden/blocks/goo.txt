@@ -18,10 +18,10 @@ ali:loot_table
         |           -> Enchantment: Silk Touch
         |           -> Level: ≥ 1
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 1 to 4
         |   -> Add: False
+        | Explosion Decay
       ali:item undergarden:goo x1
         | Count: 1
         | ----- Predicates -----

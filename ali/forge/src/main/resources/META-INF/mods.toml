@@ -95,7 +95,7 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies.ali]]
-modId="rei"
+modId="roughlyenoughitems"
 mandatory=false
 versionRange="${rei_version_range}"
 ordering="AFTER"

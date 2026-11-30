@@ -5,6 +5,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProviders;
 import net.minecraft.world.level.storage.loot.IntLimit;
+import com.google.gson.JsonObject;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.core.registries.Registries;
@@ -27,6 +28,27 @@ import static com.yanny.ali.test.TooltipTestSuite.LOOKUP;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 
 public class TooltipTest {
+    @Test
+    public void testJsonTooltipKeepsNestedKeys() {
+        JsonObject inner = new JsonObject();
+        JsonObject data = new JsonObject();
+        JsonObject json = new JsonObject();
+
+        inner.addProperty("c", true);
+        data.addProperty("a", "text");
+        data.add("b", inner);
+        json.addProperty("function", "x:y");
+        json.add("data", data);
+
+        assertTooltip(TooltipUtils.getJsonTooltip(UTILS, json).build(), List.of(
+                "function: x:y",
+                "data:",
+                "  -> a: text",
+                "  -> b:",
+                "    -> c: True"
+        ));
+    }
+
     @Test
     public void testChanceTooltip() {
         assertTooltip(getChanceTooltip(getChance(UTILS, List.of(), 1)).build(), List.of());
@@ -172,6 +194,15 @@ public class TooltipTest {
                 "  -> Looting I: 2 to 5  ~3 to 4 (33%)",
                 "  -> Looting II: 3 to 9  ~4 to 8 (17%)",
                 "  -> Looting III: 4 to 12  ~12 (17%)"
+        ));
+        assertTooltip(getCountTooltip(getCount(UTILS, List.of(
+                SetItemCountFunction.setCount(ContextIntProviders.between(2, 4)).build(),
+                EnchantedCountIncreaseFunction.lootingMultiplier(LOOKUP.lookupOrThrow(Registries.ENCHANTMENT), ContextFloatProviders.exactly(1)).setLimit(3).build()
+        )), null).build(), List.of(
+                "Count: 2 to 4",
+                "  -> Looting I: 3",
+                "  -> Looting II: 3",
+                "  -> Looting III: 3"
         ));
     }
 

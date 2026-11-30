@@ -2113,7 +2113,7 @@ awi:biome minecraft:mangrove_swamp
       awi:block minecraft:muddy_mangrove_roots
       awi:block minecraft:mangrove_propagule
     awi:placed_feature minecraft:patch_grass_normal
-      | Attempts Per Chunk: 5
+      | Attempts Per Chunk: 160
       | Height: Highest Block, Plants Included
       | Feature:
       |   -> Simple Block:
@@ -2176,7 +2176,7 @@ awi:biome minecraft:mangrove_swamp
       |       -> Tag: minecraft:air
       awi:block minecraft:dead_bush
     awi:placed_feature minecraft:patch_waterlily
-      | Attempts Per Chunk: 4
+      | Attempts Per Chunk: 40
       | Height: Highest Block, Plants Included
       | Feature:
       |   -> Simple Block:
@@ -2264,7 +2264,7 @@ awi:biome minecraft:mangrove_swamp
       awi:block minecraft:tall_seagrass
       awi:block minecraft:seagrass
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       | Feature:
       |   -> Simple Block:

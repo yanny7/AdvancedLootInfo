@@ -22,8 +22,12 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.storage.loot.IntLimit;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.EnchantedCountIncreaseFunction;
+import net.minecraft.world.level.storage.loot.functions.LimitCount;
+import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.BonusLevelTableCondition;
 import net.minecraft.world.level.storage.loot.predicates.ExplosionCondition;
@@ -68,6 +72,31 @@ public class NodeTest {
                 "Enchanted Count Increase:",
                 "  -> Enchantment: minecraft:looting",
                 "  -> Count: 0 to 1"
+        ));
+    }
+
+    @Test
+    public void testFunctionsApplyFromEntryToTable() {
+        LootPool pool = LootPool.lootPool()
+                .add(LootItem.lootTableItem(Items.STRING).apply(SetItemCountFunction.setCount(ContextIntProviders.between(1, 3))))
+                .apply(SetItemCountFunction.setCount(ContextIntProviders.exactly(2), true))
+                .build();
+        LootItemFunction tableFunction = LimitCount.limitCount(IntLimit.upperBound(2)).build();
+        LootPoolNode node = NodeUtils.getLootPoolNode(UTILS, pool, NumberExpr.constant(1), List.of(), List.of(tableFunction), List.of());
+
+        Assertions.assertEquals(List.of(SetItemCountFunction.class, SetItemCountFunction.class, LimitCount.class),
+                ((ItemNode) node.nodes().get(0)).getFunctions().stream().map(Object::getClass).toList());
+        assertTooltip(node.nodes().get(0).getTooltip(), List.of(
+                "Count: 2",
+                "----- Modifiers -----",
+                "Set Count:",
+                "  -> Count: 1 to 3",
+                "  -> Add: False",
+                "Set Count:",
+                "  -> Count: 2",
+                "  -> Add: True",
+                "Limit Count:",
+                "  -> Limit: ≤ 2"
         ));
     }
 
@@ -183,6 +212,16 @@ public class NodeTest {
 
         Assertions.assertEquals(List.of(ReferenceNode.ID), ids(child(table, 0)));
         Assertions.assertEquals(List.of(MissingNode.ID), ids(child(child(table, 0), 0)));
+    }
+
+    @Test
+    public void testReplaceWithNothingRemoves() {
+        LootTableNode table = table(pool(item(Items.DIAMOND)), pool(item(Items.DIAMOND), item(Items.EMERALD)));
+
+        NodeUtils.processOperations(List.of(new IOperation.ReplaceOperation((i) -> i.is(Items.DIAMOND), (n) -> List.of())), table);
+
+        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
+        Assertions.assertEquals(List.of(ItemNode.ID), ids(child(table, 0)));
     }
 
     @Test

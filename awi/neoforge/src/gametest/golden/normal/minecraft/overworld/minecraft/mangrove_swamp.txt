@@ -299,7 +299,7 @@ awi:biome minecraft:mangrove_swamp
       awi:block minecraft:muddy_mangrove_roots
       awi:block minecraft:mangrove_propagule
     awi:placed_feature minecraft:patch_grass_normal
-      | Attempts Per Chunk: 5
+      | Attempts Per Chunk: 160
       | Height: Highest Block, Plants Included
       awi:block minecraft:short_grass
     awi:placed_feature minecraft:patch_dead_bush
@@ -307,7 +307,7 @@ awi:biome minecraft:mangrove_swamp
       | Height: Highest Block, Plants Included
       awi:block minecraft:dead_bush
     awi:placed_feature minecraft:patch_waterlily
-      | Attempts Per Chunk: 4
+      | Attempts Per Chunk: 40
       | Height: Highest Block, Plants Included
       awi:block minecraft:lily_pad
     awi:placed_feature minecraft:seagrass_swamp
@@ -316,7 +316,7 @@ awi:biome minecraft:mangrove_swamp
       awi:block minecraft:tall_seagrass
       awi:block minecraft:seagrass
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       awi:block minecraft:firefly_bush
   awi:generation_step 10

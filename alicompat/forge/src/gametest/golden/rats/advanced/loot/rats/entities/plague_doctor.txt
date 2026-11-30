@@ -4,7 +4,11 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 2
     ali:item rats:contaminated_food x0-5
-      | Chance: 25%
+      | Chance: 29.17%
+      |   -> Looting LVL: (50% + LVL × 20%) × 25% + (100% − (50% + LVL × 20%)) × 33.33%
+      |   -> Looting I: 27.5%
+      |   -> Looting II: 25.83%
+      |   -> Looting III: 24.17%
       | Count: max(0; U[0; 2])
       |   -> Looting LVL: max(0; U[0; 2]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
@@ -18,25 +22,22 @@ ali:entity_loot_table
       | Looting Enchant:
       |   -> Value: U[0; 1)
     ali:item rats:herb_bundle x1-2
-      | Chance: 25%
+      | Chance: 29.17%
+      |   -> Looting LVL: (50% + LVL × 20%) × 25% + (100% − (50% + LVL × 20%)) × 33.33%
+      |   -> Looting I: 27.5%
+      |   -> Looting II: 25.83%
+      |   -> Looting III: 24.17%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
-    ali:item rats:plague_leech x1
-      | Chance: 12.5%
-      |   -> Looting LVL: 25% × (50% + LVL × 20%)
-      |   -> Looting I: 17.5%
-      |   -> Looting II: 22.5%
-      |   -> Looting III: 27.5%
-      | Count: 1
-      | ----- Predicates -----
-      | Random Chance With Looting:
-      |   -> Percent: 0.5
-      |   -> Multiplier: 0.2
     ali:item minecraft:rotten_flesh x1-5
-      | Chance: 25%
+      | Chance: 29.17%
+      |   -> Looting LVL: (50% + LVL × 20%) × 25% + (100% − (50% + LVL × 20%)) × 33.33%
+      |   -> Looting I: 27.5%
+      |   -> Looting II: 25.83%
+      |   -> Looting III: 24.17%
       | Count: max(0; U[1; 2])
       |   -> Looting LVL: max(0; U[1; 2]) + round(LVL × U[0; 1))
       |   -> Looting I: 1 to 3  ~2 (50%)
@@ -49,6 +50,17 @@ ali:entity_loot_table
       |   -> Add: False
       | Looting Enchant:
       |   -> Value: U[0; 1)
+    ali:item rats:plague_leech x1
+      | Chance: 12.5%
+      |   -> Looting LVL: 25% × (50% + LVL × 20%)
+      |   -> Looting I: 17.5%
+      |   -> Looting II: 22.5%
+      |   -> Looting III: 27.5%
+      | Count: 1
+      | ----- Predicates -----
+      | Random Chance With Looting:
+      |   -> Percent: 0.5
+      |   -> Multiplier: 0.2
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

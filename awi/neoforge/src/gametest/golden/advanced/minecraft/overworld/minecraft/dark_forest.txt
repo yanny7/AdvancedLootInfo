@@ -3168,7 +3168,7 @@ awi:biome minecraft:dark_forest
       awi:block minecraft:poppy
       awi:block minecraft:dandelion
     awi:placed_feature minecraft:patch_grass_forest
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 64
       | Height: Highest Block, Plants Included
       | Feature:
       |   -> Simple Block:
@@ -3267,7 +3267,7 @@ awi:biome minecraft:dark_forest
       |       -> Tag: minecraft:air
       awi:block minecraft:red_mushroom
     awi:placed_feature minecraft:patch_leaf_litter
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 64
       | Height: Highest Block, Plants Included
       | Feature:
       |   -> Simple Block:
@@ -3498,7 +3498,7 @@ awi:biome minecraft:dark_forest
       |               -> Offset: [0,-1,-1]
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       | Feature:
       |   -> Simple Block:

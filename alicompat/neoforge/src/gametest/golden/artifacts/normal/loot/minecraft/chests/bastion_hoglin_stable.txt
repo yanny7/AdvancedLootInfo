@@ -134,7 +134,7 @@ ali:loot_table
               | Rolls: 1
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -143,7 +143,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:anglers_hat x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -154,7 +154,7 @@ ali:loot_table
                         |   -> Config: items.anglers_hat.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -162,7 +162,7 @@ ali:loot_table
                         |   -> Config: items.anglers_hat.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -171,7 +171,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:antidote_vessel x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -182,7 +182,7 @@ ali:loot_table
                         |   -> Config: items.antidote_vessel.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -190,7 +190,7 @@ ali:loot_table
                         |   -> Config: items.antidote_vessel.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -199,7 +199,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:aqua_dashers x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -210,7 +210,7 @@ ali:loot_table
                         |   -> Config: items.aqua_dashers.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -218,7 +218,7 @@ ali:loot_table
                         |   -> Config: items.aqua_dashers.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -227,7 +227,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:bunny_hoppers x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -238,7 +238,7 @@ ali:loot_table
                         |   -> Config: items.bunny_hoppers.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -246,7 +246,7 @@ ali:loot_table
                         |   -> Config: items.bunny_hoppers.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -255,7 +255,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:charm_of_shrinking x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -266,7 +266,7 @@ ali:loot_table
                         |   -> Config: items.charm_of_shrinking.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -274,7 +274,7 @@ ali:loot_table
                         |   -> Config: items.charm_of_shrinking.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -283,7 +283,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:charm_of_sinking x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -294,7 +294,7 @@ ali:loot_table
                         |   -> Config: items.charm_of_sinking.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -302,7 +302,7 @@ ali:loot_table
                         |   -> Config: items.charm_of_sinking.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -311,7 +311,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:chorus_totem x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -322,7 +322,7 @@ ali:loot_table
                         |   -> Config: items.chorus_totem.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -330,7 +330,7 @@ ali:loot_table
                         |   -> Config: items.chorus_totem.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -339,7 +339,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:cloud_in_a_bottle x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -350,7 +350,7 @@ ali:loot_table
                         |   -> Config: items.cloud_in_a_bottle.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -358,7 +358,7 @@ ali:loot_table
                         |   -> Config: items.cloud_in_a_bottle.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -367,7 +367,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:cowboy_hat x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -378,7 +378,7 @@ ali:loot_table
                         |   -> Config: items.cowboy_hat.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -386,7 +386,7 @@ ali:loot_table
                         |   -> Config: items.cowboy_hat.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -395,7 +395,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:cross_necklace x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -406,7 +406,7 @@ ali:loot_table
                         |   -> Config: items.cross_necklace.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -414,7 +414,7 @@ ali:loot_table
                         |   -> Config: items.cross_necklace.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -423,7 +423,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:crystal_heart x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -434,7 +434,7 @@ ali:loot_table
                         |   -> Config: items.crystal_heart.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -442,7 +442,7 @@ ali:loot_table
                         |   -> Config: items.crystal_heart.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -451,7 +451,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:digging_claws x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -462,7 +462,7 @@ ali:loot_table
                         |   -> Config: items.digging_claws.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -470,7 +470,7 @@ ali:loot_table
                         |   -> Config: items.digging_claws.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -479,7 +479,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:feral_claws x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -490,7 +490,7 @@ ali:loot_table
                         |   -> Config: items.feral_claws.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -498,7 +498,7 @@ ali:loot_table
                         |   -> Config: items.feral_claws.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -507,7 +507,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:fire_gauntlet x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -518,7 +518,7 @@ ali:loot_table
                         |   -> Config: items.fire_gauntlet.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -526,7 +526,7 @@ ali:loot_table
                         |   -> Config: items.fire_gauntlet.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -535,7 +535,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:flame_pendant x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -546,7 +546,7 @@ ali:loot_table
                         |   -> Config: items.flame_pendant.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -554,7 +554,7 @@ ali:loot_table
                         |   -> Config: items.flame_pendant.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -563,7 +563,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:flippers x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -574,7 +574,7 @@ ali:loot_table
                         |   -> Config: items.flippers.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -582,7 +582,7 @@ ali:loot_table
                         |   -> Config: items.flippers.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -591,7 +591,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:golden_hook x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -602,7 +602,7 @@ ali:loot_table
                         |   -> Config: items.golden_hook.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -610,7 +610,7 @@ ali:loot_table
                         |   -> Config: items.golden_hook.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -619,7 +619,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:kitty_slippers x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -630,7 +630,7 @@ ali:loot_table
                         |   -> Config: items.kitty_slippers.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -638,7 +638,7 @@ ali:loot_table
                         |   -> Config: items.kitty_slippers.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -647,7 +647,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:lucky_scarf x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -658,7 +658,7 @@ ali:loot_table
                         |   -> Config: items.lucky_scarf.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -666,7 +666,7 @@ ali:loot_table
                         |   -> Config: items.lucky_scarf.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -675,7 +675,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:night_vision_goggles x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -686,7 +686,7 @@ ali:loot_table
                         |   -> Config: items.night_vision_goggles.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -694,7 +694,7 @@ ali:loot_table
                         |   -> Config: items.night_vision_goggles.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -703,7 +703,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:obsidian_skull x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -714,7 +714,7 @@ ali:loot_table
                         |   -> Config: items.obsidian_skull.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -722,7 +722,7 @@ ali:loot_table
                         |   -> Config: items.obsidian_skull.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -731,7 +731,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:onion_ring x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -742,7 +742,7 @@ ali:loot_table
                         |   -> Config: items.onion_ring.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -750,7 +750,7 @@ ali:loot_table
                         |   -> Config: items.onion_ring.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -759,7 +759,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:panic_necklace x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -770,7 +770,7 @@ ali:loot_table
                         |   -> Config: items.panic_necklace.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -778,7 +778,7 @@ ali:loot_table
                         |   -> Config: items.panic_necklace.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -787,7 +787,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:pickaxe_heater x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -798,7 +798,7 @@ ali:loot_table
                         |   -> Config: items.pickaxe_heater.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -806,7 +806,7 @@ ali:loot_table
                         |   -> Config: items.pickaxe_heater.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -815,7 +815,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:pocket_piston x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -826,7 +826,7 @@ ali:loot_table
                         |   -> Config: items.pocket_piston.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -834,7 +834,7 @@ ali:loot_table
                         |   -> Config: items.pocket_piston.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -843,7 +843,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:power_glove x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -854,7 +854,7 @@ ali:loot_table
                         |   -> Config: items.power_glove.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -862,7 +862,7 @@ ali:loot_table
                         |   -> Config: items.power_glove.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -871,7 +871,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:rooted_boots x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -882,7 +882,7 @@ ali:loot_table
                         |   -> Config: items.rooted_boots.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -890,7 +890,7 @@ ali:loot_table
                         |   -> Config: items.rooted_boots.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -899,7 +899,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:running_shoes x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -910,7 +910,7 @@ ali:loot_table
                         |   -> Config: items.running_shoes.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -918,7 +918,7 @@ ali:loot_table
                         |   -> Config: items.running_shoes.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -927,7 +927,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:scarf_of_invisibility x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -938,7 +938,7 @@ ali:loot_table
                         |   -> Config: items.scarf_of_invisibility.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -946,7 +946,7 @@ ali:loot_table
                         |   -> Config: items.scarf_of_invisibility.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -955,7 +955,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:shock_pendant x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -966,7 +966,7 @@ ali:loot_table
                         |   -> Config: items.shock_pendant.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -974,7 +974,7 @@ ali:loot_table
                         |   -> Config: items.shock_pendant.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -983,7 +983,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:snorkel x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -994,7 +994,7 @@ ali:loot_table
                         |   -> Config: items.snorkel.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1002,7 +1002,7 @@ ali:loot_table
                         |   -> Config: items.snorkel.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1011,7 +1011,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:snowshoes x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1022,7 +1022,7 @@ ali:loot_table
                         |   -> Config: items.snowshoes.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1030,7 +1030,7 @@ ali:loot_table
                         |   -> Config: items.snowshoes.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1039,7 +1039,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:steadfast_spikes x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1050,7 +1050,7 @@ ali:loot_table
                         |   -> Config: items.steadfast_spikes.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1058,7 +1058,7 @@ ali:loot_table
                         |   -> Config: items.steadfast_spikes.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1067,7 +1067,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:strider_shoes x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1078,7 +1078,7 @@ ali:loot_table
                         |   -> Config: items.strider_shoes.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1086,7 +1086,7 @@ ali:loot_table
                         |   -> Config: items.strider_shoes.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1095,7 +1095,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:superstitious_hat x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1106,7 +1106,7 @@ ali:loot_table
                         |   -> Config: items.superstitious_hat.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1114,7 +1114,7 @@ ali:loot_table
                         |   -> Config: items.superstitious_hat.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1123,7 +1123,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:thorn_pendant x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1134,7 +1134,7 @@ ali:loot_table
                         |   -> Config: items.thorn_pendant.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1142,7 +1142,7 @@ ali:loot_table
                         |   -> Config: items.thorn_pendant.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1151,7 +1151,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:universal_attractor x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1162,7 +1162,7 @@ ali:loot_table
                         |   -> Config: items.universal_attractor.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1170,7 +1170,7 @@ ali:loot_table
                         |   -> Config: items.universal_attractor.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1179,7 +1179,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:vampiric_glove x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1190,7 +1190,7 @@ ali:loot_table
                         |   -> Config: items.vampiric_glove.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1198,7 +1198,7 @@ ali:loot_table
                         |   -> Config: items.vampiric_glove.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1207,7 +1207,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:villager_hat x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1218,7 +1218,7 @@ ali:loot_table
                         |   -> Config: items.villager_hat.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1226,7 +1226,7 @@ ali:loot_table
                         |   -> Config: items.villager_hat.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1235,7 +1235,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:warp_drive x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1246,7 +1246,7 @@ ali:loot_table
                         |   -> Config: items.warp_drive.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1254,7 +1254,7 @@ ali:loot_table
                         |   -> Config: items.warp_drive.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1263,7 +1263,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:withered_bracelet x1
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1274,7 +1274,7 @@ ali:loot_table
                         |   -> Config: items.withered_bracelet.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.54%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1282,7 +1282,7 @@ ali:loot_table
                         |   -> Config: items.withered_bracelet.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.54%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1291,7 +1291,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:plastic_drinking_hat x1
-                        | Chance: 0.41%
+                        | Chance: 17.86%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1305,7 +1305,7 @@ ali:loot_table
                         |   -> Config: items.plastic_drinking_hat.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.41%
+                        | Chance: 17.86%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1317,7 +1317,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:novelty_drinking_hat x1
-                        | Chance: 0.14%
+                        | Chance: 5.95%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1331,7 +1331,7 @@ ali:loot_table
                         |   -> Config: items.novelty_drinking_hat.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.14%
+                        | Chance: 5.95%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1342,7 +1342,7 @@ ali:loot_table
                         |     -> Config: items.novelty_drinking_hat.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.34%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1351,7 +1351,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:umbrella x1
-                        | Chance: 0.34%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1362,7 +1362,7 @@ ali:loot_table
                         |   -> Config: items.umbrella.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.34%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1370,7 +1370,7 @@ ali:loot_table
                         |   -> Config: items.umbrella.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.34%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1379,7 +1379,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:whoopee_cushion x1
-                        | Chance: 0.34%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1390,7 +1390,7 @@ ali:loot_table
                         |   -> Config: items.whoopee_cushion.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.34%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1398,7 +1398,7 @@ ali:loot_table
                         |   -> Config: items.whoopee_cushion.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.27%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1407,7 +1407,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:helium_flamingo x1
-                        | Chance: 0.27%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1418,7 +1418,7 @@ ali:loot_table
                         |   -> Config: items.helium_flamingo.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.27%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25
@@ -1426,7 +1426,7 @@ ali:loot_table
                         |   -> Config: items.helium_flamingo.generateAsLoot
               ali:reference
                 | Selects all entries
-                | Chance: 0.14%
+                | Chance: 23.81%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -1435,7 +1435,7 @@ ali:loot_table
                     ali:alternatives
                       | Selects only first successful entry
                       ali:item artifacts:everlasting_beef x1
-                        | Chance: 0.14%
+                        | Chance: 23.81%
                         | Count: 1
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
@@ -1446,7 +1446,7 @@ ali:loot_table
                         |   -> Config: items.everlasting_beef.generateAsLoot
                       ali:empty
                         | Drops nothing
-                        | Chance: 0.14%
+                        | Chance: 23.81%
                         | ----- Predicates -----
                         | Artifact Rarity Adjusted Chance:
                         |   -> Default Probability: 0.25

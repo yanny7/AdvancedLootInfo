@@ -75,7 +75,7 @@ awi:biome minecraft:warped_forest
       |         -> Below Top: 4
       awi:block minecraft:lava
     awi:placed_feature minecraft:patch_fire
-      | Attempts Per Chunk: 0 to 5
+      | Attempts Per Chunk: U[0; 5] × 96
       | Height: 4 to 123
       | Feature:
       |   -> Simple Block:
@@ -124,7 +124,7 @@ awi:biome minecraft:warped_forest
       |           -> Offset: [0,-1,0]
       awi:block minecraft:fire
     awi:placed_feature minecraft:patch_soul_fire
-      | Attempts Per Chunk: 0 to 5
+      | Attempts Per Chunk: U[0; 5] × 96
       | Height: 4 to 123
       | Feature:
       |   -> Simple Block:
@@ -631,7 +631,7 @@ awi:biome minecraft:warped_forest
       awi:block minecraft:weeping_vines
       awi:block minecraft:weeping_vines_plant
     awi:placed_feature minecraft:warped_forest_vegetation
-      | Attempts Per Chunk: ? (minecraft:count_on_every_layer)
+      | Attempts Per Chunk: ? (minecraft:count_on_every_layer) × 64
       |   -> Count On Every Layer:
       |     -> Count:
       |       -> 5
@@ -688,7 +688,7 @@ awi:biome minecraft:warped_forest
       awi:block minecraft:warped_fungus
       awi:block minecraft:crimson_fungus
     awi:placed_feature minecraft:nether_sprouts
-      | Attempts Per Chunk: ? (minecraft:count_on_every_layer)
+      | Attempts Per Chunk: ? (minecraft:count_on_every_layer) × 64
       |   -> Count On Every Layer:
       |     -> Count:
       |       -> 4
@@ -725,7 +725,7 @@ awi:biome minecraft:warped_forest
       |       -> Tag: minecraft:air
       awi:block minecraft:nether_sprouts
     awi:placed_feature minecraft:twisting_vines
-      | Attempts Per Chunk: 10
+      | Attempts Per Chunk: 640
       | Height: 0 to 127
       | Feature:
       |   -> Block Column:

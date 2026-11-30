@@ -4,7 +4,6 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:magma_cream x0-4
-      | Chance: 25%
       | Count: max(0; U[−2; 1])  ~0 (75%)
       |   -> Looting LVL: max(0; U[−2; 1]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 2  ~1 (50%)
@@ -29,7 +28,6 @@ ali:entity_loot_table
       |   -> Enchantment: Looting
       |   -> Count: U[0; 1)
     ali:item minecraft:pearlescent_froglight x1
-      | Chance: 25%
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:
@@ -43,7 +41,6 @@ ali:entity_loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:verdant_froglight x1
-      | Chance: 25%
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:
@@ -57,7 +54,6 @@ ali:entity_loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:ochre_froglight x1
-      | Chance: 25%
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:

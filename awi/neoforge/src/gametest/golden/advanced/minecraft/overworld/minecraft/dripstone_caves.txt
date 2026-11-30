@@ -1707,7 +1707,7 @@ awi:biome minecraft:dripstone_caves
       awi:block minecraft:pointed_dripstone
       awi:block minecraft:water
     awi:placed_feature minecraft:pointed_dripstone
-      | Attempts Per Chunk: 192 to 256
+      | Attempts Per Chunk: U[192; 256] × U[1; 5]
       | Height: −64 to 256
       | Feature:
       |   -> Simple Random Selector:
@@ -1921,7 +1921,7 @@ awi:biome minecraft:dripstone_caves
       |     -> Range: ≤ −13
       awi:block minecraft:glow_lichen
     awi:placed_feature minecraft:patch_tall_grass_2
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 0
@@ -2134,7 +2134,7 @@ awi:biome minecraft:dripstone_caves
       awi:block minecraft:red_mushroom
       awi:block minecraft:brown_mushroom
     awi:placed_feature minecraft:flower_plains
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 64
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 15
@@ -2195,7 +2195,7 @@ awi:biome minecraft:dripstone_caves
       awi:block minecraft:oxeye_daisy
       awi:block minecraft:cornflower
     awi:placed_feature minecraft:patch_grass_plain
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 32
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 5

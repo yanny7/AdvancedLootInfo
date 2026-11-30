@@ -120,11 +120,6 @@ public class PlacementPropagatorUtils {
     }
 
     @NotNull
-    public static PlacementContribution getSurfaceRelativeThresholdFilter(IServerUtils ignoredUtils, SurfaceRelativeThresholdFilter placement, ColumnContext ignoredCtx) {
-        return PlacementContribution.ofHeight(HeightSpan.relativeTo(placement.heightmap));
-    }
-
-    @NotNull
     public static PlacementContribution getFixedPlacement(IServerUtils utils, FixedPlacement placement, ColumnContext ignoredCtx) {
         return opaqueCount(utils, placement);
     }
