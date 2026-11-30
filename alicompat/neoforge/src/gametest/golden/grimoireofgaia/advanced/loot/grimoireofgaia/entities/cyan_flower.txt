@@ -3,6 +3,13 @@ ali:entity_loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
+    ali:item minecraft:poppy x1
+      | Chance: 95%
+      |   -> Looting LVL: [10%][LVL] | 11% + 1% × (LVL − 100%) × 50% + 100% − [10%][LVL] | 11% + 1% × (LVL − 100%)
+      |   -> Looting I: 94.5%
+      |   -> Looting II: 94%
+      |   -> Looting III: 93.5%
+      | Count: 1
     ali:item minecraft:dandelion x1
       | Chance: 5%
       |   -> Looting LVL: 50% × [10%][LVL] | 11% + 1% × (LVL − 100%)
@@ -17,9 +24,6 @@ ali:entity_loot_table
       |     -> Looting I: 0.11
       |     -> Looting II: 0.12
       |     -> Looting III: 0.13
-    ali:item minecraft:poppy x1
-      | Chance: 50%
-      | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -32,11 +36,11 @@ ali:entity_loot_table
       | Count: 1
       | ----- Predicates -----
       | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.06
-      |     -> Looting LVL: [0.06][LVL] | 0.07 + 0.01 × (LVL − 1)
-      |     -> Looting I: 0.07
-      |     -> Looting II: 0.08
-      |     -> Looting III: 0.09
+      |   -> Chance: 0.063
+      |     -> Looting LVL: [0.063][LVL] | 0.072 + 0.01 × (LVL − 1)
+      |     -> Looting I: 0.072
+      |     -> Looting II: 0.082
+      |     -> Looting III: 0.092
       | Entity Properties:
       |   -> Target: Attacker
       |   -> Predicate:

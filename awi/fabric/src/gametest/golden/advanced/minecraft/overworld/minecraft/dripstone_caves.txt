@@ -1214,7 +1214,7 @@ awi:biome minecraft:dripstone_caves
       awi:block minecraft:pointed_dripstone
       awi:block minecraft:water
     awi:placed_feature minecraft:pointed_dripstone
-      | Attempts Per Chunk: 192 to 256
+      | Attempts Per Chunk: U[192; 256] × U[1; 5]
       | Height: −64 to 256
       | Configured Feature:
       |   -> Feature: minecraft:simple_random_selector

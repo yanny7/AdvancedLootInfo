@@ -22,7 +22,6 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
         | ----- Modifiers -----
-        | Double Drops
         | Set Count:
         |   -> Count: 1 to 3
         |   -> Add: False
@@ -31,6 +30,7 @@ ali:loot_table
         |   -> Enchantment: Fortune
         |   -> Formula: minecraft:uniform_bonus_count
         |     -> Bonus Multiplier: 1
+        | Double Drops
       ali:item aether:blue_berry x1-6
         | Count: max(0; U[1; 3])
         |   -> Fortune LVL: max(0; U[1; 3]) + U[0; LVL]
@@ -45,7 +45,6 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
         | ----- Modifiers -----
-        | Double Drops
         | Set Count:
         |   -> Count: 1 to 3
         |   -> Add: False
@@ -54,6 +53,7 @@ ali:loot_table
         |   -> Enchantment: Fortune
         |   -> Formula: minecraft:uniform_bonus_count
         |     -> Bonus Multiplier: 1
+        | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

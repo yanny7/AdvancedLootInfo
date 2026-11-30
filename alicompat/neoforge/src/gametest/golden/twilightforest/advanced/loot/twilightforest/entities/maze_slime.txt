@@ -4,7 +4,6 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:maze_slime_ball x0-5
-      | Chance: 50%
       | Count: max(0; U[0; 2])
       |   -> Looting LVL: max(0; U[0; 2]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
@@ -30,7 +29,6 @@ ali:entity_loot_table
       |   -> Enchantment: Looting
       |   -> Value: U[0; 1)
     ali:item twilightforest:maze_slime_ball x1
-      | Chance: 50%
       | Count: 1
       | ----- Predicates -----
       | Entity Properties:
@@ -59,8 +57,8 @@ ali:entity_loot_table
       | ----- Predicates -----
       | Killed by player
       | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.01
-      |     -> Looting LVL: [0.01][LVL] | 0.02 + 0 × (LVL − 1)
+      |   -> Chance: 0.015
+      |     -> Looting LVL: [0.015][LVL] | 0.02 + 0.005 × (LVL − 1)
       |     -> Looting I: 0.02
-      |     -> Looting II: 0.02
+      |     -> Looting II: 0.025
       |     -> Looting III: 0.03

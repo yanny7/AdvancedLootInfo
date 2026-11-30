@@ -18,8 +18,8 @@ ali:loot_table
       |   -> Luck 2: 27.27%
       |   -> Luck 3: 27.03%
       |   -> Luck 4: 26.8%
-      | Count: U[1; 5] + binom(0; 10%) + binom(0; 15%)
-      |   -> Fortune LVL: U[1; 5] + binom(LVL; 10%) + binom(LVL; 15%)
+      | Count: U[1; 5] + binom(0; 15%) + binom(0; 10%)
+      |   -> Fortune LVL: U[1; 5] + binom(LVL; 15%) + binom(LVL; 10%)
       |   -> Fortune I: 1 to 7  ~3 to 5 (20%)
       |   -> Fortune II: 1 to 9  ~5 (20%)
       |   -> Fortune III: 1 to 11  ~5 (20%)
@@ -36,12 +36,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.1
+      |     -> Probability: 0.15
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.15
+      |     -> Probability: 0.1
     ali:item minecraft:raw_iron x3-11
       | Chance: 22.22%
       |   -> luck: 8000% ÷ (8000% + max(0%; 10000% + floor(luck)) + max(0%; 6000% + floor(luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 6000% + floor(300% × luck)))
@@ -50,8 +50,8 @@ ali:loot_table
       |   -> Luck 2: 21.39%
       |   -> Luck 3: 21%
       |   -> Luck 4: 20.62%
-      | Count: U[3; 5] + binom(0; 10%) + binom(0; 15%)
-      |   -> Fortune LVL: U[3; 5] + binom(LVL; 10%) + binom(LVL; 15%)
+      | Count: U[3; 5] + binom(0; 15%) + binom(0; 10%)
+      |   -> Fortune LVL: U[3; 5] + binom(LVL; 15%) + binom(LVL; 10%)
       |   -> Fortune I: 3 to 7  ~5 (33%)
       |   -> Fortune II: 3 to 9  ~5 (33%)
       |   -> Fortune III: 3 to 11  ~5 (32%)
@@ -68,12 +68,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.1
+      |     -> Probability: 0.15
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.15
+      |     -> Probability: 0.1
     ali:item minecraft:redstone x2-16
       | Quality: 1
       | Chance: 16.67%
@@ -83,8 +83,8 @@ ali:loot_table
       |   -> Luck 2: 16.58%
       |   -> Luck 3: 16.54%
       |   -> Luck 4: 16.49%
-      | Count: U[2; 10] + binom(0; 10%) + binom(0; 20%)
-      |   -> Fortune LVL: U[2; 10] + binom(LVL; 10%) + binom(LVL; 20%)
+      | Count: U[2; 10] + binom(0; 20%) + binom(0; 10%)
+      |   -> Fortune LVL: U[2; 10] + binom(LVL; 20%) + binom(LVL; 10%)
       |   -> Fortune I: 2 to 12  ~4 to 10 (11%)
       |   -> Fortune II: 2 to 14  ~6 to 10 (11%)
       |   -> Fortune III: 2 to 16  ~8 to 10 (11%)
@@ -101,12 +101,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.1
+      |     -> Probability: 0.2
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.2
+      |     -> Probability: 0.1
     ali:item minecraft:lapis_lazuli x5-21
       | Quality: 2
       | Chance: 16.67%
@@ -116,8 +116,8 @@ ali:loot_table
       |   -> Luck 2: 17.11%
       |   -> Luck 3: 17.32%
       |   -> Luck 4: 17.53%
-      | Count: U[5; 15] + binom(0; 10%) + binom(0; 20%)
-      |   -> Fortune LVL: U[5; 15] + binom(LVL; 10%) + binom(LVL; 20%)
+      | Count: U[5; 15] + binom(0; 20%) + binom(0; 10%)
+      |   -> Fortune LVL: U[5; 15] + binom(LVL; 20%) + binom(LVL; 10%)
       |   -> Fortune I: 5 to 17  ~7 to 15 (9%)
       |   -> Fortune II: 5 to 19  ~9 to 15 (9%)
       |   -> Fortune III: 5 to 21  ~11 to 15 (9%)
@@ -134,12 +134,12 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.1
+      |     -> Probability: 0.2
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 0
-      |     -> Probability: 0.2
+      |     -> Probability: 0.1
     ali:item minecraft:diamond x1-6
       | Quality: 3
       | Chance: 16.67%

@@ -1,3 +1,25 @@
+## []
+
+- Fixed item count ranges on slots drawn with uneven strokes at odd GUI scales
+- Fixed shortening of too wide page titles failing for short titles and measuring the wrong text
+- Fixed a loot category naming only unknown blocks or entities matching every block or entity
+- Fixed category icons and catalysts from other mods missing on Fabric
+- Fixed loot functions applied in reverse order
+- Fixed the fisherman's boat trade shown as selling boats instead of buying them
+- Fixed the librarian's enchanted book trade missing the book it costs
+- Fixed the looting limit capping drops killed without looting
+- Fixed mobs on loot pages keeping the previous world in memory on Fabric
+- Fixed auto-detected tooltips losing the names of nested values
+- Fixed auto-detected global loot modifiers listing conditions the page already fulfils
+- Fletcher's tipped arrow trade says its potion is random
+- Fixed the minimum recipe viewer version not being checked
+- Fixed LootJS loot functions missing from counts and from loot the modifier leaves unchanged
+- Fixed LootJS replaced loot taking over the loot functions of the item it replaces
+- Fixed LootJS replaced loot always shown with a 100% drop chance
+- Fixed LootJS `addLoot` entries with a weight shown with a drop chance above 100%
+- Fixed drop chances in loot pools where some entries have conditions of their own
+- Fixed drop chances of items that drop only when an earlier item misses its random chance
+
 ## [2.6.0]
 
 - Added Minecraft 1.19.2 (Fabric, Forge)

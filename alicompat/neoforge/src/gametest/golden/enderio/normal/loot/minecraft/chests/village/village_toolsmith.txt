@@ -41,19 +41,8 @@ ali:loot_table
       ali:loot_pool
         | Selects random entry
         | Rolls: 0 to 2
-        ali:item enderio:conductive_alloy_ingot x1-2
-          | Chance: 2.86%
-          | Count: 1 to 2
-          | ----- Predicates -----
-          | Any Of:
-          |   -> Loot Table Id:
-          |     -> minecraft:chests/village/village_armorer
-          |   -> Loot Table Id:
-          |     -> minecraft:chests/village/village_toolsmith
-          |   -> Loot Table Id:
-          |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:redstone_alloy_ingot x1-3
-          | Chance: 5%
+          | Chance: 20.2%
           | Count: 1 to 3
           | ----- Predicates -----
           | Any Of:
@@ -64,18 +53,7 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:pulsating_alloy_ingot x1
-          | Chance: 4.29%
-          | Count: 1
-          | ----- Predicates -----
-          | Any Of:
-          |   -> Loot Table Id:
-          |     -> minecraft:chests/village/village_armorer
-          |   -> Loot Table Id:
-          |     -> minecraft:chests/village/village_toolsmith
-          |   -> Loot Table Id:
-          |     -> minecraft:chests/village/village_weaponsmith
-        ali:item enderio:vibrant_alloy_ingot x1
-          | Chance: 2.86%
+          | Chance: 16.9%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -86,7 +64,29 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:iron_gear x1
-          | Chance: 3.57%
+          | Chance: 13.76%
+          | Count: 1
+          | ----- Predicates -----
+          | Any Of:
+          |   -> Loot Table Id:
+          |     -> minecraft:chests/village/village_armorer
+          |   -> Loot Table Id:
+          |     -> minecraft:chests/village/village_toolsmith
+          |   -> Loot Table Id:
+          |     -> minecraft:chests/village/village_weaponsmith
+        ali:item enderio:conductive_alloy_ingot x1-2
+          | Chance: 10.76%
+          | Count: 1 to 2
+          | ----- Predicates -----
+          | Any Of:
+          |   -> Loot Table Id:
+          |     -> minecraft:chests/village/village_armorer
+          |   -> Loot Table Id:
+          |     -> minecraft:chests/village/village_toolsmith
+          |   -> Loot Table Id:
+          |     -> minecraft:chests/village/village_weaponsmith
+        ali:item enderio:vibrant_alloy_ingot x1
+          | Chance: 10.76%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -97,7 +97,7 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:energized_gear x1
-          | Chance: 1.79%
+          | Chance: 6.52%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -108,7 +108,7 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:vibrant_gear x1
-          | Chance: 0.89%
+          | Chance: 3.18%
           | Count: 1
           | ----- Predicates -----
           | Any Of:

@@ -13,10 +13,10 @@ ali:loot_table
         |   -> Properties:
         |     -> age: 0
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 2
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:brown_mushroom x3
         | Count: 3
         | ----- Predicates -----
@@ -25,10 +25,10 @@ ali:loot_table
         |   -> Properties:
         |     -> age: 1
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 3
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:brown_mushroom x4
         | Count: 4
         | ----- Predicates -----
@@ -37,10 +37,10 @@ ali:loot_table
         |   -> Properties:
         |     -> age: 2
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 4
         |   -> Add: False
+        | Explosion Decay
       ali:item minecraft:brown_mushroom x5
         | Count: 5
         | ----- Predicates -----
@@ -52,10 +52,10 @@ ali:loot_table
         |   -> Properties:
         |     -> age: 3
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 5
         |   -> Add: False
+        | Explosion Decay
       ali:item farmersdelight:brown_mushroom_colony x1
         | Count: 1
         | ----- Predicates -----

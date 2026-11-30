@@ -187,9 +187,9 @@ ali:loot_table
       ali:loot_pool
         | Selects random entry
         | Rolls: 1 to 3
-        ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 5%
-          | Count: max(0; U[1; 3])
+        ali:item enderio:wood_gear x1
+          | Chance: 33.47%
+          | Count: 1
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -231,13 +231,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
           | Random Chance:
-          |   -> Probability: 0.25
-          | ----- Modifiers -----
-          | Set Count:
-          |   -> Count: 1 to 3
-          |   -> Add: False
+          |   -> Probability: 0.5
         ali:item minecraft:ender_pearl x1
-          | Chance: 6%
+          | Chance: 17.97%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -285,9 +281,9 @@ ali:loot_table
           | Set Count:
           |   -> Count: 1
           |   -> Add: False
-        ali:item enderio:wood_gear x1
-          | Chance: 10%
-          | Count: 1
+        ali:item enderio:dark_steel_ingot x1-3
+          | Chance: 14.62%
+          | Count: max(0; U[1; 3])
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -329,9 +325,13 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
           | Random Chance:
-          |   -> Probability: 0.5
+          |   -> Probability: 0.25
+          | ----- Modifiers -----
+          | Set Count:
+          |   -> Count: 1 to 3
+          |   -> Add: False
         ali:item enderio:loot_capacitor x1
-          | Chance: 3%
+          | Chance: 8.39%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -379,7 +379,7 @@ ali:loot_table
           | Set Loot Capacitor:
           |   -> Range: U[1; 4)
         ali:item enderio:dark_steel_sword x1 {Damage:0}
-          | Chance: 2%
+          | Chance: 5.48%
           | Count: 1
           | ----- Predicates -----
           | Any Of:

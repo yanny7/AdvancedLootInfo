@@ -4,31 +4,64 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:name_tag x1
-      | Chance: 13.95%
-      |   -> Bad Luck: 14.46%
-      |   -> Luck 1: 13.48%
-      |   -> Luck 2: 13.04%
-      |   -> Luck 3: 12.63%
-      |   -> Luck 4: 12.24%
+      | Chance:
+      |   -> 13.95%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 14.46%
+      |     -> Luck 1: 13.48%
+      |     -> Luck 2: 13.04%
+      |     -> Luck 3: 12.63%
+      |     -> Luck 4: 12.24%
+      |   -> otherwise 15%
+      |     -> Bad Luck: 15.58%
+      |     -> Luck 1: 14.46%
+      |     -> Luck 2: 13.95%
+      |     -> Luck 3: 13.48%
+      |     -> Luck 4: 13.04%
       | Count: 1
     ali:item minecraft:enchanted_book x1
-      | Chance: 13.95%
-      |   -> Bad Luck: 14.46%
-      |   -> Luck 1: 13.48%
-      |   -> Luck 2: 13.04%
-      |   -> Luck 3: 12.63%
-      |   -> Luck 4: 12.24%
+      | Chance:
+      |   -> 13.95%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 14.46%
+      |     -> Luck 1: 13.48%
+      |     -> Luck 2: 13.04%
+      |     -> Luck 3: 12.63%
+      |     -> Luck 4: 12.24%
+      |   -> otherwise 15%
+      |     -> Bad Luck: 15.58%
+      |     -> Luck 1: 14.46%
+      |     -> Luck 2: 13.95%
+      |     -> Luck 3: 13.48%
+      |     -> Luck 4: 13.04%
       | Count: 1
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
     ali:item minecraft:fishing_rod x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 11.63%
-      |   -> Bad Luck: 12.05%
-      |   -> Luck 1: 11.24%
-      |   -> Luck 2: 10.87%
-      |   -> Luck 3: 10.53%
-      |   -> Luck 4: 10.2%
+      | Chance:
+      |   -> 11.63%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 12.05%
+      |     -> Luck 1: 11.24%
+      |     -> Luck 2: 10.87%
+      |     -> Luck 3: 10.53%
+      |     -> Luck 4: 10.2%
+      |   -> otherwise 12.5%
+      |     -> Bad Luck: 12.99%
+      |     -> Luck 1: 12.05%
+      |     -> Luck 2: 11.63%
+      |     -> Luck 3: 11.24%
+      |     -> Luck 4: 10.87%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
@@ -37,28 +70,61 @@ ali:loot_table
       | Enchant With Levels:
       |   -> Levels: 30
     ali:item minecraft:saddle x1
-      | Chance: 11.63%
-      |   -> Bad Luck: 12.05%
-      |   -> Luck 1: 11.24%
-      |   -> Luck 2: 10.87%
-      |   -> Luck 3: 10.53%
-      |   -> Luck 4: 10.2%
+      | Chance:
+      |   -> 11.63%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 12.05%
+      |     -> Luck 1: 11.24%
+      |     -> Luck 2: 10.87%
+      |     -> Luck 3: 10.53%
+      |     -> Luck 4: 10.2%
+      |   -> otherwise 12.5%
+      |     -> Bad Luck: 12.99%
+      |     -> Luck 1: 12.05%
+      |     -> Luck 2: 11.63%
+      |     -> Luck 3: 11.24%
+      |     -> Luck 4: 10.87%
       | Count: 1
     ali:item the_bumblezone:buzzing_briefcase x1
-      | Chance: 11.63%
-      |   -> Bad Luck: 12.05%
-      |   -> Luck 1: 11.24%
-      |   -> Luck 2: 10.87%
-      |   -> Luck 3: 10.53%
-      |   -> Luck 4: 10.2%
+      | Chance:
+      |   -> 11.63%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 12.05%
+      |     -> Luck 1: 11.24%
+      |     -> Luck 2: 10.87%
+      |     -> Luck 3: 10.53%
+      |     -> Luck 4: 10.2%
+      |   -> otherwise 12.5%
+      |     -> Bad Luck: 12.99%
+      |     -> Luck 1: 12.05%
+      |     -> Luck 2: 11.63%
+      |     -> Luck 3: 11.24%
+      |     -> Luck 4: 10.87%
       | Count: 1
     ali:item the_bumblezone:bee_cannon x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 11.63%
-      |   -> Bad Luck: 12.05%
-      |   -> Luck 1: 11.24%
-      |   -> Luck 2: 10.87%
-      |   -> Luck 3: 10.53%
-      |   -> Luck 4: 10.2%
+      | Chance:
+      |   -> 11.63%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 12.05%
+      |     -> Luck 1: 11.24%
+      |     -> Luck 2: 10.87%
+      |     -> Luck 3: 10.53%
+      |     -> Luck 4: 10.2%
+      |   -> otherwise 12.5%
+      |     -> Bad Luck: 12.99%
+      |     -> Luck 1: 12.05%
+      |     -> Luck 2: 11.63%
+      |     -> Luck 3: 11.24%
+      |     -> Luck 4: 10.87%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
@@ -67,12 +133,23 @@ ali:loot_table
       | Enchant With Levels:
       |   -> Levels: 30
     ali:item the_bumblezone:crystal_cannon x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 6.98%
-      |   -> Bad Luck: 7.23%
-      |   -> Luck 1: 6.74%
-      |   -> Luck 2: 6.52%
-      |   -> Luck 3: 6.32%
-      |   -> Luck 4: 6.12%
+      | Chance:
+      |   -> 6.98%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 7.23%
+      |     -> Luck 1: 6.74%
+      |     -> Luck 2: 6.52%
+      |     -> Luck 3: 6.32%
+      |     -> Luck 4: 6.12%
+      |   -> otherwise 7.5%
+      |     -> Bad Luck: 7.79%
+      |     -> Luck 1: 7.23%
+      |     -> Luck 2: 6.98%
+      |     -> Luck 3: 6.74%
+      |     -> Luck 4: 6.52%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
@@ -94,21 +171,43 @@ ali:loot_table
       |     -> Location:
       |       -> Biome: Crystal Canyon
     ali:item the_bumblezone:honey_compass x1
-      | Chance: 2.33%
-      |   -> Bad Luck: 2.41%
-      |   -> Luck 1: 2.25%
-      |   -> Luck 2: 2.17%
-      |   -> Luck 3: 2.11%
-      |   -> Luck 4: 2.04%
+      | Chance:
+      |   -> 2.33%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 2.41%
+      |     -> Luck 1: 2.25%
+      |     -> Luck 2: 2.17%
+      |     -> Luck 3: 2.11%
+      |     -> Luck 4: 2.04%
+      |   -> otherwise 2.5%
+      |     -> Bad Luck: 2.6%
+      |     -> Luck 1: 2.41%
+      |     -> Luck 2: 2.33%
+      |     -> Luck 3: 2.25%
+      |     -> Luck 4: 2.17%
       | Count: 1
     ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_mystery_structure_description",customName:"item.the_bumblezone.honey_compass_mystery_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
       | Quality: 1
-      | Chance: 2.33%
-      |   -> Bad Luck: 1.2%
-      |   -> Luck 1: 3.37%
-      |   -> Luck 2: 4.35%
-      |   -> Luck 3: 5.26%
-      |   -> Luck 4: 6.12%
+      | Chance:
+      |   -> 2.33%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 1.2%
+      |     -> Luck 1: 3.37%
+      |     -> Luck 2: 4.35%
+      |     -> Luck 3: 5.26%
+      |     -> Luck 4: 6.12%
+      |   -> otherwise 2.5%
+      |     -> Bad Luck: 1.3%
+      |     -> Luck 1: 3.61%
+      |     -> Luck 2: 4.65%
+      |     -> Luck 3: 5.62%
+      |     -> Luck 4: 6.52%
       | Count: 1
       | ----- Modifiers -----
       | Set Components:
@@ -128,12 +227,23 @@ ali:loot_table
       |   -> Skip Known Structures: False
     ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",customName:"item.the_bumblezone.honey_compass_lesser_mystery_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
       | Quality: 1
-      | Chance: 2.33%
-      |   -> Bad Luck: 1.2%
-      |   -> Luck 1: 3.37%
-      |   -> Luck 2: 4.35%
-      |   -> Luck 3: 5.26%
-      |   -> Luck 4: 6.12%
+      | Chance:
+      |   -> 2.33%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 1.2%
+      |     -> Luck 1: 3.37%
+      |     -> Luck 2: 4.35%
+      |     -> Luck 3: 5.26%
+      |     -> Luck 4: 6.12%
+      |   -> otherwise 2.5%
+      |     -> Bad Luck: 1.3%
+      |     -> Luck 1: 3.61%
+      |     -> Luck 2: 4.65%
+      |     -> Luck 3: 5.62%
+      |     -> Luck 4: 6.52%
       | Count: 1
       | ----- Modifiers -----
       | Set Components:
@@ -152,29 +262,62 @@ ali:loot_table
       |   -> Search Radius: 50
       |   -> Skip Known Structures: False
     ali:item #the_bumblezone:music_discs x1
-      | Chance: 1.16%
-      |   -> Bad Luck: 1.2%
-      |   -> Luck 1: 1.12%
-      |   -> Luck 2: 1.09%
-      |   -> Luck 3: 1.05%
-      |   -> Luck 4: 1.02%
+      | Chance:
+      |   -> 1.16%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 1.2%
+      |     -> Luck 1: 1.12%
+      |     -> Luck 2: 1.09%
+      |     -> Luck 3: 1.05%
+      |     -> Luck 4: 1.02%
+      |   -> otherwise 1.25%
+      |     -> Bad Luck: 1.3%
+      |     -> Luck 1: 1.2%
+      |     -> Luck 2: 1.16%
+      |     -> Luck 3: 1.12%
+      |     -> Luck 4: 1.09%
       | Count: 1
     ali:item the_bumblezone:sentry_watcher_spawn_egg x1
-      | Chance: 1.16%
-      |   -> Bad Luck: 1.2%
-      |   -> Luck 1: 1.12%
-      |   -> Luck 2: 1.09%
-      |   -> Luck 3: 1.05%
-      |   -> Luck 4: 1.02%
+      | Chance:
+      |   -> 1.16%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 1.2%
+      |     -> Luck 1: 1.12%
+      |     -> Luck 2: 1.09%
+      |     -> Luck 3: 1.05%
+      |     -> Luck 4: 1.02%
+      |   -> otherwise 1.25%
+      |     -> Bad Luck: 1.3%
+      |     -> Luck 1: 1.2%
+      |     -> Luck 2: 1.16%
+      |     -> Luck 3: 1.12%
+      |     -> Luck 4: 1.09%
       | Count: 1
     ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_throne_description",customName:"item.the_bumblezone.honey_compass_throne_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
       | Quality: 1
-      | Chance: 1.16%
-      |   -> Bad Luck: 0%
-      |   -> Luck 1: 2.25%
-      |   -> Luck 2: 3.26%
-      |   -> Luck 3: 4.21%
-      |   -> Luck 4: 5.1%
+      | Chance:
+      |   -> 1.16%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 0%
+      |     -> Luck 1: 2.25%
+      |     -> Luck 2: 3.26%
+      |     -> Luck 3: 4.21%
+      |     -> Luck 4: 5.1%
+      |   -> otherwise 1.25%
+      |     -> Bad Luck: 0%
+      |     -> Luck 1: 2.41%
+      |     -> Luck 2: 3.49%
+      |     -> Luck 3: 4.49%
+      |     -> Luck 4: 5.43%
       | Count: 1
       | ----- Modifiers -----
       | Set Components:
@@ -194,12 +337,23 @@ ali:loot_table
       |   -> Skip Known Structures: False
     ali:reference
       | Selects all entries
-      | Chance: 1.16%
-      |   -> Bad Luck: 1.2%
-      |   -> Luck 1: 1.12%
-      |   -> Luck 2: 1.09%
-      |   -> Luck 3: 1.05%
-      |   -> Luck 4: 1.02%
+      | Chance:
+      |   -> 1.16%
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Crystal Canyon
+      |     -> Bad Luck: 1.2%
+      |     -> Luck 1: 1.12%
+      |     -> Luck 2: 1.09%
+      |     -> Luck 3: 1.05%
+      |     -> Luck 4: 1.02%
+      |   -> otherwise 1.25%
+      |     -> Bad Luck: 1.3%
+      |     -> Luck 1: 1.2%
+      |     -> Luck 2: 1.16%
+      |     -> Luck 3: 1.12%
+      |     -> Luck 4: 1.09%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -207,22 +361,44 @@ ali:loot_table
           | Rolls: 1
           ali:empty
             | Drops nothing
-            | Chance: 1.08%
-            |   -> Bad Luck: 1.2%
-            |   -> Luck 1: 0.97%
-            |   -> Luck 2: 0.87%
-            |   -> Luck 3: 0.79%
-            |   -> Luck 4: 0.73%
+            | Chance:
+            |   -> 1.08%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 1.2%
+            |     -> Luck 1: 0.97%
+            |     -> Luck 2: 0.87%
+            |     -> Luck 3: 0.79%
+            |     -> Luck 4: 0.73%
+            |   -> otherwise 1.16%
+            |     -> Bad Luck: 1.3%
+            |     -> Luck 1: 1.04%
+            |     -> Luck 2: 0.94%
+            |     -> Luck 3: 0.85%
+            |     -> Luck 4: 0.77%
             | ----- Predicates -----
             | Player carries an Essence of the Bees
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
-            | Chance: 0.01%
-            |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            | Chance:
+            |   -> 0.015%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.035%
+            |     -> Luck 3: 0.043%
+            |     -> Luck 4: 0.049%
+            |   -> otherwise 0.016%
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.038%
+            |     -> Luck 3: 0.046%
+            |     -> Luck 4: 0.052%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -244,12 +420,23 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
-            | Chance: 0.01%
-            |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            | Chance:
+            |   -> 0.015%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.035%
+            |     -> Luck 3: 0.043%
+            |     -> Luck 4: 0.049%
+            |   -> otherwise 0.016%
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.038%
+            |     -> Luck 3: 0.046%
+            |     -> Luck 4: 0.052%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -271,12 +458,23 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
-            | Chance: 0.01%
-            |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            | Chance:
+            |   -> 0.015%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.035%
+            |     -> Luck 3: 0.043%
+            |     -> Luck 4: 0.049%
+            |   -> otherwise 0.016%
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.038%
+            |     -> Luck 3: 0.046%
+            |     -> Luck 4: 0.052%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -298,12 +496,23 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
-            | Chance: 0.01%
-            |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            | Chance:
+            |   -> 0.015%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.035%
+            |     -> Luck 3: 0.043%
+            |     -> Luck 4: 0.049%
+            |   -> otherwise 0.016%
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.038%
+            |     -> Luck 3: 0.046%
+            |     -> Luck 4: 0.052%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -325,12 +534,23 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
-            | Chance: 0.01%
-            |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            | Chance:
+            |   -> 0.015%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.035%
+            |     -> Luck 3: 0.043%
+            |     -> Luck 4: 0.049%
+            |   -> otherwise 0.016%
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.038%
+            |     -> Luck 3: 0.046%
+            |     -> Luck 4: 0.052%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees
@@ -352,12 +572,23 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
-            | Chance: 0.01%
-            |   -> Bad Luck: 0%
-            |   -> Luck 1: 0.03%
-            |   -> Luck 2: 0.04%
-            |   -> Luck 3: 0.04%
-            |   -> Luck 4: 0.05%
+            | Chance:
+            |   -> 0.015%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.026%
+            |     -> Luck 2: 0.035%
+            |     -> Luck 3: 0.043%
+            |     -> Luck 4: 0.049%
+            |   -> otherwise 0.016%
+            |     -> Bad Luck: 0%
+            |     -> Luck 1: 0.028%
+            |     -> Luck 2: 0.038%
+            |     -> Luck 3: 0.046%
+            |     -> Luck 4: 0.052%
             | Count: 1
             | ----- Predicates -----
             | Player carries an Essence of the Bees

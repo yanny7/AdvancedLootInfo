@@ -4,7 +4,6 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:zigzag_coral_block x1
-      | Chance: 50%
       | Count: 1
       | ----- Predicates -----
       | Match Tool:
@@ -13,7 +12,6 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item hybrid_aquatic:dead_zigzag_coral_block x1
-      | Chance: 50%
       | Count: 1
       | ----- Predicates -----
       | Inverted:

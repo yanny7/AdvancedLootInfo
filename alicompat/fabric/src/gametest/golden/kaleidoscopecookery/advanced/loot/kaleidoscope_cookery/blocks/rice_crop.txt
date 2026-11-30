@@ -14,10 +14,10 @@ ali:loot_table
         |     -> age: 7
         |     -> location: 0
         | ----- Modifiers -----
-        | Explosion Decay
         | Set Count:
         |   -> Count: 2 to 4
         |   -> Add: False
+        | Explosion Decay
       ali:item kaleidoscope_cookery:wild_rice x1
         | Count: 1
         | ----- Modifiers -----
@@ -39,9 +39,9 @@ ali:loot_table
       |     -> age: 7
       |     -> location: 0
       | ----- Modifiers -----
-      | Explosion Decay
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:binomial_with_bonus_count
       |     -> Extra Rounds: 3
       |     -> Probability: 0.5714286
+      | Explosion Decay
