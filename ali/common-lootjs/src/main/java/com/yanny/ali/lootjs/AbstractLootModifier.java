@@ -79,7 +79,10 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                 case LightningStrikeAction ignoredAction -> {}
                 case AddLootAction addLootAction -> {
                     for (LootPoolEntryContainer entry : addLootAction.entries()) {
-                        operations.add(new IOperation.AddOperation((s) -> true, utils.getEntryFactory(utils, entry).create(utils, entry, NumberExpr.constant(1), NumberExpr.constant(1), List.of(), functions, conditions)));
+                        List<TooltipNode> chanceConditions = new ArrayList<>();
+                        NumberExpr weight = utils.getEntryWeight(utils, entry, chanceConditions);
+
+                        operations.add(new IOperation.AddOperation((s) -> true, utils.getEntryFactory(utils, entry).create(utils, entry, NumberExpr.constant(1), weight, List.copyOf(chanceConditions), functions, conditions)));
                     }
                 }
                 case LootPoolAction lootPoolAction ->
@@ -124,7 +127,7 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                         List<IDataNode> nodes = new ArrayList<>();
                         IItemNode node = (IItemNode) c;
                         LootEntry entry = replaceLootAction.lootEntry();
-                        NumberExpr preservedCount = replaceLootAction.preserveCount() ? node.getCount() : null;
+                        NumberExpr preservedCount = replaceLootAction.preserveCount() ? getCount(utils, node.getCount(), functions).value() : null;
                         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
                         List<LootItemFunction> allFunctions = new ArrayList<>();
 
@@ -132,12 +135,12 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                             allFunctions.add(new PreserveComponentsFunction(replaceLootAction.preserveComponentTypes()));
                         }
 
-                        allFunctions.addAll(Stream.concat(functions.stream(), node.getFunctions().stream()).toList());
+                        allFunctions.addAll(functions);
 
                         if (!conditions.isEmpty()) {
-                            nodes.add(new ModifiedNode(utils, c, Utils.getEntry(utils, entry, 1, allFunctions, allConditions, preservedCount)));
+                            nodes.add(new ModifiedNode(utils, c, Utils.getEntry(utils, entry, node.getChance(), allFunctions, allConditions, preservedCount)));
                         } else {
-                            nodes.add(Utils.getEntry(utils, entry, 1, allFunctions, allConditions, preservedCount));
+                            nodes.add(Utils.getEntry(utils, entry, node.getChance(), allFunctions, allConditions, preservedCount));
                         }
 
                         return nodes;
@@ -153,16 +156,17 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                         List<IDataNode> nodes = new ArrayList<>();
                         IItemNode node = (IItemNode) c;
                         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
-                        List<LootItemFunction> allFunctions = new ArrayList<>();
+                        List<LootItemFunction> allFunctions = new ArrayList<>(node.getFunctions());
                         Either<ItemStack, TagKey<? extends ItemLike>> either = node.getItem();
+                        NumberExpr count = getCount(utils, node.getCount(), functions).value();
 
                         allFunctions.add(new ModifiedItemFunction());
-                        allFunctions.addAll(Stream.concat(functions.stream(), node.getFunctions().stream()).toList());
+                        allFunctions.addAll(functions);
 
                         if (!conditions.isEmpty()) {
-                            nodes.add(new ModifiedNode(utils, c, constructEither(utils, either, node.getChance(), node.getCount(), allFunctions, allConditions)));
+                            nodes.add(new ModifiedNode(utils, c, constructEither(utils, either, node.getChance(), count, allFunctions, allConditions)));
                         } else {
-                            nodes.add(constructEither(utils, either, node.getChance(), node.getCount(), allFunctions, allConditions));
+                            nodes.add(constructEither(utils, either, node.getChance(), count, allFunctions, allConditions));
                         }
 
                         return nodes;
@@ -173,6 +177,44 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                 default -> LOGGER.warn("Skipping unexpected loot action {}", action.getClass().getCanonicalName());
             }
         }
+
+        processFunctions(utils, modifier.functions(), conditions);
+    }
+
+    private void processFunctions(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        if (functions.isEmpty()) {
+            return;
+        }
+
+        Function<IDataNode, List<IDataNode>> factory = (c) -> {
+            if (!(c instanceof ItemNode i) || i.getFunctions().stream().anyMatch((f) -> f == functions.getFirst())) {
+                return List.of(c);
+            }
+
+            List<LootItemFunction> allFunctions = new ArrayList<>(i.getFunctions());
+            List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), i.getConditions().stream()).toList();
+            LootCount chance = getChance(utils, allConditions, i.getChance());
+            LootCount count;
+
+            allFunctions.addAll(functions);
+
+            if (i.getFunctions().isEmpty()) {
+                count = getCount(utils, i.getCount(), functions);
+            } else {
+                count = getCount(utils, allFunctions);
+            }
+
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, getCountLimit(i.getItem()), allFunctions, allConditions).build();
+            ItemNode node = new ItemNode(i.getChance(), count.value(), i.getItem(), tooltip, allFunctions, allConditions);
+
+            if (conditions.isEmpty()) {
+                return List.of(node);
+            }
+
+            return List.of(new ModifiedNode(utils, c, node));
+        };
+
+        operations.add(new IOperation.ReplaceOperation((s) -> true, factory));
     }
 
     private static boolean isOwnNode(IDataNode node) {

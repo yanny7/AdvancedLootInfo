@@ -21,7 +21,6 @@ ali:loot_table
       |         -> age: 3
       |   -> otherwise 1
       | ----- Modifiers -----
-      | Explosion Decay
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
@@ -39,6 +38,7 @@ ali:loot_table
       |       -> Block: Nether Wart
       |       -> Properties:
       |         -> age: 3
+      | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

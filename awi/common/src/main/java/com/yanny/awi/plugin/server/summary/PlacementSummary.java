@@ -6,6 +6,6 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
 
-public record PlacementSummary(@Nullable NumberExpr count, List<TooltipNode> countConditions, @Nullable TooltipNode countDetails,
+public record PlacementSummary(@Nullable NumberExpr count, List<TooltipNode> countConditions, List<TooltipNode> countDetails,
                                @Nullable NumberExpr chance, List<TooltipNode> chanceConditions, @Nullable HeightSpan height) {
 }

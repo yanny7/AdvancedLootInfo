@@ -52,7 +52,11 @@
     "suggests": {
         "emi": "${emi_version_range_fabric}",
         "jei": "${jei_version_range_fabric}",
-        "rei": "${rei_version_range_fabric}"
+        "roughlyenoughitems": "${rei_version_range_fabric}"
+    },
+    "breaks": {
+        "emi": "${emi_version_breaks_fabric}",
+        "jei": "${jei_version_breaks_fabric}",
+        "roughlyenoughitems": "${rei_version_breaks_fabric}"
     }
 }
-  

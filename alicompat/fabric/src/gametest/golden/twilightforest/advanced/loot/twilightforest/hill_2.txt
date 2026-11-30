@@ -135,10 +135,16 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:magic_map x1
-      | Chance: 20%
+      | Chance:
+      |   -> 20%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 25%
       | Count: 1
     ali:item twilightforest:transformation_powder x1-12
-      | Chance: 20%
+      | Chance:
+      |   -> 20%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 25%
       | Count: max(0; U[1; 12])
       | ----- Modifiers -----
       | Set Count:
@@ -150,24 +156,42 @@ ali:loot_table
       | ----- Predicates -----
       | Uncrafting Table Enabled
     ali:item minecraft:diamond x1
-      | Chance: 6.67%
+      | Chance:
+      |   -> 6.67%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 8.33%
       | Count: 1
     ali:item minecraft:emerald x1-6
-      | Chance: 6.67%
+      | Chance:
+      |   -> 6.67%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 8.33%
       | Count: max(0; U[1; 6])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item twilightforest:peacock_feather_fan x1
-      | Chance: 6.67%
+      | Chance:
+      |   -> 6.67%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 8.33%
       | Count: 1
     ali:item twilightforest:charm_of_life_1 x1
-      | Chance: 6.67%
+      | Chance:
+      |   -> 6.67%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 8.33%
       | Count: 1
     ali:item twilightforest:pocket_watch x1
-      | Chance: 6.67%
+      | Chance:
+      |   -> 6.67%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 8.33%
       | Count: 1
     ali:item twilightforest:music_disc_wayfarer x1
-      | Chance: 6.67%
+      | Chance:
+      |   -> 6.67%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 8.33%
       | Count: 1

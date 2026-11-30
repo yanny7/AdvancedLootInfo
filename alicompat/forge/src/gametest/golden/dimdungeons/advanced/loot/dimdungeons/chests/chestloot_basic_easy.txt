@@ -385,8 +385,8 @@ ali:loot_table
                         |   -> Bad Luck: 0.18%
                         |   -> Luck 1: 0.12%
                         |   -> Luck 2: 0.1%
-                        |   -> Luck 3: 0.09%
-                        |   -> Luck 4: 0.08%
+                        |   -> Luck 3: 0.088%
+                        |   -> Luck 4: 0.078%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
@@ -407,416 +407,416 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:white_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_concrete x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_terracotta x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
@@ -837,429 +837,429 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:tinted_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_stained_glass x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_stained_glass_pane x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.081%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        |   -> Luck 1: 0.067%
+                        |   -> Luck 2: 0.058%
+                        |   -> Luck 3: 0.051%
+                        |   -> Luck 4: 0.045%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
@@ -1311,8 +1311,8 @@ ali:loot_table
                         |   -> Bad Luck: 0.2%
                         |   -> Luck 1: 0.13%
                         |   -> Luck 2: 0.11%
-                        |   -> Luck 3: 0.1%
-                        |   -> Luck 4: 0.09%
+                        |   -> Luck 3: 0.098%
+                        |   -> Luck 4: 0.087%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
@@ -1324,86 +1324,86 @@ ali:loot_table
                         |   -> Bad Luck: 0.2%
                         |   -> Luck 1: 0.13%
                         |   -> Luck 2: 0.11%
-                        |   -> Luck 3: 0.1%
-                        |   -> Luck 4: 0.09%
+                        |   -> Luck 3: 0.098%
+                        |   -> Luck 4: 0.087%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:piston x1
-                        | Chance: 0.08%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        | Chance: 0.078%
+                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.098%
+                        |   -> Bad Luck: 0.098%
+                        |   -> Luck 1: 0.065%
+                        |   -> Luck 2: 0.056%
+                        |   -> Luck 3: 0.049%
+                        |   -> Luck 4: 0.044%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:sticky_piston x1
-                        | Chance: 0.08%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        | Chance: 0.078%
+                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.098%
+                        |   -> Bad Luck: 0.098%
+                        |   -> Luck 1: 0.065%
+                        |   -> Luck 2: 0.056%
+                        |   -> Luck 3: 0.049%
+                        |   -> Luck 4: 0.044%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:comparator x1
-                        | Chance: 0.08%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        | Chance: 0.078%
+                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.098%
+                        |   -> Bad Luck: 0.098%
+                        |   -> Luck 1: 0.065%
+                        |   -> Luck 2: 0.056%
+                        |   -> Luck 3: 0.049%
+                        |   -> Luck 4: 0.044%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:daylight_detector x1
-                        | Chance: 0.08%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        | Chance: 0.078%
+                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.098%
+                        |   -> Bad Luck: 0.098%
+                        |   -> Luck 1: 0.065%
+                        |   -> Luck 2: 0.056%
+                        |   -> Luck 3: 0.049%
+                        |   -> Luck 4: 0.044%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:redstone_lamp x1
-                        | Chance: 0.08%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        | Chance: 0.078%
+                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.098%
+                        |   -> Bad Luck: 0.098%
+                        |   -> Luck 1: 0.065%
+                        |   -> Luck 2: 0.056%
+                        |   -> Luck 3: 0.049%
+                        |   -> Luck 4: 0.044%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:observer x1
-                        | Chance: 0.08%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.04%
+                        | Chance: 0.078%
+                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.098%
+                        |   -> Bad Luck: 0.098%
+                        |   -> Luck 1: 0.065%
+                        |   -> Luck 2: 0.056%
+                        |   -> Luck 3: 0.049%
+                        |   -> Luck 4: 0.044%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
@@ -1424,416 +1424,416 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:white_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_wool x5-9
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: max(0; U[5; 9])
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:orange_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:magenta_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:light_blue_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:yellow_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:lime_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:pink_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:gray_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:light_gray_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:cyan_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:purple_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:blue_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:brown_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:green_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:red_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:black_banner x1
-                        | Chance: 0.08%
+                        | Chance: 0.083%
                         |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
                         |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.07%
+                        |   -> Luck 1: 0.069%
                         |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.05%
+                        |   -> Luck 3: 0.052%
+                        |   -> Luck 4: 0.046%
                         | Count: 1
                         | ----- Modifiers -----
                         | Set Count:
@@ -1946,184 +1946,184 @@ ali:loot_table
                             | Selects random entry
                             | Rolls: 1
                             ali:item minecraft:angler_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:archer_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:arms_up_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:blade_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:brewer_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:burn_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:danger_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:explorer_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:friend_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:heart_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:heartbreak_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:howl_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:miner_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:mourner_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:plenty_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:prize_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:sheaf_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:shelter_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:skull_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
                             ali:item minecraft:snort_pottery_sherd x1
-                              | Chance: 0.01%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.02%
-                              |   -> Bad Luck: 0.02%
-                              |   -> Luck 1: 0.01%
-                              |   -> Luck 2: 0.01%
-                              |   -> Luck 3: 0.01%
-                              |   -> Luck 4: 0.01%
+                              | Chance: 0.013%
+                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> Bad Luck: 0.017%
+                              |   -> Luck 1: 0.011%
+                              |   -> Luck 2: 0.0095%
+                              |   -> Luck 3: 0.0083%
+                              |   -> Luck 4: 0.0074%
                               | Count: 1
           ali:item dimdungeons:item_homeward_pearl x1-3
             | Chance: 3.2%
@@ -2342,10 +2342,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2361,10 +2361,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2380,10 +2380,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2399,10 +2399,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2418,10 +2418,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2437,10 +2437,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2456,10 +2456,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2475,10 +2475,10 @@ ali:loot_table
                   | Chance: 0.1%
                   |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0.13%
-                  |   -> Luck 1: 0.08%
-                  |   -> Luck 2: 0.07%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.06%
+                  |   -> Luck 1: 0.083%
+                  |   -> Luck 2: 0.071%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.056%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2972,13 +2972,13 @@ ali:loot_table
                 | Selects random entry
                 | Rolls: 1
                 ali:item dimdungeons:item_trophy_1 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"1UP Mushroom"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -2991,13 +2991,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: 1UP Mushroom
                 ali:item dimdungeons:item_trophy_2 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Master Sword"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -3010,13 +3010,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: Master Sword
                 ali:item dimdungeons:item_trophy_3 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Ist Rune"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -3029,13 +3029,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: Ist Rune
                 ali:item dimdungeons:item_trophy_4 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"The Terrarian"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -3048,13 +3048,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: The Terrarian
                 ali:item dimdungeons:item_trophy_5 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Matter Manipulator"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -3067,13 +3067,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: Matter Manipulator
                 ali:item dimdungeons:item_trophy_6 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Sunlight Medal"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -3086,13 +3086,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: Sunlight Medal
                 ali:item dimdungeons:item_trophy_7 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Pink Arrow Panel"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:
@@ -3105,13 +3105,13 @@ ali:loot_table
                   | Set Name:
                   |   -> Name: Pink Arrow Panel
                 ali:item dimdungeons:item_trophy_8 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Ultros Painting"}'}}
-                  | Chance: 0.03%
+                  | Chance: 0.025%
                   |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
                   |   -> Bad Luck: 0%
-                  |   -> Luck 1: 0.04%
-                  |   -> Luck 2: 0.05%
-                  |   -> Luck 3: 0.06%
-                  |   -> Luck 4: 0.07%
+                  |   -> Luck 1: 0.042%
+                  |   -> Luck 2: 0.054%
+                  |   -> Luck 3: 0.063%
+                  |   -> Luck 4: 0.069%
                   | Count: 1
                   | ----- Modifiers -----
                   | Set Lore:

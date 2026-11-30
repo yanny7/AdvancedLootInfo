@@ -5,10 +5,12 @@ import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IClientUtils;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IOperation;
+import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.common.trades.EmeraldsForVillagerTypeItemNode;
+import com.yanny.ali.plugin.common.trades.TradeUtils;
 import io.netty.buffer.Unpooled;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -17,6 +19,7 @@ import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.EnchantmentTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.npc.villager.VillagerTrades;
 import net.minecraft.world.entity.npc.villager.VillagerType;
@@ -24,12 +27,17 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.storage.loot.IntRange;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.EnchantedCountIncreaseFunction;
+import net.minecraft.world.level.storage.loot.functions.LimitCount;
+import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.BonusLevelTableCondition;
 import net.minecraft.world.level.storage.loot.predicates.ExplosionCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemKilledByPlayerCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -73,6 +81,31 @@ public class NodeTest {
                 "Enchanted Count Increase:",
                 "  -> Enchantment: minecraft:looting",
                 "  -> Value: 0 to 1"
+        ));
+    }
+
+    @Test
+    public void testFunctionsApplyFromEntryToTable() {
+        LootPool pool = LootPool.lootPool()
+                .add(LootItem.lootTableItem(Items.STRING).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3))))
+                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2), true))
+                .build();
+        LootItemFunction tableFunction = LimitCount.limitCount(IntRange.upperBound(2)).build();
+        LootPoolNode node = NodeUtils.getLootPoolNode(UTILS, pool, NumberExpr.constant(1), List.of(), List.of(tableFunction), List.of());
+
+        Assertions.assertEquals(List.of(SetItemCountFunction.class, SetItemCountFunction.class, LimitCount.class),
+                ((ItemNode) node.nodes().get(0)).getFunctions().stream().map(Object::getClass).toList());
+        assertTooltip(node.nodes().get(0).getTooltip(), List.of(
+                "Count: 2",
+                "----- Modifiers -----",
+                "Set Count:",
+                "  -> Count: 1 to 3",
+                "  -> Add: False",
+                "Set Count:",
+                "  -> Count: 2",
+                "  -> Add: True",
+                "Limit Count:",
+                "  -> Limit: ≤ 2"
         ));
     }
 
@@ -191,6 +224,16 @@ public class NodeTest {
     }
 
     @Test
+    public void testReplaceWithNothingRemoves() {
+        LootTableNode table = table(pool(item(Items.DIAMOND)), pool(item(Items.DIAMOND), item(Items.EMERALD)));
+
+        NodeUtils.processOperations(List.of(new IOperation.ReplaceOperation((i) -> i.is(Items.DIAMOND), (n) -> List.of())), table);
+
+        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
+        Assertions.assertEquals(List.of(ItemNode.ID), ids(child(table, 0)));
+    }
+
+    @Test
     public void testRemoveDropsEmptiedComposites() {
         LootTableNode table = table(pool(
                 new GroupNode(List.of(item(Items.DIAMOND)), TooltipNode.empty()),
@@ -292,6 +335,36 @@ public class NodeTest {
         EmeraldsForVillagerTypeItemNode node = new EmeraldsForVillagerTypeItemNode(UTILS, listing, TooltipNode.empty());
 
         Assertions.assertEquals(BuiltInRegistries.VILLAGER_TYPE.size(), node.nodes().size());
+    }
+
+    @Test
+    public void testVillagerTypeTradesBuyTheItem() {
+        Map<ResourceKey<VillagerType>, Item> trades = new HashMap<>();
+
+        BuiltInRegistries.VILLAGER_TYPE.registryKeySet().forEach((type) -> trades.put(type, Items.OAK_BOAT));
+
+        EmeraldsForVillagerTypeItemNode node = new EmeraldsForVillagerTypeItemNode(UTILS, new VillagerTrades.EmeraldsForVillagerTypeItem(3, 12, 5, trades), TooltipNode.empty());
+        ITradeNode trade = (ITradeNode) node.nodes().get(0);
+
+        Assertions.assertEquals(List.of(Items.OAK_BOAT), trade.getInputItems().stream().map(ItemStack::getItem).toList());
+        Assertions.assertEquals(List.of(Items.EMERALD), trade.getOutputItems().stream().map(ItemStack::getItem).toList());
+    }
+
+    @Test
+    public void testEnchantedBookTradeCostsABook() {
+        ITradeNode trade = TradeUtils.getNode(UTILS, new VillagerTrades.EnchantBookForEmeralds(1, EnchantmentTags.TRADEABLE), TooltipNode.empty());
+
+        Assertions.assertEquals(List.of(Items.EMERALD, Items.BOOK), trade.getInputItems().stream().map(ItemStack::getItem).toList());
+        Assertions.assertEquals(List.of(Items.ENCHANTED_BOOK), trade.getOutputItems().stream().map(ItemStack::getItem).toList());
+    }
+
+    @Test
+    public void testTwoCostTradesCostEmeraldsFirst() {
+        ITradeNode fish = TradeUtils.getNode(UTILS, new VillagerTrades.ItemsAndEmeraldsToItems(Items.COD, 6, 1, Items.COOKED_COD, 6, 16, 1, 0.05F), TooltipNode.empty());
+        ITradeNode arrow = TradeUtils.getNode(UTILS, new VillagerTrades.TippedArrowForItemsAndEmeralds(Items.ARROW, 5, Items.TIPPED_ARROW, 5, 2, 12, 30), TooltipNode.empty());
+
+        Assertions.assertEquals(List.of(Items.EMERALD, Items.COD), fish.getInputItems().stream().map(ItemStack::getItem).toList());
+        Assertions.assertEquals(List.of(Items.EMERALD, Items.ARROW), arrow.getInputItems().stream().map(ItemStack::getItem).toList());
     }
 
     private static List<Identifier> ids(ListNode node) {

@@ -12,8 +12,8 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
       | ----- Modifiers -----
-      | Double Drops
       | Explosion Decay
+      | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -27,8 +27,8 @@ ali:loot_table
       |         -> Enchantment: Silk Touch
       |         -> Level: ≥ 1
       | ----- Modifiers -----
-      | Double Drops
       | Explosion Decay
+      | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -50,11 +50,11 @@ ali:loot_table
       |         -> Enchantment: Silk Touch
       |         -> Level: ≥ 1
       | ----- Modifiers -----
-      | Double Drops
-      | Explosion Decay
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:ore_drops
+      | Explosion Decay
+      | Double Drops

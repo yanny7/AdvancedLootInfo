@@ -2,6 +2,7 @@ package com.yanny.ali.fabric.mixin;
 
 import com.yanny.ali.compatibility.common.EntityStorage;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.multiplayer.ClientLevel;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -19,5 +20,15 @@ public class MixinMinecraft {
         if (this.level != null) {
             EntityStorage.onUnloadLevel();
         }
+    }
+
+    @Inject(method = "disconnect(Lnet/minecraft/client/gui/screens/Screen;ZZ)V", at = @At("HEAD"))
+    public void disconnectALI(Screen screen, boolean keepResourcePacks, boolean stopSounds, CallbackInfo ci) {
+        EntityStorage.onUnloadLevel();
+    }
+
+    @Inject(method = "clearClientLevel", at = @At("HEAD"))
+    public void clearClientLevelALI(Screen screen, CallbackInfo ci) {
+        EntityStorage.onUnloadLevel();
     }
 }

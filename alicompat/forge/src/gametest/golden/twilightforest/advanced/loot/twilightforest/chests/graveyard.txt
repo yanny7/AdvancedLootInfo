@@ -41,17 +41,23 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:transformation_powder x1-12
-      | Chance: 33.33%
+      | Chance:
+      |   -> 33.33%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 50%
       | Count: max(0; U[1; 12])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
       |   -> Add: False
+    ali:item minecraft:golden_apple x1
+      | Chance:
+      |   -> 33.33%
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 50%
+      | Count: 1
     ali:item twilightforest:uncrafting_table x1
       | Chance: 33.33%
       | Count: 1
       | ----- Predicates -----
       | Uncrafting Table Enabled
-    ali:item minecraft:golden_apple x1
-      | Chance: 33.33%
-      | Count: 1
