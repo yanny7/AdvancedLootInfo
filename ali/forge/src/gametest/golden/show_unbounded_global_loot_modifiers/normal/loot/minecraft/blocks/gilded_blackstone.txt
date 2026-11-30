@@ -24,6 +24,10 @@ ali:loot_table
           | ----- Predicates -----
           | Survives Explosion
         ali:item minecraft:gilded_blackstone x1
+          | Chance: 90%
+          |   -> Fortune I: 85.71%
+          |   -> Fortune II: 75%
+          |   -> Fortune III: 0%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

@@ -4,7 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     lootjs:item_stack minecraft:arrow x1
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
       | ----- Modifiers -----
       | Modified dynamically!

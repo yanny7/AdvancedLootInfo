@@ -1,0 +1,37 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:modified
+      | Selects only first successful entry
+      lootjs:item_stack minecraft:gold_ingot x1
+        | Chance: 50%
+        | Count: 1
+        | ----- Predicates -----
+        | Random Chance:
+        |   -> Chance: 0.5
+      ali:item minecraft:iron_ingot x1
+        | Count: 1
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:modified
+      | Selects only first successful entry
+      lootjs:item_stack minecraft:arrow x2
+        | Chance: 50%
+        | Count: 2
+        | ----- Predicates -----
+        | Random Chance:
+        |   -> Chance: 0.5
+        | ----- Modifiers -----
+        | Set Count:
+        |   -> Count: 2
+        |   -> Add: False
+        | Modified dynamically!
+      ali:item minecraft:arrow x2
+        | Count: 2
+        | ----- Modifiers -----
+        | Set Count:
+        |   -> Count: 2
+        |   -> Add: False

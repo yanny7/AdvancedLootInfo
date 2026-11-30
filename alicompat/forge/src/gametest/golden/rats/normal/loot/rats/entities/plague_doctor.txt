@@ -4,7 +4,10 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 2
     ali:item rats:contaminated_food x0-5
-      | Chance: 25%
+      | Chance: 29.17%
+      |   -> Looting I: 27.5%
+      |   -> Looting II: 25.83%
+      |   -> Looting III: 24.17%
       | Count: 0 to 2
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
       |   -> Looting II: 0 to 4  ~2 (33%)
@@ -14,16 +17,16 @@ ali:entity_loot_table
       | Looting Enchant:
       |   -> Value: 0 to 1
     ali:item rats:herb_bundle x1-2
-      | Chance: 25%
+      | Chance: 29.17%
+      |   -> Looting I: 27.5%
+      |   -> Looting II: 25.83%
+      |   -> Looting III: 24.17%
       | Count: 1 to 2
-    ali:item rats:plague_leech x1
-      | Chance: 12.5%
-      |   -> Looting I: 17.5%
-      |   -> Looting II: 22.5%
-      |   -> Looting III: 27.5%
-      | Count: 1
     ali:item minecraft:rotten_flesh x1-5
-      | Chance: 25%
+      | Chance: 29.17%
+      |   -> Looting I: 27.5%
+      |   -> Looting II: 25.83%
+      |   -> Looting III: 24.17%
       | Count: 1 to 2
       |   -> Looting I: 1 to 3  ~2 (50%)
       |   -> Looting II: 1 to 4  ~2 to 3 (38%)
@@ -32,6 +35,12 @@ ali:entity_loot_table
       | ----- Modifiers -----
       | Looting Enchant:
       |   -> Value: 0 to 1
+    ali:item rats:plague_leech x1
+      | Chance: 12.5%
+      |   -> Looting I: 17.5%
+      |   -> Looting II: 22.5%
+      |   -> Looting III: 27.5%
+      | Count: 1
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

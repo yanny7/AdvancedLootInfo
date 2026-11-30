@@ -16,6 +16,10 @@ ali:loot_table
       ali:alternatives
         | Selects only first successful entry
         ali:item minecraft:gravel x1
+          | Chance: 90%
+          |   -> Fortune I: 85.71%
+          |   -> Fortune II: 75%
+          |   -> Fortune III: 0%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

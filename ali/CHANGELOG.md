@@ -13,6 +13,12 @@
 - Fixed auto-detected global loot modifiers listing conditions the page already fulfils
 - Fletcher's tipped arrow trade says its potion is random
 - Fixed the minimum recipe viewer version not being checked
+- Fixed LootJS loot functions missing from counts and from loot the modifier leaves unchanged
+- Fixed LootJS replaced loot taking over the loot functions of the item it replaces
+- Fixed LootJS replaced loot always shown with a 100% drop chance
+- Fixed LootJS `addLoot` entries with a weight shown with a drop chance above 100%
+- Fixed drop chances in loot pools where some entries have conditions of their own
+- Fixed drop chances of items that drop only when an earlier item misses its random chance
 
 ## [2.6.0]
 
