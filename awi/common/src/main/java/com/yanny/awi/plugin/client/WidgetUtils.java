@@ -43,6 +43,11 @@ public class WidgetUtils {
     }
 
     @NotNull
+    public static TextureWidget getMissingWidget(RelativeRect rect) {
+        return new TextureWidget(TEXTURE_LOC, new RelativeRect(0, 0, WIDGET_WIDTH, WIDGET_HEIGHT, rect), 30, 0);
+    }
+
+    @NotNull
     public static IWidget getBaseTerrainWidget(RelativeRect rect, IDataNode node) {
         TextureWidget widget = new TextureWidget(TEXTURE_LOC, new RelativeRect(0, 0, WIDGET_WIDTH, WIDGET_HEIGHT, rect), 7, 18);
 

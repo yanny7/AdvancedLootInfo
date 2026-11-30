@@ -1,0 +1,23 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:arrow x2
+      | Count: 2
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:stick x5
+      | Count: 5
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:arrow x2
+      | Count: 2
+  lootjs:add_loot
+    | Selects all entries
+    lootjs:item_stack minecraft:emerald x5
+      | Count: 5
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1

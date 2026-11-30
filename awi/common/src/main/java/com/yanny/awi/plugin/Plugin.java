@@ -233,7 +233,6 @@ public class Plugin implements IPlugin {
         registry.registerPlacementPropagator(RarityFilter.class, PlacementPropagatorUtils::getRarityFilter);
         registry.registerPlacementPropagator(HeightRangePlacement.class, PlacementPropagatorUtils::getHeightRangePlacement);
         registry.registerPlacementPropagator(HeightmapPlacement.class, PlacementPropagatorUtils::getHeightmapPlacement);
-        registry.registerPlacementPropagator(SurfaceRelativeThresholdFilter.class, PlacementPropagatorUtils::getSurfaceRelativeThresholdFilter);
 
         registry.registerFeatureBlockCollector(BlockColumnConfiguration.class, FeatureConfigurationCollectorUtils::collectBlockColumnConfigurationBlocks);
         registry.registerFeatureBlockCollector(BlockPileConfiguration.class, FeatureConfigurationCollectorUtils::collectBlockPileConfigurationBlocks);

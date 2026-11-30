@@ -32,6 +32,7 @@ ali:loot_table
       | Random Chance:
       |   -> Probability: 0.5
     lootjs:item_stack minecraft:stick x1
+      | Chance: 50%
       | Count: 1
   ali:item minecraft:diamond x1
     | Chance: 1%

@@ -103,7 +103,7 @@
             "catalysts": true,
             "blocks": {
               "type": "array",
-              "description": "Block ids and block tags ('#namespace:path') this category matches. An empty list matches every block, which makes the category a catch-all.",
+              "description": "Block ids and block tags ('#namespace:path') this category matches. An empty list matches every block, which makes the category a catch-all. An id that names nothing installed matches nothing, so a list whose entries all fail never turns into a catch-all.",
               "items": { "$ref": "#/definitions/ResourceLocationOrTag" }
             }
           },
@@ -126,7 +126,7 @@
             "catalysts": true,
             "entityTypes": {
               "type": "array",
-              "description": "Entity type ids and entity type tags ('#namespace:path') this category matches. An empty list matches every entity type, which makes the category a catch-all.",
+              "description": "Entity type ids and entity type tags ('#namespace:path') this category matches. An empty list matches every entity type, which makes the category a catch-all. An id that names nothing installed matches nothing, so a list whose entries all fail never turns into a catch-all.",
               "items": { "$ref": "#/definitions/ResourceLocationOrTag" }
             }
           },

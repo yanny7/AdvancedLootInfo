@@ -20,7 +20,7 @@ ali:loot_table
         | Chance: 25%
         | Count: 1
       ali:item minecraft:gravel x1
-        | Chance: 25%
+        | Chance: 0%
         | Count: 1
     ali:group
       | Selects all entries

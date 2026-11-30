@@ -97,6 +97,7 @@ public final class Lang {
         LIGHTNING_STRIKE("lightning_strike", "Lightning Strike:"),
         // Trades
         DYED_RANDOMLY("dyed_randomly", "Dyed Randomly"),
+        POTION_RANDOMLY("potion_randomly", "Random Potion"),
         ;
 
         private final Translation translation;

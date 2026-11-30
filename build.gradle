@@ -110,14 +110,17 @@ subprojects {
                 "emi_version"               : emi_version,
                 "emi_version_range"         : emi_version_range,
                 "emi_version_range_fabric"  : emi_version_range_fabric,
+                "emi_version_breaks_fabric" : emi_version_breaks_fabric,
 
                 "jei_version"               : jei_version,
                 "jei_version_range"         : jei_version_range,
                 "jei_version_range_fabric"  : jei_version_range_fabric,
+                "jei_version_breaks_fabric" : jei_version_breaks_fabric,
 
                 "rei_version"               : rei_version,
                 "rei_version_range"         : rei_version_range,
                 "rei_version_range_fabric"  : rei_version_range_fabric,
+                "rei_version_breaks_fabric" : rei_version_breaks_fabric,
                 "cloth_config_version"      : cloth_config_version,
                 "architectury_version"      : architectury_version
         ]
@@ -321,6 +324,13 @@ subprojects {
                     modRuntimeOnly("mezz.jei:jei-${minecraft_version}-${project.name}:${jei_version}") {
                         exclude group: "org.jetbrains", module: "annotations"
                         exclude group: "org.jspecify", module: "jspecify"
+
+                        // JEI's POM adds unshaded common/lib/gui jars needing a Lucene the forge jar ships only relocated
+                        if (project.name == "forge") {
+                            exclude group: "mezz.jei", module: "jei-${minecraft_version}-common"
+                            exclude group: "mezz.jei", module: "jei-${minecraft_version}-lib"
+                            exclude group: "mezz.jei", module: "jei-${minecraft_version}-gui"
+                        }
                     }
 
                     if (project.name == "forge") {

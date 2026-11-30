@@ -5,9 +5,12 @@ import com.google.gson.JsonParser;
 import com.yanny.aci.test.utils.TestUtils;
 import com.yanny.ali.Utils;
 import com.yanny.ali.configuration.AliConfig;
+import com.yanny.ali.configuration.BlockLootCategory;
 import com.yanny.ali.configuration.ConfigUtils;
 import com.yanny.ali.platform.TestPlatformHelper;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -125,6 +128,37 @@ public class ConfigTest {
         assertEquals(expectedConfig(), writtenConfig());
         assertEquals(AliConfig.CURRENT_VERSION, config.configVersion);
         assertFalse(config.logMoreStatistics);
+    }
+
+    @Test
+    public void testCategoryListsMatchOnlyWhatTheyName() {
+        BlockLootCategory typo = blockCategory("[\"mymod:ore\"]");
+        BlockLootCategory unparseable = blockCategory("[\"Not An Id\"]");
+        BlockLootCategory crops = blockCategory("[\"#minecraft:crops\", \"minecraft:stone\"]");
+        BlockLootCategory all = blockCategory("[]");
+
+        assertFalse(typo.validate(Blocks.STONE));
+        assertFalse(unparseable.validate(Blocks.STONE));
+        assertTrue(crops.validate(Blocks.STONE));
+        assertTrue(crops.validate(Blocks.WHEAT));
+        assertFalse(crops.validate(Blocks.DIRT));
+        assertTrue(all.validate(Blocks.DIRT));
+        assertEquals(JsonParser.parseString("[\"mymod:ore\"]"), typo.toJson().getAsJsonObject().get("blocks"));
+    }
+
+    @Test
+    public void testCategoryResolvesIconAndCatalystsWhenUsed() {
+        String json = "{\"key\": \"ali:test\", \"type\": \"BLOCK\", \"icon\": \"mymod:icon\", \"hide\": false, \"blocks\": [], \"catalysts\": [{\"item\": \"mymod:tool\"}, {\"item\": \"minecraft:stone\"}]}";
+        BlockLootCategory category = new BlockLootCategory(JsonParser.parseString(json).getAsJsonObject());
+
+        assertEquals(1, category.getCatalysts().size());
+        assertTrue(category.getCatalysts().get(0).test(Blocks.STONE.asItem().getDefaultInstance()));
+        assertEquals(Items.AIR, category.getIcon());
+        assertEquals(JsonParser.parseString(json), category.toJson());
+    }
+
+    private static BlockLootCategory blockCategory(String blocks) {
+        return new BlockLootCategory(JsonParser.parseString("{\"key\": \"ali:test\", \"type\": \"BLOCK\", \"icon\": \"minecraft:stone\", \"hide\": true, \"blocks\": " + blocks + "}").getAsJsonObject());
     }
 
     private Path configFile() {

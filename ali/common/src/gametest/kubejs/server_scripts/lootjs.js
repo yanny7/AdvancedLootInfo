@@ -7,6 +7,12 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/add_entries")
+        .addLoot(LootEntry.of("minecraft:diamond"), LootEntry.of("minecraft:emerald").withWeight(3))
+        .addSequenceLoot(LootEntry.of("minecraft:apple").withWeight(5), LootEntry.of("minecraft:stick"));
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/remove").removeLoot("minecraft:flint");
 });
 
@@ -24,12 +30,91 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/modifier_functions")
+        .modifyLoot("minecraft:arrow", (stack) => stack)
+        .replaceLoot("minecraft:iron_ingot", "minecraft:gold_ingot", true)
+        .limitCount(0, 3);
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/conditions")
         .randomChance(0.5)
         .killedByPlayer()
         .matchMainHand("minecraft:diamond_sword")
         .biome("minecraft:desert")
         .addLoot("minecraft:bone");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/conditional_function")
+        .addLoot(LootEntry.of("minecraft:emerald", 5))
+        .randomChance(0.5)
+        .limitCount(0, 3);
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/pool_functions")
+        .pool((pool) => {
+            pool.addLoot(LootEntry.of("minecraft:emerald", 5));
+            pool.limitCount(0, 3);
+        })
+        .limitCount(0, 4);
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/conditional_actions")
+        .randomChance(0.5)
+        .replaceLoot("minecraft:iron_ingot", "minecraft:gold_ingot")
+        .modifyLoot("minecraft:arrow", (stack) => stack);
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/tags")
+        .modifyLoot("#minecraft:anvil", (stack) => stack)
+        .removeLoot("#minecraft:wool");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/filtered_functions")
+        .addLoot(LootEntry.of("minecraft:arrow", 5))
+        .addLoot(LootEntry.of("minecraft:emerald", 5))
+        .functions("minecraft:arrow", (functions) => functions.limitCount(0, 2));
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").and((and) => and.randomChance(0.5).killedByPlayer()).addLoot("minecraft:coal");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").anyBiome("minecraft:desert", "#minecraft:is_forest").addLoot("minecraft:charcoal");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").matchLoot("minecraft:cod").addLoot("minecraft:salmon");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").matchPlayer((player) => player.isCrouching(true)).addLoot("minecraft:leather");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").randomChanceWithEnchantment("minecraft:fortune", [0.1, 0.3]).addLoot("minecraft:lapis_lazuli");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").distanceToKiller([2, 10]).addLoot("minecraft:arrow");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").matchDamageSource((source) => source.anyType("player").isProjectile(true)).addLoot("minecraft:bone_meal");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").playerPredicate((player) => true).addLoot("minecraft:paper");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/more_conditions").entityPredicate((entity) => true).addLoot("minecraft:book");
 });
 
 LootJS.modifiers((event) => {

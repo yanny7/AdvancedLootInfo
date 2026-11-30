@@ -1,0 +1,24 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    lootjs:item_stack minecraft:arrow x2-3
+      | Count: 2 to 3  ~3 (67%)
+      |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
+      | ----- Modifiers -----
+      | Modified dynamically!
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    lootjs:item_stack minecraft:gold_ingot x2-3
+      | Count: 2 to 3  ~3 (67%)
+      |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:stick x3
+      | Count: 3
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1

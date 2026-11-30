@@ -53,11 +53,6 @@ public class PlacementPropagatorUtils {
     }
 
     @NotNull
-    public static PlacementContribution getSurfaceRelativeThresholdFilter(IServerUtils ignoredUtils, SurfaceRelativeThresholdFilter placement, ColumnContext ignoredCtx) {
-        return PlacementContribution.ofHeight(HeightSpan.relativeTo(placement.heightmap));
-    }
-
-    @NotNull
     private static <T extends PlacementModifier> PlacementContribution worldDependentCount(IServerUtils utils, T placement) {
         NumberExpr count = NumberExpr.opaque(String.valueOf(Registry.PLACEMENT_MODIFIERS.getKey(placement.type())));
 

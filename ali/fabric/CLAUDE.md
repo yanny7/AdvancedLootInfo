@@ -15,7 +15,7 @@ Guidance for `ali/fabric` (`com.yanny.ali.fabric`) — ALI's Fabric loader entry
 
 ## Mixins
 
-`MixinLootTableFabric` (accessor), `MixinMinecraft`, plus accessors for Fabric API's builtin custom ingredients (`MixinCombinedIngredient`, `MixinDifferenceIngredient`, `MixinNbtIngredient`).
+`MixinLootTableFabric` (accessor), `MixinMinecraft` (clears the client's `EntityStorage` on `setLevel` and on `clearLevel`, the disconnect path, which Forge covers with `LevelEvent.Unload`), plus accessors for Fabric API's builtin custom ingredients (`MixinCombinedIngredient`, `MixinDifferenceIngredient`, `MixinNbtIngredient`).
 
 ## Fabric-only compat plugins
 

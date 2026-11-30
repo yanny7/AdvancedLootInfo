@@ -77,7 +77,7 @@ public class LootModifierTest {
                 "  -> Count: 3",
                 "  -> Add: False"
         ));
-        assertTooltip(child(node(operations, 1), 0).getTooltip(), List.of(
+        assertTooltip(child(node(operations, 2), 0).getTooltip(), List.of(
                 "Count: 1"
         ));
     }
@@ -88,7 +88,7 @@ public class LootModifierTest {
                 setCount(5),
                 replaceLootAction(itemEntry(Items.EMERALD), false),
                 setCount(3)
-        ).get(0);
+        ).get(1);
 
         Assertions.assertEquals("3", slot((IItemNode) operation.factory().apply(itemNode(1)).get(0)));
     }
@@ -122,7 +122,7 @@ public class LootModifierTest {
                         addLootAction(itemEntry(Items.DIAMOND))
                 ),
                 setCount(5)
-        ), 0);
+        ), 1);
         IItemNode emerald = (IItemNode) child(child(group, 0), 0);
         IItemNode diamond = (IItemNode) child(child(group, 1), 0);
 

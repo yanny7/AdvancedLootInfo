@@ -148,8 +148,8 @@ public class LootJsNodeTest {
         ), List.of(), List.of());
 
         assertTooltip(node.getTooltip(), List.of("Selects all entries"));
-        Assertions.assertEquals(0.25F, child(node, 0).getChance());
-        Assertions.assertEquals(0.75F, child(node, 1).getChance());
+        Assertions.assertEquals(1F, child(node, 0).getChance());
+        Assertions.assertEquals(1F, child(node, 1).getChance());
     }
 
     @Test
