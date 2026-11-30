@@ -1,0 +1,527 @@
+package com.yanny.ali.test;
+
+import com.mojang.datafixers.util.Either;
+import com.yanny.aci.tooltip.CoreTooltipUtils;
+import com.yanny.aci.tooltip.NumberOptions;
+import com.yanny.aci.tooltip.TooltipStyle;
+import com.yanny.aci.test.utils.TestUtils;
+import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.IItemNode;
+import com.yanny.ali.api.ListNode;
+import com.yanny.ali.manager.PluginManager;
+import com.yanny.ali.plugin.common.NodeUtils;
+import net.minecraft.advancements.critereon.ItemPredicate;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.*;
+import net.minecraft.world.level.storage.loot.predicates.*;
+import org.jetbrains.annotations.NotNull;
+import org.junit.jupiter.api.Test;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+
+import static com.yanny.ali.test.TooltipTestSuite.UTILS;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+public class ChanceModelTest {
+    static final ResourceLocation INNER_CLASH = new ResourceLocation("ali_test", "inner_clash");
+    static final ResourceLocation INNER_PLAIN = new ResourceLocation("ali_test", "inner_plain");
+    static final List<Item> DYES = List.of(Items.WHITE_DYE, Items.ORANGE_DYE, Items.MAGENTA_DYE, Items.LIGHT_BLUE_DYE, Items.YELLOW_DYE,
+            Items.LIME_DYE, Items.PINK_DYE, Items.GRAY_DYE, Items.LIGHT_GRAY_DYE, Items.CYAN_DYE);
+
+    @Test
+    public void plainWeights() {
+        LootTable table = plainWeightsTable();
+
+        assertChance(table, Items.STONE, "Chance: 25%");
+        assertChance(table, Items.DIRT, "Chance: 75%");
+    }
+
+    @Test
+    public void randomSiblingsBeyondCap() {
+        LootTable table = randomSiblingsBeyondCapTable();
+
+        for (Item dye : DYES) {
+            assertChance(table, dye, "Chance: 8.18%");
+        }
+
+        assertChance(table, Items.STONE, "Chance: 18.17%");
+    }
+
+    @Test
+    public void sequenceRandomChildren() {
+        LootTable table = sequenceRandomChildrenTable();
+
+        assertChance(table, Items.SHEARS, "Chance: 37.5%");
+        assertChance(table, Items.EMERALD, "Chance: 37.5%");
+        assertChance(table, Items.DIRT, "Chance: 37.5%");
+        assertChance(table, Items.GRAVEL, "Chance: 0%");
+        assertChance(table, Items.APPLE, "Chance: 37.5%");
+        assertChance(table, Items.BREAD, "Chance: 12.5%");
+        assertChance(table, Items.CAKE, "Chance: 12.5%");
+    }
+
+    @Test
+    public void groupRandomChildren() {
+        LootTable table = groupRandomChildrenTable();
+
+        assertChance(table, Items.APPLE, "Chance: 15.83%");
+        assertChance(table, Items.BREAD, "Chance: 5.83%");
+        assertChance(table, Items.STONE, "Chance: 78.33%");
+    }
+
+    @Test
+    public void groupOwnCondition() {
+        LootTable table = groupOwnConditionTable();
+
+        assertChance(table, Items.APPLE, "Chance: 12.5%");
+        assertChance(table, Items.BREAD, "Chance: 12.5%");
+        assertChance(table, Items.STONE, "Chance: 75%");
+    }
+
+    @Test
+    public void alternativesNested() {
+        LootTable table = alternativesNestedTable();
+
+        assertChance(table, Items.APPLE, "Chance: 25%");
+        assertChance(table, Items.BREAD, "Chance: 8.33%");
+        assertChance(table, Items.CAKE, "Chance: 8.33%");
+        assertChance(table, Items.CARROT, "Chance: 12.5%");
+        assertChance(table, Items.STONE, "Chance: 45.83%");
+    }
+
+    @Test
+    public void tagExpand() {
+        LootTable table = tagExpandTable();
+
+        assertChance(table, ItemTags.ANVIL, "Chance: 16.67%");
+        assertChance(table, Items.STONE, "Chance: 50%");
+    }
+
+    @Test
+    public void tagContents() {
+        LootTable table = tagContentsTable();
+
+        assertChance(table, ItemTags.ANVIL, "Chance: 25%");
+        assertChance(table, Items.STONE, "Chance: 75%");
+    }
+
+    @Test
+    public void emptyAndZeroWeight() {
+        LootTable table = emptyAndZeroWeightTable();
+
+        assertChance(table, Items.STONE, "Chance: 50%");
+        assertChance(table, Items.DIRT, "Chance: 0%");
+    }
+
+    @Test
+    public void poolRandomCondition() {
+        LootTable table = poolRandomConditionTable();
+
+        assertChance(table, Items.STONE, "Chance: 25%");
+        assertChance(table, Items.DIRT, "Chance: 25%");
+    }
+
+    @Test
+    public void poolKilledByPlayer() {
+        LootTable table = poolKilledByPlayerTable();
+
+        assertChance(table, Items.STONE, "Chance: 50%");
+        assertChance(table, Items.DIRT, "Chance: 50%");
+    }
+
+    @Test
+    public void referenceGuardClash() {
+        LootTable table = referenceGuardClashTable();
+
+        registerReferences();
+        assertChance(table, Items.EMERALD, "Chance: 50%");
+        assertChance(table, Items.DIAMOND, "Chance: 0%");
+        assertChance(table, Items.STONE,
+                "Chance:",
+                "  -> 50%",
+                "    -> Killed by player",
+                "  -> otherwise 100%"
+        );
+    }
+
+    @Test
+    public void referenceInAlternatives() {
+        LootTable table = referenceInAlternativesTable();
+
+        registerReferences();
+        assertChance(table, Items.APPLE, "Chance: 12.5%");
+        assertChance(table, Items.BREAD, "Chance: 12.5%");
+        assertChance(table, Items.STONE, "Chance: 25%");
+        assertChance(table, Items.DIRT, "Chance: 50%");
+    }
+
+    @Test
+    public void lootingChance() {
+        LootTable table = lootingChanceTable();
+
+        assertChance(table, Items.ORANGE_DYE,
+                "Chance: 5%",
+                "  -> Looting I: 6%",
+                "  -> Looting II: 7%",
+                "  -> Looting III: 8%"
+        );
+        assertChance(table, Items.STONE,
+                "Chance: 95%",
+                "  -> Looting I: 94%",
+                "  -> Looting II: 93%",
+                "  -> Looting III: 92%"
+        );
+    }
+
+    @Test
+    public void fortuneChance() {
+        LootTable table = fortuneChanceTable();
+
+        assertChance(table, Items.YELLOW_DYE,
+                "Chance: 5%",
+                "  -> Fortune I: 10%",
+                "  -> Fortune II: 20%",
+                "  -> Fortune III: 20%"
+        );
+        assertChance(table, Items.STONE,
+                "Chance: 95%",
+                "  -> Fortune I: 90%",
+                "  -> Fortune II: 80%",
+                "  -> Fortune III: 80%"
+        );
+    }
+
+    @Test
+    public void lootingAndFortune() {
+        LootTable table = lootingAndFortuneTable();
+
+        assertChance(table, Items.ORANGE_DYE,
+                "Chance: 4.83%",
+                "  -> Looting I: 5.8%",
+                "  -> Looting II: 6.77%",
+                "  -> Looting III: 7.73%",
+                "  -> Fortune I: 4.67%",
+                "  -> Fortune II: 4.33%",
+                "  -> Fortune III: 4.33%"
+        );
+        assertChance(table, Items.YELLOW_DYE,
+                "Chance: 4.83%",
+                "  -> Looting I: 4.8%",
+                "  -> Looting II: 4.77%",
+                "  -> Looting III: 4.73%",
+                "  -> Fortune I: 9.67%",
+                "  -> Fortune II: 19.33%",
+                "  -> Fortune III: 19.33%"
+        );
+        assertChance(table, Items.STONE,
+                "Chance: 90.33%",
+                "  -> Looting I: 89.4%",
+                "  -> Looting II: 88.47%",
+                "  -> Looting III: 87.53%",
+                "  -> Fortune I: 85.67%",
+                "  -> Fortune II: 76.33%",
+                "  -> Fortune III: 76.33%"
+        );
+    }
+
+    @Test
+    public void invertedRandom() {
+        LootTable table = invertedRandomTable();
+
+        assertChance(table, Items.STONE, "Chance: 35%");
+        assertChance(table, Items.DIRT, "Chance: 65%");
+    }
+
+    @Test
+    public void alternativeOfRandoms() {
+        LootTable table = alternativeOfRandomsTable();
+
+        assertChance(table, Items.STONE, "Chance: 32.5%");
+        assertChance(table, Items.DIRT, "Chance: 67.5%");
+    }
+
+    @Test
+    public void qualityWithRandom() {
+        LootTable table = qualityWithRandomTable();
+
+        assertChance(table, Items.STONE,
+                "Chance: 33.33%",
+                "  -> Bad Luck: 40%",
+                "  -> Luck 1: 26.67%",
+                "  -> Luck 2: 20%",
+                "  -> Luck 3: 13.33%",
+                "  -> Luck 4: 6.67%"
+        );
+        assertChance(table, Items.DIRT,
+                "Chance: 66.67%",
+                "  -> Bad Luck: 60%",
+                "  -> Luck 1: 73.33%",
+                "  -> Luck 2: 80%",
+                "  -> Luck 3: 86.67%",
+                "  -> Luck 4: 93.33%"
+        );
+    }
+
+    @Test
+    public void mixedGuard() {
+        LootTable table = mixedGuardTable();
+
+        assertChance(table, Items.RED_DYE,
+                "Chance:",
+                "  -> 50%",
+                "    -> Match Tool:",
+                "      -> Item: Shears",
+                "  -> 0%",
+                "    -> Killed by player",
+                "  -> otherwise 35%"
+        );
+        assertChance(table, Items.STONE,
+                "Chance:",
+                "  -> 50%",
+                "    -> Match Tool:",
+                "      -> Item: Shears",
+                "  -> 100%",
+                "    -> Killed by player",
+                "  -> otherwise 65%"
+        );
+    }
+
+    static LootTable plainWeightsTable() {
+        return table(LootPool.lootPool().add(item(Items.STONE, 1)).add(item(Items.DIRT, 3)));
+    }
+
+    static LootTable randomSiblingsBeyondCapTable() {
+        LootPool.Builder pool = LootPool.lootPool();
+
+        for (Item dye : DYES) {
+            pool.add(item(dye, 1).when(LootItemRandomChanceCondition.randomChance(0.5f)));
+        }
+
+        return table(pool.add(item(Items.STONE, 1)));
+    }
+
+    static LootTable sequenceRandomChildrenTable() {
+        return table(LootPool.lootPool()
+                .add(AlternativesEntry.alternatives(
+                        item(Items.SHEARS, 1).when(shears()),
+                        item(Items.EMERALD, 1).when(LootItemKilledByPlayerCondition.killedByPlayer()),
+                        item(Items.DIRT, 1),
+                        item(Items.GRAVEL, 1)
+                ))
+                .add(EntryGroup.list(
+                        item(Items.APPLE, 1),
+                        SequentialEntry.sequential(item(Items.BREAD, 1).when(LootItemRandomChanceCondition.randomChance(0.5f)), item(Items.CAKE, 1))
+                )));
+    }
+
+    static LootTable groupRandomChildrenTable() {
+        return table(LootPool.lootPool()
+                .add(EntryGroup.list(
+                        item(Items.APPLE, 1).when(LootItemRandomChanceCondition.randomChance(0.5f)),
+                        item(Items.BREAD, 1).when(LootItemRandomChanceCondition.randomChance(0.2f))
+                ))
+                .add(item(Items.STONE, 2)));
+    }
+
+    static LootTable groupOwnConditionTable() {
+        return table(LootPool.lootPool()
+                .add(EntryGroup.list(item(Items.APPLE, 1), item(Items.BREAD, 1)).when(LootItemRandomChanceCondition.randomChance(0.5f)))
+                .add(item(Items.STONE, 2)));
+    }
+
+    static LootTable alternativesNestedTable() {
+        return table(LootPool.lootPool()
+                .add(AlternativesEntry.alternatives(
+                        item(Items.APPLE, 1).when(LootItemRandomChanceCondition.randomChance(0.5f)),
+                        EntryGroup.list(item(Items.BREAD, 1), item(Items.CAKE, 1)).when(LootItemRandomChanceCondition.randomChance(0.5f)),
+                        item(Items.CARROT, 1)
+                ))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable tagExpandTable() {
+        return table(LootPool.lootPool().add(TagEntry.expandTag(ItemTags.ANVIL).setWeight(1)).add(item(Items.STONE, 3)));
+    }
+
+    static LootTable tagContentsTable() {
+        return table(LootPool.lootPool().add(TagEntry.tagContents(ItemTags.ANVIL).setWeight(1)).add(item(Items.STONE, 3)));
+    }
+
+    static LootTable emptyAndZeroWeightTable() {
+        return table(LootPool.lootPool().add(EmptyLootItem.emptyItem().setWeight(1)).add(item(Items.STONE, 1)).add(item(Items.DIRT, 0)));
+    }
+
+    static LootTable poolRandomConditionTable() {
+        return table(LootPool.lootPool().add(item(Items.STONE, 1)).add(item(Items.DIRT, 1)).when(LootItemRandomChanceCondition.randomChance(0.5f)));
+    }
+
+    static LootTable poolKilledByPlayerTable() {
+        return table(LootPool.lootPool().add(item(Items.STONE, 1)).add(item(Items.DIRT, 1)).when(LootItemKilledByPlayerCondition.killedByPlayer()));
+    }
+
+    static LootTable referenceGuardClashTable() {
+        return table(LootPool.lootPool()
+                .add(LootTableReference.lootTableReference(INNER_CLASH).setWeight(1).when(LootItemKilledByPlayerCondition.killedByPlayer()))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable referenceInAlternativesTable() {
+        return table(LootPool.lootPool()
+                .add(AlternativesEntry.alternatives(
+                        LootTableReference.lootTableReference(INNER_PLAIN).setWeight(1).when(LootItemRandomChanceCondition.randomChance(0.5f)),
+                        item(Items.STONE, 1)
+                ))
+                .add(item(Items.DIRT, 1)));
+    }
+
+    static LootTable lootingChanceTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.ORANGE_DYE, 1).when(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.02f)))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable fortuneChanceTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.YELLOW_DYE, 1).when(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.1f, 0.2f, 0.4f)))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable lootingAndFortuneTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.ORANGE_DYE, 1).when(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.02f)))
+                .add(item(Items.YELLOW_DYE, 1).when(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.1f, 0.2f, 0.4f)))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable invertedRandomTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.STONE, 1).when(InvertedLootItemCondition.invert(LootItemRandomChanceCondition.randomChance(0.3f))))
+                .add(item(Items.DIRT, 1)));
+    }
+
+    static LootTable alternativeOfRandomsTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.STONE, 1).when(AlternativeLootItemCondition.alternative(
+                        LootItemRandomChanceCondition.randomChance(0.3f),
+                        LootItemRandomChanceCondition.randomChance(0.5f)
+                )))
+                .add(item(Items.DIRT, 1)));
+    }
+
+    static LootTable qualityWithRandomTable() {
+        return table(LootPool.lootPool()
+                .add(LootItem.lootTableItem(Items.STONE).setWeight(10).setQuality(-2).when(LootItemRandomChanceCondition.randomChance(0.5f)))
+                .add(LootItem.lootTableItem(Items.DIRT).setWeight(5).setQuality(2)));
+    }
+
+    static LootTable mixedGuardTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.RED_DYE, 1).when(AlternativeLootItemCondition.alternative(
+                        shears(),
+                        InvertedLootItemCondition.invert(AlternativeLootItemCondition.alternative(
+                                LootItemKilledByPlayerCondition.killedByPlayer(),
+                                LootItemRandomChanceCondition.randomChance(0.3f)
+                        ))
+                )))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static Map<ResourceLocation, LootTable> referencedTables() {
+        return Map.of(
+                INNER_CLASH, table(LootPool.lootPool()
+                        .add(item(Items.DIAMOND, 1).when(InvertedLootItemCondition.invert(LootItemKilledByPlayerCondition.killedByPlayer())))
+                        .add(item(Items.EMERALD, 1).when(LootItemKilledByPlayerCondition.killedByPlayer()))),
+                INNER_PLAIN, table(LootPool.lootPool().add(item(Items.APPLE, 1)).add(item(Items.BREAD, 1)))
+        );
+    }
+
+    @NotNull
+    private static LootItemCondition.Builder shears() {
+        return MatchTool.toolMatches(ItemPredicate.Builder.item().of(Items.SHEARS));
+    }
+
+    @NotNull
+    private static LootPoolSingletonContainer.Builder<?> item(Item item, int weight) {
+        return LootItem.lootTableItem(item).setWeight(weight);
+    }
+
+    @NotNull
+    private static LootTable table(LootPool.Builder pool) {
+        return LootTable.lootTable().withPool(pool).build();
+    }
+
+    private static void registerReferences() {
+        referencedTables().forEach(PluginManager.getInstance().serverRegistry::addLootTable);
+    }
+
+    private static void assertChance(LootTable table, Item item, String... expected) {
+        assertChance(table, Either.left(item), item.toString(), expected);
+    }
+
+    private static void assertChance(LootTable table, TagKey<Item> tag, String... expected) {
+        assertChance(table, Either.right(tag), tag.location().toString(), expected);
+    }
+
+    private static void assertChance(LootTable table, Either<Item, TagKey<Item>> target, String name, String... expected) {
+        IDataNode node = NodeUtils.getLootTableNode(List.of(), UTILS, table, 1, List.of(), List.of());
+        List<IDataNode> found = new ArrayList<>();
+
+        collect(node, target, found);
+        assertEquals(1, found.size(), String.format("Nodes for %s", name));
+        assertEquals(List.of(expected), chanceLines(found.get(0)), String.format("Chance of %s", name));
+    }
+
+    private static void collect(IDataNode node, Either<Item, TagKey<Item>> target, List<IDataNode> found) {
+        if (node instanceof IItemNode itemNode && matches(itemNode.getItem(), target)) {
+            found.add(node);
+        }
+
+        if (node instanceof ListNode list) {
+            for (IDataNode child : list.nodes()) {
+                collect(child, target, found);
+            }
+        }
+    }
+
+    private static boolean matches(Either<ItemStack, TagKey<? extends ItemLike>> item, Either<Item, TagKey<Item>> target) {
+        Optional<ItemStack> stack = item.left();
+        Optional<TagKey<? extends ItemLike>> tag = item.right();
+
+        if (stack.isPresent()) {
+            return target.left().filter((i) -> stack.get().is(i)).isPresent();
+        }
+
+        return tag.isPresent() && target.right().filter((t) -> t.equals(tag.get())).isPresent();
+    }
+
+    @NotNull
+    private static List<String> chanceLines(IDataNode node) {
+        List<String> lines = TestUtils.toComponents(CoreTooltipUtils.toLines(node.getTooltip(), 0, true, TooltipStyle.DEFAULT, NumberOptions.DEFAULT))
+                .stream().map(TestUtils::componentToPlainString).toList();
+        List<String> chance = new ArrayList<>();
+
+        for (String line : lines) {
+            if (chance.isEmpty() && line.startsWith("Chance")) {
+                chance.add(line);
+            } else if (!chance.isEmpty() && line.startsWith(" ")) {
+                chance.add(line);
+            } else if (!chance.isEmpty()) {
+                break;
+            }
+        }
+
+        return chance;
+    }
+}

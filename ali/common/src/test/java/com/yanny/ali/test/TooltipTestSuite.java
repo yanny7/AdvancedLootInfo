@@ -90,7 +90,8 @@ import static org.mockito.Mockito.mock;
         GlobalLootModifierTest.class,
         ConfigTest.class,
         ValueCharacterizationTest.class,
-        EntryWeightTest.class
+        EntryWeightTest.class,
+        ChanceModelTest.class
 })
 public class TooltipTestSuite {
     public static IServerUtils UTILS;
