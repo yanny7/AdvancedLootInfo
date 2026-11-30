@@ -4,7 +4,6 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item kaleidoscope_cookery:oil x1
-      | Chance: 9.09%
       | Count: 1
       | ----- Predicates -----
       | Survives Explosion
@@ -13,7 +12,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 2
     ali:item kaleidoscope_cookery:oil x1
-      | Chance: 9.09%
       | Count: 1
       | ----- Predicates -----
       | Survives Explosion
@@ -22,7 +20,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 3
     ali:item kaleidoscope_cookery:oil x2
-      | Chance: 9.09%
       | Count: 2
       | ----- Predicates -----
       | Survives Explosion
@@ -31,7 +28,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 4
     ali:item kaleidoscope_cookery:oil x2
-      | Chance: 9.09%
       | Count: 2
       | ----- Predicates -----
       | Survives Explosion
@@ -40,7 +36,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 5
     ali:item kaleidoscope_cookery:oil x3
-      | Chance: 9.09%
       | Count: 3
       | ----- Predicates -----
       | Survives Explosion
@@ -49,7 +44,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 6
     ali:item kaleidoscope_cookery:oil x3
-      | Chance: 9.09%
       | Count: 3
       | ----- Predicates -----
       | Survives Explosion
@@ -58,7 +52,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 7
     ali:item kaleidoscope_cookery:oil x4
-      | Chance: 9.09%
       | Count: 4
       | ----- Predicates -----
       | Survives Explosion
@@ -67,7 +60,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 8
     ali:item kaleidoscope_cookery:oil x4
-      | Chance: 9.09%
       | Count: 4
       | ----- Predicates -----
       | Survives Explosion
@@ -76,7 +68,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 9
     ali:item kaleidoscope_cookery:oil x5
-      | Chance: 9.09%
       | Count: 5
       | ----- Predicates -----
       | Survives Explosion
@@ -85,7 +76,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 10
     ali:item kaleidoscope_cookery:oil x5
-      | Chance: 9.09%
       | Count: 5
       | ----- Predicates -----
       | Survives Explosion
@@ -94,7 +84,6 @@ ali:loot_table
       |   -> Properties:
       |     -> oil_count: 11
     ali:item kaleidoscope_cookery:oil x6
-      | Chance: 9.09%
       | Count: 6
       | ----- Predicates -----
       | Survives Explosion

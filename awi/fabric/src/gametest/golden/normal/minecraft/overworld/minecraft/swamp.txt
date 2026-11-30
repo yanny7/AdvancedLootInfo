@@ -311,7 +311,7 @@ awi:biome minecraft:swamp
       | Height: Ground or Water Surface
       awi:block minecraft:blue_orchid
     awi:placed_feature minecraft:patch_grass_normal
-      | Attempts Per Chunk: 5
+      | Attempts Per Chunk: 160
       | Height: Highest Block, Plants Included
       awi:block minecraft:short_grass
     awi:placed_feature minecraft:patch_dead_bush
@@ -319,11 +319,11 @@ awi:biome minecraft:swamp
       | Height: Highest Block, Plants Included
       awi:block minecraft:dead_bush
     awi:placed_feature minecraft:patch_waterlily
-      | Attempts Per Chunk: 4
+      | Attempts Per Chunk: 40
       | Height: Highest Block, Plants Included
       awi:block minecraft:lily_pad
     awi:placed_feature minecraft:brown_mushroom_swamp
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 192
       | Height: Ground or Water Surface
       awi:block minecraft:brown_mushroom
     awi:placed_feature minecraft:red_mushroom_swamp
@@ -357,7 +357,7 @@ awi:biome minecraft:swamp
       | Height: Ground or Water Surface
       awi:block minecraft:firefly_bush
     awi:placed_feature minecraft:patch_firefly_bush_near_water_swamp
-      | Attempts Per Chunk: 3
+      | Attempts Per Chunk: 60
       | Height: Ground or Water Surface
       awi:block minecraft:firefly_bush
     awi:placed_feature minecraft:seagrass_swamp

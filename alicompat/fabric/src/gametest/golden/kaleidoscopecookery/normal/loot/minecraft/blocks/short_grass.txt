@@ -23,9 +23,30 @@ ali:loot_table
     | Rolls: 1
     ali:empty
       | Drops nothing
-      | Chance: 33.33%
+      | Chance:
+      |   -> 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 100%
     ali:item kaleidoscope_cookery:tomato_seed x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -36,7 +57,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:chili_seed x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -47,7 +68,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:lettuce_seed x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -58,7 +79,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:wild_rice x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -73,9 +94,30 @@ ali:loot_table
     | Rolls: 1
     ali:empty
       | Drops nothing
-      | Chance: 33.33%
+      | Chance:
+      |   -> 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 95.83%
+      |     -> Breaker Equipment:
+      |       -> Equipment Slot: Head
+      |       -> Items:
+      |         -> Tag: kaleidoscope_cookery:straw_hat
+      |   -> otherwise 100%
     ali:item kaleidoscope_cookery:tomato_seed x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -86,7 +128,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:chili_seed x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -97,7 +139,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:lettuce_seed x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -108,7 +150,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:wild_rice x1-7
-      | Chance: 2.08%
+      | Chance: 4.17%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5

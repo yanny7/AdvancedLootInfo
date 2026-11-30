@@ -61,7 +61,7 @@ awi:biome minecraft:crimson_forest
       | Height: 4 to 123
       awi:block minecraft:lava
     awi:placed_feature minecraft:patch_fire
-      | Attempts Per Chunk: 0 to 5
+      | Attempts Per Chunk: 0 to 480
       | Height: 4 to 123
       awi:block minecraft:fire
     awi:placed_feature minecraft:glowstone_extra

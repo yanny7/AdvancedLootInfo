@@ -1,0 +1,26 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:stick x4
+      | Count: 4
+      | ----- Modifiers -----
+      | Set Count:
+      |   -> Count: 5
+      |   -> Add: False
+      | Limit Count:
+      |   -> Limit: 0 to 4
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:emerald x3
+      | Count: 3
+      | ----- Modifiers -----
+      | Set Count:
+      |   -> Count: 5
+      |   -> Add: False
+      | Limit Count:
+      |   -> Limit: 0 to 3
+      | Limit Count:
+      |   -> Limit: 0 to 4

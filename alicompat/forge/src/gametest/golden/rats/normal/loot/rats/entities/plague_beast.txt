@@ -3,20 +3,11 @@ ali:entity_loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
-    ali:item rats:filth x1
-      | Chance: 16.67%
-      |   -> Looting I: 23.33%
-      |   -> Looting II: 30%
-      |   -> Looting III: 36.67%
-      | Count: 1
-    ali:item rats:plague_leech x1
-      | Chance: 16.67%
-      |   -> Looting I: 23.33%
-      |   -> Looting II: 30%
-      |   -> Looting III: 36.67%
-      | Count: 1
     ali:item rats:rat_pelt x1-6
-      | Chance: 33.33%
+      | Chance: 58.33%
+      |   -> Looting I: 46.33%
+      |   -> Looting II: 37%
+      |   -> Looting III: 30.33%
       | Count: 1 to 3
       |   -> Looting I: 1 to 4  ~2 to 3 (33%)
       |   -> Looting II: 1 to 5  ~3 (33%)
@@ -25,6 +16,18 @@ ali:entity_loot_table
       | ----- Modifiers -----
       | Looting Enchant:
       |   -> Value: 0 to 1
+    ali:item rats:filth x1
+      | Chance: 20.83%
+      |   -> Looting I: 26.83%
+      |   -> Looting II: 31.5%
+      |   -> Looting III: 34.83%
+      | Count: 1
+    ali:item rats:plague_leech x1
+      | Chance: 20.83%
+      |   -> Looting I: 26.83%
+      |   -> Looting II: 31.5%
+      |   -> Looting III: 34.83%
+      | Count: 1
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

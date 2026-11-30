@@ -10,7 +10,6 @@ ali:entity_loot_table
     |   -> Luck 3: 4
     |   -> Luck 4: 5
     ali:item minecraft:emerald x1-5
-      | Chance: 50%
       | Count: max(0; U[1; 2])
       |   -> Looting LVL: max(0; U[1; 2]) + round(LVL × U[0; 1))
       |   -> Looting I: 1 to 3  ~2 (50%)
@@ -27,7 +26,6 @@ ali:entity_loot_table
       |   -> Enchantment: Looting
       |   -> Value: U[0; 1)
     ali:item immersiveengineering:shader_bag_immersiveengineering_masterwork x0-1
-      | Chance: 50%
       | Count: max(0; U[0; 1])
       | ----- Predicates -----
       | Killed by player

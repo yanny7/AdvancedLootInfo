@@ -134,15 +134,25 @@ public class PlacementSummaryTest {
     }
 
     @Test
-    public void testFirstCountAndHeightWin() {
+    public void testCountsMultiplyAndLastHeightWins() {
         PlacementSummary summary = PlacementSummaryUtils.summarize(UTILS, List.of(
                 CountPlacement.of(4),
                 CountPlacement.of(9),
-                HeightRangePlacement.uniform(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10)),
-                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR)
+                HeightmapPlacement.onHeightmap(Heightmap.Types.OCEAN_FLOOR),
+                HeightRangePlacement.uniform(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10))
         ), CTX);
 
-        assertEquals(constant(4), summary.count());
+        assertEquals(NumberExpr.mul(constant(4), constant(9)), summary.count());
+        assertEquals(uniformInt(0, 10), summary.height().height());
+    }
+
+    @Test
+    public void testThresholdFilterIsNoHeight() {
+        PlacementSummary summary = PlacementSummaryUtils.summarize(UTILS, List.of(
+                HeightRangePlacement.uniform(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10)),
+                SurfaceRelativeThresholdFilter.of(Heightmap.Types.OCEAN_FLOOR_WG, Integer.MIN_VALUE, -13)
+        ), CTX);
+
         assertEquals(uniformInt(0, 10), summary.height().height());
     }
 

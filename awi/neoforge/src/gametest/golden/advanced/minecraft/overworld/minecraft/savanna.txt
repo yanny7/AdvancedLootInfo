@@ -1529,7 +1529,7 @@ awi:biome minecraft:savanna
       awi:block minecraft:poppy
       awi:block minecraft:dandelion
     awi:placed_feature minecraft:patch_grass_savanna
-      | Attempts Per Chunk: 20
+      | Attempts Per Chunk: 640
       | Height: Highest Block, Plants Included
       | Configured Feature:
       |   -> Feature: minecraft:simple_block
@@ -1726,7 +1726,7 @@ awi:biome minecraft:savanna
       |               -> Offset: [0,-1,-1]
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       | Configured Feature:
       |   -> Feature: minecraft:simple_block

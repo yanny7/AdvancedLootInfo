@@ -1344,7 +1344,7 @@ awi:biome minecraft:cherry_grove
       |     -> Range: ≤ −13
       awi:block minecraft:glow_lichen
     awi:placed_feature minecraft:patch_tall_grass_2
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 0
@@ -1385,7 +1385,7 @@ awi:biome minecraft:cherry_grove
       |       -> Tag: minecraft:air
       awi:block minecraft:tall_grass
     awi:placed_feature minecraft:patch_grass_plain
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 32
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 5
@@ -1421,7 +1421,7 @@ awi:biome minecraft:cherry_grove
       |       -> Tag: minecraft:air
       awi:block minecraft:short_grass
     awi:placed_feature minecraft:flower_cherry
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 5

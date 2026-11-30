@@ -17,7 +17,6 @@ ali:loot_table
       |         -> pebbles: 1
       |   -> otherwise 1
       | ----- Modifiers -----
-      | Explosion Decay
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
@@ -34,4 +33,5 @@ ali:loot_table
       |       -> Block: Depthrock Pebbles
       |       -> Properties:
       |         -> pebbles: 2
+      | Explosion Decay
       | Explosion Decay

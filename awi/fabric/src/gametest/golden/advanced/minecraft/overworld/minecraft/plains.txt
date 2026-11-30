@@ -1288,7 +1288,7 @@ awi:biome minecraft:plains
       |     -> Range: ≤ −13
       awi:block minecraft:glow_lichen
     awi:placed_feature minecraft:patch_tall_grass_2
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 0
@@ -1535,7 +1535,7 @@ awi:biome minecraft:plains
       awi:block minecraft:oak_log
       awi:block minecraft:oak_leaves
     awi:placed_feature minecraft:flower_plains
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 64
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 15
@@ -1594,7 +1594,7 @@ awi:biome minecraft:plains
       awi:block minecraft:oxeye_daisy
       awi:block minecraft:cornflower
     awi:placed_feature minecraft:patch_grass_plain
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 32
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 5
@@ -1796,7 +1796,7 @@ awi:biome minecraft:plains
       |               -> Offset: [0,-1,-1]
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       | Configured Feature:
       |   -> Feature: minecraft:simple_block

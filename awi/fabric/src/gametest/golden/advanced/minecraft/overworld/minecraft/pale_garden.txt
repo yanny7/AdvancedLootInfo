@@ -1570,7 +1570,7 @@ awi:biome minecraft:pale_garden
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:closed_eyeblossom
     awi:placed_feature minecraft:patch_grass_forest
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 64
       | Height: Highest Block, Plants Included
       | Configured Feature:
       |   -> Feature: minecraft:simple_block
@@ -1705,7 +1705,7 @@ awi:biome minecraft:pale_garden
       |               -> Offset: [0,-1,-1]
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       | Configured Feature:
       |   -> Feature: minecraft:simple_block
