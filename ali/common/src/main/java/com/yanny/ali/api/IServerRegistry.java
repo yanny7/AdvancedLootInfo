@@ -36,6 +36,10 @@ public interface IServerRegistry extends ICoreServerRegistry<IServerUtils> {
 
     <T extends LootPoolEntryContainer> void registerEntryChildren(Class<T> type, BiFunction<IServerUtils, T, List<LootPoolEntryContainer>> children);
 
+    <T extends LootPoolEntryContainer> void registerEntryExpander(Class<T> type, EntryExpander<T> expander);
+
+    <T extends LootItemCondition> void registerConditionProbability(Class<T> type, BiFunction<IServerUtils, T, Prob> probability);
+
     <T extends LootPoolEntryContainer> void registerEntryTooltip(Class<T> type, BiFunction<IServerUtils, T, TooltipBuilder> getter);
 
     <T extends LootItemFunction> void registerFunctionTooltip(Class<T> type, BiFunction<IServerUtils, T, TooltipBuilder> getter);
@@ -79,6 +83,11 @@ public interface IServerRegistry extends ICoreServerRegistry<IServerUtils> {
     void registerTrades(ResourceLocation traderId, EntityType<?> entityType, Supplier<Int2ObjectMap<VillagerTrades.ItemListing[]>> itemListings, IntFunction<TradeLevelInfo> levelInfo);
 
     void registerTradeOverride(BiFunction<IServerUtils, ResourceLocation, @Nullable Int2ObjectMap<TradeLevel>> override);
+
+    @FunctionalInterface
+    interface EntryExpander<T extends LootPoolEntryContainer> {
+        LootModel expand(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions);
+    }
 
     @FunctionalInterface
     interface EntryFactory<T extends LootPoolEntryContainer> {

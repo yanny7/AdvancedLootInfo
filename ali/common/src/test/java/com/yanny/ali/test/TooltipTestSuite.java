@@ -10,6 +10,8 @@ import com.yanny.aci.tooltip.TooltipNodePalette;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerRegistry;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.configuration.AliConfig;
 import com.yanny.ali.datagen.LanguageHolder;
 import com.yanny.ali.manager.PluginManager;
@@ -91,7 +93,8 @@ import static org.mockito.Mockito.mock;
         ConfigTest.class,
         ValueCharacterizationTest.class,
         EntryWeightTest.class,
-        ChanceModelTest.class
+        ChanceModelTest.class,
+        ChanceEvaluatorTest.class
 })
 public class TooltipTestSuite {
     public static IServerUtils UTILS;
@@ -186,6 +189,18 @@ public class TooltipTestSuite {
             @Override
             public <T extends LootPoolEntryContainer> List<LootPoolEntryContainer> getEntryChildren(IServerUtils utils, T entry) {
                 return PluginManager.getInstance().serverRegistry.getEntryChildren(utils, entry);
+            }
+
+            @NotNull
+            @Override
+            public <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+                return PluginManager.getInstance().serverRegistry.expandEntry(utils, entry, functions, conditions);
+            }
+
+            @NotNull
+            @Override
+            public <T extends LootItemCondition> Prob getConditionProbability(IServerUtils utils, T condition) {
+                return PluginManager.getInstance().serverRegistry.getConditionProbability(utils, condition);
             }
 
             @NotNull

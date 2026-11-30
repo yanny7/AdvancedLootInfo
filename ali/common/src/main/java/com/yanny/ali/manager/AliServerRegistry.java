@@ -63,6 +63,8 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     // converters
     private final ManagedRegistry<Class<?>, NumberConverter<IServerUtils, LootPoolEntryContainer>> entryWeights = registerClassKeyed("entry weights", true, ClassKeyedMap::new, null);
     private final ManagedRegistry<Class<?>, BiFunction<IServerUtils, LootPoolEntryContainer, List<LootPoolEntryContainer>>> entryChildren = registerClassKeyed("entry children", false, ClassKeyedMap::new, null);
+    private final ManagedRegistry<Class<?>, EntryExpander<?>> entryExpanders = registerClassKeyed("entry expanders", false, HashMap::new, null);
+    private final ManagedRegistry<Class<?>, BiFunction<IServerUtils, LootItemCondition, Prob>> conditionProbabilities = registerClassKeyed("condition probabilities", false, HashMap::new, null);
     private final ManagedRegistry<Class<?>, NumberConverter<IServerUtils, NumberProvider>> numberConverters = registerClassKeyed("number converters", true, HashMap::new, Registry.LOOT_NUMBER_PROVIDER_TYPE);
     private final ManagedRegistry<Class<?>, NumberConverter<IServerUtils, NumberProvider>> intNumberConverters = registerClassKeyed("int number converters", false, HashMap::new, null);
     // listings
@@ -154,6 +156,16 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     @Override
     public <T extends LootPoolEntryContainer> void registerEntryChildren(Class<T> type, BiFunction<IServerUtils, T, List<LootPoolEntryContainer>> children) {
         entryChildren.put(type, (u, e) -> children.apply(u, type.cast(e)));
+    }
+
+    @Override
+    public <T extends LootPoolEntryContainer> void registerEntryExpander(Class<T> type, EntryExpander<T> expander) {
+        entryExpanders.put(type, expander);
+    }
+
+    @Override
+    public <T extends LootItemCondition> void registerConditionProbability(Class<T> type, BiFunction<IServerUtils, T, Prob> probability) {
+        conditionProbabilities.put(type, (u, c) -> probability.apply(u, type.cast(c)));
     }
 
     @Override
@@ -296,6 +308,34 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         return entryFactories.get(type.getClass())
                 .<EntryFactory<T>>map((factory) -> (u, e, c, s, l, f, o) -> guarded("entry", e, () -> ((EntryFactory<T>) factory).create(u, e, c, s, l, f, o), () -> missing.create(u, e, c, s, l, f, o)))
                 .orElse(missing);
+    }
+
+    @NotNull
+    @Override
+    public <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        Supplier<LootModel> missing = () -> new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(entry.conditions)), NumberExpr.constant(0), 1,
+                (chance) -> new MissingNode(MissingTooltipUtils.getMissingEntryTooltip(utils, entry).build()));
+
+        //noinspection unchecked
+        return entryExpanders.get(entry.getClass())
+                .map((expander) -> guarded("entry", entry, () -> ((EntryExpander<T>) expander).expand(utils, entry, functions, conditions), missing))
+                .orElseGet(missing);
+    }
+
+    @NotNull
+    @Override
+    public <T extends LootItemCondition> Prob getConditionProbability(IServerUtils utils, T condition) {
+        List<LootItemCondition> leaves = unwrapCondition(utils, condition);
+
+        if (leaves.size() != 1 || leaves.get(0) != condition) {
+            return Prob.and(leaves.stream().map((c) -> getConditionProbability(utils, c)).toList());
+        }
+
+        Supplier<Prob> atom = () -> Prob.atom(utils.getConditionTooltip(utils, condition).build());
+
+        return conditionProbabilities.get(condition.getClass())
+                .map((p) -> guarded("condition probability", condition, () -> p.apply(utils, condition), atom))
+                .orElseGet(atom);
     }
 
     @NotNull

@@ -643,6 +643,11 @@ public class NodeUtils {
     }
 
     @NotNull
+    public static Prob getProbability(IServerUtils utils, List<LootItemCondition> conditions) {
+        return Prob.and(conditions.stream().map((c) -> utils.getConditionProbability(utils, c)).toList());
+    }
+
+    @NotNull
     public static NumberExpr getTotalWeight(IServerUtils utils, List<LootPoolEntryContainer> entries, List<TooltipNode> conditions) {
         NumberExpr sum = NumberExpr.constant(0);
 

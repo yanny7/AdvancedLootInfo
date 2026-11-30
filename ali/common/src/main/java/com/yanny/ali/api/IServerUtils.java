@@ -36,6 +36,12 @@ public interface IServerUtils extends ICoreServerUtils<IServerUtils>, ICommonUti
     <T extends LootPoolEntryContainer> List<LootPoolEntryContainer> getEntryChildren(IServerUtils utils, T entry);
 
     @NotNull
+    <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions);
+
+    @NotNull
+    <T extends LootItemCondition> Prob getConditionProbability(IServerUtils utils, T condition);
+
+    @NotNull
     <T extends LootPoolEntryContainer> TooltipBuilder getEntryTooltip(IServerUtils utils, T entry);
 
     @NotNull
