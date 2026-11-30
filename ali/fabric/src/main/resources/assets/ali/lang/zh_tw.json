@@ -172,7 +172,7 @@
   "ali.number.var.enchantment_level": "LVL",
   "ali.number.var.enchantment_level.desc": "附魔等級",
   "ali.number.var.enchantment_level.row": "附魔等級 %s",
-  "ali.number.var.environment_attribute": "env(%s)(環境屬性)",
+  "ali.number.var.environment_attribute": "環境屬性(%s)",
   "ali.number.var.environment_attribute.desc": "環境屬性 \"%s\"",
   "ali.number.var.luck": "幸運值",
   "ali.number.var.luck.desc": "幸運值",
