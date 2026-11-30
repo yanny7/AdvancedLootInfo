@@ -4,7 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item kaleidoscope_cookery:tomato_seed x1-7
-      | Chance: 1.56%
+      | Chance: 12.5%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -15,7 +15,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:chili_seed x1-7
-      | Chance: 1.56%
+      | Chance: 12.5%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -26,7 +26,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:lettuce_seed x1-7
-      | Chance: 1.56%
+      | Chance: 12.5%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -37,7 +37,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:wild_rice x1-7
-      | Chance: 1.56%
+      | Chance: 12.5%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -48,7 +48,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item kaleidoscope_cookery:tea_seed x1-7
-      | Chance: 1.56%
+      | Chance: 12.5%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -59,7 +59,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item minecraft:beetroot_seeds x1-7
-      | Chance: 0.25%
+      | Chance: 2%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -70,7 +70,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item minecraft:pumpkin_seeds x1-7
-      | Chance: 0.25%
+      | Chance: 2%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
@@ -81,7 +81,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: kaleidoscope_cookery:straw_hat
     ali:item minecraft:melon_seeds x1-7
-      | Chance: 0.25%
+      | Chance: 2%
       | Count: 1
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5

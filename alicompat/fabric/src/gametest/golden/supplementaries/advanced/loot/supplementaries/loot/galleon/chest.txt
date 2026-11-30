@@ -36,37 +36,72 @@ ali:loot_table
     | Rolls: 2 to 4
     ali:empty
       | Drops nothing
-      | Chance: 25.81%
+      | Chance:
+      |   -> 30.77%
+      |     -> Data Conditions
+      |   -> otherwise 30.77%
+      |     -> Data Conditions
+      |   -> otherwise 29.63%
+      |     -> Data Conditions
+      |   -> otherwise 33.33%
     ali:item minecraft:slime_ball x1-2
-      | Chance: 9.68%
+      | Chance:
+      |   -> 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.11%
+      |     -> Data Conditions
+      |   -> otherwise 12.5%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:emerald x1-3
-      | Chance: 9.68%
+      | Chance:
+      |   -> 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.11%
+      |     -> Data Conditions
+      |   -> otherwise 12.5%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 9.68%
+      | Chance:
+      |   -> 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.11%
+      |     -> Data Conditions
+      |   -> otherwise 12.5%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:golden_carrot x1-3
-      | Chance: 9.68%
+      | Chance:
+      |   -> 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.54%
+      |     -> Data Conditions
+      |   -> otherwise 11.11%
+      |     -> Data Conditions
+      |   -> otherwise 12.5%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item supplementaries:candy x2-4
-      | Chance: 9.68%
+      | Chance: 11.11%
       | Count: max(0; U[2; 4])
       | ----- Predicates -----
       | Data Conditions
@@ -74,8 +109,28 @@ ali:loot_table
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
+    ali:item minecraft:bucket x1
+      | Chance:
+      |   -> 7.69%
+      |     -> Data Conditions
+      |   -> otherwise 7.69%
+      |     -> Data Conditions
+      |   -> otherwise 7.41%
+      |     -> Data Conditions
+      |   -> otherwise 8.33%
+      | Count: 1
+    ali:item minecraft:book x1
+      | Chance:
+      |   -> 7.69%
+      |     -> Data Conditions
+      |   -> otherwise 7.69%
+      |     -> Data Conditions
+      |   -> otherwise 7.41%
+      |     -> Data Conditions
+      |   -> otherwise 8.33%
+      | Count: 1
     ali:item supplementaries:bomb x1-2
-      | Chance: 6.45%
+      | Chance: 7.69%
       | Count: max(0; U[1; 2])
       | ----- Predicates -----
       | Data Conditions
@@ -84,7 +139,7 @@ ali:loot_table
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item supplementaries:cannonball x1-2
-      | Chance: 6.45%
+      | Chance: 7.69%
       | Count: max(0; U[1; 2])
       | ----- Predicates -----
       | Data Conditions
@@ -92,20 +147,19 @@ ali:loot_table
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
-    ali:item minecraft:bucket x1
-      | Chance: 6.45%
-      | Count: 1
-    ali:item minecraft:book x1
-      | Chance: 6.45%
-      | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 6
     ali:empty
       | Drops nothing
-      | Chance: 21.43%
+      | Chance:
+      |   -> 22.06%
+      |     -> Data Conditions
+      |   -> otherwise 25%
+      |     -> Data Conditions
+      |   -> otherwise 25.86%
     ali:item supplementaries:rope x2-5
-      | Chance: 14.29%
+      | Chance: 14.71%
       | Count: max(0; U[2; 5])
       | ----- Predicates -----
       | Data Conditions
@@ -114,65 +168,115 @@ ali:loot_table
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item minecraft:gold_nugget x3-6
-      | Chance: 11.43%
+      | Chance:
+      |   -> 11.76%
+      |     -> Data Conditions
+      |   -> otherwise 13.33%
+      |     -> Data Conditions
+      |   -> otherwise 13.79%
       | Count: max(0; U[3; 6])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:arrow x2-4
-      | Chance: 8.57%
+      | Chance:
+      |   -> 8.82%
+      |     -> Data Conditions
+      |   -> otherwise 10%
+      |     -> Data Conditions
+      |   -> otherwise 10.34%
       | Count: max(0; U[2; 4])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:feather x3-6
-      | Chance: 8.57%
+      | Chance:
+      |   -> 8.82%
+      |     -> Data Conditions
+      |   -> otherwise 10%
+      |     -> Data Conditions
+      |   -> otherwise 10.34%
       | Count: max(0; U[3; 6])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:string x2-5
-      | Chance: 7.14%
+      | Chance:
+      |   -> 7.35%
+      |     -> Data Conditions
+      |   -> otherwise 8.33%
+      |     -> Data Conditions
+      |   -> otherwise 8.62%
       | Count: max(0; U[2; 5])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item minecraft:paper x2-5
-      | Chance: 5.71%
+      | Chance:
+      |   -> 5.88%
+      |     -> Data Conditions
+      |   -> otherwise 6.67%
+      |     -> Data Conditions
+      |   -> otherwise 6.9%
       | Count: max(0; U[2; 5])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item minecraft:gunpowder x1-3
-      | Chance: 5.71%
+      | Chance:
+      |   -> 5.88%
+      |     -> Data Conditions
+      |   -> otherwise 6.67%
+      |     -> Data Conditions
+      |   -> otherwise 6.9%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:bread x1
-      | Chance: 4.29%
+      | Chance:
+      |   -> 4.41%
+      |     -> Data Conditions
+      |   -> otherwise 5%
+      |     -> Data Conditions
+      |   -> otherwise 5.17%
       | Count: 1
     ali:item minecraft:coal x2-5
-      | Chance: 4.29%
+      | Chance:
+      |   -> 4.41%
+      |     -> Data Conditions
+      |   -> otherwise 5%
+      |     -> Data Conditions
+      |   -> otherwise 5.17%
       | Count: max(0; U[2; 5])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
-    ali:item minecraft:melon_seeds x1
-      | Chance: 2.86%
-      | Count: 1
-    ali:item minecraft:pumpkin_seeds x1
-      | Chance: 2.86%
-      | Count: 1
     ali:item supplementaries:flax_seeds x1
-      | Chance: 2.86%
+      | Chance: 3.33%
       | Count: 1
       | ----- Predicates -----
       | Data Conditions
+    ali:item minecraft:melon_seeds x1
+      | Chance:
+      |   -> 2.94%
+      |     -> Data Conditions
+      |   -> otherwise 3.33%
+      |     -> Data Conditions
+      |   -> otherwise 3.45%
+      | Count: 1
+    ali:item minecraft:pumpkin_seeds x1
+      | Chance:
+      |   -> 2.94%
+      |     -> Data Conditions
+      |   -> otherwise 3.33%
+      |     -> Data Conditions
+      |   -> otherwise 3.45%
+      | Count: 1

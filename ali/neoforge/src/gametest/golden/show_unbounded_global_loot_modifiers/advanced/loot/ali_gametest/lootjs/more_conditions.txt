@@ -1,0 +1,35 @@
+ali:loot_table
+  | Selects all entries
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:cod x1
+      | Count: 1
+  ali:item minecraft:coal x1
+    | Chance: 50%
+    | Count: 1
+    | ----- Predicates -----
+    | All Of:
+    |   -> Random Chance:
+    |     -> Chance: 0.5
+    |   -> Killed by player
+  ali:item minecraft:lapis_lazuli x1
+    | Chance: 10%
+    |   -> Fortune LVL: [10%][LVL] | [30%][LVL − 1] | 0%
+    |   -> Fortune I: 30%
+    |   -> Fortune II: 0%
+    |   -> Fortune III: 0%
+    | Count: 1
+    | ----- Predicates -----
+    | Random Chance With Enchanted Bonus:
+    |   -> Chance: 0.1
+    |     -> Fortune LVL: [0.1][LVL] | [0.3][LVL − 1] | 0
+    |     -> Fortune I: 0.3
+    |     -> Fortune II: 0
+    |     -> Fortune III: 0
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1
+    | ----- Predicates -----
+    | Random Chance:
+    |   -> Chance: 0.01

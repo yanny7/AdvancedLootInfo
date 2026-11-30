@@ -297,7 +297,7 @@ awi:biome minecraft:sparse_jungle
       awi:block minecraft:poppy
       awi:block minecraft:dandelion
     awi:placed_feature minecraft:patch_grass_jungle
-      | Attempts Per Chunk: 25
+      | Attempts Per Chunk: 800
       | Height: Highest Block, Plants Included
       awi:block minecraft:short_grass
       awi:block minecraft:fern
@@ -322,7 +322,7 @@ awi:biome minecraft:sparse_jungle
       | Height: Ground or Water Surface
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_firefly_bush_near_water
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 40
       | Height: Ground or Water Surface, Below Leaves
       awi:block minecraft:firefly_bush
     awi:placed_feature minecraft:vines

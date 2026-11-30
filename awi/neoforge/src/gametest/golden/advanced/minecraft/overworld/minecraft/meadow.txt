@@ -1344,7 +1344,7 @@ awi:biome minecraft:meadow
       |     -> Range: ≤ −13
       awi:block minecraft:glow_lichen
     awi:placed_feature minecraft:patch_tall_grass_2
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 96
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 0
@@ -1385,7 +1385,7 @@ awi:biome minecraft:meadow
       |       -> Tag: minecraft:air
       awi:block minecraft:tall_grass
     awi:placed_feature minecraft:patch_grass_meadow
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 16
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 5
@@ -1602,7 +1602,7 @@ awi:biome minecraft:meadow
       awi:block minecraft:birch_log
       awi:block minecraft:birch_leaves
     awi:placed_feature minecraft:wildflowers_meadow
-      | Attempts Per Chunk: ? (minecraft:noise_threshold_count)
+      | Attempts Per Chunk: ? (minecraft:noise_threshold_count) × 8
       |   -> Noise Threshold Count Placement:
       |     -> Noise Level: -0.8
       |     -> Below Noise: 5

@@ -1,41 +1,65 @@
 package com.yanny.ali.configuration;
 
+import com.google.gson.JsonElement;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.DataResult;
+import com.mojang.serialization.DynamicOps;
+import com.mojang.serialization.JsonOps;
+import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.configuration.ConfigCodecs;
 import com.yanny.ali.Utils;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
+import net.minecraft.util.ExtraCodecs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.crafting.Ingredient;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+import org.slf4j.Logger;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 import java.util.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
 
 public abstract class LootCategory<T> {
+    private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
     protected static final Codec<Pattern> PATTERN_CODEC = Codec.STRING.comapFlatMap(LootCategory::compile, Pattern::pattern);
 
     private final Identifier key;
-    private final Item icon;
+    private final Identifier iconId;
     private final Type type;
     private final boolean hide;
-    private final List<Ingredient> catalysts;
+    @Nullable
+    private List<JsonElement> catalystJson;
+    @Nullable
+    private Item icon;
+    @Nullable
+    private List<Ingredient> catalysts;
 
     public LootCategory(Identifier key, Item icon, Type type, boolean hide, List<Ingredient> catalysts) {
         this.key = key;
-        this.icon = icon;
+        this.iconId = BuiltInRegistries.ITEM.getKey(icon);
         this.type = type;
         this.hide = hide;
+        this.icon = icon;
         this.catalysts = catalysts;
+    }
+
+    protected LootCategory(Identifier key, Identifier iconId, Type type, boolean hide, List<JsonElement> catalystJson) {
+        this.key = key;
+        this.iconId = iconId;
+        this.type = type;
+        this.hide = hide;
+        this.catalystJson = List.copyOf(catalystJson);
     }
 
     public abstract boolean validate(T t);
 
     @NotNull
-    protected static Codec<List<Ingredient>> catalysts() {
-        return lenientList(Ingredient.CODEC, "catalysts");
+    protected static Codec<List<JsonElement>> catalysts() {
+        return lenientList(ExtraCodecs.JSON, "catalysts");
     }
 
     private static DataResult<Pattern> compile(String regex) {
@@ -70,7 +94,19 @@ public abstract class LootCategory<T> {
         return key;
     }
 
+    public Identifier getIconId() {
+        return iconId;
+    }
+
     public Item getIcon() {
+        if (icon == null) {
+            if (!BuiltInRegistries.ITEM.containsKey(iconId)) {
+                LOGGER.warn("Unknown icon '{}' of category {}", iconId, key);
+            }
+
+            icon = BuiltInRegistries.ITEM.getValue(iconId);
+        }
+
         return icon;
     }
 
@@ -82,7 +118,29 @@ public abstract class LootCategory<T> {
         return hide;
     }
 
+    public List<JsonElement> getCatalystJson() {
+        if (catalystJson == null) {
+            catalystJson = Objects.requireNonNull(catalysts).stream().map((c) -> Ingredient.CODEC.encodeStart(JsonOps.INSTANCE, c).getOrThrow()).toList();
+        }
+
+        return catalystJson;
+    }
+
     public List<Ingredient> getCatalysts() {
+        if (catalysts == null) {
+            List<Ingredient> list = new ArrayList<>();
+            DynamicOps<JsonElement> ops = ConfigUtils.ops();
+
+            for (JsonElement json : Objects.requireNonNull(catalystJson)) {
+                DataResult<Ingredient> result = Ingredient.CODEC.parse(ops, json);
+
+                result.result().ifPresentOrElse(list::add, () -> LOGGER.warn("Ignoring invalid catalyst {} of category {}: {}", json, key,
+                        result.error().map(DataResult.Error::message).orElse("")));
+            }
+
+            catalysts = List.copyOf(list);
+        }
+
         return catalysts;
     }
 

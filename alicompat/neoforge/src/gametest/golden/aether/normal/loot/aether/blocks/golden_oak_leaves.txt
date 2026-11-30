@@ -49,8 +49,8 @@ ali:loot_table
       |           -> Enchantment: Silk Touch
       |           -> Level: ≥ 1
       | ----- Modifiers -----
-      | Double Drops
       | Explosion Decay
+      | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

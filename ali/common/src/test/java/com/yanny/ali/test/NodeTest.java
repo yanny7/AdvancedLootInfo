@@ -5,6 +5,7 @@ import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IClientUtils;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IOperation;
+import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
@@ -15,17 +16,23 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.EnchantmentTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.storage.loot.IntRange;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.EnchantedCountIncreaseFunction;
+import net.minecraft.world.level.storage.loot.functions.LimitCount;
+import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.BonusLevelTableCondition;
 import net.minecraft.world.level.storage.loot.predicates.ExplosionCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemKilledByPlayerCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -67,6 +74,31 @@ public class NodeTest {
                 "Enchanted Count Increase:",
                 "  -> Enchantment: minecraft:looting",
                 "  -> Count: 0 to 1"
+        ));
+    }
+
+    @Test
+    public void testFunctionsApplyFromEntryToTable() {
+        LootPool pool = LootPool.lootPool()
+                .add(LootItem.lootTableItem(Items.STRING).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3))))
+                .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2), true))
+                .build();
+        LootItemFunction tableFunction = LimitCount.limitCount(IntRange.upperBound(2)).build();
+        LootPoolNode node = NodeUtils.getLootPoolNode(UTILS, pool, NumberExpr.constant(1), List.of(), List.of(tableFunction), List.of());
+
+        Assertions.assertEquals(List.of(SetItemCountFunction.class, SetItemCountFunction.class, LimitCount.class),
+                ((ItemNode) node.nodes().get(0)).getFunctions().stream().map(Object::getClass).toList());
+        assertTooltip(node.nodes().get(0).getTooltip(), List.of(
+                "Count: 2",
+                "----- Modifiers -----",
+                "Set Count:",
+                "  -> Count: 1 to 3",
+                "  -> Add: False",
+                "Set Count:",
+                "  -> Count: 2",
+                "  -> Add: True",
+                "Limit Count:",
+                "  -> Limit: ≤ 2"
         ));
     }
 
@@ -182,6 +214,16 @@ public class NodeTest {
 
         Assertions.assertEquals(List.of(ReferenceNode.ID), ids(child(table, 0)));
         Assertions.assertEquals(List.of(MissingNode.ID), ids(child(child(table, 0), 0)));
+    }
+
+    @Test
+    public void testReplaceWithNothingRemoves() {
+        LootTableNode table = table(pool(item(Items.DIAMOND)), pool(item(Items.DIAMOND), item(Items.EMERALD)));
+
+        NodeUtils.processOperations(List.of(new IOperation.ReplaceOperation((i) -> i.is(Items.DIAMOND), (n) -> List.of())), table);
+
+        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
+        Assertions.assertEquals(List.of(ItemNode.ID), ids(child(table, 0)));
     }
 
     @Test

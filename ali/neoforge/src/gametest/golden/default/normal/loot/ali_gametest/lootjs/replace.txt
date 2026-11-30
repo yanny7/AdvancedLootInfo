@@ -4,10 +4,11 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     lootjs:item_stack minecraft:gold_ingot x1
-      | Count: 1
-    lootjs:item_stack minecraft:emerald x1
-      | Chance: 50%
+      | Chance: 41.67%
       | Count: 1
     ali:item minecraft:apple x1
-      | Chance: 33.33%
+      | Chance: 41.67%
+      | Count: 1
+    lootjs:item_stack minecraft:emerald x1
+      | Chance: 16.67%
       | Count: 1

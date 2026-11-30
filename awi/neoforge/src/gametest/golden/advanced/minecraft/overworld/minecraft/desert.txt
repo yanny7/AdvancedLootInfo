@@ -1495,7 +1495,7 @@ awi:biome minecraft:desert
       awi:block minecraft:short_dry_grass
       awi:block minecraft:tall_dry_grass
     awi:placed_feature minecraft:patch_dead_bush_2
-      | Attempts Per Chunk: 2
+      | Attempts Per Chunk: 8
       | Height: Highest Block, Plants Included
       | Configured Feature:
       |   -> Feature: minecraft:simple_block

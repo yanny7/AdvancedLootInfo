@@ -121,7 +121,6 @@ public final class FeatureBytecodeScanner {
     /** Method keys reached from a call site that runs regardless of any config-dependent test. */
     private final Set<String> reachedUnguarded = new HashSet<>();
 
-    /** Two leading package segments of the scanned class, see {@link #shouldRecurse}. */
     private String rootPkg;
 
     /** Key of the method being analyzed, so a parameter can be matched against {@link #parameterCandidates}. */
@@ -1453,14 +1452,6 @@ public final class FeatureBytecodeScanner {
         }
     }
 
-    /**
-     * Whether a call is followed transitively.
-     *
-     * <p><b>The {@code rootPkg} clause must not be narrowed.</b> Under production (intermediary) mappings every
-     * Minecraft class is flat {@code net/minecraft/class_NNNN}, so the two explicit package prefixes match
-     * <i>nothing</i> there and only {@code rootPkg} keeps the walk alive. Those prefixes apply on loaders that keep
-     * Mojang package names, and tests run against named mappings, so they cannot catch that regression.
-     */
     private boolean shouldRecurse(String owner) {
         return owner.startsWith("net/minecraft/world/level/levelgen/")
                 || owner.startsWith("net/minecraft/world/level/block/")
