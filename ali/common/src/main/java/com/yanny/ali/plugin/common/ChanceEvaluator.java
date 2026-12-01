@@ -26,6 +26,8 @@ public final class ChanceEvaluator {
     private final List<NumberExpr.Var> variables = new ArrayList<>();
     private final Map<LootModel, Prob> paths = new IdentityHashMap<>();
     private final Map<LootModel, Set<TooltipNode>> owned = new IdentityHashMap<>();
+    private final Map<LootModel, Set<TooltipNode>> events = new IdentityHashMap<>();
+    private final Map<LootModel, Set<TooltipNode>> reachable = new IdentityHashMap<>();
     private final Map<LootModel, Set<TooltipNode>> siblings = new IdentityHashMap<>();
     private final Map<LootModel, List<Step>> steps = new IdentityHashMap<>();
     private final Map<Key, Map<LootModel, Double>> evaluated = new HashMap<>();
@@ -35,7 +37,7 @@ public final class ChanceEvaluator {
 
     private ChanceEvaluator(LootModel.Table table) {
         this.table = table;
-        collectTable(table, List.of(), List.of(), List.of());
+        collectTable(table, List.of(), List.of(), List.of(), Set.of());
 
         for (LootModel target : paths.keySet()) {
             results.put(target, result(target, 1));
@@ -58,7 +60,7 @@ public final class ChanceEvaluator {
         return Collections.unmodifiableMap(new ChanceEvaluator(table).results);
     }
 
-    private void collectTable(LootModel.Table table, List<Prob> path, List<Object> chain, List<Step> preceding) {
+    private void collectTable(LootModel.Table table, List<Prob> path, List<Object> chain, List<Step> preceding, Set<TooltipNode> outer) {
         for (LootModel.Pool pool : table.pools()) {
             collectProb(pool.guard());
 
@@ -66,34 +68,39 @@ public final class ChanceEvaluator {
             List<Object> poolChain = append(chain, pool);
 
             Set<TooltipNode> poolAtoms = new LinkedHashSet<>();
+            Set<TooltipNode> reach = new LinkedHashSet<>(outer);
 
             pool.entries().forEach((e) -> poolAtoms(e, poolAtoms));
+            reach.addAll(poolAtoms);
 
             for (LootModel entry : pool.entries()) {
-                collectEntry(entry, poolPath, poolChain, preceding, poolAtoms, List.of());
+                collectEntry(entry, poolPath, poolChain, preceding, poolAtoms, reach, List.of(), false);
             }
         }
     }
 
-    private void collectEntry(LootModel entry, List<Prob> path, List<Object> chain, List<Step> preceding, Set<TooltipNode> poolAtoms, List<Prob> modifiers) {
+    private void collectEntry(LootModel entry, List<Prob> path, List<Object> chain, List<Step> preceding, Set<TooltipNode> poolAtoms, Set<TooltipNode> reach,
+                              List<Prob> modifiers, boolean effect) {
         collectProb(entry.guard());
 
         List<Prob> entryPath = append(path, entry.guard());
         List<Object> entryChain = append(chain, entry);
 
-        if (entry instanceof LootModel.Leaf leaf) {
-            collectVariables(leaf.weight());
-            paths.put(leaf, Prob.and(entryPath));
-            owned.put(leaf, atomsIn(concat(guards(entryChain), modifiers)));
-            steps.put(leaf, steps(entryChain, preceding));
-            siblings.put(leaf, poolAtoms);
-        } else if (entry instanceof LootModel.SubTable subTable) {
-            collectVariables(subTable.weight());
-            paths.put(subTable, Prob.and(entryPath));
-            owned.put(subTable, atomsIn(concat(guards(entryChain), modifiers)));
-            steps.put(subTable, steps(entryChain, preceding));
-            siblings.put(subTable, poolAtoms);
-            collectTable(subTable.table(), entryPath, entryChain, preceding);
+        if (entry instanceof LootModel.Leaf || entry instanceof LootModel.SubTable) {
+            Set<TooltipNode> targetReach = new LinkedHashSet<>(reach);
+
+            atomsIn(Prob.and(entryPath), targetReach);
+            collectVariables(entry instanceof LootModel.Leaf leaf ? leaf.weight() : ((LootModel.SubTable) entry).weight());
+            paths.put(entry, Prob.and(entryPath));
+            owned.put(entry, atomsIn(guards(effect ? chain : entryChain)));
+            events.put(entry, atomsIn(effect ? append(modifiers, entry.guard()) : modifiers));
+            reachable.put(entry, targetReach);
+            steps.put(entry, steps(entryChain, preceding));
+            siblings.put(entry, poolAtoms);
+
+            if (entry instanceof LootModel.SubTable subTable) {
+                collectTable(subTable.table(), entryPath, entryChain, preceding, targetReach);
+            }
         } else if (entry instanceof LootModel.Composite composite) {
             List<LootModel> children = composite.children();
 
@@ -115,7 +122,8 @@ public final class ChanceEvaluator {
                     }
                 }
 
-                collectEntry(children.get(i), childPath, entryChain, childPreceding, poolAtoms, childModifiers);
+                collectEntry(children.get(i), childPath, entryChain, childPreceding, poolAtoms, reach, childModifiers,
+                        composite.mode() == LootModel.Mode.MODIFIED && i == 0);
             }
         }
     }
@@ -160,14 +168,6 @@ public final class ChanceEvaluator {
 
     private static boolean isFirst(LootModel.Mode mode) {
         return mode == LootModel.Mode.FIRST || mode == LootModel.Mode.MODIFIED;
-    }
-
-    @NotNull
-    private static <T> List<T> concat(List<T> first, List<T> second) {
-        List<T> result = new ArrayList<>(first);
-
-        result.addAll(second);
-        return result;
     }
 
     @NotNull
@@ -241,7 +241,8 @@ public final class ChanceEvaluator {
         for (int i = 0; i < atoms.size(); i++) {
             TooltipNode atom = atoms.get(i);
 
-            if (!required.contains(i) && !literals.forbidden().contains(atom) && (own.isEmpty() || own.contains(atom) || !siblings.get(target).contains(atom))) {
+            if (!required.contains(i) && !literals.forbidden().contains(atom) && reachable.get(target).contains(atom)
+                    && (events.get(target).contains(atom) || own.isEmpty() || own.contains(atom) || !siblings.get(target).contains(atom))) {
                 relevant.add(i);
             }
         }
@@ -505,10 +506,7 @@ public final class ChanceEvaluator {
             return evaluate(scenario, values).getOrDefault(target, 0.0);
         }
 
-        Map<LootModel, Double> chances = new IdentityHashMap<>();
-
-        new Run(scenario, values, forced).table(table, 1, chances);
-        return chances.getOrDefault(target, 0.0);
+        return new Run(scenario, values, forced).chain(target);
     }
 
     @NotNull
@@ -573,6 +571,22 @@ public final class ChanceEvaluator {
         }
 
         return nodes;
+    }
+
+    @NotNull
+    private List<Object> chainOf(LootModel target) {
+        return steps.get(target).stream().filter((s) -> !s.sibling()).map(Step::owner).toList();
+    }
+
+    @NotNull
+    private static LootModel marked(List<Object> chain, int pool, LootModel target) {
+        for (int j = pool + 1; j < chain.size(); j++) {
+            if (chain.get(j) instanceof LootModel.SubTable subTable) {
+                return subTable;
+            }
+        }
+
+        return target;
     }
 
     @NotNull
@@ -706,11 +720,30 @@ public final class ChanceEvaluator {
 
                     chances.put(target, chance);
 
-                    if (target instanceof LootModel.SubTable subTable && chance > 0) {
+                    if (target instanceof LootModel.SubTable subTable && chance != 0) {
                         table(subTable.table(), chance, chances);
                     }
                 }
             }
+        }
+
+        private double chain(LootModel target) {
+            List<Object> chain = chainOf(target);
+            double result = 1;
+
+            for (int i = 0; i < chain.size(); i++) {
+                if (chain.get(i) instanceof LootModel.Pool pool) {
+                    double guard = forced.containsKey(pool) ? forced.get(pool) : probability(pool.guard());
+
+                    if (guard == 0) {
+                        return 0;
+                    }
+
+                    result *= guard * pick(pool.entries(), marked(chain, i, target));
+                }
+            }
+
+            return result;
         }
 
         private void targets(LootModel entry, List<LootModel> targets) {
@@ -914,21 +947,12 @@ public final class ChanceEvaluator {
 
         @Nullable
         private NumberExpr conditional(LootModel target) {
-            List<Object> chain = steps.get(target).stream().filter((s) -> !s.sibling()).map(Step::owner).toList();
+            List<Object> chain = chainOf(target);
             NumberExpr result = NumberExpr.constant(1);
 
             for (int i = 0; i < chain.size(); i++) {
                 if (chain.get(i) instanceof LootModel.Pool pool) {
-                    LootModel marked = target;
-
-                    for (int j = i + 1; j < chain.size(); j++) {
-                        if (chain.get(j) instanceof LootModel.SubTable subTable) {
-                            marked = subTable;
-                            break;
-                        }
-                    }
-
-                    NumberExpr pick = pick(pool.entries(), marked);
+                    NumberExpr pick = pick(pool.entries(), marked(chain, i, target));
 
                     if (pick == null) {
                         return null;

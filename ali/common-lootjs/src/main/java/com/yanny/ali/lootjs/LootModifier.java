@@ -101,7 +101,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 return Utils.getEntry(utils, entry, chance, functions, allConditions, preservedCount);
             };
 
-            modifications.add(new Modification.Replace(event, lootAction.getPredicate(), factory));
+            modifications.add(new Modification.Replace(Prob.and(List.of(event, Utils.getEntryProbability(utils, lootAction.getLootEntry()))), lootAction.getPredicate(), factory));
         } else if (action instanceof ModifyLootAction modifyLootAction) {
             MixinModifyLootAction lootAction = (MixinModifyLootAction) modifyLootAction;
             Modification.Factory factory = (c, chance) -> {

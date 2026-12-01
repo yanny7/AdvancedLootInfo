@@ -33,6 +33,7 @@ import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import org.jetbrains.annotations.NotNull;
@@ -235,6 +236,16 @@ public class LootModifierTest {
     }
 
     @Test
+    public void testReplaceActionKeepsOriginalWhenEntryConditionFails() {
+        LootEntry emerald = itemEntry(new ItemStack(Items.EMERALD), LootItemRandomChanceCondition.randomChance(0.5F).build());
+        LootTableNode node = apply(diamondTable(), modifications(replaceLootAction(emerald, false)));
+        ModifiedNode modified = (ModifiedNode) child(node.nodes().get(0), 0);
+
+        Assertions.assertEquals(0.5F, child(modified, 0).getChance());
+        Assertions.assertEquals(0.5F, child(modified, 1).getChance());
+    }
+
+    @Test
     public void testModifyActionMarksNodeModifiedAndKeepsCount() {
         Modification.Replace replace = (Modification.Replace) modifications(modifyLootAction()).get(0);
         ItemStackNode result = (ItemStackNode) replace.factory().create(itemNode(3), CERTAIN);
@@ -282,12 +293,12 @@ public class LootModifierTest {
         return new ItemNode(1, NumberExpr.constant(count), new ItemStack(Items.DIAMOND), TooltipBuilder.empty().build(), List.of(), List.of());
     }
 
-    private static LootEntry itemEntry(ItemStack itemStack) {
+    private static LootEntry itemEntry(ItemStack itemStack, LootItemCondition... conditions) {
         LootEntry entry = mock(LootEntry.class, MixinLootEntry.class);
 
         Mockito.when(((MixinLootEntry) entry).getItemStack()).thenReturn(itemStack);
         Mockito.when(((MixinLootEntry) entry).getPostModifications()).thenReturn(List.of());
-        Mockito.when(((MixinLootEntry) entry).getConditions()).thenReturn(List.of());
+        Mockito.when(((MixinLootEntry) entry).getConditions()).thenReturn(List.of(conditions));
         Mockito.when(((MixinLootEntry) entry).getWeight()).thenReturn(1);
         Mockito.when(entry.getWeight()).thenReturn(1);
         return entry;

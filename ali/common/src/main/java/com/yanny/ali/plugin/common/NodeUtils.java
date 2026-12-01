@@ -13,6 +13,7 @@ import com.yanny.ali.api.*;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.Registry;
@@ -269,7 +270,24 @@ public class NodeUtils {
 
     @NotNull
     public static NumberExpr getWeight(LootPoolSingletonContainer entry) {
+        if (entry.quality == 0) {
+            return NumberExpr.constant(Math.max(0, entry.weight));
+        }
+
         return TooltipUtils.luckBased(NumberExpr.constant(entry.weight), NumberExpr.constant(entry.quality));
+    }
+
+    @NotNull
+    public static LootModel getMissingModel(IServerUtils utils, LootPoolEntryContainer entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        TooltipNode tooltip = MissingTooltipUtils.getMissingEntryTooltip(utils, entry).build();
+
+        if (entry instanceof CompositeEntryBase composite) {
+            return getCompositeModel(utils, composite, LootModel.Mode.ALL, functions, conditions, (children) -> new MissingNode(tooltip));
+        }
+
+        NumberExpr weight = entry instanceof LootPoolSingletonContainer singleton ? getWeight(singleton) : NumberExpr.constant(0);
+
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), weight, 1, null, (chance, each) -> new MissingNode(tooltip));
     }
 
     @NotNull

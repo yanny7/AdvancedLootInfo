@@ -278,8 +278,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     @NotNull
     @Override
     public <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        Supplier<LootModel> missing = () -> new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(entry.conditions)), NumberExpr.constant(0), 1, null,
-                (chance, each) -> new MissingNode(MissingTooltipUtils.getMissingEntryTooltip(utils, entry).build()));
+        Supplier<LootModel> missing = () -> NodeUtils.getMissingModel(utils, entry, functions, conditions);
 
         //noinspection unchecked
         return entryExpanders.get(entry.getClass())

@@ -119,7 +119,8 @@ public abstract class AbstractServer {
 
         lootTables.forEach(serverRegistry::addLootTable); // used for table references
 
-        Set<ResourceLocation> referencedLootTables = collectReferencedLootTables(serverRegistry, lootTables, fakeLootTables);
+        Map<LootTable, LootModel.Table> models = new IdentityHashMap<>();
+        Set<ResourceLocation> referencedLootTables = collectReferencedLootTables(serverRegistry, lootTables, fakeLootTables, models);
 
         chunks.clear();
 
@@ -143,7 +144,7 @@ public abstract class AbstractServer {
         long buildStart = System.currentTimeMillis();
 
         // apply modifiers
-        lootNodes = buildPages(serverRegistry, config, spawnInfo, pages, fakeLootTables, pageLootModifiers, lazyLootModifiers, boundLootModifiers, attachedLootModifiers);
+        lootNodes = buildPages(serverRegistry, config, spawnInfo, pages, fakeLootTables, models, pageLootModifiers, lazyLootModifiers, boundLootModifiers, attachedLootModifiers);
 
         LOGGER.info("Building {} pages took {}ms", pages.size(), System.currentTimeMillis() - buildStart);
 
@@ -514,7 +515,8 @@ public abstract class AbstractServer {
 
     @NotNull
     private static Map<ResourceLocation, IDataNode> buildPages(AliServerRegistry serverRegistry, AliConfig config, @Nullable SpawnInfo spawnInfo, List<PendingPage> pages,
-                                                               Map<ResourceLocation, LootTable> fakeLootTables, List<IPageLootModifier> pageLootModifiers,
+                                                               Map<ResourceLocation, LootTable> fakeLootTables, Map<LootTable, LootModel.Table> models,
+                                                               List<IPageLootModifier> pageLootModifiers,
                                                                List<IPageLootModifier> lazyLootModifiers, Set<IPageLootModifier> boundLootModifiers,
                                                                Set<Object> attachedLootModifiers) {
         Map<ResourceLocation, IDataNode> lootNodes = new HashMap<>();
@@ -533,7 +535,7 @@ public abstract class AbstractServer {
             TooltipContext.set(location);
 
             try {
-                PageTable table = new PageTable(serverRegistry, pending.lootTable(), location, fakeLootTables);
+                PageTable table = new PageTable(serverRegistry, pending.lootTable(), location, fakeLootTables, models);
                 List<Candidate> lootModifiers = filterByItems(getCandidates(pending, boundLootModifiers), table, attachedLootModifiers);
 
                 if (pending.lootTable() == null && (!lootModifiers.isEmpty() || !lazyLootModifiers.isEmpty()) && !fakeLootTables.containsKey(location)
@@ -618,7 +620,7 @@ public abstract class AbstractServer {
         } else {
             LootTable fakeLootTable = table.fakeLootTables().get(table.location());
 
-            return fakeLootTable != null ? serverRegistry.parseTable(fakeLootTable) : null;
+            return fakeLootTable != null ? serverRegistry.parseTable(table.model(fakeLootTable), List.of()) : null;
         }
 
         if (node instanceof LootTableNode lootTableNode) {
@@ -773,11 +775,14 @@ public abstract class AbstractServer {
 
     @NotNull
     private static Set<ResourceLocation> collectReferencedLootTables(AliServerRegistry serverRegistry, Map<ResourceLocation, LootTable> lootTables,
-                                                                    Map<ResourceLocation, LootTable> fakeLootTables) {
+                                                                    Map<ResourceLocation, LootTable> fakeLootTables, Map<LootTable, LootModel.Table> models) {
         Set<ResourceLocation> referenced = new HashSet<>(serverRegistry.getLootTableReferences());
 
-        Stream.concat(lootTables.values().stream(), fakeLootTables.values().stream())
-                .forEach((lootTable) -> collectReferences(NodeUtils.getTableModel(serverRegistry, lootTable, List.of(), List.of()), referenced));
+        Stream.concat(lootTables.entrySet().stream(), fakeLootTables.entrySet().stream()).forEach((entry) -> {
+            TooltipContext.set(entry.getKey());
+            collectReferences(models.computeIfAbsent(entry.getValue(), (t) -> NodeUtils.getTableModel(serverRegistry, t, List.of(), List.of())), referenced);
+            TooltipContext.clear();
+        });
 
         return referenced;
     }
@@ -798,11 +803,11 @@ public abstract class AbstractServer {
         }
     }
 
-    private static List<IDataNode> getFakeLootPools(ResourceLocation location, AliServerRegistry serverRegistry, Map<ResourceLocation, LootTable> fakeLootTables) {
-        LootTable fakeLootTable = fakeLootTables.get(location);
+    private static List<IDataNode> getFakeLootPools(PageTable table) {
+        LootTable fakeLootTable = table.fakeLootTables().get(table.location());
 
         if (fakeLootTable != null) {
-            IDataNode fakeNode = serverRegistry.parseTable(fakeLootTable);
+            IDataNode fakeNode = table.serverRegistry.parseTable(table.model(fakeLootTable), List.of());
 
             if (fakeNode instanceof LootTableNode fakeLootTableNode) {
                 return fakeLootTableNode.nodes();
@@ -841,8 +846,7 @@ public abstract class AbstractServer {
         private final LootTable lootTable;
         private final ResourceLocation location;
         private final Map<ResourceLocation, LootTable> fakeLootTables;
-        @Nullable
-        private LootModel.Table model;
+        private final Map<LootTable, LootModel.Table> models;
         @Nullable
         private LootTableNode plainNode;
         @Nullable
@@ -850,11 +854,13 @@ public abstract class AbstractServer {
         @Nullable
         private List<ItemStack> items;
 
-        private PageTable(AliServerRegistry serverRegistry, @Nullable LootTable lootTable, ResourceLocation location, Map<ResourceLocation, LootTable> fakeLootTables) {
+        private PageTable(AliServerRegistry serverRegistry, @Nullable LootTable lootTable, ResourceLocation location, Map<ResourceLocation, LootTable> fakeLootTables,
+                          Map<LootTable, LootModel.Table> models) {
             this.serverRegistry = serverRegistry;
             this.lootTable = lootTable;
             this.location = location;
             this.fakeLootTables = fakeLootTables;
+            this.models = models;
         }
 
         @Nullable
@@ -872,11 +878,12 @@ public abstract class AbstractServer {
 
         @NotNull
         private LootModel.Table getModel() {
-            if (model == null) {
-                model = NodeUtils.getTableModel(serverRegistry, Objects.requireNonNull(lootTable), List.of(), List.of());
-            }
+            return model(Objects.requireNonNull(lootTable));
+        }
 
-            return model;
+        @NotNull
+        private LootModel.Table model(LootTable table) {
+            return models.computeIfAbsent(table, (t) -> NodeUtils.getTableModel(serverRegistry, t, List.of(), List.of()));
         }
 
         @NotNull
@@ -891,7 +898,7 @@ public abstract class AbstractServer {
         @NotNull
         private List<IDataNode> getFakePools() {
             if (fakePools == null) {
-                fakePools = getFakeLootPools(location, serverRegistry, fakeLootTables);
+                fakePools = getFakeLootPools(this);
             }
 
             return fakePools;

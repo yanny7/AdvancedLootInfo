@@ -1,14 +1,22 @@
 package com.yanny.ali.test;
 
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Prob;
+import com.yanny.ali.manager.PluginManager;
 import com.yanny.ali.plugin.common.ChanceEvaluator;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.AlternativesNode;
 import com.yanny.ali.plugin.common.nodes.GroupNode;
 import com.yanny.ali.plugin.common.nodes.LootPoolNode;
+import com.yanny.ali.plugin.common.nodes.MissingNode;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
+import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.entries.*;
 import net.minecraft.world.level.storage.loot.predicates.ExplosionCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemKilledByPlayerCondition;
@@ -16,12 +24,14 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCon
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
 
+import java.util.Arrays;
 import java.util.List;
 
 import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
+import static org.mockito.Mockito.*;
 
 public class EntryWeightTest {
     @Test
@@ -221,6 +231,55 @@ public class EntryWeightTest {
                 "  -> otherwise 26.67%",
                 "Count: 1"
         ));
+    }
+
+    @Test
+    public void testNegativeWeightWithoutQualityIsZero() {
+        List<IDataNode> nodes = poolNodes(itemBuilder(3), LootItem.lootTableItem(Items.DIRT).setWeight(-1));
+
+        assertEquals(1f, nodes.get(0).getChance(), 1e-6);
+        assertEquals(0f, nodes.get(1).getChance(), 1e-6);
+    }
+
+    @Test
+    public void testUnregisteredSingletonKeepsItsWeight() {
+        LootPoolSingletonContainer unknown = mock(LootPoolSingletonContainer.class, withSettings()
+                .useConstructor(1, 0, new LootItemCondition[0], new LootItemFunction[0]).defaultAnswer(CALLS_REAL_METHODS));
+
+        doReturn(LootPoolEntries.ITEM).when(unknown).getType();
+
+        List<IDataNode> nodes = entryNodes(unknown, itemBuilder(1).build());
+
+        assertInstanceOf(MissingNode.class, nodes.get(0));
+        assertEquals(0.5f, nodes.get(1).getChance(), 1e-6);
+    }
+
+    @Test
+    public void testUnregisteredCompositeOffersItsChildren() {
+        ResourceLocation id = new ResourceLocation("ali_test", "unregistered_composite");
+
+        PluginManager.getInstance().serverRegistry.addLootTable(id, LootTable.lootTable().withPool(LootPool.lootPool().add(itemBuilder(1))).build());
+
+        CompositeEntryBase unknown = mock(CompositeEntryBase.class, withSettings()
+                .useConstructor(new LootPoolEntryContainer[]{itemBuilder(1).build(), LootTableReference.lootTableReference(id).build()}, new LootItemCondition[0])
+                .defaultAnswer(CALLS_REAL_METHODS));
+
+        doReturn(LootPoolEntries.GROUP).when(unknown).getType();
+
+        LootModel.Composite model = assertInstanceOf(LootModel.Composite.class, UTILS.expandEntry(UTILS, unknown, List.of(), List.of()));
+        List<IDataNode> nodes = entryNodes(unknown, LootItem.lootTableItem(Items.DIRT).setWeight(2).build());
+
+        assertEquals(id, assertInstanceOf(LootModel.SubTable.class, model.children().get(1)).id());
+        assertInstanceOf(MissingNode.class, nodes.get(0));
+        assertEquals(0.5f, nodes.get(1).getChance(), 1e-6);
+    }
+
+    @NotNull
+    private static List<IDataNode> entryNodes(LootPoolEntryContainer... entries) {
+        List<LootModel> models = Arrays.stream(entries).map((e) -> UTILS.expandEntry(UTILS, e, List.of(), List.of())).toList();
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, models, (c) -> new LootPoolNode(c, TooltipNode.empty()));
+
+        return ((LootPoolNode) ChanceEvaluator.build(new LootModel.Table(List.of(pool), (p) -> p.get(0)))).nodes();
     }
 
     @NotNull

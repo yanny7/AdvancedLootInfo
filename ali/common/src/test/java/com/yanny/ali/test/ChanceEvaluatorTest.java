@@ -1,6 +1,7 @@
 package com.yanny.ali.test;
 
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
@@ -12,6 +13,8 @@ import net.minecraft.world.level.storage.loot.predicates.WeatherCheck;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
 
+import java.time.Duration;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
@@ -240,6 +243,55 @@ public class ChanceEvaluatorTest {
         assertEquals(NumberExpr.mul(own, conditional), product);
     }
 
+    @Test
+    public void modifierEventKeepsSiblingBranches() {
+        Prob killed = killed();
+        Prob explosion = explosion();
+        LootModel.Leaf sibling = leaf(killed, 1, 1);
+        LootModel.Leaf removed = leaf(explosion, 1, 1);
+        LootModel.Leaf unchanged = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Composite modified = new LootModel.Composite(LootModel.Mode.MODIFIED, Prob.ALWAYS, List.of(removed, unchanged), (c) -> null);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, sibling, modified));
+
+        assertBranches(results.get(unchanged), List.of(0.0, 0.5, 0.0), 1);
+        assertEquals(List.of(atomTooltip(killed), atomTooltip(explosion)), results.get(unchanged).conditions().subList(1, 3));
+        assertBranches(results.get(removed), List.of(0.5), 1);
+        assertEquals(List.of(atomTooltip(killed)), results.get(removed).conditions());
+    }
+
+    @Test
+    public void unrelatedPoolsDoNotLimitCombinations() {
+        LootModel.Leaf first = leaf(killed(), 1, 1);
+        LootModel.Leaf second = leaf(raining(), 1, 1);
+        LootModel.Leaf target = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Pool unrelated = pool(Prob.ALWAYS, leaf(atom("test.p"), 1, 1), leaf(atom("test.q"), 1, 1), leaf(atom("test.r"), 1, 1), leaf(Prob.ALWAYS, 1, 1));
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, first, second, target), unrelated);
+
+        assertBranches(results.get(target), List.of(1.0 / 3, 0.5, 0.5), 1);
+    }
+
+    @Test
+    public void unknownSubTableKeepsItsLeavesUnknown() {
+        LootModel.Leaf inner = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.SubTable reference = new LootModel.SubTable(Prob.ALWAYS, NumberExpr.constant(1), table(pool(Prob.ALWAYS, inner)), null, (c, n) -> null);
+        LootModel.Leaf unknown = leaf(Prob.chance(NumberExpr.opaque("test:score")), 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, reference, unknown));
+
+        assertInstanceOf(NumberExpr.Opaque.class, results.get(reference).value());
+        assertInstanceOf(NumberExpr.Opaque.class, results.get(inner).value());
+    }
+
+    @Test
+    public void largePoolWithEnchantedChancesStaysFast() {
+        List<LootModel> entries = new ArrayList<>();
+
+        for (int i = 0; i < 80; i++) {
+            entries.add(leaf(Prob.chance(NumberExpr.add(NumberExpr.constant(0.05), NumberExpr.mul(LOOTING, NumberExpr.constant(0.01)))), 1 + i % 7, 1));
+        }
+
+        assertTimeout(Duration.ofSeconds(20), () -> ChanceEvaluator.evaluate(table(new LootModel.Pool(Prob.ALWAYS, entries, (c) -> null))));
+    }
+
     @NotNull
     private static Map<LootModel, LootCount> evaluate(LootModel.Pool... pools) {
         return ChanceEvaluator.evaluate(table(pools));
@@ -258,6 +310,11 @@ public class ChanceEvaluatorTest {
     @NotNull
     private static LootModel.Leaf leaf(Prob guard, double weight, int multiplicity) {
         return new LootModel.Leaf(guard, NumberExpr.constant(weight), multiplicity, null, (c, e) -> null);
+    }
+
+    @NotNull
+    private static Prob atom(String key) {
+        return Prob.atom(TooltipBuilder.keyOnly(key).build());
     }
 
     @NotNull
