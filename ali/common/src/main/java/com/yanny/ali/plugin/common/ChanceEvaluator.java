@@ -70,12 +70,12 @@ public final class ChanceEvaluator {
             pool.entries().forEach((e) -> poolAtoms(e, poolAtoms));
 
             for (LootModel entry : pool.entries()) {
-                collectEntry(entry, poolPath, poolChain, preceding, poolAtoms);
+                collectEntry(entry, poolPath, poolChain, preceding, poolAtoms, List.of());
             }
         }
     }
 
-    private void collectEntry(LootModel entry, List<Prob> path, List<Object> chain, List<Step> preceding, Set<TooltipNode> poolAtoms) {
+    private void collectEntry(LootModel entry, List<Prob> path, List<Object> chain, List<Step> preceding, Set<TooltipNode> poolAtoms, List<Prob> modifiers) {
         collectProb(entry.guard());
 
         List<Prob> entryPath = append(path, entry.guard());
@@ -84,13 +84,13 @@ public final class ChanceEvaluator {
         if (entry instanceof LootModel.Leaf leaf) {
             collectVariables(leaf.weight());
             paths.put(leaf, Prob.and(entryPath));
-            owned.put(leaf, atomsIn(guards(entryChain)));
+            owned.put(leaf, atomsIn(concat(guards(entryChain), modifiers)));
             steps.put(leaf, steps(entryChain, preceding));
             siblings.put(leaf, poolAtoms);
         } else if (entry instanceof LootModel.SubTable subTable) {
             collectVariables(subTable.weight());
             paths.put(subTable, Prob.and(entryPath));
-            owned.put(subTable, atomsIn(guards(entryChain)));
+            owned.put(subTable, atomsIn(concat(guards(entryChain), modifiers)));
             steps.put(subTable, steps(entryChain, preceding));
             siblings.put(subTable, poolAtoms);
             collectTable(subTable.table(), entryPath, entryChain, preceding);
@@ -100,10 +100,14 @@ public final class ChanceEvaluator {
             for (int i = 0; i < children.size(); i++) {
                 List<Prob> childPath = new ArrayList<>(entryPath);
                 List<Step> childPreceding = new ArrayList<>(preceding);
+                List<Prob> childModifiers = new ArrayList<>(modifiers);
 
                 for (int j = 0; j < i; j++) {
                     if (composite.mode() == LootModel.Mode.FIRST) {
                         childPath.add(Prob.not(passes(children.get(j))));
+                        childPreceding.add(new Step(children.get(j), false, true));
+                    } else if (composite.mode() == LootModel.Mode.MODIFIED) {
+                        childModifiers.add(passes(children.get(j)));
                         childPreceding.add(new Step(children.get(j), false, true));
                     } else if (composite.mode() == LootModel.Mode.SEQUENCE) {
                         childPath.add(passes(children.get(j)));
@@ -111,7 +115,7 @@ public final class ChanceEvaluator {
                     }
                 }
 
-                collectEntry(children.get(i), childPath, entryChain, childPreceding, poolAtoms);
+                collectEntry(children.get(i), childPath, entryChain, childPreceding, poolAtoms, childModifiers);
             }
         }
     }
@@ -152,6 +156,18 @@ public final class ChanceEvaluator {
         if (entry instanceof LootModel.Composite composite) {
             composite.children().forEach((c) -> poolAtoms(c, found));
         }
+    }
+
+    private static boolean isFirst(LootModel.Mode mode) {
+        return mode == LootModel.Mode.FIRST || mode == LootModel.Mode.MODIFIED;
+    }
+
+    @NotNull
+    private static <T> List<T> concat(List<T> first, List<T> second) {
+        List<T> result = new ArrayList<>(first);
+
+        result.addAll(second);
+        return result;
     }
 
     @NotNull
@@ -206,7 +222,7 @@ public final class ChanceEvaluator {
 
                 terms.add(0, composite.guard());
                 return Prob.and(terms);
-            } else if (composite.mode() == LootModel.Mode.FIRST) {
+            } else if (isFirst(composite.mode())) {
                 return Prob.and(List.of(composite.guard(), Prob.or(children)));
             }
         }
@@ -328,7 +344,7 @@ public final class ChanceEvaluator {
         Map<Object, Double> forced = new IdentityHashMap<>();
 
         for (Step step : steps.get(target)) {
-            if (step.sibling() && step.owner() instanceof LootModel.Composite) {
+            if (step.sibling() && step.owner() instanceof LootModel.Composite composite && composite.mode() != LootModel.Mode.MODIFIED) {
                 return null;
             }
 
@@ -512,13 +528,17 @@ public final class ChanceEvaluator {
         List<IDataNode> pools = new ArrayList<>();
 
         for (LootModel.Pool pool : table.pools()) {
-            pools.add(pool.factory().apply(pool.entries().stream().map(this::buildEntry).toList()));
+            List<IDataNode> children = buildEntries(pool.entries());
+
+            if (!children.isEmpty() || pool.entries().isEmpty()) {
+                pools.add(pool.factory().apply(children));
+            }
         }
 
         return table.factory().apply(pools);
     }
 
-    @NotNull
+    @Nullable
     private IDataNode buildEntry(LootModel entry) {
         if (entry instanceof LootModel.Leaf leaf) {
             return leaf.factory().apply(totals.getOrDefault(leaf, results.get(leaf)), results.get(leaf));
@@ -528,7 +548,31 @@ public final class ChanceEvaluator {
 
         LootModel.Composite composite = (LootModel.Composite) entry;
 
-        return composite.factory().apply(composite.children().stream().map(this::buildEntry).toList());
+        if (composite.mode() == LootModel.Mode.MODIFIED) {
+            List<IDataNode> children = new ArrayList<>();
+
+            composite.children().forEach((c) -> children.add(buildEntry(c)));
+            return composite.factory().apply(children);
+        }
+
+        List<IDataNode> children = buildEntries(composite.children());
+
+        return children.isEmpty() && !composite.children().isEmpty() ? null : composite.factory().apply(children);
+    }
+
+    @NotNull
+    private List<IDataNode> buildEntries(List<LootModel> entries) {
+        List<IDataNode> nodes = new ArrayList<>();
+
+        for (LootModel entry : entries) {
+            IDataNode node = buildEntry(entry);
+
+            if (node != null) {
+                nodes.add(node);
+            }
+        }
+
+        return nodes;
     }
 
     @NotNull
@@ -739,7 +783,7 @@ public final class ChanceEvaluator {
 
         @NotNull
         private Map<State, Double> composite(LootModel.Composite composite, LootModel target) {
-            Map<State, Double> states = Map.of(new State(composite.mode() != LootModel.Mode.FIRST, false, 0), 1.0);
+            Map<State, Double> states = Map.of(new State(!isFirst(composite.mode()), false, 0), 1.0);
 
             for (LootModel child : composite.children()) {
                 Map<State, Double> offers = offers(child, target);
@@ -987,7 +1031,7 @@ public final class ChanceEvaluator {
 
         @Nullable
         private List<SymbolicState> composite(LootModel.Composite composite, LootModel target) {
-            List<SymbolicState> states = List.of(new SymbolicState(NumberExpr.constant(1), composite.mode() != LootModel.Mode.FIRST, false, List.of()));
+            List<SymbolicState> states = List.of(new SymbolicState(NumberExpr.constant(1), !isFirst(composite.mode()), false, List.of()));
 
             for (LootModel child : composite.children()) {
                 List<SymbolicState> offers = offers(child, target);

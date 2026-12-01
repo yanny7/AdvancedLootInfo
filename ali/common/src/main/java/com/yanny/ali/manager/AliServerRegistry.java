@@ -313,7 +313,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     @NotNull
     @Override
     public <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        Supplier<LootModel> missing = () -> new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(entry.conditions)), NumberExpr.constant(0), 1,
+        Supplier<LootModel> missing = () -> new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(entry.conditions)), NumberExpr.constant(0), 1, null,
                 (chance, each) -> new MissingNode(MissingTooltipUtils.getMissingEntryTooltip(utils, entry).build()));
 
         //noinspection unchecked
@@ -641,8 +641,12 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         return NodeUtils.getLootTableNode(operations, this, lootTable, Collections.emptyList(), Collections.emptyList());
     }
 
-    public IDataNode parseTable(List<IOperation> operations) {
-        return NodeUtils.getLootTableNode(operations);
+    public IDataNode parseTable(LootModel.Table model, List<Modification> modifications, List<IOperation> operations) {
+        return NodeUtils.getLootTableNode(this, model, modifications, operations);
+    }
+
+    public IDataNode parseTable(List<Modification> modifications, List<IOperation> operations) {
+        return NodeUtils.getLootTableNode(this, modifications, operations);
     }
 
     public TradeNode parseTrade(ResourceLocation traderId, Trades trades) {

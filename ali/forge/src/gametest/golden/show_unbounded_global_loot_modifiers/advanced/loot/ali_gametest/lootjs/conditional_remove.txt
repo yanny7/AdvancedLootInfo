@@ -9,11 +9,6 @@ ali:loot_table
     ali:item minecraft:flint x1
       | Chance: 25%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Random Chance:
-      |       -> Probability: 0.5
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

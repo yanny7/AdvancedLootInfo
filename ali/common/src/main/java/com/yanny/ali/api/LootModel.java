@@ -1,8 +1,12 @@
 package com.yanny.ali.api;
 
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.plugin.server.LootCount;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ItemLike;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
@@ -15,10 +19,12 @@ public sealed interface LootModel {
     enum Mode {
         ALL,
         SEQUENCE,
-        FIRST
+        FIRST,
+        MODIFIED
     }
 
-    record Leaf(Prob guard, NumberExpr weight, int multiplicity, BiFunction<LootCount, LootCount, IDataNode> factory) implements LootModel {
+    record Leaf(Prob guard, NumberExpr weight, int multiplicity, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item,
+                BiFunction<LootCount, LootCount, IDataNode> factory) implements LootModel {
     }
 
     record Composite(Mode mode, Prob guard, List<LootModel> children, Function<List<IDataNode>, IDataNode> factory) implements LootModel {

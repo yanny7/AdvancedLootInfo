@@ -128,6 +128,21 @@ public class ChanceEvaluatorTest {
     }
 
     @Test
+    public void modifiedOriginalBranchesOnTheModifierEvent() {
+        Prob killed = killed();
+        LootModel.Leaf removed = leaf(killed, 3, 1);
+        LootModel.Leaf stone = leaf(Prob.ALWAYS, 3, 1);
+        LootModel.Composite modified = new LootModel.Composite(LootModel.Mode.MODIFIED, Prob.ALWAYS, List.of(removed, stone), (c) -> null);
+        LootModel.Leaf apple = leaf(Prob.ALWAYS, 1, 1);
+        Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, modified, apple));
+
+        assertBranches(results.get(stone), List.of(0.0), 0.75);
+        assertEquals(List.of(atomTooltip(killed)), results.get(stone).conditions());
+        assertConstant(0.75, results.get(removed));
+        assertConstant(0.25, results.get(apple));
+    }
+
+    @Test
     public void unchangedBranchesAreDropped() {
         Prob killed = killed();
         LootModel.Leaf first = leaf(Prob.ALWAYS, 1, 1);
@@ -204,7 +219,7 @@ public class ChanceEvaluatorTest {
     public void weightRatioStaysFormula() {
         NumberExpr luck = NumberExpr.add(NumberExpr.constant(2), LOOTING);
         LootModel.Leaf target = leaf(Prob.ALWAYS, 1, 1);
-        LootModel.Leaf other = new LootModel.Leaf(Prob.ALWAYS, luck, 1, (c, e) -> null);
+        LootModel.Leaf other = new LootModel.Leaf(Prob.ALWAYS, luck, 1, null, (c, e) -> null);
         Map<LootModel, LootCount> results = evaluate(pool(Prob.ALWAYS, target, other));
 
         assertEquals(NumberExpr.ratio(NumberExpr.constant(1), NumberExpr.add(NumberExpr.constant(1), luck)), results.get(target).value());
@@ -242,7 +257,7 @@ public class ChanceEvaluatorTest {
 
     @NotNull
     private static LootModel.Leaf leaf(Prob guard, double weight, int multiplicity) {
-        return new LootModel.Leaf(guard, NumberExpr.constant(weight), multiplicity, (c, e) -> null);
+        return new LootModel.Leaf(guard, NumberExpr.constant(weight), multiplicity, null, (c, e) -> null);
     }
 
     @NotNull

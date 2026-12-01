@@ -19,34 +19,30 @@ import com.yanny.ali.lootjs.mixin.MixinReplaceLootAction;
 import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.ModifiedItemFunction;
 import com.yanny.ali.lootjs.node.*;
+import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.common.nodes.ModifiedNode;
 import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
-import net.minecraft.world.level.storage.loot.PredicateManager;
 import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
-import net.minecraft.world.level.storage.loot.predicates.InvertedLootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
 import org.slf4j.Logger;
 
 import java.util.*;
-import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.stream.Stream;
 
-import static com.yanny.ali.plugin.common.NodeUtils.getChance;
 import static com.yanny.ali.plugin.common.NodeUtils.getCount;
 import static com.yanny.ali.plugin.common.NodeUtils.getCountLimit;
 
 public abstract class LootModifier<T> implements ILootModifier<T> {
     protected static final Logger LOGGER = CommonLogUtils.getLogger(com.yanny.ali.Utils.MOD_ID);
 
-    private final List<IOperation> operations = new ArrayList<>();
+    private final List<Modification> modifications = new ArrayList<>();
 
     public LootModifier(IServerUtils utils, AbstractLootModification byBlock) {
         List<ILootHandler> handlers = List.copyOf(((MixinCompositeLootAction) byBlock).getHandlers());
@@ -75,79 +71,44 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
 
     @NotNull
     @Override
-    public List<IOperation> getOperations() {
-        return operations;
+    public List<Modification> getModifications() {
+        return modifications;
     }
 
     private void processAction(IServerUtils utils, ILootAction action, List<LootItemCondition> conditions, List<LootItemFunction> functions) {
+        Prob event = NodeUtils.getProbability(utils, conditions);
+
         if (action instanceof AddLootAction addLootAction) {
-            operations.add(new IOperation.AddOperation((itemStack) -> true, new AddLootNode(utils, addLootAction, functions, conditions)));
+            modifications.add(new Modification.Add(event, AddLootNode.getModel(utils, addLootAction, functions, conditions)));
         } else if (action instanceof WeightedAddLootAction addLootAction) {
-            operations.add(new IOperation.AddOperation((itemStack) -> true, new WeightedAddLootNode(utils, addLootAction, functions, conditions)));
+            modifications.add(new Modification.Add(event, WeightedAddLootNode.getModel(utils, addLootAction, functions, conditions)));
         } else if (action instanceof GroupedLootAction groupedLootAction) {
-            operations.add(new IOperation.AddOperation((itemStack) -> true, new GroupLootNode(utils, groupedLootAction, functions, conditions)));
+            modifications.add(new Modification.Add(event, GroupLootNode.getModel(utils, groupedLootAction, functions, conditions)));
         } else if (action instanceof RemoveLootAction removeLootAction) {
-            Function<IDataNode, IDataNode> factory = (c) -> {
-                if (c instanceof ItemStackNode || c instanceof ItemTagNode || c instanceof ModifiedNode) {
-                    return c; // do not replace self!
-                }
-                if (conditions.isEmpty()) {
-                    return null; // remove item
-                }
-
-                if (c instanceof ItemNode i) {
-                    LootCount chance = getChance(utils, i.getConditions(), i.getChance());
-                    LootCount count;
-
-                    if (i.getFunctions().isEmpty()) {
-                        count = LootCount.of(i.getCount());
-                    } else {
-                        count = getCount(utils, i.getFunctions());
-                    }
-
-                    List<LootItemCondition> allConditions = new LinkedList<>(i.getConditions());
-
-                    allConditions.add(new InvertedLootItemCondition(new PredicateManager.CompositePredicate(conditions.toArray(LootItemCondition[]::new))));
-                    TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, getCountLimit(i.getItem()), i.getFunctions(), allConditions);
-                    return new ItemNode(i.getChance(), i.getCount(), i.getItem(), tooltip.build(), i.getFunctions(), i.getConditions());
-                }
-
-                return c;
-            };
-            operations.add(new IOperation.RemoveOperation(((MixinRemoveLootAction) removeLootAction).getPredicate(), factory));
+            modifications.add(new Modification.Remove(event, ((MixinRemoveLootAction) removeLootAction).getPredicate()));
         } else if (action instanceof ReplaceLootAction replaceLootAction) {
             MixinReplaceLootAction lootAction = (MixinReplaceLootAction) replaceLootAction;
-            Function<IDataNode, List<IDataNode>> factory = (c) -> {
-                if (c instanceof ItemStackNode || c instanceof ItemTagNode || c instanceof ModifiedNode) {
-                    return Collections.singletonList(c); // do not replace self!
+            Modification.Factory factory = (c, chance) -> {
+                if (!(c instanceof IItemNode node)) {
+                    return c;
                 }
 
-                List<IDataNode> nodes = new ArrayList<>();
-                IItemNode node = (IItemNode) c;
                 LootEntry entry = lootAction.getLootEntry();
                 List<LootItemFunction> entryFunctions = Utils.resolveFilteredFunctions(functions, Either.left(((MixinLootEntry) entry).getItemStack()));
                 NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, node.getCount(), entryFunctions).value() : null;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
-                if (!conditions.isEmpty()) {
-                    nodes.add(new ModifiedNode(utils, c, Utils.getEntry(utils, entry, node.getChance(), entry.getWeight(), functions, allConditions, preservedCount)));
-                } else {
-                    nodes.add(Utils.getEntry(utils, entry, node.getChance(), entry.getWeight(), functions, allConditions, preservedCount));
-                }
-
-                return nodes;
+                return Utils.getEntry(utils, entry, chance, functions, allConditions, preservedCount);
             };
 
-            operations.add(new IOperation.ReplaceOperation(lootAction.getPredicate(), factory));
+            modifications.add(new Modification.Replace(event, lootAction.getPredicate(), factory));
         } else if (action instanceof ModifyLootAction modifyLootAction) {
             MixinModifyLootAction lootAction = (MixinModifyLootAction) modifyLootAction;
-            Function<IDataNode, List<IDataNode>> factory = (c) -> {
-                if (c instanceof ItemStackNode || c instanceof ItemTagNode || c instanceof ModifiedNode) {
-                    return Collections.singletonList(c); // do not modify self!
+            Modification.Factory factory = (c, chance) -> {
+                if (!(c instanceof IItemNode node)) {
+                    return c;
                 }
 
-                List<IDataNode> nodes = new ArrayList<>();
-                IItemNode node = (IItemNode) c;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
                 List<LootItemFunction> allFunctions = new ArrayList<>(node.getFunctions());
                 Either<ItemStack, TagKey<? extends ItemLike>> either = node.getItem();
@@ -155,17 +116,10 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
 
                 allFunctions.add(new ModifiedItemFunction());
                 allFunctions.addAll(functions);
-
-                if (!conditions.isEmpty()) {
-                    nodes.add(new ModifiedNode(utils, c, constructEither(utils, either, node.getChance(), count, allFunctions, allConditions)));
-                } else {
-                    nodes.add(constructEither(utils, either, node.getChance(), count, allFunctions, allConditions));
-                }
-
-                return nodes;
+                return constructEither(utils, either, chance, count, allFunctions, allConditions);
             };
 
-            operations.add(new IOperation.ReplaceOperation(lootAction.getPredicate(), factory));
+            modifications.add(new Modification.Replace(event, lootAction.getPredicate(), factory));
         } else {
             LOGGER.warn("Skipping unexpected loot action {}", action.getClass().getCanonicalName());
         }
@@ -187,14 +141,13 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
             return;
         }
 
-        Function<IDataNode, List<IDataNode>> factory = (c) -> {
+        Modification.Factory factory = (c, chance) -> {
             if (!(c instanceof ItemNode i) || i.getFunctions().stream().anyMatch((f) -> f == functions.get(0) || f instanceof ConditionalFunction conditional && conditional.function == functions.get(0))) {
-                return Collections.singletonList(c);
+                return c;
             }
 
             List<LootItemFunction> allFunctions = new ArrayList<>(i.getFunctions());
             List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), i.getConditions().stream()).toList();
-            LootCount chance = getChance(utils, allConditions, i.getChance());
             LootCount count;
 
             allFunctions.addAll(functions);
@@ -206,19 +159,14 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
             }
 
             TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, getCountLimit(i.getItem()), allFunctions, allConditions);
-            ItemNode node = new ItemNode(i.getChance(), count.value(), i.getItem(), tooltip.build(), allFunctions, allConditions);
 
-            if (conditions.isEmpty()) {
-                return Collections.singletonList(node);
-            }
-
-            return Collections.singletonList(new ModifiedNode(utils, c, node));
+            return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), i.getItem(), tooltip.build(), allFunctions, allConditions);
         };
 
-        operations.add(new IOperation.ReplaceOperation(predicate, factory));
+        modifications.add(new Modification.Replace(NodeUtils.getProbability(utils, conditions), predicate, factory));
     }
 
-    private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, float chance, NumberExpr preservedCount, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, LootCount chance, NumberExpr preservedCount, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return either.map(
                 (itemStack) -> new ItemStackNode(utils, itemStack, chance, true, functions, conditions, preservedCount),
                 (tagKey) -> new ItemTagNode(utils, tagKey, chance, true, functions, conditions, preservedCount)

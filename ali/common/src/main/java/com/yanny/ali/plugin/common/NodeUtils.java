@@ -44,20 +44,48 @@ public class NodeUtils {
     private static final ThreadLocal<Set<ResourceLocation>> EXPANDING_TABLES = ThreadLocal.withInitial(HashSet::new);
 
     @NotNull
-    public static LootTableNode getLootTableNode(List<IOperation> operations) {
-        TooltipNode tooltip = TooltipUtils.getLootTableTooltip().build();
-        List<IDataNode> children = new ArrayList<>();
-        LootTableNode node = new LootTableNode(children, tooltip);
+    public static LootTableNode getLootTableNode(IServerUtils utils, List<Modification> modifications, List<IOperation> operations) {
+        LootModel.Table empty = new LootModel.Table(List.of(), (children) -> new LootTableNode(children, TooltipUtils.getLootTableTooltip().build()));
+
+        return getLootTableNode(utils, empty, modifications, operations);
+    }
+
+    @NotNull
+    public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getLootTableNode(utils, getTableModel(utils, entry, functions, conditions), List.of(), operations);
+    }
+
+    @NotNull
+    public static LootTableNode getLootTableNode(IServerUtils utils, LootModel.Table model, List<Modification> modifications, List<IOperation> operations) {
+        LootTableNode node = (LootTableNode) ChanceEvaluator.build(applyModifications(utils, model, modifications));
 
         processOperations(operations, node);
         return node;
     }
 
-    public static LootTableNode getLootTableNode(List<IOperation> operations, IServerUtils utils, LootTable entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        LootTableNode node = (LootTableNode) ChanceEvaluator.build(getTableModel(utils, entry, functions, conditions));
+    @NotNull
+    public static LootModel.Table applyModifications(IServerUtils utils, LootModel.Table table, List<Modification> modifications) {
+        if (modifications.isEmpty()) {
+            return table;
+        }
 
-        processOperations(operations, node);
-        return node;
+        List<LootModel.Pool> pools = new ArrayList<>(table.pools());
+        List<LootModel.Pool> added = new ArrayList<>();
+
+        for (Modification modification : modifications) {
+            if (modification instanceof Modification.Add add) {
+                LootModel.SubTable content = new LootModel.SubTable(add.event(), NumberExpr.constant(1), add.content(), null, (chance, node) -> node);
+
+                added.add(new LootModel.Pool(Prob.ALWAYS, List.of(content), (children) -> children.get(0)));
+            } else {
+                Predicate<ItemStack> target = guarded(modification, modification.target());
+
+                pools.replaceAll((pool) -> new LootModel.Pool(pool.guard(), modifyEntries(utils, pool.entries(), modification, target), pool.factory()));
+            }
+        }
+
+        pools.addAll(added);
+        return new LootModel.Table(pools, table.factory());
     }
 
     @NotNull
@@ -114,8 +142,9 @@ public class NodeUtils {
         List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
         List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
 
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), multiplicity, (chance, each) -> {
-            Either<ItemStack, TagKey<? extends ItemLike>> either = itemGetter.apply(allFunctions);
+        Either<ItemStack, TagKey<? extends ItemLike>> either = itemGetter.apply(allFunctions);
+
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), multiplicity, either, (chance, each) -> {
             LootCount count = getCount(utils, allFunctions);
             TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, multiplicity > 1 ? each : null, count, getCountLimit(either), allFunctions, allConditions).build();
 
@@ -132,7 +161,7 @@ public class NodeUtils {
         List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
         List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
 
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1,
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1, null,
                 (chance, each) -> new DynamicNode(toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
@@ -171,9 +200,79 @@ public class NodeUtils {
         return getReferencedTable(utils, entry.name, allFunctions, allConditions).map(
                 (table) -> new LootModel.SubTable(guard, weight, table, entry.name,
                         (chance, node) -> new ReferenceNode(List.of(node), toFloat(chance.value()), TooltipUtils.getReferenceTooltip(entry, chance).build())),
-                (missing) -> new LootModel.Leaf(guard, weight, 1,
+                (missing) -> new LootModel.Leaf(guard, weight, 1, null,
                         (chance, each) -> new ReferenceNode(List.of(missing), toFloat(chance.value()), TooltipUtils.getReferenceTooltip(entry, chance).build()))
         );
+    }
+
+    @NotNull
+    private static List<LootModel> modifyEntries(IServerUtils utils, List<LootModel> entries, Modification modification, Predicate<ItemStack> target) {
+        return entries.stream().map((e) -> modifyEntry(utils, e, modification, target)).toList();
+    }
+
+    @NotNull
+    private static LootModel modifyEntry(IServerUtils utils, LootModel entry, Modification modification, Predicate<ItemStack> target) {
+        if (entry instanceof LootModel.Leaf leaf) {
+            return leaf.item() != null && matches(leaf.item(), target) ? modifyLeaf(utils, leaf, modification) : leaf;
+        } else if (entry instanceof LootModel.Composite composite) {
+            return new LootModel.Composite(composite.mode(), composite.guard(), modifyEntries(utils, composite.children(), modification, target), composite.factory());
+        }
+
+        LootModel.SubTable subTable = (LootModel.SubTable) entry;
+        List<LootModel.Pool> pools = subTable.table().pools().stream()
+                .map((pool) -> new LootModel.Pool(pool.guard(), modifyEntries(utils, pool.entries(), modification, target), pool.factory()))
+                .toList();
+
+        return new LootModel.SubTable(subTable.guard(), subTable.weight(), new LootModel.Table(pools, subTable.table().factory()), subTable.id(), subTable.factory());
+    }
+
+    @NotNull
+    private static LootModel modifyLeaf(IServerUtils utils, LootModel.Leaf leaf, Modification modification) {
+        LootModel.Leaf original = new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.factory());
+        boolean always = modification.event().equals(Prob.ALWAYS);
+        LootModel.Leaf effect;
+
+        if (modification instanceof Modification.Replace replace) {
+            Modification.Factory factory = replace.factory();
+
+            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, (chance, each) -> {
+                IDataNode node = leaf.factory().apply(chance, each);
+
+                if (node == null) {
+                    return null;
+                }
+
+                try {
+                    return factory.create(node, chance);
+                } catch (Throwable e) {
+                    logFailedOperation(factory, e);
+                    return node;
+                }
+            });
+        } else {
+            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, (chance, each) -> null);
+        }
+
+        return new LootModel.Composite(LootModel.Mode.MODIFIED, leaf.guard(), List.of(effect, original), (children) -> {
+            IDataNode modified = children.get(0);
+            IDataNode unchanged = children.get(1);
+
+            if (always || unchanged == null) {
+                return modified;
+            } else if (modified == null) {
+                return unchanged;
+            }
+
+            return new ModifiedNode(utils, unchanged, modified);
+        });
+    }
+
+    private static boolean matches(Either<ItemStack, TagKey<? extends ItemLike>> item, Predicate<ItemStack> target) {
+        return item.map(target::test, (tag) -> {
+            List<ItemStack> stacks = resolveItems(Either.right(tag));
+
+            return !stacks.isEmpty() && stacks.stream().allMatch(target);
+        });
     }
 
     @NotNull
@@ -183,7 +282,7 @@ public class NodeUtils {
 
     @NotNull
     private static LootModel getEmptyLeaf(IServerUtils utils, LootPoolSingletonContainer entry, List<LootItemFunction> allFunctions, List<LootItemCondition> allConditions) {
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1,
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1, null,
                 (chance, each) -> new EmptyNode(toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 

@@ -9,19 +9,27 @@ import com.almostreliable.lootjs.loot.action.ExplodeAction;
 import com.almostreliable.lootjs.loot.action.LightningStrikeAction;
 import com.almostreliable.lootjs.loot.action.LootItemFunctionWrapperAction;
 import com.almostreliable.lootjs.loot.condition.AndCondition;
+import com.almostreliable.lootjs.loot.condition.LootItemConditionWrapper;
 import com.almostreliable.lootjs.loot.condition.MainHandTableBonus;
+import com.almostreliable.lootjs.loot.condition.NotCondition;
+import com.almostreliable.lootjs.loot.condition.OrCondition;
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.lootjs.mixin.MixinAndCondition;
 import com.yanny.ali.lootjs.mixin.MixinCompositeLootItemFunction;
 import com.yanny.ali.lootjs.mixin.MixinDropExperienceAction;
 import com.yanny.ali.lootjs.mixin.MixinExplodeAction;
 import com.yanny.ali.lootjs.mixin.MixinLightningStrikeAction;
 import com.yanny.ali.lootjs.mixin.MixinLootEntry;
+import com.yanny.ali.lootjs.mixin.MixinLootItemConditionWrapper;
 import com.yanny.ali.lootjs.mixin.MixinMainHandTableBonus;
+import com.yanny.ali.lootjs.mixin.MixinNotCondition;
+import com.yanny.ali.lootjs.mixin.MixinOrCondition;
 import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
@@ -46,18 +54,68 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class Utils {
-    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, float rawChance, int sumWeight, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
         ItemStack itemStack = mixinLootEntry.getItemStack();
         List<LootItemFunction> allFunctions = resolveFilteredFunctions(Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList(), Either.left(itemStack));
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), mixinLootEntry.getConditions().stream()).toList();
-        int weight = mixinLootEntry.getWeight();
 
         if (itemStack.isEmpty()) {
-            return getEmptyNode(utils, rawChance * weight / sumWeight, allFunctions, allConditions);
+            return getEmptyNode(utils, chance, allFunctions, allConditions);
         }
 
-        return new ItemStackNode(utils, itemStack, rawChance * weight / sumWeight, allFunctions, allConditions, preservedCount);
+        return new ItemStackNode(utils, itemStack, chance, allFunctions, allConditions, preservedCount);
+    }
+
+    @NotNull
+    public static LootModel.Leaf getEntryLeaf(IServerUtils utils, LootEntry entry, Prob guard, NumberExpr weight, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        ItemStack itemStack = ((MixinLootEntry) entry).getItemStack();
+        Either<ItemStack, TagKey<? extends ItemLike>> item = itemStack.isEmpty() ? null : Either.left(itemStack);
+
+        return new LootModel.Leaf(guard, weight, 1, item, (chance, each) -> getEntry(utils, entry, chance, functions, conditions, null));
+    }
+
+    @NotNull
+    public static Prob getEntryProbability(IServerUtils utils, LootEntry entry) {
+        return NodeUtils.getProbability(utils, ((MixinLootEntry) entry).getConditions());
+    }
+
+    @NotNull
+    public static Prob getMainHandTableBonusProbability(IServerUtils utils, MainHandTableBonus condition) {
+        return Prob.chance(applyMainHandTableBonus(utils, condition, NumberExpr.constant(1), new ArrayList<>()));
+    }
+
+    @NotNull
+    public static Prob getLootItemConditionWrapperProbability(IServerUtils utils, LootItemConditionWrapper condition) {
+        return utils.getConditionProbability(utils, ((MixinLootItemConditionWrapper) condition).getCondition());
+    }
+
+    @NotNull
+    public static Prob getNotProbability(IServerUtils utils, NotCondition condition) {
+        if (((MixinNotCondition) condition).getCondition() instanceof LootItemCondition term) {
+            return Prob.not(utils.getConditionProbability(utils, term));
+        }
+
+        return Prob.atom(utils.getConditionTooltip(utils, condition).build());
+    }
+
+    @NotNull
+    public static Prob getOrProbability(IServerUtils utils, OrCondition condition) {
+        List<Prob> terms = new ArrayList<>();
+
+        for (ILootCondition term : ((MixinOrCondition) condition).getConditions()) {
+            if (!(term instanceof LootItemCondition lootItemCondition)) {
+                return Prob.atom(utils.getConditionTooltip(utils, condition).build());
+            }
+
+            terms.add(utils.getConditionProbability(utils, lootItemCondition));
+        }
+
+        if (terms.stream().anyMatch(Prob::isRandom)) {
+            return Prob.or(terms);
+        }
+
+        return Prob.atom(utils.getConditionTooltip(utils, condition).build());
     }
 
     public static boolean collectHandler(ILootHandler handler, List<LootItemCondition> conditions, List<LootItemFunction> functions) {
@@ -170,9 +228,7 @@ public class Utils {
     }
 
     @NotNull
-    private static IDataNode getEmptyNode(IServerUtils utils, float chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        LootCount chanceExpr = NodeUtils.getChance(utils, conditions, chance);
-
-        return new EmptyNode(chance, TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chanceExpr, functions, conditions).build());
+    private static IDataNode getEmptyNode(IServerUtils utils, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return new EmptyNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
     }
 }
