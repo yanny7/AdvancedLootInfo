@@ -478,7 +478,7 @@ public class ChanceModelTest {
     }
 
     private static void assertChance(LootTable table, Either<Item, TagKey<Item>> target, String name, String... expected) {
-        IDataNode node = NodeUtils.getLootTableNode(List.of(), UTILS, table, List.of(), List.of());
+        IDataNode node = NodeUtils.getLootTableNode(UTILS, table, List.of(), List.of());
         List<IDataNode> found = new ArrayList<>();
 
         collect(node, target, found);

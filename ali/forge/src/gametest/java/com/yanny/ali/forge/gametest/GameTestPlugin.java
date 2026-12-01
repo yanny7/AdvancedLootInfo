@@ -35,10 +35,10 @@ public class GameTestPlugin implements IGlobalLootModifierPlugin {
 
     @Override
     public void registerGlobalLootModifier(IRegistry registry) {
-        registry.registerGlobalLootModifier(GameTestLootModifiers.AddItem.class, (utils, modifier) -> Optional.of(GlobalLootModifierUtils.getModifyingLootModifier(
+        registry.registerGlobalLootModifier(GameTestLootModifiers.AddItem.class, (utils, modifier) -> Optional.of(GlobalLootModifierUtils.getLootModifier(
                 utils, modifier, Arrays.asList(modifier.getConditions()),
                 (page, conditions) -> List.of(new Modification.Add(NodeUtils.getProbability(utils, conditions), addedTable(utils, conditions, new ItemStack(modifier.item), modifier.count))))));
-        registry.registerGlobalLootModifier(GameTestLootModifiers.RemoveItem.class, (utils, modifier) -> Optional.of(GlobalLootModifierUtils.getModifyingLootModifier(
+        registry.registerGlobalLootModifier(GameTestLootModifiers.RemoveItem.class, (utils, modifier) -> Optional.of(GlobalLootModifierUtils.getLootModifier(
                 utils, modifier, Arrays.asList(modifier.getConditions()),
                 (page, conditions) -> List.of(new Modification.Remove(NodeUtils.getProbability(utils, conditions), (stack) -> stack.is(modifier.item))))));
     }

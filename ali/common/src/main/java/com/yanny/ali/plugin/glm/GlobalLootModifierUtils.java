@@ -9,7 +9,6 @@ import com.yanny.aci.tooltip.CoreTooltipUtils;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Modification;
@@ -56,20 +55,7 @@ public class GlobalLootModifierUtils {
 
     @NotNull
     public static IPageLootModifier getLootModifier(IServerUtils utils, @Nullable Object modifier, List<LootItemCondition> conditions,
-                                                    BiFunction<LootPage, List<LootItemCondition>, List<IOperation>> operationSupplier) {
-        return getLootModifier(utils, modifier, conditions, operationSupplier, (page, c) -> List.of());
-    }
-
-    @NotNull
-    public static IPageLootModifier getModifyingLootModifier(IServerUtils utils, @Nullable Object modifier, List<LootItemCondition> conditions,
-                                                             BiFunction<LootPage, List<LootItemCondition>, List<Modification>> modificationSupplier) {
-        return getLootModifier(utils, modifier, conditions, (page, c) -> List.of(), modificationSupplier);
-    }
-
-    @NotNull
-    private static IPageLootModifier getLootModifier(IServerUtils utils, @Nullable Object modifier, List<LootItemCondition> conditions,
-                                                     BiFunction<LootPage, List<LootItemCondition>, List<IOperation>> operationSupplier,
-                                                     BiFunction<LootPage, List<LootItemCondition>, List<Modification>> modificationSupplier) {
+                                                    BiFunction<LootPage, List<LootItemCondition>, List<Modification>> modificationSupplier) {
         List<Object> terms = Stream.concat(Stream.ofNullable(modifier), conditions.stream()).toList();
         int conditionOffset = terms.size() - conditions.size();
         // evaluation order is mutated by every test, so a modifier must not be tested from several threads at once
@@ -106,12 +92,6 @@ public class GlobalLootModifierUtils {
 
             @NotNull
             @Override
-            public List<IOperation> getOperations(LootPage page, PageMatch match) {
-                return operationSupplier.apply(page, match.unexplained());
-            }
-
-            @NotNull
-            @Override
             public List<Modification> getModifications(LootPage page, PageMatch match) {
                 return modificationSupplier.apply(page, match.unexplained());
             }
@@ -120,7 +100,7 @@ public class GlobalLootModifierUtils {
 
     public static Optional<IPageLootModifier> getMissingGlobalLootModifier(IServerUtils utils, IGlobalLootModifierWrapper modifier) {
         if (modifier.isLootModifier()) {
-            return Optional.of(new AutoDetected(getModifyingLootModifier(utils, modifier.getLootModifier(), modifier.getConditions(), (page, conditions) -> {
+            return Optional.of(new AutoDetected(getLootModifier(utils, modifier.getLootModifier(), modifier.getConditions(), (page, conditions) -> {
                 TooltipNode fields = SERIALIZED_TOOLTIPS.computeIfAbsent(modifier, (m) -> getSerializedTooltip(utils, m)).orElseGet(() -> {
                     TooltipBuilder fieldsTooltip = utils.getValueTooltip(utils, modifier.getName()).add(CoreTooltipUtils.getClassTooltip(modifier.getLootModifier().getClass()));
 
@@ -385,12 +365,6 @@ public class GlobalLootModifierUtils {
         @Override
         public PageMatch test(LootPage page) {
             return delegate.test(page);
-        }
-
-        @NotNull
-        @Override
-        public List<IOperation> getOperations(LootPage page, PageMatch match) {
-            return delegate.getOperations(page, match);
         }
 
         @NotNull

@@ -249,10 +249,6 @@ public class Plugin implements IPlugin {
         registry.registerValueTooltip(StatePropertiesPredicate.ExactPropertyMatcher.class, ValueTooltipUtils::getExactPropertyMatcherTooltip);
         registry.registerValueTooltip(StatePropertiesPredicate.RangedPropertyMatcher.class, ValueTooltipUtils::getRangedPropertyMatcherTooltip);
 
-        registry.registerChanceModifier(LootItemRandomChanceCondition.class, TooltipUtils::applyRandomChance);
-        registry.registerChanceModifier(LootItemRandomChanceWithLootingCondition.class, TooltipUtils::applyRandomChanceWithLooting);
-        registry.registerChanceModifier(BonusLevelTableCondition.class, TooltipUtils::applyTableBonus);
-
         registry.registerConditionProbability(LootItemRandomChanceCondition.class, ConditionProbabilityUtils::getRandomChanceProbability);
         registry.registerConditionProbability(LootItemRandomChanceWithLootingCondition.class, ConditionProbabilityUtils::getRandomChanceWithLootingProbability);
         registry.registerConditionProbability(BonusLevelTableCondition.class, ConditionProbabilityUtils::getTableBonusProbability);

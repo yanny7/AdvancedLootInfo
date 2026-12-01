@@ -8,7 +8,6 @@ import com.yanny.aci.tooltip.TooltipContext;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.aci.tooltip.TooltipNodePalette;
 import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IServerRegistry;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
@@ -94,7 +93,8 @@ import static org.mockito.Mockito.mock;
         ValueCharacterizationTest.class,
         EntryWeightTest.class,
         ChanceModelTest.class,
-        ChanceEvaluatorTest.class
+        ChanceEvaluatorTest.class,
+        ModificationTest.class
 })
 public class TooltipTestSuite {
     public static IServerUtils UTILS;
@@ -175,24 +175,6 @@ public class TooltipTestSuite {
 
             @NotNull
             @Override
-            public <T extends LootPoolEntryContainer> IServerRegistry.EntryFactory<T> getEntryFactory(IServerUtils utils, T type) {
-                return PluginManager.getInstance().serverRegistry.getEntryFactory(utils, type);
-            }
-
-            @NotNull
-            @Override
-            public <T extends LootPoolEntryContainer> NumberExpr getEntryWeight(IServerUtils utils, T entry, List<TooltipNode> conditions) {
-                return PluginManager.getInstance().serverRegistry.getEntryWeight(utils, entry, conditions);
-            }
-
-            @NotNull
-            @Override
-            public <T extends LootPoolEntryContainer> List<LootPoolEntryContainer> getEntryChildren(IServerUtils utils, T entry) {
-                return PluginManager.getInstance().serverRegistry.getEntryChildren(utils, entry);
-            }
-
-            @NotNull
-            @Override
             public <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
                 return PluginManager.getInstance().serverRegistry.expandEntry(utils, entry, functions, conditions);
             }
@@ -237,12 +219,6 @@ public class TooltipTestSuite {
             @Override
             public <T extends LootItemFunction> NumberExpr applyCountModifier(IServerUtils utils, T function, NumberExpr count, List<TooltipNode> conditions) {
                 return PluginManager.getInstance().serverRegistry.applyCountModifier(utils, function, count, conditions);
-            }
-
-            @NotNull
-            @Override
-            public <T extends LootItemCondition> NumberExpr applyChanceModifier(IServerUtils utils, T condition, NumberExpr chance, List<TooltipNode> conditions) {
-                return PluginManager.getInstance().serverRegistry.applyChanceModifier(utils, condition, chance, conditions);
             }
 
             @NotNull

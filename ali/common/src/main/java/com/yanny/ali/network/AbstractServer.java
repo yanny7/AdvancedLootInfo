@@ -589,7 +589,7 @@ public abstract class AbstractServer {
             PageMatch match = testModifier(modifier, pending.page());
 
             if (match.match() == Match.YES) {
-                addCandidate(lazyCandidates, modifier, () -> modifier.getOperations(pending.page(), match), () -> modifier.getModifications(pending.page(), match), false);
+                addCandidate(lazyCandidates, modifier, () -> modifier.getModifications(pending.page(), match), false);
             }
         }
 
@@ -606,23 +606,19 @@ public abstract class AbstractServer {
 
     @Nullable
     private static IDataNode parseNode(AliServerRegistry serverRegistry, List<Candidate> lootModifiers, PageTable table) {
-        List<IOperation> operations = lootModifiers.stream().flatMap((m) -> m.operations().stream()).toList();
         List<Modification> modifications = lootModifiers.stream().flatMap((m) -> m.modifications().stream()).toList();
         IDataNode node;
 
         if (table.lootTable() != null && modifications.isEmpty()) {
-            LootTableNode plainNode = table.getPlainNode();
-
-            NodeUtils.processOperations(operations, plainNode);
-            node = plainNode;
+            node = table.getPlainNode();
         } else if (table.lootTable() != null) {
-            node = serverRegistry.parseTable(table.getModel(), modifications, operations);
+            node = serverRegistry.parseTable(table.getModel(), modifications);
         } else if (!lootModifiers.isEmpty()) {
-            node = serverRegistry.parseTable(modifications, operations);
+            node = serverRegistry.parseTable(modifications);
         } else {
             LootTable fakeLootTable = table.fakeLootTables().get(table.location());
 
-            return fakeLootTable != null ? serverRegistry.parseTable(Collections.emptyList(), fakeLootTable) : null;
+            return fakeLootTable != null ? serverRegistry.parseTable(fakeLootTable) : null;
         }
 
         if (node instanceof LootTableNode lootTableNode) {
@@ -696,22 +692,19 @@ public abstract class AbstractServer {
     private static List<Candidate> getCandidates(PendingPage pending, Set<IPageLootModifier> boundLootModifiers) {
         List<Candidate> candidates = new ArrayList<>();
 
-        pending.lootModifiers().forEach((m) -> addCandidate(candidates, m, List::of, m::getModifications, m.getType() == ILootModifier.IType.UNBOUNDED));
-        pending.boundLootModifiers().forEach((m) -> addCandidate(candidates, m.modifier(), () -> m.modifier().getOperations(pending.page(), m.match()),
-                () -> m.modifier().getModifications(pending.page(), m.match()), false));
+        pending.lootModifiers().forEach((m) -> addCandidate(candidates, m, m::getModifications, m.getType() == ILootModifier.IType.UNBOUNDED));
+        pending.boundLootModifiers().forEach((m) -> addCandidate(candidates, m.modifier(), () -> m.modifier().getModifications(pending.page(), m.match()), false));
         pending.unknownLootModifiers().stream()
                 .filter((m) -> !boundLootModifiers.contains(m.modifier()))
-                .forEach((m) -> addCandidate(candidates, m.modifier(), () -> m.modifier().getOperations(pending.page(), m.match()),
-                        () -> m.modifier().getModifications(pending.page(), m.match()), true));
+                .forEach((m) -> addCandidate(candidates, m.modifier(), () -> m.modifier().getModifications(pending.page(), m.match()), true));
         return candidates;
     }
 
-    private static void addCandidate(List<Candidate> candidates, Object source, Supplier<List<IOperation>> operations, Supplier<List<Modification>> modifications,
-                                     boolean unbounded) {
+    private static void addCandidate(List<Candidate> candidates, Object source, Supplier<List<Modification>> modifications, boolean unbounded) {
         try {
-            candidates.add(new Candidate(source, operations.get(), modifications.get(), unbounded));
+            candidates.add(new Candidate(source, modifications.get(), unbounded));
         } catch (Throwable e) {
-            LOGGER.warn("Failed to get loot modifier operations: {}", e.getMessage(), e);
+            LOGGER.warn("Failed to get loot modifier modifications: {}", e.getMessage(), e);
         }
     }
 
@@ -733,8 +726,7 @@ public abstract class AbstractServer {
     }
 
     private static boolean addsItems(Candidate candidate) {
-        return candidate.operations().stream().anyMatch((o) -> o instanceof IOperation.AddOperation add && !collectItems(add.node()).isEmpty())
-                || candidate.modifications().stream().anyMatch((m) -> m instanceof Modification.Add add && hasItems(add.content()));
+        return candidate.modifications().stream().anyMatch((m) -> m instanceof Modification.Add add && hasItems(add.content()));
     }
 
     private static boolean hasItems(LootModel.Table table) {
@@ -757,10 +749,9 @@ public abstract class AbstractServer {
         }
 
         try {
-            return items.stream().anyMatch((i) -> candidate.operations().stream().anyMatch((o) -> o.predicate().test(i))
-                    || candidate.modifications().stream().anyMatch((m) -> m.target().test(i)));
+            return items.stream().anyMatch((i) -> candidate.modifications().stream().anyMatch((m) -> m.target().test(i)));
         } catch (Throwable e) {
-            LOGGER.warn("Failed to evaluate loot modifier operation predicate: {}", e.getMessage(), e);
+            LOGGER.warn("Failed to evaluate loot modifier target: {}", e.getMessage(), e);
             return !candidate.unbounded();
         }
     }
@@ -811,7 +802,7 @@ public abstract class AbstractServer {
         LootTable fakeLootTable = fakeLootTables.get(location);
 
         if (fakeLootTable != null) {
-            IDataNode fakeNode = serverRegistry.parseTable(Collections.emptyList(), fakeLootTable);
+            IDataNode fakeNode = serverRegistry.parseTable(fakeLootTable);
 
             if (fakeNode instanceof LootTableNode fakeLootTableNode) {
                 return fakeLootTableNode.nodes();
@@ -840,7 +831,7 @@ public abstract class AbstractServer {
         }
     }
 
-    private record Candidate(Object source, List<IOperation> operations, List<Modification> modifications, boolean unbounded) {}
+    private record Candidate(Object source, List<Modification> modifications, boolean unbounded) {}
 
     private record MatchedModifier(IPageLootModifier modifier, PageMatch match) {}
 
@@ -891,7 +882,7 @@ public abstract class AbstractServer {
         @NotNull
         private LootTableNode getPlainNode() {
             if (plainNode == null) {
-                plainNode = (LootTableNode) serverRegistry.parseTable(getModel(), List.of(), List.of());
+                plainNode = (LootTableNode) serverRegistry.parseTable(getModel(), List.of());
             }
 
             return plainNode;

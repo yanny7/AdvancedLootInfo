@@ -32,7 +32,6 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
-import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
@@ -250,12 +249,12 @@ public class LootModifierTest {
     }
 
     private static IDataNode node(List<Modification> modifications, int index) {
-        return NodeUtils.getLootTableNode(UTILS, List.of(modifications.get(index)), List.of()).nodes().get(0);
+        return NodeUtils.getLootTableNode(UTILS, List.of(modifications.get(index))).nodes().get(0);
     }
 
     @NotNull
     private static LootTableNode apply(LootTable table, List<Modification> modifications) {
-        return NodeUtils.getLootTableNode(UTILS, NodeUtils.getTableModel(UTILS, table, List.of(), List.of()), modifications, List.of());
+        return NodeUtils.getLootTableNode(UTILS, NodeUtils.getTableModel(UTILS, table, List.of(), List.of()), modifications);
     }
 
     @NotNull

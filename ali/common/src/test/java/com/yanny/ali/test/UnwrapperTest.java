@@ -23,7 +23,7 @@ import java.util.List;
 import java.util.Map;
 
 import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
-import static com.yanny.ali.plugin.common.NodeUtils.getChance;
+import static com.yanny.ali.test.ChanceTestUtils.chance;
 import static com.yanny.ali.plugin.common.NodeUtils.getCount;
 import static com.yanny.ali.plugin.server.TooltipUtils.getChanceTooltip;
 import static com.yanny.ali.plugin.server.TooltipUtils.getCountTooltip;
@@ -41,26 +41,26 @@ public class UnwrapperTest {
     public void testCompositePredicateChance() {
         LootItemCondition composite = new PredicateManager.CompositePredicate(new LootItemCondition[]{LootItemRandomChanceCondition.randomChance(0.25f).build()});
 
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(composite), 1)).build(), List.of("Chance: 25%"));
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(composite), 1)).build(), List.of("Chance: 25%"));
     }
 
     @Test
-    public void testInexactConditionsKept() {
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(
+    public void testInexactConditionsKeepTheirProbability() {
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(
                 AlternativeLootItemCondition.alternative(LootItemRandomChanceCondition.randomChance(0.25f)).build()
-        ), 1)).build(), List.of());
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(
+        ), 1)).build(), List.of("Chance: 25%"));
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(
                 LootItemRandomChanceCondition.randomChance(0.25f).invert().build()
-        ), 1)).build(), List.of());
+        ), 1)).build(), List.of("Chance: 75%"));
     }
 
     @Test
     public void testConditionReferenceChance() {
         IServerUtils utils = resolvingUtils();
 
-        assertTooltip(getChanceTooltip(getChance(utils, List.of(ConditionReference.conditionReference(PREDICATE).build()), 1)).build(), List.of("Chance: 25%"));
-        assertTooltip(getChanceTooltip(getChance(utils, List.of(ConditionReference.conditionReference(MISSING).build()), 1)).build(), List.of());
-        assertTooltip(getChanceTooltip(getChance(utils, List.of(ConditionReference.conditionReference(CYCLIC_PREDICATE).build()), 1)).build(), List.of());
+        assertTooltip(getChanceTooltip(chance(utils, List.of(ConditionReference.conditionReference(PREDICATE).build()), 1)).build(), List.of("Chance: 25%"));
+        assertTooltip(getChanceTooltip(chance(utils, List.of(ConditionReference.conditionReference(MISSING).build()), 1)).build(), List.of());
+        assertTooltip(getChanceTooltip(chance(utils, List.of(ConditionReference.conditionReference(CYCLIC_PREDICATE).build()), 1)).build(), List.of());
     }
 
     @Test

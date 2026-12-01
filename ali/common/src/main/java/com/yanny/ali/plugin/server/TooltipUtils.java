@@ -50,33 +50,6 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static NumberExpr applyRandomChance(IServerUtils ignoredUtils, LootItemRandomChanceCondition condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        return NumberExpr.mul(chance, NumberExpr.constant(condition.probability));
-    }
-
-    @NotNull
-    public static NumberExpr applyRandomChanceWithLooting(IServerUtils ignoredUtils, LootItemRandomChanceWithLootingCondition condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        NumberExpr level = level(Enchantments.MOB_LOOTING);
-
-        return NumberExpr.mul(chance, NumberExpr.add(NumberExpr.constant(condition.percent), NumberExpr.mul(level, NumberExpr.constant(condition.lootingMultiplier))));
-    }
-
-    @NotNull
-    public static NumberExpr applyTableBonus(IServerUtils ignoredUtils, BonusLevelTableCondition condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        if (condition.values.length == 0) {
-            return chance;
-        }
-
-        List<NumberExpr> values = new ArrayList<>();
-
-        for (float value : condition.values) {
-            values.add(NumberExpr.constant(value));
-        }
-
-        return NumberExpr.mul(chance, NumberExpr.lookup(level(condition.enchantment), values, null));
-    }
-
-    @NotNull
     public static NumberExpr applySetCount(IServerUtils utils, SetItemCountFunction function, NumberExpr count, List<TooltipNode> conditions) {
         NumberExpr value = utils.convertIntNumber(utils, function.value, conditions);
 

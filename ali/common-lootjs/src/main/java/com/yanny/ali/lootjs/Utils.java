@@ -81,8 +81,19 @@ public class Utils {
     }
 
     @NotNull
-    public static Prob getMainHandTableBonusProbability(IServerUtils utils, MainHandTableBonus condition) {
-        return Prob.chance(applyMainHandTableBonus(utils, condition, NumberExpr.constant(1), new ArrayList<>()));
+    public static Prob getMainHandTableBonusProbability(IServerUtils ignoredUtils, MainHandTableBonus condition) {
+        MixinMainHandTableBonus tableBonus = (MixinMainHandTableBonus) condition;
+        List<NumberExpr> values = new ArrayList<>();
+
+        if (tableBonus.getValues().length == 0) {
+            return Prob.ALWAYS;
+        }
+
+        for (float value : tableBonus.getValues()) {
+            values.add(NumberExpr.constant(value));
+        }
+
+        return Prob.chance(NumberExpr.lookup(TooltipUtils.level(tableBonus.getEnchantment()), values, null));
     }
 
     @NotNull
@@ -143,22 +154,6 @@ public class Utils {
     @NotNull
     public static NumberExpr applyConditionalFunction(IServerUtils utils, ConditionalFunction function, NumberExpr count, List<TooltipNode> conditions) {
         return utils.applyCountModifier(utils, function.function, count, conditions);
-    }
-
-    @NotNull
-    public static NumberExpr applyMainHandTableBonus(IServerUtils ignoredUtils, MainHandTableBonus condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        MixinMainHandTableBonus tableBonus = (MixinMainHandTableBonus) condition;
-        List<NumberExpr> values = new ArrayList<>();
-
-        if (tableBonus.getValues().length == 0) {
-            return chance;
-        }
-
-        for (float value : tableBonus.getValues()) {
-            values.add(NumberExpr.constant(value));
-        }
-
-        return NumberExpr.mul(chance, NumberExpr.lookup(TooltipUtils.level(tableBonus.getEnchantment()), values, null));
     }
 
     @Nullable
