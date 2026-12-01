@@ -23,6 +23,20 @@
 - Fixed LootJS `addLoot` with several entries splitting the drop chance between them
 - Fixed drop chances in loot pools where some entries have conditions of their own
 - Fixed drop chances of items that drop only when an earlier item misses its random chance
+- Fixed drop chances in sequences, which stop at the first entry that fails
+- Fixed drop chances of entries in groups next to entries with a random chance
+- Fixed drop chances of entries whose conditions mix a random chance with other conditions
+- Fixed drop chances of entries behind an inverted or any-of random chance
+- Fixed drop chances in pools with a tag that drops one of its items
+- Fixed loot of a referenced loot table shown under conditions that contradict the reference
+- Fixed witch potion drops not naming the potion the witch holds
+- Fixed LootJS `addAlternativesLoot` and `addSequenceLoot` ignoring whether earlier entries drop
+- Fixed LootJS loot replaced or modified behind a random chance keeping its full drop chance
+- Fixed LootJS loot removed behind a condition disappearing whatever the condition
+- Drop chances that depend on random chances of many entries show an exact value instead of a range
+- Loot table references show their drop chance
+- Tags that drop one of their items show the chance of each item
+- Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
 
 ## [2.6.0]
 
