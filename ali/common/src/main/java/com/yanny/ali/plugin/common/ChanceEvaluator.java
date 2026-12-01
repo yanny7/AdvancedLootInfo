@@ -21,6 +21,7 @@ public final class ChanceEvaluator {
     private static final int MAX_COMBINED_ATOMS = 4;
     private static final int MAX_FORMULA_STATES = 4;
     private static final String UNKNOWN = Utils.modLoc("unknown_chance").toString();
+    private static final Map<State, Double> NOTHING = Map.of(new State(true, false, 0), 1.0);
 
     private final List<TooltipNode> atoms = new ArrayList<>();
     private final List<NumberExpr.Var> variables = new ArrayList<>();
@@ -713,17 +714,35 @@ public final class ChanceEvaluator {
                     continue;
                 }
 
-                List<LootModel> targets = new ArrayList<>();
+                List<LootModel> entries = pool.entries();
+                List<Map<State, Double>> unmarked = entries.stream().map((e) -> offers(e, null)).toList();
+                List<Map<State, Double>> before = new ArrayList<>(entries.size() + 1);
+                List<Map<State, Double>> after = new ArrayList<>(Collections.nCopies(entries.size() + 1, NOTHING));
 
-                pool.entries().forEach((e) -> targets(e, targets));
+                before.add(NOTHING);
 
-                for (LootModel target : targets) {
-                    double chance = factor * guard * pick(pool.entries(), target);
+                for (int i = 0; i < entries.size(); i++) {
+                    before.add(combine(before.get(i), unmarked.get(i)));
+                }
 
-                    chances.put(target, chance);
+                for (int i = entries.size() - 1; i >= 0; i--) {
+                    after.set(i, combine(unmarked.get(i), after.get(i + 1)));
+                }
 
-                    if (target instanceof LootModel.SubTable subTable && chance != 0) {
-                        table(subTable.table(), chance, chances);
+                for (int i = 0; i < entries.size(); i++) {
+                    List<LootModel> targets = new ArrayList<>();
+
+                    targets(entries.get(i), targets);
+
+                    for (LootModel target : targets) {
+                        Map<State, Double> states = combine(before.get(i), offers(entries.get(i), target));
+                        double chance = factor * guard * share(states, after.get(i + 1), weight(target));
+
+                        chances.put(target, chance);
+
+                        if (target instanceof LootModel.SubTable subTable && chance != 0) {
+                            table(subTable.table(), chance, chances);
+                        }
                     }
                 }
             }
@@ -757,24 +776,29 @@ public final class ChanceEvaluator {
         }
 
         private double pick(List<LootModel> entries, LootModel target) {
-            Map<State, Double> states = Map.of(new State(true, false, 0), 1.0);
+            Map<State, Double> states = NOTHING;
 
             for (LootModel entry : entries) {
                 states = combine(states, offers(entry, target));
             }
 
-            double weight = weight(target);
+            return share(states, NOTHING, weight(target));
+        }
+
+        private static double share(Map<State, Double> states, Map<State, Double> rest, double weight) {
             double chance = 0;
 
             for (Map.Entry<State, Double> state : states.entrySet()) {
                 if (state.getKey().marked()) {
-                    double total = weight + state.getKey().sum();
+                    for (Map.Entry<State, Double> other : rest.entrySet()) {
+                        double total = weight + state.getKey().sum() + other.getKey().sum();
 
-                    if (Double.isNaN(total)) {
-                        return Double.NaN;
-                    }
-                    if (total > 0) {
-                        chance += state.getValue() * weight / total;
+                        if (Double.isNaN(total)) {
+                            return Double.NaN;
+                        }
+                        if (total > 0) {
+                            chance += state.getValue() * other.getValue() * weight / total;
+                        }
                     }
                 }
             }
@@ -783,7 +807,7 @@ public final class ChanceEvaluator {
         }
 
         @NotNull
-        private Map<State, Double> offers(LootModel entry, LootModel target) {
+        private Map<State, Double> offers(LootModel entry, @Nullable LootModel target) {
             double guard = forced.containsKey(entry) ? forced.get(entry) : probability(entry.guard());
             Map<State, Double> result = new HashMap<>();
 
