@@ -1,4 +1,4 @@
-package com.yanny.ali.plugin.server;
+package com.yanny.ali.api;
 
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;

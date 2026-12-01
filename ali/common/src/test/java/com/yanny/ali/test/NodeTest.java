@@ -7,7 +7,7 @@ import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.api.LootModel;
-import com.yanny.ali.plugin.common.ChanceEvaluator;
+import com.yanny.ali.plugin.common.ModelNodeBuilder;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.common.trades.EmeraldsForVillagerTypeItemNode;
@@ -82,7 +82,7 @@ public class NodeTest {
                 .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2), true))
                 .build();
         LootItemFunction tableFunction = LimitCount.limitCount(IntRange.upperBound(2)).build();
-        LootPoolNode node = (LootPoolNode) ChanceEvaluator.build(new LootModel.Table(List.of(NodeUtils.getPoolModel(UTILS, pool, List.of(tableFunction), List.of())), (p) -> p.get(0)));
+        LootPoolNode node = (LootPoolNode) ModelNodeBuilder.build(new LootModel.Table(List.of(NodeUtils.getPoolModel(UTILS, pool, List.of(tableFunction), List.of())), (p) -> p.get(0)));
 
         Assertions.assertEquals(List.of(SetItemCountFunction.class, SetItemCountFunction.class, LimitCount.class),
                 ((ItemNode) node.nodes().get(0)).getFunctions().stream().map(Object::getClass).toList());

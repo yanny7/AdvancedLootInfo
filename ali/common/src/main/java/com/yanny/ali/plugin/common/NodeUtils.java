@@ -10,9 +10,9 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.*;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.nodes.*;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.core.HolderSet;
@@ -34,7 +34,6 @@ import org.jetbrains.annotations.Unmodifiable;
 import org.slf4j.Logger;
 
 import java.util.*;
-import java.util.function.BiFunction;
 import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.stream.Stream;
@@ -58,7 +57,7 @@ public class NodeUtils {
 
     @NotNull
     public static LootTableNode getLootTableNode(IServerUtils utils, LootModel.Table model, List<Modification> modifications) {
-        return (LootTableNode) ChanceEvaluator.build(applyModifications(utils, model, modifications));
+        return (LootTableNode) ModelNodeBuilder.build(applyModifications(utils, model, modifications));
     }
 
     @NotNull
@@ -112,7 +111,7 @@ public class NodeUtils {
     public static IDataNode getEntryNode(IServerUtils utils, LootPoolEntryContainer entry) {
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(utils.expandEntry(utils, entry, List.of(), List.of())), (children) -> children.get(0));
 
-        return ChanceEvaluator.build(new LootModel.Table(List.of(pool), (pools) -> pools.get(0)));
+        return ModelNodeBuilder.build(new LootModel.Table(List.of(pool), (pools) -> pools.get(0)));
     }
 
     @NotNull
@@ -191,10 +190,10 @@ public class NodeUtils {
 
     @NotNull
     public static LootModel getReferenceModel(IServerUtils utils, ResourceLocation table, Prob guard, NumberExpr weight, List<LootItemFunction> functions,
-                                              List<LootItemCondition> conditions, BiFunction<LootCount, IDataNode, IDataNode> factory) {
+                                              List<LootItemCondition> conditions, LootModel.SubTableFactory factory) {
         return getReferencedTable(utils, table, functions, conditions).map(
                 (model) -> new LootModel.SubTable(guard, weight, model, table, factory),
-                (missing) -> new LootModel.Leaf(guard, weight, 1, null, (chance, each) -> factory.apply(chance, missing))
+                (missing) -> new LootModel.Leaf(guard, weight, 1, null, (chance, each) -> factory.create(chance, missing))
         );
     }
 
@@ -209,6 +208,8 @@ public class NodeUtils {
             return leaf.item() != null && matches(leaf.item(), target) ? modifyLeaf(utils, leaf, modification) : leaf;
         } else if (entry instanceof LootModel.Composite composite) {
             return new LootModel.Composite(composite.mode(), composite.guard(), modifyEntries(utils, composite.children(), modification, target), composite.factory());
+        } else if (entry instanceof LootModel.Modified modified) {
+            return new LootModel.Modified(modified.guard(), modified.effect(), modifyEntry(utils, modified.original(), modification, target), modified.factory());
         }
 
         LootModel.SubTable subTable = (LootModel.SubTable) entry;
@@ -229,7 +230,7 @@ public class NodeUtils {
             Modification.Factory factory = replace.factory();
 
             effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, (chance, each) -> {
-                IDataNode node = leaf.factory().apply(chance, each);
+                IDataNode node = leaf.factory().create(chance, each);
 
                 if (node == null) {
                     return null;
@@ -246,10 +247,7 @@ public class NodeUtils {
             effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, (chance, each) -> null);
         }
 
-        return new LootModel.Composite(LootModel.Mode.MODIFIED, leaf.guard(), List.of(effect, original), (children) -> {
-            IDataNode modified = children.get(0);
-            IDataNode unchanged = children.get(1);
-
+        return new LootModel.Modified(leaf.guard(), effect, original, (modified, unchanged) -> {
             if (always || unchanged == null) {
                 return modified;
             } else if (modified == null) {

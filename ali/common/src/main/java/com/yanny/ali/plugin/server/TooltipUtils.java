@@ -9,6 +9,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import net.minecraft.Util;
 import net.minecraft.core.Registry;

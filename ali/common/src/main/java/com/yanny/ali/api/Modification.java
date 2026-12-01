@@ -1,6 +1,5 @@
 package com.yanny.ali.api;
 
-import com.yanny.ali.plugin.server.LootCount;
 import net.minecraft.world.item.ItemStack;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;

@@ -1,8 +1,8 @@
 package com.yanny.ali.test;
 
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.ali.plugin.server.ValueTooltipUtils;
 import net.minecraft.advancements.critereon.*;

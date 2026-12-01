@@ -5,7 +5,7 @@ import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
 import com.yanny.ali.manager.PluginManager;
-import com.yanny.ali.plugin.common.ChanceEvaluator;
+import com.yanny.ali.plugin.common.ModelNodeBuilder;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.AlternativesNode;
 import com.yanny.ali.plugin.common.nodes.GroupNode;
@@ -279,7 +279,7 @@ public class EntryWeightTest {
         List<LootModel> models = Arrays.stream(entries).map((e) -> UTILS.expandEntry(UTILS, e, List.of(), List.of())).toList();
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, models, (c) -> new LootPoolNode(c, TooltipNode.empty()));
 
-        return ((LootPoolNode) ChanceEvaluator.build(new LootModel.Table(List.of(pool), (p) -> p.get(0)))).nodes();
+        return ((LootPoolNode) ModelNodeBuilder.build(new LootModel.Table(List.of(pool), (p) -> p.get(0)))).nodes();
     }
 
     @NotNull
@@ -295,7 +295,7 @@ public class EntryWeightTest {
 
     @NotNull
     private static LootPoolNode poolNode(LootPool pool) {
-        return (LootPoolNode) ChanceEvaluator.build(new LootModel.Table(List.of(NodeUtils.getPoolModel(UTILS, pool, List.of(), List.of())), (p) -> p.get(0)));
+        return (LootPoolNode) ModelNodeBuilder.build(new LootModel.Table(List.of(NodeUtils.getPoolModel(UTILS, pool, List.of(), List.of())), (p) -> p.get(0)));
     }
 
     @NotNull

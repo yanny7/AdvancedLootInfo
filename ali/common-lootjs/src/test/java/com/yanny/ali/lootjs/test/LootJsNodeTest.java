@@ -9,15 +9,15 @@ import com.google.common.collect.ImmutableList;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.lootjs.mixin.*;
 import com.yanny.ali.lootjs.node.*;
 import com.yanny.ali.plugin.client.TooltipUtils;
-import com.yanny.ali.plugin.common.ChanceEvaluator;
+import com.yanny.ali.plugin.common.ModelNodeBuilder;
 import com.yanny.ali.plugin.common.nodes.EmptyNode;
-import com.yanny.ali.plugin.server.LootCount;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.util.random.SimpleWeightedRandomList;
 import net.minecraft.util.random.WeightedEntry;
@@ -222,7 +222,7 @@ public class LootJsNodeTest {
 
     @SuppressWarnings("unchecked")
     private static <T extends IDataNode> T build(LootModel.Table table) {
-        return (T) ChanceEvaluator.build(table);
+        return (T) ModelNodeBuilder.build(table);
     }
 
     private static LootCount given(double chance) {

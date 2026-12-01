@@ -4,10 +4,11 @@ import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.api.Prob;
-import com.yanny.ali.plugin.common.ChanceEvaluator;
+import com.yanny.ali.plugin.common.ModelNodeBuilder;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.DynamicNode;
 import com.yanny.ali.plugin.common.nodes.GroupNode;
@@ -15,7 +16,6 @@ import com.yanny.ali.plugin.common.nodes.ItemNode;
 import com.yanny.ali.plugin.common.nodes.LootPoolNode;
 import com.yanny.ali.plugin.common.nodes.LootTableNode;
 import com.yanny.ali.plugin.common.nodes.ModifiedNode;
-import com.yanny.ali.plugin.server.LootCount;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
@@ -171,7 +171,7 @@ public class ModificationTest {
 
     @NotNull
     private LootTableNode build(LootModel.Table table, Modification... modifications) {
-        return (LootTableNode) ChanceEvaluator.build(NodeUtils.applyModifications(UTILS, table, List.of(modifications)));
+        return (LootTableNode) ModelNodeBuilder.build(NodeUtils.applyModifications(UTILS, table, List.of(modifications)));
     }
 
     @NotNull

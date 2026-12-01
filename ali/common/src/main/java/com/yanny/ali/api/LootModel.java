@@ -2,7 +2,6 @@ package com.yanny.ali.api;
 
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.plugin.server.LootCount;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
@@ -10,21 +9,21 @@ import net.minecraft.world.level.ItemLike;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
-import java.util.function.BiFunction;
 import java.util.function.Function;
 
-public sealed interface LootModel {
-    Prob guard();
-
+public sealed interface LootModel extends Guarded {
     enum Mode {
         ALL,
         SEQUENCE,
-        FIRST,
-        MODIFIED
+        FIRST
     }
 
-    record Leaf(Prob guard, NumberExpr weight, int multiplicity, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item,
-                BiFunction<LootCount, LootCount, IDataNode> factory) implements LootModel {
+    sealed interface Candidate extends LootModel permits Leaf, SubTable {
+        NumberExpr weight();
+    }
+
+    record Leaf(Prob guard, NumberExpr weight, int multiplicity, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, LeafFactory factory)
+            implements Candidate {
     }
 
     record Composite(Mode mode, Prob guard, List<LootModel> children, Function<List<IDataNode>, IDataNode> factory) implements LootModel {
@@ -33,10 +32,13 @@ public sealed interface LootModel {
         }
     }
 
-    record SubTable(Prob guard, NumberExpr weight, Table table, @Nullable ResourceLocation id, BiFunction<LootCount, IDataNode, IDataNode> factory) implements LootModel {
+    record Modified(Prob guard, Leaf effect, LootModel original, ModifiedFactory factory) implements LootModel {
     }
 
-    record Pool(Prob guard, List<LootModel> entries, Function<List<IDataNode>, IDataNode> factory) {
+    record SubTable(Prob guard, NumberExpr weight, Table table, @Nullable ResourceLocation id, SubTableFactory factory) implements Candidate {
+    }
+
+    record Pool(Prob guard, List<LootModel> entries, Function<List<IDataNode>, IDataNode> factory) implements Guarded {
         public Pool {
             entries = List.copyOf(entries);
         }
@@ -46,5 +48,23 @@ public sealed interface LootModel {
         public Table {
             pools = List.copyOf(pools);
         }
+    }
+
+    @FunctionalInterface
+    interface LeafFactory {
+        @Nullable
+        IDataNode create(LootCount chance, LootCount each);
+    }
+
+    @FunctionalInterface
+    interface SubTableFactory {
+        @Nullable
+        IDataNode create(LootCount chance, IDataNode table);
+    }
+
+    @FunctionalInterface
+    interface ModifiedFactory {
+        @Nullable
+        IDataNode create(@Nullable IDataNode modified, @Nullable IDataNode original);
     }
 }
