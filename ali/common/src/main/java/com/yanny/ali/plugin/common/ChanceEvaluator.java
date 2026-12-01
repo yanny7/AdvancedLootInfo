@@ -696,6 +696,8 @@ public final class ChanceEvaluator {
         private final Set<Integer> scenario;
         private final double[] values;
         private final Map<Object, Double> forced;
+        private final Map<Prob, Double> probabilities = new IdentityHashMap<>();
+        private final Map<LootModel, Double> weights = new IdentityHashMap<>();
 
         private Run(Set<Integer> scenario, double[] values, Map<Object, Double> forced) {
             this.scenario = scenario;
@@ -869,6 +871,17 @@ public final class ChanceEvaluator {
         }
 
         private double weight(LootModel entry) {
+            Double known = weights.get(entry);
+
+            if (known == null) {
+                known = computeWeight(entry);
+                weights.put(entry, known);
+            }
+
+            return known;
+        }
+
+        private double computeWeight(LootModel entry) {
             NumberExpr weight = NumberExpr.constant(0);
 
             if (entry instanceof LootModel.Leaf leaf) {
@@ -881,6 +894,21 @@ public final class ChanceEvaluator {
         }
 
         private double probability(Prob prob) {
+            if (prob instanceof Prob.Const c) {
+                return c.value();
+            }
+
+            Double known = probabilities.get(prob);
+
+            if (known == null) {
+                known = computeProbability(prob);
+                probabilities.put(prob, known);
+            }
+
+            return known;
+        }
+
+        private double computeProbability(Prob prob) {
             if (prob instanceof Prob.Const c) {
                 return c.value();
             } else if (prob instanceof Prob.Atom atom) {
