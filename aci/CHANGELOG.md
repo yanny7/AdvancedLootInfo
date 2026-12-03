@@ -1,6 +1,8 @@
 ## []
 
 - Numbers below 1 show two significant digits instead of rounding to 0
+- Added `mean` and `probability` to number distributions
+- Added `ratio` number function
 
 ## [1.6.0]
 

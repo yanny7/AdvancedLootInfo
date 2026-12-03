@@ -1,0 +1,13 @@
+{
+  "type": "ali:gametest_remove_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "ali_gametest:glm/remove_killed"
+    },
+    {
+      "condition": "minecraft:killed_by_player"
+    }
+  ],
+  "item": "minecraft:stone"
+}

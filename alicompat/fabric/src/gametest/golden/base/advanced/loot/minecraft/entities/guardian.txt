@@ -56,6 +56,11 @@ ali:entity_loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 2.5%
+      |   -> Looting LVL: 2.5% + LVL × 1%
+      |   -> Looting I: 3.5%
+      |   -> Looting II: 4.5%
+      |   -> Looting III: 5.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

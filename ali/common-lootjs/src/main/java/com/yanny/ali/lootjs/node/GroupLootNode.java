@@ -7,13 +7,17 @@ import com.almostreliable.lootjs.loot.action.WeightedAddLootAction;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IClientUtils;
+import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.lootjs.LootJsPlugin;
 import com.yanny.ali.lootjs.Utils;
 import com.yanny.ali.lootjs.mixin.MixinCompositeLootAction;
 import com.yanny.ali.lootjs.mixin.MixinGroupedLootAction;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
@@ -30,33 +34,9 @@ public class GroupLootNode extends ListNode {
 
     private final TooltipNode tooltip;
 
-    public GroupLootNode(IServerUtils utils, GroupedLootAction lootPool, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        MixinGroupedLootAction action = (MixinGroupedLootAction) lootPool;
-
-        List<TooltipNode> rollConditions = new ArrayList<>();
-        NumberExpr rolls = utils.convertIntNumber(utils, action.getNumberProvider(), rollConditions);
-
-        tooltip = TooltipUtils.getLootPoolTooltip(new LootCount(rolls, rollConditions)).build();
-
-        List<ILootHandler> handlers = List.copyOf(((MixinCompositeLootAction) lootPool).getHandlers());
-        List<LootItemCondition> groupConditions = new ArrayList<>(conditions);
-        List<LootItemFunction> groupFunctions = new ArrayList<>();
-
-        for (int i = 0; i < handlers.size(); i++) {
-            ILootHandler entry = handlers.get(i);
-
-            if (Utils.collectHandler(entry, groupConditions, groupFunctions)) {
-                continue;
-            }
-
-            List<LootItemFunction> entryFunctions = Stream.concat(Utils.withLaterFunctions(groupFunctions, handlers, i).stream(), functions.stream()).toList();
-
-            if (entry instanceof AddLootAction addLootAction) {
-                addChildren(new AddLootNode(utils, addLootAction, entryFunctions, List.copyOf(groupConditions)));
-            } else if (entry instanceof WeightedAddLootAction weightedAddLootNode) {
-                addChildren(new WeightedAddLootNode(utils, weightedAddLootNode, entryFunctions, List.copyOf(groupConditions)));
-            }
-        }
+    public GroupLootNode(List<IDataNode> children, TooltipNode tooltip) {
+        children.forEach(this::addChildren);
+        this.tooltip = tooltip;
     }
 
     public GroupLootNode(IClientUtils utils, FriendlyByteBuf buf) {
@@ -79,5 +59,44 @@ public class GroupLootNode extends ListNode {
     @Override
     public ResourceLocation getId() {
         return ID;
+    }
+
+    @NotNull
+    public static LootModel.Table getModel(IServerUtils utils, GroupedLootAction lootPool, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        MixinGroupedLootAction action = (MixinGroupedLootAction) lootPool;
+        List<TooltipNode> rollConditions = new ArrayList<>();
+        NumberExpr rolls = utils.convertIntNumber(utils, action.getNumberProvider(), rollConditions);
+        TooltipNode tooltip = TooltipUtils.getLootPoolTooltip(new LootCount(rolls, rollConditions)).build();
+        List<ILootHandler> handlers = List.copyOf(((MixinCompositeLootAction) lootPool).getHandlers());
+        List<LootItemCondition> groupConditions = new ArrayList<>(conditions);
+        List<LootItemFunction> groupFunctions = new ArrayList<>();
+        List<LootModel.Pool> pools = new ArrayList<>();
+
+        for (int i = 0; i < handlers.size(); i++) {
+            ILootHandler entry = handlers.get(i);
+
+            if (Utils.collectHandler(entry, groupConditions, groupFunctions)) {
+                continue;
+            }
+
+            List<LootItemFunction> entryFunctions = Stream.concat(Utils.withLaterFunctions(groupFunctions, handlers, i).stream(), functions.stream()).toList();
+            List<LootItemCondition> entryConditions = List.copyOf(groupConditions);
+            LootModel.Table content = null;
+
+            if (entry instanceof AddLootAction addLootAction) {
+                content = AddLootNode.getModel(utils, addLootAction, entryFunctions, entryConditions);
+            } else if (entry instanceof WeightedAddLootAction weightedAddLootAction) {
+                content = WeightedAddLootNode.getModel(utils, weightedAddLootAction, entryFunctions, entryConditions);
+            }
+
+            if (content != null) {
+                Prob guard = NodeUtils.getProbability(utils, entryConditions.subList(conditions.size(), entryConditions.size()));
+                LootModel.SubTable subTable = new LootModel.SubTable(guard, NumberExpr.constant(1), content, null, (chance, node) -> node);
+
+                pools.add(new LootModel.Pool(Prob.ALWAYS, List.of(subTable), (children) -> children.get(0)));
+            }
+        }
+
+        return new LootModel.Table(pools, (children) -> new GroupLootNode(children, tooltip));
     }
 }

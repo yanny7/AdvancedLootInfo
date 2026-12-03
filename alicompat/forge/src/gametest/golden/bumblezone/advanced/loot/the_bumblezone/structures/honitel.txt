@@ -4,104 +4,104 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 6
     ali:item the_bumblezone:bee_bread x1-2
-      | Chance: 15.29%
-      |   -> luck: 26000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 15.47%
-      |   -> Luck 1: 15.11%
-      |   -> Luck 2: 14.93%
-      |   -> Luck 3: 14.76%
-      |   -> Luck 4: 14.6%
+      | Chance: 14.88%
+      |   -> luck: 260 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 15.06%
+      |   -> Luck 1: 14.71%
+      |   -> Luck 2: 14.55%
+      |   -> Luck 3: 14.39%
+      |   -> Luck 4: 14.23%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:honeycomb x1-3
-      | Chance: 15.29%
-      |   -> luck: 26000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 15.47%
-      |   -> Luck 1: 15.11%
-      |   -> Luck 2: 14.93%
-      |   -> Luck 3: 14.76%
-      |   -> Luck 4: 14.6%
+      | Chance: 14.88%
+      |   -> luck: 260 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 15.06%
+      |   -> Luck 1: 14.71%
+      |   -> Luck 2: 14.55%
+      |   -> Luck 3: 14.39%
+      |   -> Luck 4: 14.23%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:cookie x1-3
-      | Chance: 13.52%
-      |   -> luck: 23000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 13.68%
-      |   -> Luck 1: 13.36%
-      |   -> Luck 2: 13.21%
-      |   -> Luck 3: 13.06%
-      |   -> Luck 4: 12.91%
+      | Chance: 13.17%
+      |   -> luck: 230 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 13.32%
+      |   -> Luck 1: 13.02%
+      |   -> Luck 2: 12.87%
+      |   -> Luck 3: 12.73%
+      |   -> Luck 4: 12.59%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item the_bumblezone:bee_stinger x1-2
-      | Chance: 11.76%
-      |   -> luck: 20000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 11.9%
-      |   -> Luck 1: 11.62%
-      |   -> Luck 2: 11.49%
-      |   -> Luck 3: 11.36%
-      |   -> Luck 4: 11.23%
+      | Chance: 11.45%
+      |   -> luck: 200 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 11.58%
+      |   -> Luck 1: 11.32%
+      |   -> Luck 2: 11.19%
+      |   -> Luck 3: 11.07%
+      |   -> Luck 4: 10.95%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item the_bumblezone:sticky_honey_residue x3-5
-      | Chance: 3.53%
-      |   -> luck: 6000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 3.43%
+      |   -> luck: 60 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 3.4%
+      |   -> Luck 2: 3.36%
+      |   -> Luck 3: 3.32%
+      |   -> Luck 4: 3.28%
       | Count: max(0; U[3; 5])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
       |   -> Add: False
     ali:item the_bumblezone:sugar_water_bottle x1-3
-      | Chance: 3.53%
-      |   -> luck: 6000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 3.43%
+      |   -> luck: 60 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 3.4%
+      |   -> Luck 2: 3.36%
+      |   -> Luck 3: 3.32%
+      |   -> Luck 4: 3.28%
       | Count: max(0; U[1; 3])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:beetroot_soup x1
-      | Chance: 3.53%
-      |   -> luck: 6000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 3.43%
+      |   -> luck: 60 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 3.4%
+      |   -> Luck 2: 3.36%
+      |   -> Luck 3: 3.32%
+      |   -> Luck 4: 3.28%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:pumpkin_pie x1-2
-      | Chance: 3.53%
-      |   -> luck: 6000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 3.43%
+      |   -> luck: 60 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 3.4%
+      |   -> Luck 2: 3.36%
+      |   -> Luck 3: 3.32%
+      |   -> Luck 4: 3.28%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
@@ -109,288 +109,316 @@ ali:loot_table
       |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 3.53%
-      |   -> luck: 6000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 3.43%
+      |   -> luck: 60 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 3.4%
+      |   -> Luck 2: 3.36%
+      |   -> Luck 3: 3.32%
+      |   -> Luck 4: 3.28%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item #minecraft:flowers x1
-            | Chance: 3.53%
-            |   -> luck: 6000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-            |   -> Bad Luck: 3.57%
-            |   -> Luck 1: 3.49%
-            |   -> Luck 2: 3.45%
-            |   -> Luck 3: 3.41%
-            |   -> Luck 4: 3.37%
+            | Chance: 3.43%
+            |   -> luck: 2400% × 60 ÷ (1697 + max(0; 50 + floor(20 × luck))) × 4.17%
+            |   -> Bad Luck: 3.47%
+            |   -> Luck 1: 3.4%
+            |   -> Luck 2: 3.36%
+            |   -> Luck 3: 3.32%
+            |   -> Luck 4: 3.28%
+            | Chance per item: 0.14%
+            |   -> luck: 60 ÷ (1697 + max(0; 50 + floor(20 × luck))) × 4.17%
+            |   -> Bad Luck: 0.14%
+            |   -> Luck 1: 0.14%
+            |   -> Luck 2: 0.14%
+            |   -> Luck 3: 0.14%
+            |   -> Luck 4: 0.14%
             | Count: 1
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
     ali:item the_bumblezone:buzzing_briefcase x1
       | Quality: 20
-      | Chance: 2.94%
-      |   -> luck: max(0%; 5000% + floor(2000% × luck)) ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.78%
-      |   -> Luck 1: 4.07%
-      |   -> Luck 2: 5.17%
-      |   -> Luck 3: 6.25%
-      |   -> Luck 4: 7.3%
+      | Chance: 2.86%
+      |   -> luck: max(0; 50 + floor(20 × luck)) ÷ (max(0; 50 + floor(20 × luck)) + 1697)
+      |   -> Bad Luck: 1.74%
+      |   -> Luck 1: 3.96%
+      |   -> Luck 2: 5.04%
+      |   -> Luck 3: 6.09%
+      |   -> Luck 4: 7.12%
       | Count: 1
     ali:item minecraft:cake x1
-      | Chance: 2.65%
-      |   -> luck: 4500% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 2.68%
-      |   -> Luck 1: 2.61%
-      |   -> Luck 2: 2.58%
-      |   -> Luck 3: 2.56%
-      |   -> Luck 4: 2.53%
+      | Chance: 2.58%
+      |   -> luck: 45 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 2.61%
+      |   -> Luck 1: 2.55%
+      |   -> Luck 2: 2.52%
+      |   -> Luck 3: 2.49%
+      |   -> Luck 4: 2.46%
       | Count: 1
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 1.76%
-      |   -> luck: 3000% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.78%
-      |   -> Luck 1: 1.74%
-      |   -> Luck 2: 1.72%
-      |   -> Luck 3: 1.7%
-      |   -> Luck 4: 1.68%
+      | Chance: 1.72%
+      |   -> luck: 30 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 1.74%
+      |   -> Luck 1: 1.7%
+      |   -> Luck 2: 1.68%
+      |   -> Luck 3: 1.66%
+      |   -> Luck 4: 1.64%
       | Count: 1
     ali:item minecraft:map x1
-      | Chance: 1.41%
-      |   -> luck: 2400% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.43%
-      |   -> Luck 1: 1.39%
-      |   -> Luck 2: 1.38%
-      |   -> Luck 3: 1.36%
-      |   -> Luck 4: 1.35%
+      | Chance: 1.37%
+      |   -> luck: 24 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 1.39%
+      |   -> Luck 1: 1.36%
+      |   -> Luck 2: 1.34%
+      |   -> Luck 3: 1.33%
+      |   -> Luck 4: 1.31%
       | Count: 1
     ali:item minecraft:saddle x1
-      | Chance: 1.41%
-      |   -> luck: 2400% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.43%
-      |   -> Luck 1: 1.39%
-      |   -> Luck 2: 1.38%
-      |   -> Luck 3: 1.36%
-      |   -> Luck 4: 1.35%
+      | Chance: 1.37%
+      |   -> luck: 24 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 1.39%
+      |   -> Luck 1: 1.36%
+      |   -> Luck 2: 1.34%
+      |   -> Luck 3: 1.33%
+      |   -> Luck 4: 1.31%
       | Count: 1
     ali:item minecraft:bowl x3-5
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: max(0; U[3; 5])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
       |   -> Add: False
     ali:item minecraft:spyglass x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:compass x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:clock x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:recovery_compass x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:writable_book x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:name_tag x1-2
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:map x1-2
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:shears x1 {Damage:0}
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:music_disc_13 x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:music_disc_blocks x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:daylight_detector x1-2
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:note_block x1-2
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: max(0; U[1; 2])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:bell x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item minecraft:bookshelf x2-4
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: max(0; U[2; 4])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:brewing_stand x1
-      | Chance: 1%
-      |   -> luck: 1700% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
-      | Count: 1
-    ali:item minecraft:flower_banner_pattern x1
-      | Chance: 0.12%
-      |   -> luck: 200% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 0.12%
-      |   -> Luck 1: 0.12%
-      |   -> Luck 2: 0.11%
-      |   -> Luck 3: 0.11%
-      |   -> Luck 4: 0.11%
-      | Count: 1
-    ali:item #the_bumblezone:banner_patterns x1
-      | Chance: 0.12%
-      |   -> luck: 200% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 0.12%
-      |   -> Luck 1: 0.12%
-      |   -> Luck 2: 0.11%
-      |   -> Luck 3: 0.11%
-      |   -> Luck 4: 0.11%
+      | Chance: 0.97%
+      |   -> luck: 17 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
       | Count: 1
     ali:item #minecraft:candles x2-5
-      | Chance: 0.059%
-      |   -> luck: 100% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 0.059%
-      |   -> Luck 1: 0.058%
-      |   -> Luck 2: 0.057%
-      |   -> Luck 3: 0.057%
-      |   -> Luck 4: 0.056%
+      | Chance: 0.97%
+      |   -> luck: 1700% × 1 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
+      | Chance per item: 0.057%
+      |   -> luck: 1 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.058%
+      |   -> Luck 1: 0.057%
+      |   -> Luck 2: 0.056%
+      |   -> Luck 3: 0.055%
+      |   -> Luck 4: 0.055%
       | Count: max(0; U[2; 5])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item #the_bumblezone:super_candles x2-4
-      | Chance: 0.059%
-      |   -> luck: 100% ÷ (165100% + max(0%; 5000% + floor(2000% × luck)))
-      |   -> Bad Luck: 0.059%
-      |   -> Luck 1: 0.058%
-      |   -> Luck 2: 0.057%
-      |   -> Luck 3: 0.057%
-      |   -> Luck 4: 0.056%
+      | Chance: 0.97%
+      |   -> luck: 1700% × 1 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.98%
+      |   -> Luck 1: 0.96%
+      |   -> Luck 2: 0.95%
+      |   -> Luck 3: 0.94%
+      |   -> Luck 4: 0.93%
+      | Chance per item: 0.057%
+      |   -> luck: 1 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.058%
+      |   -> Luck 1: 0.057%
+      |   -> Luck 2: 0.056%
+      |   -> Luck 3: 0.055%
+      |   -> Luck 4: 0.055%
       | Count: max(0; U[2; 4])
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
+    ali:item #the_bumblezone:banner_patterns x1
+      | Chance: 0.92%
+      |   -> luck: 800% × 2 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.93%
+      |   -> Luck 1: 0.91%
+      |   -> Luck 2: 0.9%
+      |   -> Luck 3: 0.89%
+      |   -> Luck 4: 0.88%
+      | Chance per item: 0.11%
+      |   -> luck: 2 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.12%
+      |   -> Luck 1: 0.11%
+      |   -> Luck 2: 0.11%
+      |   -> Luck 3: 0.11%
+      |   -> Luck 4: 0.11%
+      | Count: 1
+    ali:item minecraft:flower_banner_pattern x1
+      | Chance: 0.11%
+      |   -> luck: 2 ÷ (1697 + max(0; 50 + floor(20 × luck)))
+      |   -> Bad Luck: 0.12%
+      |   -> Luck 1: 0.11%
+      |   -> Luck 2: 0.11%
+      |   -> Luck 3: 0.11%
+      |   -> Luck 4: 0.11%
+      | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -414,7 +442,7 @@ ali:loot_table
     ali:empty
       | Drops nothing
       | Chance: 75%
-      |   -> luck: 900% ÷ (max(0%; 100% + floor(luck)) + max(0%; 200% + floor(luck)) + 900%)
+      |   -> luck: 9 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 2 + floor(luck)))
       |   -> Bad Luck: 90%
       |   -> Luck 1: 64.29%
       |   -> Luck 2: 56.25%
@@ -423,7 +451,7 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: max(0%; 200% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 200% + floor(luck)) + 900%)
+      |   -> luck: max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)) + 9)
       |   -> Bad Luck: 10%
       |   -> Luck 1: 21.43%
       |   -> Luck 2: 25%
@@ -444,7 +472,7 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_throne_description",CustomName:"item.the_bumblezone.honey_compass_throne_structure",Locked:1b}
       | Quality: 1
       | Chance: 8.33%
-      |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 200% + floor(luck)) + 900%)
+      |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 2 + floor(luck)) + 9)
       |   -> Bad Luck: 0%
       |   -> Luck 1: 14.29%
       |   -> Luck 2: 18.75%
@@ -475,7 +503,7 @@ ali:loot_table
           ali:empty
             | Drops nothing
             | Chance: 92.5%
-            |   -> luck: 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: 74 ÷ (74 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
             |   -> Bad Luck: 100%
             |   -> Luck 1: 86.05%
             |   -> Luck 2: 80.43%
@@ -486,7 +514,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -509,7 +537,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -532,7 +560,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -555,7 +583,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -578,7 +606,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -601,7 +629,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%

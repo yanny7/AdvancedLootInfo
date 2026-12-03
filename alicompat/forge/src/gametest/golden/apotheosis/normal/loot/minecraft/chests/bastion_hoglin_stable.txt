@@ -6,6 +6,14 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_shovel x1 {Damage:0}
+        | Chance: 9.75%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: 15% to 80%
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:diamond_shovel x1 {Damage:0}
         | Chance: 5.25%
         | Count: 1
         | ----- Modifiers -----
@@ -17,16 +25,16 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_shovel x1 {Damage:0}
-        | Chance: 15%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_pickaxe x1 {Damage:0}
+        | Chance: 7.8%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
-        |   -> Damage: 15% to 80%
+        |   -> Damage: 15% to 95%
         |   -> Add: False
         | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
         | Chance: 4.2%
         | Count: 1
@@ -39,14 +47,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 12%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: 15% to 95%
-        |   -> Add: False
-        | Enchant Randomly:
     ali:item minecraft:gold_block x2-4
       | Chance: 16%
       | Count: 2 to 4
@@ -74,6 +74,11 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_axe x1 {Damage:0}
+        | Chance: 4.64%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+      ali:item minecraft:golden_axe x1 {Damage:0}
         | Chance: 2.5%
         | Count: 1
         | ----- Modifiers -----
@@ -82,11 +87,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_axe x1 {Damage:0}
-        | Chance: 7.14%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
     ali:item minecraft:crying_obsidian x1-5
       | Chance: 7.14%
       | Count: 1 to 5

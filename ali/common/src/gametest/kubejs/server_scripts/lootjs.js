@@ -69,6 +69,18 @@ LootJS.modifiers((event) => {
 });
 
 LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/conditional_remove")
+        .randomChance(0.5)
+        .removeLoot("minecraft:flint");
+});
+
+LootJS.modifiers((event) => {
+    event.addLootTableModifier("ali_gametest:lootjs/conditional_replace_killed")
+        .killedByPlayer()
+        .replaceLoot("minecraft:iron_ingot", "minecraft:gold_ingot");
+});
+
+LootJS.modifiers((event) => {
     event.addLootTableModifier("ali_gametest:lootjs/tags")
         .modifyLoot("#minecraft:anvil", (stack) => stack)
         .removeLoot("#minecraft:wool");

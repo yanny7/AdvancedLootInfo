@@ -6,19 +6,8 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_boots x1 {Damage:0}
-        | Chance: 3.34%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[0%; 90%)
-        |   -> Add: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:leather_boots x1 {Damage:0}
         | Chance:
-        |   -> 9.09%
+        |   -> 5.91%
         |     -> Any Of:
         |       -> Location Check:
         |         -> Location:
@@ -29,12 +18,35 @@ ali:loot_table
         |       -> Location Check:
         |         -> Location:
         |           -> Biome: Bamboo Jungle
-        |   -> otherwise 10%
+        |   -> otherwise 6.5%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: U[0%; 90%)
         |   -> Add: False
+      ali:item minecraft:leather_boots x1 {Damage:0}
+        | Chance:
+        |   -> 3.18%
+        |     -> Any Of:
+        |       -> Location Check:
+        |         -> Location:
+        |           -> Biome: Jungle
+        |       -> Location Check:
+        |         -> Location:
+        |           -> Biome: Sparse Jungle
+        |       -> Location Check:
+        |         -> Location:
+        |           -> Biome: Bamboo Jungle
+        |   -> otherwise 3.5%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[0%; 90%)
+        |   -> Add: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:item minecraft:lily_pad x1
       | Chance:
       |   -> 15.45%

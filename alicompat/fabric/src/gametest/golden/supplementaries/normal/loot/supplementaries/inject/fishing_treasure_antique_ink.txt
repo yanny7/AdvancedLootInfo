@@ -6,7 +6,7 @@ ali:loot_table
     ali:item supplementaries:antique_ink x1
       | Quality: 1
       | Chance: 100%
-      |   -> Bad Luck: ?
+      |   -> Bad Luck: 0%
       |   -> Luck 1: 100%
       |   -> Luck 2: 100%
       |   -> Luck 3: 100%

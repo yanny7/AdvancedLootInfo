@@ -11,7 +11,23 @@ ali:loot_table
         | Can Tool Perform Action:
         |   -> shears_dig
       ali:item minecraft:wheat_seeds x1-7
-        | Chance: 12.5%
+        | Chance:
+        |   -> 12.5%
+        |     -> All Of:
+        |       -> Any Of:
+        |         -> Block State Property:
+        |           -> Block: Grass
+        |         -> Block State Property:
+        |           -> Block: Tall Grass
+        |       -> Match Tool:
+        |         -> Item: Shears
+        |   -> otherwise 0%
+        |     -> Any Of:
+        |       -> Block State Property:
+        |         -> Block: Grass
+        |       -> Block State Property:
+        |         -> Block: Tall Grass
+        |   -> otherwise 12.5%
         | Count: 1
         |   -> Fortune LVL: 1 + U[0; 2 × LVL]
         |   -> Fortune I: 1 to 3
@@ -20,16 +36,6 @@ ali:loot_table
         | ----- Predicates -----
         | Random Chance:
         |   -> Probability: 0.125
-        | Inverted:
-        |   -> All Of:
-        |     -> Any Of:
-        |       -> Block State Property:
-        |         -> Block: Grass
-        |       -> Block State Property:
-        |         -> Block: Tall Grass
-        |     -> Inverted:
-        |       -> Match Tool:
-        |         -> Item: Shears
         | ----- Modifiers -----
         | Apply Bonus:
         |   -> Enchantment: Fortune

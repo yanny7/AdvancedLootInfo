@@ -19,11 +19,9 @@ public class SpellEngineCompat implements IModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntryWeight(registry, AffiliationGroupEntry.class, AffiliationGroupEntryAccessor.class);
-        PluginUtils.registerEntryChildren(registry, AffiliationGroupEntry.class, AffiliationGroupEntryAccessor.class);
-        PluginUtils.registerEntry(registry, AffiliationGroupEntry.class, AffiliationGroupEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, AffiliationGroupEntry.class, AffiliationGroupEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, AffiliationGroupEntry.class, AffiliationGroupEntryAccessor.class);
-        PluginUtils.registerEntry(registry, InlinePoolEntry.class, InlinePoolEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, InlinePoolEntry.class, InlinePoolEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, InlinePoolEntry.class, InlinePoolEntryAccessor.class);
         PluginUtils.registerFunctionTooltip(registry, SpellBindRandomlyLootFunction.class, SpellBindRandomlyLootFunctionAccessor.class);
         registry.registerEnumTranslation(LootConfig.Behavior.WeightOperation.class, Utils.MOD_ID, SpellEngineLang.WEIGHT_OPERATION_OWNER);

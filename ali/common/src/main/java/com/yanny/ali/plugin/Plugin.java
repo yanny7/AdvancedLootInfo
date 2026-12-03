@@ -127,20 +127,14 @@ public class Plugin implements IPlugin {
         registry.registerNumberProvider(BinomialDistributionGenerator.class, Plugin::convertBinomial, Plugin::convertBinomial);
         registry.registerNumberProvider(ScoreboardValue.class, Plugin::convertScore, Plugin::convertIntScore);
 
-        registry.registerEntryWeight(LootPoolSingletonContainer.class, NodeUtils::getSingletonWeight);
-        registry.registerEntryWeight(CompositeEntryBase.class, NodeUtils::getCompositeWeight);
-        registry.registerEntryWeight(AlternativesEntry.class, NodeUtils::getAlternativesWeight);
-
-        registry.registerEntryChildren(CompositeEntryBase.class, NodeUtils::getCompositeChildren);
-
-        registry.registerEntry(LootItem.class, NodeUtils::getItemNode);
-        registry.registerEntry(TagEntry.class, NodeUtils::getTagNode);
-        registry.registerEntry(AlternativesEntry.class, NodeUtils::getAlternativesNode);
-        registry.registerEntry(SequentialEntry.class, NodeUtils::getSequenceNode);
-        registry.registerEntry(EntryGroup.class, NodeUtils::getGroupNode);
-        registry.registerEntry(EmptyLootItem.class, NodeUtils::getEmptyNode);
-        registry.registerEntry(DynamicLoot.class, NodeUtils::getDynamicNode);
-        registry.registerEntry(LootTableReference.class, NodeUtils::getReferenceNode);
+        registry.registerEntryExpander(LootItem.class, NodeUtils::getItemModel);
+        registry.registerEntryExpander(TagEntry.class, NodeUtils::getTagModel);
+        registry.registerEntryExpander(AlternativesEntry.class, NodeUtils::getAlternativesModel);
+        registry.registerEntryExpander(SequentialEntry.class, NodeUtils::getSequenceModel);
+        registry.registerEntryExpander(EntryGroup.class, NodeUtils::getGroupModel);
+        registry.registerEntryExpander(EmptyLootItem.class, NodeUtils::getEmptyModel);
+        registry.registerEntryExpander(DynamicLoot.class, NodeUtils::getDynamicModel);
+        registry.registerEntryExpander(LootTableReference.class, NodeUtils::getReferenceModel);
 
         registry.registerEntryTooltip(LootItem.class, EntryTooltipUtils::getItemTooltip);
         registry.registerEntryTooltip(TagEntry.class, EntryTooltipUtils::getTagTooltip);
@@ -256,9 +250,11 @@ public class Plugin implements IPlugin {
         registry.registerValueTooltip(StatePropertiesPredicate.ExactPropertyMatcher.class, ValueTooltipUtils::getExactPropertyMatcherTooltip);
         registry.registerValueTooltip(StatePropertiesPredicate.RangedPropertyMatcher.class, ValueTooltipUtils::getRangedPropertyMatcherTooltip);
 
-        registry.registerChanceModifier(LootItemRandomChanceCondition.class, TooltipUtils::applyRandomChance);
-        registry.registerChanceModifier(LootItemRandomChanceWithLootingCondition.class, TooltipUtils::applyRandomChanceWithLooting);
-        registry.registerChanceModifier(BonusLevelTableCondition.class, TooltipUtils::applyTableBonus);
+        registry.registerConditionProbability(LootItemRandomChanceCondition.class, ConditionProbabilityUtils::getRandomChanceProbability);
+        registry.registerConditionProbability(LootItemRandomChanceWithLootingCondition.class, ConditionProbabilityUtils::getRandomChanceWithLootingProbability);
+        registry.registerConditionProbability(BonusLevelTableCondition.class, ConditionProbabilityUtils::getTableBonusProbability);
+        registry.registerConditionProbability(AnyOfCondition.class, ConditionProbabilityUtils::getAnyOfProbability);
+        registry.registerConditionProbability(InvertedLootItemCondition.class, ConditionProbabilityUtils::getInvertedProbability);
 
         registry.registerCountModifier(SetItemCountFunction.class, TooltipUtils::applySetCount);
         registry.registerCountModifier(ApplyBonusCount.class, TooltipUtils::applyBonus);

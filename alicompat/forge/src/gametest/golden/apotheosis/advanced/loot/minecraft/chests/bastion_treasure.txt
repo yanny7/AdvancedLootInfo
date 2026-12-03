@@ -6,127 +6,130 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 2.1%
+        | Chance: 3.9%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: U[80%; 100%)
         |   -> Add: False
         | Enchant Randomly:
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 6%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 2.1%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 6%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 2.1%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 6%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 2.1%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 6%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 2.1%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 6%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[80%; 100%)
-        |   -> Add: False
-        | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {Damage:0}
         | Chance: 2.1%
         | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_chestplate x1 {Damage:0}
+        | Chance: 3.9%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:diamond_chestplate x1 {Damage:0}
+        | Chance: 2.1%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_helmet x1 {Damage:0}
+        | Chance: 3.9%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:diamond_helmet x1 {Damage:0}
+        | Chance: 2.1%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_leggings x1 {Damage:0}
+        | Chance: 3.9%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:diamond_leggings x1 {Damage:0}
+        | Chance: 2.1%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_boots x1 {Damage:0}
+        | Chance: 3.9%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:diamond_boots x1 {Damage:0}
+        | Chance: 2.1%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[80%; 100%)
+        |   -> Add: False
+        | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 6%
+        | Chance: 3.9%
         | Count: 1
+      ali:item minecraft:diamond_sword x1 {Damage:0}
+        | Chance: 2.1%
+        | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_chestplate x1 {Damage:0}
+        | Chance: 3.25%
+        | Count: 1
       ali:item minecraft:diamond_chestplate x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -134,11 +137,11 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 5%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_helmet x1 {Damage:0}
+        | Chance: 3.25%
+        | Count: 1
       ali:item minecraft:diamond_helmet x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -146,11 +149,11 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 5%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_boots x1 {Damage:0}
+        | Chance: 3.25%
+        | Count: 1
       ali:item minecraft:diamond_boots x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -158,11 +161,11 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 5%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_leggings x1 {Damage:0}
+        | Chance: 3.25%
+        | Count: 1
       ali:item minecraft:diamond_leggings x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -170,9 +173,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 5%
-        | Count: 1
     ali:item minecraft:netherite_ingot x1
       | Chance: 15%
       | Count: 1

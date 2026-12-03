@@ -1,9 +1,8 @@
 package com.yanny.alicompat.compat.kaleidoscopecookery;
 
 import com.github.ysbbbbbb.kaleidoscopecookery.loot.AdditionLootModifier;
-import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.glm.LootPage;
@@ -20,7 +19,7 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.Arrays;
-import java.util.Collections;
+import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
 
@@ -42,8 +41,8 @@ public class AdditionLootModifierAccessor extends BaseAccessor<AdditionLootModif
     @Override
     public Optional<IPageLootModifier> getLootModifier(IServerUtils utils) {
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> {
-            IDataNode node = GlmNodeUtils.referenceNode(utils, c, lootTableAdd);
-            return Collections.singletonList(new IOperation.AddOperation((itemStack) -> true, node));
+            Modification node = GlmNodeUtils.addTable(utils, c, lootTableAdd);
+            return List.of(node);
         }));
     }
 

@@ -9,20 +9,29 @@ import com.almostreliable.lootjs.loot.action.ExplodeAction;
 import com.almostreliable.lootjs.loot.action.LightningStrikeAction;
 import com.almostreliable.lootjs.loot.action.LootItemFunctionWrapperAction;
 import com.almostreliable.lootjs.loot.condition.AndCondition;
+import com.almostreliable.lootjs.loot.condition.LootItemConditionWrapper;
 import com.almostreliable.lootjs.loot.condition.MainHandTableBonus;
+import com.almostreliable.lootjs.loot.condition.NotCondition;
+import com.almostreliable.lootjs.loot.condition.OrCondition;
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.lootjs.mixin.MixinAndCondition;
 import com.yanny.ali.lootjs.mixin.MixinCompositeLootItemFunction;
 import com.yanny.ali.lootjs.mixin.MixinDropExperienceAction;
 import com.yanny.ali.lootjs.mixin.MixinExplodeAction;
 import com.yanny.ali.lootjs.mixin.MixinLightningStrikeAction;
 import com.yanny.ali.lootjs.mixin.MixinLootEntry;
+import com.yanny.ali.lootjs.mixin.MixinLootItemConditionWrapper;
 import com.yanny.ali.lootjs.mixin.MixinMainHandTableBonus;
+import com.yanny.ali.lootjs.mixin.MixinNotCondition;
+import com.yanny.ali.lootjs.mixin.MixinOrCondition;
 import com.yanny.ali.lootjs.modifier.ConditionalFunction;
 import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
@@ -33,7 +42,6 @@ import com.yanny.ali.lootjs.node.ItemTagNode;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.EmptyNode;
 import com.yanny.ali.plugin.common.nodes.MissingNode;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.tags.TagKey;
@@ -51,28 +59,27 @@ import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Stream;
 
 public class Utils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(com.yanny.ali.Utils.MOD_ID);
 
-    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, float rawChance, int sumWeight, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
         List<LootItemFunction> allFunctions = resolveEntryFunctions(Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList(), entry);
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), mixinLootEntry.getConditions().stream()).toList();
         LootEntry.Generator generator = mixinLootEntry.getGenerator();
-        int weight = mixinLootEntry.getWeight();
 
         if (generator instanceof LootEntry.ItemGenerator itemGenerator) {
             if (itemGenerator.item().isEmpty()) {
-                return getEmptyNode(utils, rawChance * weight / sumWeight, allFunctions, allConditions);
+                return getEmptyNode(utils, chance, allFunctions, allConditions);
             }
 
-            return new ItemStackNode(utils, itemGenerator.item(), rawChance * weight / sumWeight, allFunctions, allConditions, preservedCount);
+            return new ItemStackNode(utils, itemGenerator.item(), chance, allFunctions, allConditions, preservedCount);
         } else if (generator instanceof LootEntry.VanillaWrappedLootEntry lootEntry) {
             LootPoolEntryContainer entryContainer = lootEntry.entry();
-            float chance = rawChance * weight / sumWeight;
 
             if (preservedCount != null) {
                 if (entryContainer instanceof LootItem lootItem) {
@@ -84,7 +91,12 @@ public class Utils {
                 }
             }
 
-            return utils.getEntryFactory(utils, entryContainer).create(utils, entryContainer, NumberExpr.constant(chance), getOwnWeight(utils, entryContainer), List.of(), allFunctions, allConditions);
+            if (utils.expandEntry(utils, entryContainer, allFunctions, allConditions) instanceof LootModel.Leaf leaf) {
+                return leaf.factory().create(chance, chance);
+            }
+
+            LOGGER.warn("Unexpected wrapped entry type {}", entryContainer.getClass().getCanonicalName());
+            return getMissingNode(utils, entryContainer);
         } else if (generator instanceof LootEntry.RandomIngredientGenerator ingredientGenerator) {
             Ingredient ingredient = ingredientGenerator.ingredient();
 
@@ -92,20 +104,110 @@ public class Utils {
                 Ingredient.Value value = ingredient.values[0];
 
                 if (value instanceof Ingredient.ItemValue itemValue) {
-                    return new ItemStackNode(utils, itemValue.item, rawChance * weight / sumWeight, allFunctions, allConditions, preservedCount);
+                    return new ItemStackNode(utils, itemValue.item, chance, allFunctions, allConditions, preservedCount);
                 } else if (value instanceof Ingredient.TagValue tagValue) {
-                    return new ItemTagNode(utils, tagValue.tag, rawChance * weight / sumWeight, allFunctions, allConditions, preservedCount);
+                    return new ItemTagNode(utils, tagValue.tag, chance, allFunctions, allConditions, preservedCount);
                 } else {
                     LOGGER.warn("Unexpected ingredient type {}", value.getClass().getCanonicalName());
                     return getMissingNode(utils, value);
                 }
             } else {
-                return getEmptyNode(utils, rawChance * weight / sumWeight, allFunctions, allConditions);
+                return getEmptyNode(utils, chance, allFunctions, allConditions);
             }
         } else {
             LOGGER.warn("Unexpected generator type {}", generator.getClass().getCanonicalName());
             return getMissingNode(utils, generator);
         }
+    }
+
+    @NotNull
+    public static LootModel getEntryModel(IServerUtils utils, LootEntry entry, Prob guard, NumberExpr weight, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
+
+        if (mixinLootEntry.getGenerator() instanceof LootEntry.VanillaWrappedLootEntry lootEntry) {
+            List<LootItemFunction> allFunctions = resolveEntryFunctions(Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList(), entry);
+            List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), mixinLootEntry.getConditions().stream()).toList();
+            LootModel inner = utils.expandEntry(utils, lootEntry.entry(), allFunctions, allConditions);
+
+            if (inner instanceof LootModel.Leaf leaf) {
+                NumberExpr each = leaf.multiplicity() > 1 && weight instanceof NumberExpr.Const c ? NumberExpr.constant(c.value() / leaf.multiplicity()) : weight;
+
+                return new LootModel.Leaf(guard, each, leaf.multiplicity(), leaf.item(), leaf.factory());
+            }
+
+            LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(unguarded(inner)), (children) -> children.get(0));
+
+            return new LootModel.SubTable(guard, weight, new LootModel.Table(List.of(pool), (pools) -> pools.get(0)), null, (chance, node) -> node);
+        }
+
+        Either<ItemStack, TagKey<? extends ItemLike>> item = getEntryItem(entry);
+
+        if (item != null && item.left().map(ItemStack::isEmpty).orElse(false)) {
+            item = null;
+        }
+
+        return new LootModel.Leaf(guard, weight, 1, item, (chance, each) -> getEntry(utils, entry, chance, functions, conditions, null));
+    }
+
+    @NotNull
+    public static Prob getEntryProbability(IServerUtils utils, LootEntry entry) {
+        MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
+        Prob own = NodeUtils.getProbability(utils, mixinLootEntry.getConditions());
+
+        if (mixinLootEntry.getGenerator() instanceof LootEntry.VanillaWrappedLootEntry lootEntry) {
+            return Prob.and(List.of(own, NodeUtils.getProbability(utils, Arrays.asList(lootEntry.entry().conditions))));
+        }
+
+        return own;
+    }
+
+    @NotNull
+    public static Prob getMainHandTableBonusProbability(IServerUtils ignoredUtils, MainHandTableBonus condition) {
+        MixinMainHandTableBonus tableBonus = (MixinMainHandTableBonus) condition;
+        List<NumberExpr> values = new ArrayList<>();
+
+        if (tableBonus.getValues().length == 0) {
+            return Prob.ALWAYS;
+        }
+
+        for (float value : tableBonus.getValues()) {
+            values.add(NumberExpr.constant(value));
+        }
+
+        return Prob.chance(NumberExpr.lookup(TooltipUtils.level(tableBonus.getEnchantment()), values, null));
+    }
+
+    @NotNull
+    public static Prob getLootItemConditionWrapperProbability(IServerUtils utils, LootItemConditionWrapper condition) {
+        return utils.getConditionProbability(utils, ((MixinLootItemConditionWrapper) condition).getCondition());
+    }
+
+    @NotNull
+    public static Prob getNotProbability(IServerUtils utils, NotCondition condition) {
+        if (((MixinNotCondition) condition).getCondition() instanceof LootItemCondition term) {
+            return Prob.not(utils.getConditionProbability(utils, term));
+        }
+
+        return Prob.atom(utils.getConditionTooltip(utils, condition).build());
+    }
+
+    @NotNull
+    public static Prob getOrProbability(IServerUtils utils, OrCondition condition) {
+        List<Prob> terms = new ArrayList<>();
+
+        for (ILootCondition term : ((MixinOrCondition) condition).getConditions()) {
+            if (!(term instanceof LootItemCondition lootItemCondition)) {
+                return Prob.atom(utils.getConditionTooltip(utils, condition).build());
+            }
+
+            terms.add(utils.getConditionProbability(utils, lootItemCondition));
+        }
+
+        if (terms.stream().anyMatch(Prob::isRandom)) {
+            return Prob.or(terms);
+        }
+
+        return Prob.atom(utils.getConditionTooltip(utils, condition).build());
     }
 
     public static boolean collectHandler(ILootHandler handler, List<LootItemCondition> conditions, List<LootItemFunction> functions) {
@@ -133,22 +235,6 @@ public class Utils {
     @NotNull
     public static NumberExpr applyConditionalFunction(IServerUtils utils, ConditionalFunction function, NumberExpr count, List<TooltipNode> conditions) {
         return utils.applyCountModifier(utils, function.function, count, conditions);
-    }
-
-    @NotNull
-    public static NumberExpr applyMainHandTableBonus(IServerUtils ignoredUtils, MainHandTableBonus condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        MixinMainHandTableBonus tableBonus = (MixinMainHandTableBonus) condition;
-        List<NumberExpr> values = new ArrayList<>();
-
-        if (tableBonus.getValues().length == 0) {
-            return chance;
-        }
-
-        for (float value : tableBonus.getValues()) {
-            values.add(NumberExpr.constant(value));
-        }
-
-        return NumberExpr.mul(chance, NumberExpr.lookup(TooltipUtils.level(tableBonus.getEnchantment()), values, null));
     }
 
     @Nullable
@@ -250,17 +336,23 @@ public class Utils {
     }
 
     @NotNull
-    private static NumberExpr getOwnWeight(IServerUtils utils, LootPoolEntryContainer entry) {
-        NumberExpr weight = utils.getEntryWeight(utils, entry, new ArrayList<>());
+    private static LootModel unguarded(LootModel model) {
+        if (model instanceof LootModel.Leaf leaf) {
+            return new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.factory());
+        } else if (model instanceof LootModel.Composite composite) {
+            return new LootModel.Composite(composite.mode(), Prob.ALWAYS, composite.children(), composite.factory());
+        } else if (model instanceof LootModel.SubTable subTable) {
+            return new LootModel.SubTable(Prob.ALWAYS, subTable.weight(), subTable.table(), subTable.id(), subTable.factory());
+        } else if (model instanceof LootModel.Modified modified) {
+            return new LootModel.Modified(Prob.ALWAYS, modified.effect(), modified.original(), modified.factory());
+        }
 
-        return weight instanceof NumberExpr.Const c && c.value() > 0 ? weight : NumberExpr.constant(1);
+        return model;
     }
 
     @NotNull
-    private static IDataNode getEmptyNode(IServerUtils utils, float chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        LootCount chanceExpr = NodeUtils.getChance(utils, conditions, chance);
-
-        return new EmptyNode(chance, TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chanceExpr, functions, conditions).build());
+    private static IDataNode getEmptyNode(IServerUtils utils, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return new EmptyNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
     }
 
     @NotNull

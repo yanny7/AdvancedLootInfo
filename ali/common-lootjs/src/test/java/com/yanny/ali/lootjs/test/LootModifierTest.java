@@ -11,9 +11,10 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.ILootModifier;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.Modification;
 import com.yanny.ali.lootjs.LootModifier;
 import com.yanny.ali.lootjs.mixin.*;
 import com.yanny.ali.lootjs.node.AddLootNode;
@@ -21,15 +22,19 @@ import com.yanny.ali.lootjs.node.GroupLootNode;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.lootjs.node.WeightedAddLootNode;
 import com.yanny.ali.plugin.client.TooltipUtils;
+import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
+import com.yanny.ali.plugin.common.nodes.LootTableNode;
 import com.yanny.ali.plugin.common.nodes.ModifiedNode;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
-import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
+import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import org.jetbrains.annotations.NotNull;
@@ -45,18 +50,22 @@ import static com.yanny.ali.lootjs.test.LootJsTestUtils.wrap;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 
 public class LootModifierTest {
+    private static final LootCount CERTAIN = LootCount.of(NumberExpr.constant(1));
+    private static final LootCount HALF = LootCount.of(NumberExpr.constant(0.5));
+
     @Test
     public void testConditionHandlerAppliesToLaterActions() {
-        List<IOperation> operations = operations(
+        List<Modification> modifications = modifications(
                 addLootAction(itemEntry(Items.EMERALD)),
                 wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),
                 addLootAction(itemEntry(Items.DIAMOND))
         );
 
-        assertTooltip(child(node(operations, 0), 0).getTooltip(), List.of(
+        assertTooltip(child(node(modifications, 0), 0).getTooltip(), List.of(
                 "Count: 1"
         ));
-        assertTooltip(child(node(operations, 1), 0).getTooltip(), List.of(
+        assertTooltip(child(node(modifications, 1), 0).getTooltip(), List.of(
+                "Chance: 25%",
                 "Count: 1",
                 "----- Predicates -----",
                 "Random Chance:",
@@ -66,38 +75,38 @@ public class LootModifierTest {
 
     @Test
     public void testFunctionHandlerAppliesToEarlierActions() {
-        List<IOperation> operations = operations(
+        List<Modification> modifications = modifications(
                 addLootAction(itemEntry(Items.EMERALD)),
                 setCount(3),
                 addLootAction(itemEntry(Items.DIAMOND))
         );
 
-        assertTooltip(child(node(operations, 0), 0).getTooltip(), List.of(
+        assertTooltip(child(node(modifications, 0), 0).getTooltip(), List.of(
                 "Count: 3",
                 "----- Modifiers -----",
                 "Set Count:",
                 "  -> Count: 3",
                 "  -> Add: False"
         ));
-        assertTooltip(child(node(operations, 2), 0).getTooltip(), List.of(
+        assertTooltip(child(node(modifications, 2), 0).getTooltip(), List.of(
                 "Count: 1"
         ));
     }
 
     @Test
     public void testFunctionHandlerAppliesToReplacedItem() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(
+        Modification.Replace replace = (Modification.Replace) modifications(
                 setCount(5),
                 replaceLootAction(itemEntry(Items.EMERALD), false),
                 setCount(3)
         ).get(1);
 
-        Assertions.assertEquals("3", slot((IItemNode) operation.factory().apply(itemNode(1)).get(0)));
+        Assertions.assertEquals("3", slot((IItemNode) replace.factory().create(itemNode(1), CERTAIN)));
     }
 
     @Test
     public void testGroupConditionHandlerAppliesToLaterEntries() {
-        GroupLootNode group = (GroupLootNode) node(operations(groupedLootAction(
+        GroupLootNode group = (GroupLootNode) node(modifications(groupedLootAction(
                 addLootAction(itemEntry(Items.EMERALD)),
                 wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),
                 addLootAction(itemEntry(Items.DIAMOND))
@@ -107,6 +116,7 @@ public class LootModifierTest {
                 "Count: 1"
         ));
         assertTooltip(child(child(group, 1), 0).getTooltip(), List.of(
+                "Chance: 25%",
                 "Count: 1",
                 "----- Predicates -----",
                 "Random Chance:",
@@ -116,7 +126,7 @@ public class LootModifierTest {
 
     @Test
     public void testGroupFunctionHandlerAppliesToEarlierEntriesBeforeOuterOnes() {
-        GroupLootNode group = (GroupLootNode) node(operations(
+        GroupLootNode group = (GroupLootNode) node(modifications(
                 setCount(9),
                 groupedLootAction(
                         addLootAction(itemEntry(Items.EMERALD)),
@@ -136,13 +146,12 @@ public class LootModifierTest {
 
     @Test
     public void testCustomPlayerActionBecomesFunction() {
-        List<IOperation> operations = operations(
+        List<Modification> modifications = modifications(
                 new CustomPlayerAction((player) -> {}),
                 addLootAction(itemEntry(Items.DIAMOND))
         );
-        AddLootNode node = (AddLootNode) ((IOperation.AddOperation) operations.get(0)).node();
 
-        assertTooltip(node.nodes().get(0).getTooltip(), List.of(
+        assertTooltip(child(node(modifications, 0), 0).getTooltip(), List.of(
                 "Count: 1",
                 "----- Modifiers -----",
                 "Custom Player Modifier:",
@@ -152,168 +161,113 @@ public class LootModifierTest {
 
     @Test
     public void testUnknownHandlerIsSkipped() {
-        Assertions.assertTrue(operations(Mockito.mock(ILootHandler.class)).isEmpty());
+        Assertions.assertTrue(modifications(Mockito.mock(ILootHandler.class)).isEmpty());
     }
 
     @Test
     public void testUnknownActionIsSkipped() {
-        Assertions.assertTrue(operations(Mockito.mock(ILootAction.class)).isEmpty());
+        Assertions.assertTrue(modifications(Mockito.mock(ILootAction.class)).isEmpty());
     }
 
     @Test
-    public void testAddActionsBecomeAddOperations() {
-        List<IOperation> operations = operations(
+    public void testAddActionsBecomeAddModifications() {
+        List<Modification> modifications = modifications(
                 addLootAction(itemEntry(Items.DIAMOND)),
                 weightedAddLootAction(itemEntry(Items.EMERALD)),
                 groupedLootAction(addLootAction(itemEntry(Items.GOLD_INGOT)))
         );
 
-        Assertions.assertEquals(AddLootNode.ID, node(operations, 0).getId());
-        Assertions.assertEquals(WeightedAddLootNode.ID, node(operations, 1).getId());
-        Assertions.assertEquals(GroupLootNode.ID, node(operations, 2).getId());
-        Assertions.assertTrue(((IOperation.AddOperation) operations.get(0)).predicate().test(new ItemStack(Items.STICK)));
+        Assertions.assertEquals(AddLootNode.ID, node(modifications, 0).getId());
+        Assertions.assertEquals(WeightedAddLootNode.ID, node(modifications, 1).getId());
+        Assertions.assertEquals(GroupLootNode.ID, node(modifications, 2).getId());
+        Assertions.assertTrue(modifications.get(0).target().test(new ItemStack(Items.STICK)));
     }
 
     @Test
-    public void testRemoveActionWithoutConditionsRemovesNode() {
-        IOperation.RemoveOperation operation = (IOperation.RemoveOperation) operations(removeLootAction()).get(0);
+    public void testRemoveActionWithoutConditionsRemovesItem() {
+        LootTableNode node = apply(diamondTable(), modifications(removeLootAction()));
 
-        Assertions.assertNull(operation.factory().apply(itemNode(3)));
+        Assertions.assertTrue(node.nodes().isEmpty());
     }
 
     @Test
-    public void testRemoveActionKeepsOwnNodes() {
-        IOperation.RemoveOperation operation = (IOperation.RemoveOperation) operations(removeLootAction()).get(0);
-        IDataNode own = itemStackNode();
+    public void testRemoveActionKeepsAddedItems() {
+        LootTableNode node = apply(diamondTable(), modifications(addLootAction(itemEntry(Items.DIAMOND)), removeLootAction()));
 
-        Assertions.assertSame(own, operation.factory().apply(own));
+        Assertions.assertEquals(1, node.nodes().size());
+        Assertions.assertEquals(AddLootNode.ID, node.nodes().get(0).getId());
     }
 
     @Test
-    public void testRemoveActionWithConditionsAddsInvertedCondition() {
-        IOperation.RemoveOperation operation = (IOperation.RemoveOperation) operations(
+    public void testRemoveActionWithConditionsLowersChance() {
+        LootTableNode node = apply(diamondTable(), modifications(
                 wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),
                 removeLootAction()
-        ).get(0);
-        IDataNode result = operation.factory().apply(itemNode(3));
-
-        Assertions.assertInstanceOf(ItemNode.class, result);
-        assertTooltip(result.getTooltip(), List.of(
-                "Count: 3",
-                "----- Predicates -----",
-                "Inverted:",
-                "  -> All Of:",
-                "    -> Random Chance:",
-                "      -> Probability: 0.25"
         ));
-    }
 
-    @Test
-    public void testRemoveActionWithConditionsDerivesCountFromFunctions() {
-        IOperation.RemoveOperation operation = (IOperation.RemoveOperation) operations(
-                wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),
-                removeLootAction()
-        ).get(0);
-        IDataNode result = operation.factory().apply(itemNode(3, SetItemCountFunction.setCount(ConstantValue.exactly(5)).build()));
-
-        assertTooltip(result.getTooltip(), List.of(
-                "Count: 5",
-                "----- Predicates -----",
-                "Inverted:",
-                "  -> All Of:",
-                "    -> Random Chance:",
-                "      -> Probability: 0.25",
-                "----- Modifiers -----",
-                "Set Count:",
-                "  -> Count: 5",
-                "  -> Add: False"
+        assertTooltip(child(node.nodes().get(0), 0).getTooltip(), List.of(
+                "Chance: 75%",
+                "Count: 1"
         ));
-    }
-
-    @Test
-    public void testRemoveActionWithConditionsKeepsForeignNode() {
-        IOperation.RemoveOperation operation = (IOperation.RemoveOperation) operations(
-                wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),
-                removeLootAction()
-        ).get(0);
-        IDataNode foreign = node(operations(addLootAction(itemEntry(Items.DIAMOND))), 0);
-
-        Assertions.assertSame(foreign, operation.factory().apply(foreign));
-    }
-
-    @Test
-    public void testReplaceActionKeepsOwnNodes() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(replaceLootAction(itemEntry(Items.EMERALD), false)).get(0);
-        IDataNode own = itemStackNode();
-
-        Assertions.assertEquals(List.of(own), operation.factory().apply(own));
     }
 
     @Test
     public void testReplaceActionUsesEntryCount() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(
-                replaceLootAction(itemEntry(new ItemStack(Items.EMERALD, 7)), false)
-        ).get(0);
-        List<IDataNode> result = operation.factory().apply(itemNode(3));
+        Modification.Replace replace = (Modification.Replace) modifications(replaceLootAction(itemEntry(new ItemStack(Items.EMERALD, 7)), false)).get(0);
 
-        Assertions.assertEquals(1, result.size());
-        Assertions.assertEquals("7", slot((ItemStackNode) result.get(0)));
+        Assertions.assertEquals("7", slot((ItemStackNode) replace.factory().create(itemNode(3), CERTAIN)));
     }
 
     @Test
     public void testReplaceActionPreservesReplacedCount() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(
-                replaceLootAction(itemEntry(new ItemStack(Items.EMERALD, 7)), true)
-        ).get(0);
-        List<IDataNode> result = operation.factory().apply(itemNode(3));
+        Modification.Replace replace = (Modification.Replace) modifications(replaceLootAction(itemEntry(new ItemStack(Items.EMERALD, 7)), true)).get(0);
 
-        Assertions.assertEquals("3", slot((ItemStackNode) result.get(0)));
+        Assertions.assertEquals("3", slot((ItemStackNode) replace.factory().create(itemNode(3), CERTAIN)));
     }
 
     @Test
     public void testReplaceActionWithVanillaEntryKeepsReplacedChance() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(
-                replaceLootAction(vanillaEntry(LootItem.lootTableItem(Items.EMERALD).setWeight(5).build()), false)
-        ).get(0);
-        IItemNode result = (IItemNode) operation.factory().apply(itemNode(0.5F, 3)).get(0);
+        Modification.Replace replace = (Modification.Replace) modifications(replaceLootAction(vanillaEntry(LootItem.lootTableItem(Items.EMERALD).setWeight(5).build()), false)).get(0);
+        IItemNode result = (IItemNode) replace.factory().create(itemNode(3), HALF);
 
         Assertions.assertEquals(0.5F, result.getChance(), 1e-6F);
     }
 
     @Test
     public void testReplaceActionWithVanillaEntryPreservingCountKeepsReplacedChance() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(
-                replaceLootAction(vanillaEntry(LootItem.lootTableItem(Items.EMERALD).setWeight(5).build()), true)
-        ).get(0);
-        IItemNode result = (IItemNode) operation.factory().apply(itemNode(0.5F, 3)).get(0);
+        Modification.Replace replace = (Modification.Replace) modifications(replaceLootAction(vanillaEntry(LootItem.lootTableItem(Items.EMERALD).setWeight(5).build()), true)).get(0);
+        IItemNode result = (IItemNode) replace.factory().create(itemNode(3), HALF);
 
         Assertions.assertEquals(0.5F, result.getChance(), 1e-6F);
         Assertions.assertEquals("3", slot(result));
     }
 
     @Test
-    public void testReplaceActionWithConditionsWrapsInModifiedNode() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(
+    public void testReplaceActionWithConditionsSplitsChance() {
+        LootTableNode node = apply(diamondTable(), modifications(
                 wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),
                 replaceLootAction(itemEntry(Items.EMERALD), false)
-        ).get(0);
-        List<IDataNode> result = operation.factory().apply(itemNode(3));
+        ));
+        ModifiedNode modified = (ModifiedNode) child(node.nodes().get(0), 0);
 
-        Assertions.assertInstanceOf(ModifiedNode.class, result.get(0));
+        Assertions.assertEquals(0.25F, child(modified, 0).getChance());
+        Assertions.assertEquals(0.75F, child(modified, 1).getChance());
     }
 
     @Test
-    public void testModifyActionKeepsOwnNodes() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(modifyLootAction()).get(0);
-        IDataNode own = itemStackNode();
+    public void testReplaceActionKeepsOriginalWhenEntryConditionFails() {
+        LootEntry emerald = itemEntry(new ItemStack(Items.EMERALD), LootItemRandomChanceCondition.randomChance(0.5F).build());
+        LootTableNode node = apply(diamondTable(), modifications(replaceLootAction(emerald, false)));
+        ModifiedNode modified = (ModifiedNode) child(node.nodes().get(0), 0);
 
-        Assertions.assertEquals(List.of(own), operation.factory().apply(own));
+        Assertions.assertEquals(0.5F, child(modified, 0).getChance());
+        Assertions.assertEquals(0.5F, child(modified, 1).getChance());
     }
 
     @Test
     public void testModifyActionMarksNodeModifiedAndKeepsCount() {
-        IOperation.ReplaceOperation operation = (IOperation.ReplaceOperation) operations(modifyLootAction()).get(0);
-        ItemStackNode result = (ItemStackNode) operation.factory().apply(itemNode(3)).get(0);
+        Modification.Replace replace = (Modification.Replace) modifications(modifyLootAction()).get(0);
+        ItemStackNode result = (ItemStackNode) replace.factory().create(itemNode(3), CERTAIN);
 
         Assertions.assertTrue(result.isModified());
         Assertions.assertEquals("3", slot(result));
@@ -324,16 +278,26 @@ public class LootModifierTest {
         ));
     }
 
-    private static IDataNode node(List<IOperation> operations, int index) {
-        return ((IOperation.AddOperation) operations.get(index)).node();
+    private static IDataNode node(List<Modification> modifications, int index) {
+        return NodeUtils.getLootTableNode(UTILS, List.of(modifications.get(index))).nodes().get(0);
     }
 
-    private static List<IOperation> operations(ILootHandler... handlers) {
+    @NotNull
+    private static LootTableNode apply(LootTable table, List<Modification> modifications) {
+        return NodeUtils.getLootTableNode(UTILS, NodeUtils.getTableModel(UTILS, table, List.of(), List.of()), modifications);
+    }
+
+    @NotNull
+    private static LootTable diamondTable() {
+        return LootTable.lootTable().withPool(LootPool.lootPool().add(LootItem.lootTableItem(Items.DIAMOND))).build();
+    }
+
+    private static List<Modification> modifications(ILootHandler... handlers) {
         List<ILootHandler> list = List.of(handlers);
         AbstractLootModification modification = mock(AbstractLootModification.class, MixinCompositeLootAction.class);
 
         Mockito.when(((MixinCompositeLootAction) modification).getHandlers()).thenReturn(list);
-        return new TestLootModifier(UTILS, modification).getOperations();
+        return new TestLootModifier(UTILS, modification).getModifications();
     }
 
     private static IDataNode child(IDataNode node, int index) {
@@ -344,12 +308,8 @@ public class LootModifierTest {
         return new LootItemFunctionWrapperAction(SetItemCountFunction.setCount(ConstantValue.exactly(count)).build());
     }
 
-    private static ItemNode itemNode(int count, LootItemFunction... functions) {
-        return itemNode(1.0F, count, functions);
-    }
-
-    private static ItemNode itemNode(float chance, int count, LootItemFunction... functions) {
-        return new ItemNode(chance, NumberExpr.constant(count), new ItemStack(Items.DIAMOND), TooltipBuilder.empty().build(), List.of(functions), List.of());
+    private static ItemNode itemNode(int count) {
+        return new ItemNode(1, NumberExpr.constant(count), new ItemStack(Items.DIAMOND), TooltipBuilder.empty().build(), List.of(), List.of());
     }
 
     private static LootEntry vanillaEntry(LootPoolEntryContainer container) {
@@ -363,16 +323,12 @@ public class LootModifierTest {
         return entry;
     }
 
-    private static ItemStackNode itemStackNode() {
-        return new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F, List.of(), List.of(), null);
-    }
-
-    private static LootEntry itemEntry(ItemStack itemStack) {
+    private static LootEntry itemEntry(ItemStack itemStack, LootItemCondition... conditions) {
         LootEntry entry = mock(LootEntry.class, MixinLootEntry.class);
 
         Mockito.when(((MixinLootEntry) entry).getGenerator()).thenReturn(new LootEntry.ItemGenerator(itemStack));
         Mockito.when(((MixinLootEntry) entry).getPostModifications()).thenReturn(List.of());
-        Mockito.when(((MixinLootEntry) entry).getConditions()).thenReturn(List.of());
+        Mockito.when(((MixinLootEntry) entry).getConditions()).thenReturn(List.of(conditions));
         Mockito.when(((MixinLootEntry) entry).getWeight()).thenReturn(1);
         Mockito.when(entry.getWeight()).thenReturn(1);
         return entry;

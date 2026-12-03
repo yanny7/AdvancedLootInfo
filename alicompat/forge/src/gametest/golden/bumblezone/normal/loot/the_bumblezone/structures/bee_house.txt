@@ -39,6 +39,12 @@ ali:loot_table
             |   -> Luck 2: 18.52%
             |   -> Luck 3: 17.86%
             |   -> Luck 4: 17.24%
+            | Chance per item: 0.83%
+            |   -> Bad Luck: 0.85%
+            |   -> Luck 1: 0.8%
+            |   -> Luck 2: 0.77%
+            |   -> Luck 3: 0.74%
+            |   -> Luck 4: 0.72%
             | Count: 1
             | ----- Modifiers -----
             | Tag Item Removals:

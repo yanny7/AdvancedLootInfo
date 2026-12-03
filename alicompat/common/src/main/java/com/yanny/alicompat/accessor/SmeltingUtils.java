@@ -4,6 +4,9 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.plugin.common.NodeUtils;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.item.Item;
@@ -20,6 +23,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.function.Predicate;
 
 public class SmeltingUtils {
     @Nullable
@@ -48,17 +52,26 @@ public class SmeltingUtils {
     }
 
     @NotNull
-    public static List<IDataNode> smeltedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode src) {
-        IItemNode node = (IItemNode) src;
+    public static Modification smelted(IServerUtils utils, List<LootItemCondition> conditions, Predicate<ItemStack> target) {
+        return new Modification.Replace(NodeUtils.getProbability(utils, conditions), target.and((stack) -> smelt(utils, stack).isPresent()),
+                (original, chance) -> smeltedNode(utils, conditions, original, chance));
+    }
+
+    @NotNull
+    private static IDataNode smeltedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootCount chance) {
+        if (!(original instanceof IItemNode node)) {
+            return original;
+        }
+
         Optional<ItemStack> result = node.getItem().left().flatMap((stack) -> smelt(utils, stack));
 
         if (result.isEmpty()) {
-            return List.of(src);
+            return original;
         }
 
         ItemStack smelted = result.get();
 
-        return GlmNodeUtils.replacedNode(utils, conditions, src, smelted, NumberExpr.mul(node.getCount(), NumberExpr.constant(smelted.getCount())));
+        return GlmNodeUtils.replacedNode(utils, conditions, original, chance, smelted, NumberExpr.mul(node.getCount(), NumberExpr.constant(smelted.getCount())));
     }
 
     @NotNull

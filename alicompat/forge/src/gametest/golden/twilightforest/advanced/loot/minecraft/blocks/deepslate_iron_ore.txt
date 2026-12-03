@@ -17,6 +17,11 @@ ali:loot_table
           |     -> Enchantment: Silk Touch
           |     -> Level: ≥ 1
         ali:item minecraft:deepslate_iron_ore x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:
@@ -41,6 +46,11 @@ ali:loot_table
           |   -> Formula: minecraft:ore_drops
           | Explosion Decay
         ali:item minecraft:raw_iron x1-4
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: max(1; U[0; 1])
           |   -> Fortune LVL: max(1; U[0; LVL + 1])
           |   -> Fortune I: 1 to 2  ~1 (67%)

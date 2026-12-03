@@ -3,12 +3,11 @@ package com.yanny.alicompat.compat.farmersdelight;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.*;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.common.nodes.ModifiedNode;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
@@ -19,7 +18,6 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import vectorwing.farmersdelight.common.loot.modifier.ReplaceItemModifier;
 
 import java.util.*;
-import java.util.function.Function;
 import java.util.stream.Stream;
 
 public class ReplaceItemModifierAccessor extends BaseAccessor<ReplaceItemModifier> implements IGlobalLootModifierAccessor {
@@ -40,23 +38,19 @@ public class ReplaceItemModifierAccessor extends BaseAccessor<ReplaceItemModifie
         List<LootItemCondition> conditionList = Arrays.asList(this.conditions);
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, conditionList, (page, c) -> {
-            Function<IDataNode, List<IDataNode>> factory = (src) -> {
-                List<IDataNode> nodes = new ArrayList<>();
-                IItemNode node = (IItemNode) src;
-                List<LootItemCondition> allConditions = Stream.concat(c.stream(), node.getConditions().stream()).toList();
-                LootCount chance = NodeUtils.getChance(utils, allConditions, 1);
-                LootCount count = LootCount.of(NumberExpr.constant(addedCount));
-                TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, NodeUtils.getCountLimit(addedItem.getDefaultInstance()), Collections.emptyList(), allConditions);
-
-                if (!c.isEmpty()) {
-                    nodes.add(new ModifiedNode(utils, src, new ItemNode(1, NumberExpr.constant(addedCount), addedItem.getDefaultInstance(), tooltip.build(), Collections.emptyList(), allConditions)));
-                } else {
-                    nodes.add(new ItemNode(1, NumberExpr.constant(addedCount), addedItem.getDefaultInstance(), tooltip.build(), Collections.emptyList(), allConditions));
+            Modification.Factory factory = (src, chance) -> {
+                if (!(src instanceof IItemNode node)) {
+                    return src;
                 }
 
-                return nodes;
+                List<LootItemCondition> allConditions = Stream.concat(c.stream(), node.getConditions().stream()).toList();
+                LootCount count = LootCount.of(NumberExpr.constant(addedCount));
+                TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, NodeUtils.getCountLimit(addedItem.getDefaultInstance()), List.of(), allConditions);
+
+                return new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(addedCount), addedItem.getDefaultInstance(), tooltip.build(), List.of(), allConditions);
             };
-            return Collections.singletonList(new IOperation.ReplaceOperation((itemStack) -> itemStack.getItem().equals(removedItem), factory));
+
+            return List.of(new Modification.Replace(NodeUtils.getProbability(utils, c), (itemStack) -> itemStack.getItem().equals(removedItem), factory));
         }));
     }
 }

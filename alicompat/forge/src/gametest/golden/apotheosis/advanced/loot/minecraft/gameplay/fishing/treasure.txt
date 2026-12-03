@@ -6,6 +6,16 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:bow x1 {Damage:0}
+        | Chance: 10.83%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[0%; 25%)
+        |   -> Add: False
+        | Enchant With Levels:
+        |   -> Levels: 30
+        |   -> Treasure: True
+      ali:item minecraft:bow x1 {Damage:0}
         | Chance: 5.83%
         | Count: 1
         | ----- Modifiers -----
@@ -19,16 +29,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:bow x1 {Damage:0}
-        | Chance: 16.67%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[0%; 25%)
-        |   -> Add: False
-        | Enchant With Levels:
-        |   -> Levels: 30
-        |   -> Treasure: True
     ali:item minecraft:name_tag x1
       | Chance: 16.67%
       | Count: 1

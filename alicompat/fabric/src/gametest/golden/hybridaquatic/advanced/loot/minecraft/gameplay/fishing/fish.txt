@@ -11,14 +11,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: 6000% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: 60 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 32.43%
       |     -> Luck 1: 30.77%
       |     -> Luck 2: 30%
       |     -> Luck 3: 29.27%
       |     -> Luck 4: 28.57%
       |   -> otherwise 34.29%
-      |     -> luck: 6000% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: 60 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
       |     -> Bad Luck: 34.88%
       |     -> Luck 1: 33.71%
       |     -> Luck 2: 33.15%
@@ -35,14 +35,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 15.68%
       |     -> Luck 1: 15.9%
       |     -> Luck 2: 16%
       |     -> Luck 3: 16.1%
       |     -> Luck 4: 16.19%
       |   -> otherwise 17.14%
-      |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
       |     -> Bad Luck: 16.86%
       |     -> Luck 1: 17.42%
       |     -> Luck 2: 17.68%
@@ -61,19 +61,39 @@ ali:loot_table
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+            |     -> luck: 3600% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck))) × 2.78%
             |     -> Bad Luck: 15.68%
             |     -> Luck 1: 15.9%
             |     -> Luck 2: 16%
             |     -> Luck 3: 16.1%
             |     -> Luck 4: 16.19%
             |   -> otherwise 17.14%
-            |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+            |     -> luck: 3600% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 2.78%
             |     -> Bad Luck: 16.86%
             |     -> Luck 1: 17.42%
             |     -> Luck 2: 17.68%
             |     -> Luck 3: 17.93%
             |     -> Luck 4: 18.18%
+            | Chance per item:
+            |   -> 0.44%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck))) × 2.78%
+            |     -> Bad Luck: 0.44%
+            |     -> Luck 1: 0.44%
+            |     -> Luck 2: 0.44%
+            |     -> Luck 3: 0.45%
+            |     -> Luck 4: 0.45%
+            |   -> otherwise 0.48%
+            |     -> luck: max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 2.78%
+            |     -> Bad Luck: 0.47%
+            |     -> Luck 1: 0.48%
+            |     -> Luck 2: 0.49%
+            |     -> Luck 3: 0.5%
+            |     -> Luck 4: 0.51%
             | Count: 1
     ali:item minecraft:salmon x1
       | Chance:
@@ -83,14 +103,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: 2500% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: 25 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 13.51%
       |     -> Luck 1: 12.82%
       |     -> Luck 2: 12.5%
       |     -> Luck 3: 12.2%
       |     -> Luck 4: 11.9%
       |   -> otherwise 14.29%
-      |     -> luck: 2500% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: 25 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
       |     -> Bad Luck: 14.53%
       |     -> Luck 1: 14.04%
       |     -> Luck 2: 13.81%
@@ -107,14 +127,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 12.97%
       |     -> Luck 1: 13.33%
       |     -> Luck 2: 13.5%
       |     -> Luck 3: 13.66%
       |     -> Luck 4: 13.81%
       |   -> otherwise 14.29%
-      |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)))
       |     -> Bad Luck: 13.95%
       |     -> Luck 1: 14.61%
       |     -> Luck 2: 14.92%
@@ -133,19 +153,39 @@ ali:loot_table
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+            |     -> luck: 1200% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck))) × 8.33%
             |     -> Bad Luck: 12.97%
             |     -> Luck 1: 13.33%
             |     -> Luck 2: 13.5%
             |     -> Luck 3: 13.66%
             |     -> Luck 4: 13.81%
             |   -> otherwise 14.29%
-            |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+            |     -> luck: 1200% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck))) × 8.33%
             |     -> Bad Luck: 13.95%
             |     -> Luck 1: 14.61%
             |     -> Luck 2: 14.92%
             |     -> Luck 3: 15.22%
             |     -> Luck 4: 15.51%
+            | Chance per item:
+            |   -> 1.1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck))) × 8.33%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 1.11%
+            |     -> Luck 2: 1.13%
+            |     -> Luck 3: 1.14%
+            |     -> Luck 4: 1.15%
+            |   -> otherwise 1.19%
+            |     -> luck: max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck))) × 8.33%
+            |     -> Bad Luck: 1.16%
+            |     -> Luck 1: 1.22%
+            |     -> Luck 2: 1.24%
+            |     -> Luck 3: 1.27%
+            |     -> Luck 4: 1.29%
             | Count: 1
     ali:reference
       | Selects all entries
@@ -157,14 +197,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 10.27%
       |     -> Luck 1: 10.77%
       |     -> Luck 2: 11%
       |     -> Luck 3: 11.22%
       |     -> Luck 4: 11.43%
       |   -> otherwise 11.43%
-      |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)))
       |     -> Bad Luck: 11.05%
       |     -> Luck 1: 11.8%
       |     -> Luck 2: 12.15%
@@ -183,25 +223,45 @@ ali:loot_table
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+            |     -> luck: 700% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 15 + floor(2 × luck))) × 14.29%
             |     -> Bad Luck: 10.27%
             |     -> Luck 1: 10.77%
             |     -> Luck 2: 11%
             |     -> Luck 3: 11.22%
             |     -> Luck 4: 11.43%
             |   -> otherwise 11.43%
-            |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+            |     -> luck: 700% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck))) × 14.29%
             |     -> Bad Luck: 11.05%
             |     -> Luck 1: 11.8%
             |     -> Luck 2: 12.15%
             |     -> Luck 3: 12.5%
             |     -> Luck 4: 12.83%
+            | Chance per item:
+            |   -> 1.5%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 15 + floor(2 × luck))) × 14.29%
+            |     -> Bad Luck: 1.47%
+            |     -> Luck 1: 1.54%
+            |     -> Luck 2: 1.57%
+            |     -> Luck 3: 1.6%
+            |     -> Luck 4: 1.63%
+            |   -> otherwise 1.63%
+            |     -> luck: max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck))) × 14.29%
+            |     -> Bad Luck: 1.58%
+            |     -> Luck 1: 1.69%
+            |     -> Luck 2: 1.74%
+            |     -> Luck 3: 1.79%
+            |     -> Luck 4: 1.83%
             | Count: 1
     ali:reference
       | Selects all entries
       | Quality: 2
       | Chance: 7.89%
-      |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
       |   -> Bad Luck: 7.03%
       |   -> Luck 1: 8.72%
       |   -> Luck 2: 9.5%
@@ -214,7 +274,7 @@ ali:loot_table
           | Rolls: 1
           ali:item hybrid_aquatic:crab_pot x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -229,7 +289,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:hybrid_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -244,7 +304,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:oak_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -259,7 +319,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:spruce_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -274,7 +334,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:birch_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -289,7 +349,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:dark_oak_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -304,7 +364,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:acacia_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -319,7 +379,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:jungle_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -334,7 +394,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:bamboo_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -349,7 +409,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:mangrove_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -364,7 +424,7 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item hybrid_aquatic:cherry_crate x1
             | Chance: 0.72%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 9.09%
+            |   -> luck: max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck))) × 9.09%
             |   -> Bad Luck: 0.64%
             |   -> Luck 1: 0.79%
             |   -> Luck 2: 0.86%
@@ -385,14 +445,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: 1300% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: 13 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 7.03%
       |     -> Luck 1: 6.67%
       |     -> Luck 2: 6.5%
       |     -> Luck 3: 6.34%
       |     -> Luck 4: 6.19%
       |   -> otherwise 7.43%
-      |     -> luck: 1300% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: 13 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
       |     -> Bad Luck: 7.56%
       |     -> Luck 1: 7.3%
       |     -> Luck 2: 7.18%
@@ -407,14 +467,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: 200% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
+      |     -> luck: 2 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
       |     -> Bad Luck: 1.08%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 1%
       |     -> Luck 3: 0.98%
       |     -> Luck 4: 0.95%
       |   -> otherwise 1.14%
-      |     -> luck: 200% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
+      |     -> luck: 2 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
       |     -> Bad Luck: 1.16%
       |     -> Luck 1: 1.12%
       |     -> Luck 2: 1.1%

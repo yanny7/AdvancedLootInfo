@@ -2,7 +2,6 @@ package com.yanny.alicompat.compat.bumblezone;
 
 import com.telepathicgrunt.the_bumblezone.loot.NewLootInjectorApplier;
 import com.telepathicgrunt.the_bumblezone.modinit.BzDimension;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -26,10 +25,8 @@ public class DimensionFishingLootInjection {
 
             inDimension.add(LocationCheck.checkLocation(LocationPredicate.Builder.location().setDimension(BzDimension.BZ_WORLD_KEY)).build());
             return List.of(
-                    new IOperation.AddOperation((itemStack) -> true,
-                            GlmNodeUtils.referenceNode(utils, inDimension, NewLootInjectorApplier.BZ_DIMENSION_FISHING_LOOT_TABLE_RL)),
-                    new IOperation.RemoveOperation((itemStack) -> true,
-                            (src) -> GlmNodeUtils.keptNode(utils, inDimension, src)));
+                    GlmNodeUtils.addTable(utils, inDimension, NewLootInjectorApplier.BZ_DIMENSION_FISHING_LOOT_TABLE_RL),
+                    GlmNodeUtils.remove(utils, inDimension, (itemStack) -> true));
         });
     }
 

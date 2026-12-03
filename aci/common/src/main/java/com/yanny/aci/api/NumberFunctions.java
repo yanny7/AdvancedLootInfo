@@ -14,6 +14,7 @@ public final class NumberFunctions {
     public static final ResourceLocation SUB = aci("sub");
     public static final ResourceLocation MUL = aci("mul");
     public static final ResourceLocation DIV = aci("div");
+    public static final ResourceLocation RATIO = aci("ratio");
     public static final ResourceLocation NEG = aci("neg");
     public static final ResourceLocation MOD = aci("mod");
     public static final ResourceLocation FLOOR_MOD = aci("floor_mod");

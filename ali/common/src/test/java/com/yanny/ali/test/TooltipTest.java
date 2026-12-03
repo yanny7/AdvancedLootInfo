@@ -17,7 +17,7 @@ import org.junit.jupiter.api.Test;
 import java.util.List;
 
 import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
-import static com.yanny.ali.plugin.common.NodeUtils.getChance;
+import static com.yanny.ali.test.ChanceTestUtils.chance;
 import static com.yanny.ali.plugin.common.NodeUtils.getCount;
 import static com.yanny.ali.plugin.server.TooltipUtils.getChanceTooltip;
 import static com.yanny.ali.plugin.server.TooltipUtils.getCountTooltip;
@@ -47,31 +47,31 @@ public class TooltipTest {
 
     @Test
     public void testChanceTooltip() {
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(), 1)).build(), List.of());
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(), 1)).build(), List.of());
 
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(LootItemRandomChanceCondition.randomChance(0.25f).build()), 1)).build(), List.of("Chance: 25%"));
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(LootItemRandomChanceCondition.randomChance(0.25f).build()), 0.5f)).build(), List.of("Chance: 12.5%"));
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(LootItemRandomChanceCondition.randomChance(0.25f).build()), 1)).build(), List.of("Chance: 25%"));
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(LootItemRandomChanceCondition.randomChance(0.25f).build()), 0.5f)).build(), List.of("Chance: 12.5%"));
 
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.2f).build()), 1)).build(), List.of(
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.2f).build()), 1)).build(), List.of(
                 "Chance: 10%",
                 "  -> Looting I: 30%",
                 "  -> Looting II: 50%",
                 "  -> Looting III: 70%"
         ));
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.2f).build()), 0.5f)).build(), List.of(
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.2f).build()), 0.5f)).build(), List.of(
                 "Chance: 5%",
                 "  -> Looting I: 15%",
                 "  -> Looting II: 25%",
                 "  -> Looting III: 35%"
         ));
 
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.1f, 0.2f, 0.3f, 0.4f).build()), 1)).build(), List.of(
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.1f, 0.2f, 0.3f, 0.4f).build()), 1)).build(), List.of(
                 "Chance: 10%",
                 "  -> Fortune I: 20%",
                 "  -> Fortune II: 30%",
                 "  -> Fortune III: 40%"
         ));
-        assertTooltip(getChanceTooltip(getChance(UTILS, List.of(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.1f, 0.2f, 0.3f, 0.4f).build()), 0.5f)).build(), List.of(
+        assertTooltip(getChanceTooltip(chance(UTILS, List.of(BonusLevelTableCondition.bonusLevelFlatChance(Enchantments.BLOCK_FORTUNE, 0.1f, 0.2f, 0.3f, 0.4f).build()), 0.5f)).build(), List.of(
                 "Chance: 5%",
                 "  -> Fortune I: 10%",
                 "  -> Fortune II: 15%",
@@ -299,6 +299,6 @@ public class TooltipTest {
     @NotNull
     private static TooltipNode itemTooltip(List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipUtils.getTooltip(UTILS, LootPoolSingletonContainer.DEFAULT_QUALITY,
-                getChance(UTILS, conditions, 1), getCount(UTILS, functions), null, functions, conditions).build();
+                chance(UTILS, conditions, 1), getCount(UTILS, functions), null, functions, conditions).build();
     }
 }

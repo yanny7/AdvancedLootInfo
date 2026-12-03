@@ -63,31 +63,6 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-  ali:item farmersdelight:onion x1
-    | Chance: 2%
-    |   -> Looting LVL: 2% + LVL × 1%
-    |   -> Looting I: 3%
-    |   -> Looting II: 4%
-    |   -> Looting III: 5%
-    | Count: 1
-    | ----- Predicates -----
-    | Any Of:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Zombie
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Husk
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Zombie Villager
-    | Killed by player
-    | Random Chance With Looting:
-    |   -> Percent: 0.02
-    |   -> Multiplier: 0.01
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -651,3 +626,28 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: U[0%; 100%)
         |   -> Add: False
+  ali:item farmersdelight:onion x1
+    | Chance: 2%
+    |   -> Looting LVL: 2% + LVL × 1%
+    |   -> Looting I: 3%
+    |   -> Looting II: 4%
+    |   -> Looting III: 5%
+    | Count: 1
+    | ----- Predicates -----
+    | Any Of:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Zombie
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Husk
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Zombie Villager
+    | Killed by player
+    | Random Chance With Looting:
+    |   -> Percent: 0.02
+    |   -> Multiplier: 0.01

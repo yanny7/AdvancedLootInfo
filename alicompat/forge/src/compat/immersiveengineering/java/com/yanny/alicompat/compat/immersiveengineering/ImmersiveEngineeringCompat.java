@@ -12,18 +12,15 @@ import blusunrize.immersiveengineering.common.util.loot.MultiblockDropsLootConta
 import blusunrize.immersiveengineering.common.util.loot.PropertyCountLootFunction;
 import blusunrize.immersiveengineering.common.util.loot.RevolverperkLootFunction;
 import blusunrize.immersiveengineering.common.util.loot.WindmillLootFunction;
-import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.language.ITooltipKey;
 import com.yanny.aci.tooltip.TooltipBuilder;
-import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerRegistry;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.DynamicNode;
 import com.yanny.ali.plugin.glm.IGlobalLootModifierPlugin;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.IGlmModCompat;
 import com.yanny.alicompat.accessor.GlmAccessorUtils;
@@ -33,6 +30,7 @@ import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.Arrays;
 import java.util.List;
 
 public class ImmersiveEngineeringCompat implements IGlmModCompat {
@@ -44,9 +42,9 @@ public class ImmersiveEngineeringCompat implements IGlmModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        registry.registerEntry(BEDropLootEntry.class, ImmersiveEngineeringCompat::getDynamicNode);
-        registry.registerEntry(DropInventoryLootEntry.class, ImmersiveEngineeringCompat::getDynamicNode);
-        registry.registerEntry(MultiblockDropsLootContainer.class, ImmersiveEngineeringCompat::getDynamicNode);
+        registry.registerEntryExpander(BEDropLootEntry.class, ImmersiveEngineeringCompat::getDynamicModel);
+        registry.registerEntryExpander(DropInventoryLootEntry.class, ImmersiveEngineeringCompat::getDynamicModel);
+        registry.registerEntryExpander(MultiblockDropsLootContainer.class, ImmersiveEngineeringCompat::getDynamicModel);
         registry.registerEntryTooltip(BEDropLootEntry.class, ImmersiveEngineeringCompat::getTileDropTooltip);
         registry.registerEntryTooltip(DropInventoryLootEntry.class, ImmersiveEngineeringCompat::getDropInventoryTooltip);
         registry.registerEntryTooltip(MultiblockDropsLootContainer.class, ImmersiveEngineeringCompat::getMultiblockDropsTooltip);
@@ -73,13 +71,12 @@ public class ImmersiveEngineeringCompat implements IGlmModCompat {
     }
 
     @NotNull
-    private static IDataNode getDynamicNode(IServerUtils utils, LootPoolSingletonContainer entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions,
-                                            List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    private static LootModel getDynamicModel(IServerUtils utils, LootPoolSingletonContainer entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(entry, functions);
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(entry, conditions);
-        LootCount chance = NodeUtils.getChance(utils, entry, rawChance, sumWeight, chanceConditions);
 
-        return new DynamicNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build());
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(entry.conditions)), NodeUtils.getWeight(entry), 1, null,
+                (chance, each) -> new DynamicNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
     @NotNull

@@ -5,8 +5,11 @@ import com.hollingsworth.arsnouveau.api.loot.DungeonLootTables;
 import com.hollingsworth.arsnouveau.setup.config.Config;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
+import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.MissingNode;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -17,6 +20,7 @@ import com.yanny.alicompat.accessor.GlmNodeUtils;
 import com.yanny.alicompat.accessor.IGlobalLootModifierAccessor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
+import org.jetbrains.annotations.NotNull;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -60,10 +64,18 @@ public class DungeonLootEnhancerModifierAccessor extends BaseAccessor<DungeonLoo
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions),
                 (page, c) -> Stream.concat(
-                                drops.stream().map((d) -> GlmNodeUtils.addedNode(utils, c, d.stack(), d.chance(), d.count())),
-                                unsupported.stream().map((s) -> (IDataNode) new MissingNode(MissingTooltipUtils.getMissingValueTooltip(utils, s).build())))
-                        .map((node) -> (IOperation) new IOperation.AddOperation((itemStack) -> true, node))
-                        .toList()));
+                        drops.stream().map((d) -> GlmNodeUtils.addItem(utils, c, d.stack(), d.chance(), d.count())),
+                        unsupported.stream().map((s) -> addMissing(utils, c, s))
+                ).toList()));
+    }
+
+    @NotNull
+    private static Modification addMissing(IServerUtils utils, List<LootItemCondition> conditions, Supplier<ItemStack> supplier) {
+        IDataNode node = new MissingNode(MissingTooltipUtils.getMissingValueTooltip(utils, supplier).build());
+        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, null, (chance, each) -> node);
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(leaf), (children) -> children.get(0));
+
+        return new Modification.Add(NodeUtils.getProbability(utils, conditions), new LootModel.Table(List.of(pool), (pools) -> pools.get(0)));
     }
 
     private static void collect(List<Drop> drops, List<Supplier<ItemStack>> unsupported, List<Supplier<ItemStack>> pool, double chance, int rolls) {

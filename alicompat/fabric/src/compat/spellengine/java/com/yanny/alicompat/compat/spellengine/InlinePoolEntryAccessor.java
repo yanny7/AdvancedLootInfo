@@ -1,28 +1,27 @@
 package com.yanny.alicompat.compat.spellengine;
 
-import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.LootTableNode;
 import com.yanny.ali.plugin.common.nodes.ReferenceNode;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
-import com.yanny.alicompat.accessor.IEntry;
+import com.yanny.alicompat.accessor.IEntryExpander;
 import com.yanny.alicompat.accessor.IEntryTooltip;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.spell_engine.rpg_series.loot.InlinePoolEntry;
 
+import java.util.Arrays;
 import java.util.List;
 
-public class InlinePoolEntryAccessor extends BaseAccessor<InlinePoolEntry> implements IEntry, IEntryTooltip {
+public class InlinePoolEntryAccessor extends BaseAccessor<InlinePoolEntry> implements IEntryExpander, IEntryTooltip {
     @FieldAccessor
     private LootPool pool;
 
@@ -31,19 +30,21 @@ public class InlinePoolEntryAccessor extends BaseAccessor<InlinePoolEntry> imple
     }
 
     @Override
-    public IDataNode create(IServerUtils utils, NumberExpr chance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public LootModel expand(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(parent, conditions);
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(parent, functions);
-        LootCount poolChance = NodeUtils.getChance(utils, parent, chance, sumWeight, chanceConditions);
-        IDataNode poolNode = NodeUtils.getLootPoolNode(utils, pool, poolChance.value(), poolChance.conditions(), allFunctions, allConditions);
-        IDataNode tableNode = new LootTableNode(List.of(poolNode), TooltipUtils.getLootTableTooltip().build());
-        TooltipNode tooltip = TooltipBuilder.array((b) -> {
-            b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
-            b.add(TooltipUtils.getQualityTooltip(parent.quality));
-            b.add(TooltipUtils.getChanceTooltip(poolChance));
-        }).build();
+        LootModel.Pool poolModel = NodeUtils.getPoolModel(utils, pool, allFunctions, allConditions);
+        LootModel.Table table = new LootModel.Table(List.of(poolModel), (pools) -> new LootTableNode(pools, TooltipUtils.getLootTableTooltip().build()));
 
-        return new ReferenceNode(List.of(tableNode), NodeUtils.toFloat(poolChance.value()), tooltip);
+        return new LootModel.SubTable(NodeUtils.getProbability(utils, Arrays.asList(parent.conditions)), NodeUtils.getWeight(parent), table, null, (chance, tableNode) -> {
+            TooltipNode tooltip = TooltipBuilder.array((b) -> {
+                b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
+                b.add(TooltipUtils.getQualityTooltip(parent.quality));
+                b.add(TooltipUtils.getChanceTooltip(chance));
+            }).build();
+
+            return new ReferenceNode(List.of(tableNode), NodeUtils.toFloat(chance.value()), tooltip);
+        });
     }
 
     @Override
