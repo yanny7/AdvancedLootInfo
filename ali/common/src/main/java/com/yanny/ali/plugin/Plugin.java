@@ -255,6 +255,7 @@ public class Plugin implements IPlugin {
         registry.registerConditionProbability(BonusLevelTableCondition.class, ConditionProbabilityUtils::getTableBonusProbability);
         registry.registerConditionProbability(AnyOfCondition.class, ConditionProbabilityUtils::getAnyOfProbability);
         registry.registerConditionProbability(InvertedLootItemCondition.class, ConditionProbabilityUtils::getInvertedProbability);
+        registry.registerConditionProbability(ValueCheckCondition.class, ConditionProbabilityUtils::getValueCheckProbability);
 
         registry.registerCountModifier(SetItemCountFunction.class, TooltipUtils::applySetCount);
         registry.registerCountModifier(ApplyBonusCount.class, TooltipUtils::applyBonus);

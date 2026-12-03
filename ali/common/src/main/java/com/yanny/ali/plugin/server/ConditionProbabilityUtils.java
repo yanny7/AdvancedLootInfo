@@ -1,6 +1,8 @@
 package com.yanny.ali.plugin.server;
 
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.api.NumberInterval;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.Prob;
 import net.minecraft.world.item.enchantment.Enchantments;
@@ -37,6 +39,20 @@ public class ConditionProbabilityUtils {
         }
 
         return Prob.chance(NumberExpr.lookup(TooltipUtils.level(condition.enchantment), values, null));
+    }
+
+    @NotNull
+    public static Prob getValueCheckProbability(IServerUtils utils, ValueCheckCondition condition) {
+        List<TooltipNode> conditions = new ArrayList<>();
+        NumberExpr value = utils.convertIntNumber(utils, condition.provider, conditions);
+        NumberExpr min = condition.range.min != null ? utils.convertIntNumber(utils, condition.range.min, conditions) : NumberExpr.constant(Double.NEGATIVE_INFINITY);
+        NumberExpr max = condition.range.max != null ? utils.convertIntNumber(utils, condition.range.max, conditions) : NumberExpr.constant(Double.POSITIVE_INFINITY);
+
+        if (conditions.isEmpty() && value.distribution() != null && min instanceof NumberExpr.Const lo && max instanceof NumberExpr.Const hi) {
+            return new Prob.InRange(value, new NumberInterval(lo.value(), hi.value(), true, true));
+        }
+
+        return Prob.atom(utils.getConditionTooltip(utils, condition).build());
     }
 
     @NotNull

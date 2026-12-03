@@ -19,10 +19,12 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.*;
 import net.minecraft.world.level.storage.loot.predicates.*;
+import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
 
@@ -99,6 +101,13 @@ public class ChanceModelTest {
         assertChance(table, Items.CAKE, "Chance: 8.33%");
         assertChance(table, Items.CARROT, "Chance: 12.5%");
         assertChance(table, Items.STONE, "Chance: 45.83%");
+    }
+
+    @Test
+    public void valueCheckRandomValue() {
+        LootTable table = table(LootPool.lootPool().add(item(Items.STONE, 1).when(ValueCheckCondition.hasValue(UniformGenerator.between(1, 4), IntRange.lowerBound(3)))));
+
+        assertChance(table, Items.STONE, "Chance: 50%");
     }
 
     @Test
