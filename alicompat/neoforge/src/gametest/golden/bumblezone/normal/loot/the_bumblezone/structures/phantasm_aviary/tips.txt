@@ -46,34 +46,34 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 9.76%
+      | Chance: 9.43%
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_leaping"}}
-      | Chance: 9.76%
+      | Chance: 9.43%
       | Count: 1
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Leaping
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:slow_falling"}}
-      | Chance: 9.76%
+      | Chance: 9.43%
       | Count: 1
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Slow Falling
     ali:item minecraft:shears x1
-      | Chance: 7.8%
+      | Chance: 7.55%
       | Count: 1
     ali:item minecraft:flint_and_steel x1
-      | Chance: 7.8%
+      | Chance: 7.55%
       | Count: 1
     ali:item minecraft:saddle x1
-      | Chance: 7.8%
+      | Chance: 7.55%
       | Count: 1
     ali:item minecraft:name_tag x1
-      | Chance: 7.8%
+      | Chance: 7.55%
       | Count: 1
     ali:item minecraft:firework_star x1-3 {"minecraft:firework_explosion":{fade_colors:[I;9664512],has_trail:1b,has_twinkle:1b,shape:"creeper"}}
-      | Chance: 7.8%
+      | Chance: 7.55%
       | Count: 1 to 3
       | ----- Modifiers -----
       | Set Firework Explosion:
@@ -82,7 +82,7 @@ ali:loot_table
       |   -> Trail: True
       |   -> Twinkle: True
     ali:item minecraft:firework_star x1-3 {"minecraft:firework_explosion":{fade_colors:[I;16028160],has_trail:1b,has_twinkle:1b,shape:"creeper"}}
-      | Chance: 7.8%
+      | Chance: 7.55%
       | Count: 1 to 3
       | ----- Modifiers -----
       | Set Firework Explosion:
@@ -91,19 +91,20 @@ ali:loot_table
       |   -> Trail: True
       |   -> Twinkle: True
     ali:item minecraft:brush x1
-      | Chance: 5.85%
+      | Chance: 5.66%
       | Count: 1
     ali:item minecraft:music_disc_11 x1
-      | Chance: 5.85%
+      | Chance: 5.66%
       | Count: 1
     ali:item the_bumblezone:bumble_bee_chestplate_1 x1
-      | Chance: 5.85%
+      | Chance: 5.66%
       | Count: 1
     ali:item the_bumblezone:bumble_bee_chestplate_2 x1
-      | Chance: 5.85%
+      | Chance: 5.66%
       | Count: 1
     ali:item #the_bumblezone:banner_patterns x1
-      | Chance: 0.49%
+      | Chance: 3.77%
+      | Chance per item: 0.47%
       | Count: 1
   ali:loot_pool
     | Selects random entry

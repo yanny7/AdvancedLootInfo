@@ -850,7 +850,7 @@ ali:loot_table
           | Rolls: 1
           ali:reference
             | Selects all entries
-            | Chance: 8.33%
+            | Chance: 6.25%
             ali:loot_table
               | Selects all entries
               ali:loot_pool

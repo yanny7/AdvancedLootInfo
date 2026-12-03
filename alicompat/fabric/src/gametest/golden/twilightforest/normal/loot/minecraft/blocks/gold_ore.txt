@@ -18,6 +18,11 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
         ali:item minecraft:gold_ore x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:
@@ -39,6 +44,11 @@ ali:loot_table
           | ----- Modifiers -----
           | Explosion Decay
         ali:item minecraft:raw_gold x1-4
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           |   -> Fortune I: 1 to 2  ~1 (67%)
           |   -> Fortune II: 1 to 3  ~1 (50%)

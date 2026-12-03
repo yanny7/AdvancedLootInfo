@@ -6,15 +6,15 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_axe x1 {Damage:0}
+        | Chance: 4.64%
+        | Count: 1
+      ali:item minecraft:stone_axe x1 {Damage:0}
         | Chance: 2.5%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:stone_axe x1 {Damage:0}
-        | Chance: 7.14%
-        | Count: 1
     ali:item minecraft:coal x1-4
       | Chance: 35.71%
       | Count: max(0; U[1; 4])
@@ -41,27 +41,27 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1 {Damage:0}
+        | Chance: 5.42%
+        | Count: 1
+      ali:item minecraft:leather_chestplate x1 {Damage:0}
         | Chance: 2.92%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:leather_chestplate x1 {Damage:0}
-        | Chance: 8.33%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_helmet x1 {Damage:0}
+        | Chance: 5.42%
+        | Count: 1
+      ali:item minecraft:golden_helmet x1 {Damage:0}
         | Chance: 2.92%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_helmet x1 {Damage:0}
-        | Chance: 8.33%
-        | Count: 1
     ali:item minecraft:fishing_rod x1 {Damage:0}
       | Chance: 41.67%
       | Count: 1

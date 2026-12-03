@@ -4,103 +4,44 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:burn_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:danger_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:friend_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:heart_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:heartbreak_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:howl_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:sheaf_pottery_sherd x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:wayfinder_armor_trim_smithing_template x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:raiser_armor_trim_smithing_template x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:shaper_armor_trim_smithing_template x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:host_armor_trim_smithing_template x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
     ali:item minecraft:music_disc_relic x1
-      | Chance: 8.33%
+      | Chance: 7.81%
       | Count: 1
-      | ----- Predicates -----
-      | Inverted:
-      |   -> All Of:
-      |     -> Config Value Chance:
-      |       -> Config: archaeology
   ali:reference
     | Selects all entries
+    | Chance: 6.25%
     | ----- Predicates -----
     | Config Value Chance:
     |   -> Config: archaeology
@@ -111,7 +52,7 @@ ali:loot_table
         | Rolls: 1
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -135,7 +76,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -159,7 +100,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -183,7 +124,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -207,7 +148,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -231,7 +172,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -255,7 +196,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -279,7 +220,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -303,7 +244,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -327,7 +268,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -351,7 +292,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -375,7 +316,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -399,7 +340,7 @@ ali:loot_table
                   |   -> Config: archaeology
         ali:reference
           | Selects all entries
-          | Chance: 7.69%
+          | Chance: 0.48%
           ali:loot_table
             | Selects all entries
             ali:loot_pool

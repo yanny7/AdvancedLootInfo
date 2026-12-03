@@ -6,6 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_axe x1
+        | Chance: 3.78%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: 10% to 50%
+        |   -> Add: False
+      ali:item minecraft:diamond_axe x1
         | Chance: 2.03%
         | Count: 1
         | ----- Modifiers -----
@@ -14,16 +21,16 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_axe x1
-        | Chance: 5.81%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: 10% to 50%
-        |   -> Add: False
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1
+        | Chance: 3.78%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: 10% to 50%
+        |   -> Add: False
+      ali:item minecraft:diamond_pickaxe x1
         | Chance: 2.03%
         | Count: 1
         | ----- Modifiers -----
@@ -32,13 +39,6 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_pickaxe x1
-        | Chance: 5.81%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: 10% to 50%
-        |   -> Add: False
     ali:item minecraft:cake x1-4
       | Chance: 23.26%
       | Count: 1 to 4

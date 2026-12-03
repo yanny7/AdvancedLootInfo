@@ -1,31 +1,27 @@
 package com.yanny.alicompat.compat.apotheosis;
 
-import com.yanny.aci.api.NumberExpr;
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.tooltip.TooltipBuilder;
-import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
-import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
-import com.yanny.alicompat.accessor.IEntry;
+import com.yanny.alicompat.accessor.IEntryExpander;
 import com.yanny.alicompat.accessor.IEntryTooltip;
 import dev.shadowsoffire.apotheosis.loot.AffixLootEntry;
 import dev.shadowsoffire.apotheosis.loot.LootRarity;
 import dev.shadowsoffire.apotheosis.loot.entry.AffixLootPoolEntry;
 import dev.shadowsoffire.placebo.reload.DynamicHolder;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 
 import java.util.List;
 import java.util.Set;
 
-public class AffixLootPoolEntryAccessor extends BaseAccessor<AffixLootPoolEntry> implements IEntry, IEntryTooltip {
+public class AffixLootPoolEntryAccessor extends BaseAccessor<AffixLootPoolEntry> implements IEntryExpander, IEntryTooltip {
     @FieldAccessor
     private Set<DynamicHolder<LootRarity>> rarities;
 
@@ -37,15 +33,8 @@ public class AffixLootPoolEntryAccessor extends BaseAccessor<AffixLootPoolEntry>
     }
 
     @Override
-    public IDataNode create(IServerUtils utils, NumberExpr chance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        List<LootItemCondition> allConditions = NodeUtils.getAllConditions(parent, conditions);
-        List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(parent, functions);
-        LootCount itemChance = NodeUtils.getChance(utils, parent, chance, sumWeight, chanceConditions);
-        ItemStack itemStack = TooltipUtils.getItemStack(utils, ApotheosisUtils.firstEntryStack(entries), allFunctions);
-        LootCount count = NodeUtils.getCount(utils, allFunctions);
-        TooltipNode tooltip = TooltipUtils.getTooltip(utils, parent.quality, NodeUtils.getChance(utils, allConditions, itemChance), count, NodeUtils.getCountLimit(itemStack), allFunctions, allConditions).build();
-
-        return new ItemNode(NodeUtils.toFloat(itemChance.value()), count.value(), itemStack, tooltip, allFunctions, allConditions);
+    public LootModel expand(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return NodeUtils.getItemModel(utils, parent, 1, (f) -> Either.left(TooltipUtils.getItemStack(utils, ApotheosisUtils.firstEntryStack(entries), f)), functions, conditions);
     }
 
     @Override

@@ -19,6 +19,13 @@ ali:loot_table
           |     -> Enchantment: Silk Touch
           |     -> Level: ≥ 1
         ali:item minecraft:clay x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Enchantments:
+          |         -> Enchantment: Auto Smelt
+          |         -> Level: ≥ 1
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:
@@ -37,6 +44,13 @@ ali:loot_table
           | ----- Modifiers -----
           | Explosion Decay
         ali:item minecraft:clay_ball x4
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Enchantments:
+          |         -> Enchantment: Auto Smelt
+          |         -> Level: ≥ 1
+          |   -> otherwise 100%
           | Count: 4
           | ----- Modifiers -----
           | Explosion Decay

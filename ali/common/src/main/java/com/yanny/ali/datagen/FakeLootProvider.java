@@ -3,7 +3,9 @@ package com.yanny.ali.datagen;
 import com.google.gson.JsonElement;
 import com.mojang.serialization.JsonOps;
 import net.minecraft.advancements.critereon.*;
+import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderSet;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
@@ -13,6 +15,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -245,10 +248,10 @@ public class FakeLootProvider implements DataProvider {
         registerLoot(map, "entities/witch",
                 LootTable.lootTable().withPool(
                         LootPool.lootPool().add(AlternativesEntry.alternatives(
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.HEALING)),
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.FIRE_RESISTANCE)),
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.SWIFTNESS)),
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.WATER_BREATHING))
+                                addEquippedPotion(provider, Potions.HEALING),
+                                addEquippedPotion(provider, Potions.FIRE_RESISTANCE),
+                                addEquippedPotion(provider, Potions.SWIFTNESS),
+                                addEquippedPotion(provider, Potions.WATER_BREATHING)
                         ))
                 )
         );
@@ -378,9 +381,19 @@ public class FakeLootProvider implements DataProvider {
     }
 
     @NotNull
-    private static LootPoolSingletonContainer.Builder<?> addEquippedItem(HolderLookup.Provider provider, ItemLike item, EquipmentSlot slot) {
-        ItemPredicate.Builder predicate = ItemPredicate.Builder.item().of(item);
+    private static LootPoolSingletonContainer.Builder<?> addEquippedPotion(HolderLookup.Provider provider, Holder<Potion> potion) {
+        ItemPredicate.Builder predicate = ItemPredicate.Builder.item().of(Items.POTION).withSubPredicate(ItemSubPredicates.POTIONS, new ItemPotionsPredicate(HolderSet.direct(potion)));
 
+        return addEquippedItem(provider, Items.POTION, predicate, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(potion));
+    }
+
+    @NotNull
+    private static LootPoolSingletonContainer.Builder<?> addEquippedItem(HolderLookup.Provider provider, ItemLike item, EquipmentSlot slot) {
+        return addEquippedItem(provider, item, ItemPredicate.Builder.item().of(item), slot);
+    }
+
+    @NotNull
+    private static LootPoolSingletonContainer.Builder<?> addEquippedItem(HolderLookup.Provider provider, ItemLike item, ItemPredicate.Builder predicate, EquipmentSlot slot) {
         return addItem(provider, item).when(
                 LootItemEntityPropertyCondition.hasProperties(
                         LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity().equipment(

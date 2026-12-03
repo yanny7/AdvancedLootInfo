@@ -6,27 +6,27 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
+        | Chance: 6.13%
+        | Count: 1
+      ali:item minecraft:iron_pickaxe x1 {Damage:0}
         | Chance: 3.3%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_pickaxe x1 {Damage:0}
-        | Chance: 9.43%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_shovel x1 {Damage:0}
+        | Chance: 6.13%
+        | Count: 1
+      ali:item minecraft:iron_shovel x1 {Damage:0}
         | Chance: 3.3%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_shovel x1 {Damage:0}
-        | Chance: 9.43%
-        | Count: 1
     ali:item minecraft:stick x1-3
       | Chance: 37.74%
       | Count: 1 to 3

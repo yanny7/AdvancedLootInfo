@@ -6,6 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {Damage:0}
+        | Chance: 1.51%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant With Levels:
+        |   -> Levels: 30 to 50
+        |   -> Treasure: True
+      ali:item minecraft:diamond_leggings x1 {Damage:0}
         | Chance: 0.81%
         | Count: 1
         | ----- Modifiers -----
@@ -16,15 +23,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 2.33%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_leggings x1 {Damage:0}
+        | Chance: 2.27%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
-        |   -> Levels: 30 to 50
+        |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {Damage:0}
         | Chance: 1.22%
         | Count: 1
@@ -36,13 +43,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_leggings x1 {Damage:0}
-        | Chance: 3.49%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant With Levels:
-        |   -> Levels: 20 to 39
-        |   -> Treasure: True
     ali:item minecraft:coal x6-15
       | Chance: 8.14%
       | Count: 6 to 15

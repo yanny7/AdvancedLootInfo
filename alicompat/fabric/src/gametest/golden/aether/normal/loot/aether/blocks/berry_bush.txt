@@ -21,8 +21,9 @@ ali:loot_table
         |         -> Level: ≥ 1
         | ----- Modifiers -----
         | Explosion Decay
-        | Double Drops:
+        | Double Drops
       ali:item aether:blue_berry x1-6
+        | Chance: 50%
         | Count: 1 to 3
         |   -> Fortune I: 1 to 4  ~2 to 3 (33%)
         |   -> Fortune II: 1 to 5  ~3 (33%)
@@ -37,7 +38,7 @@ ali:loot_table
         |         -> Level: ≥ 1
         | ----- Modifiers -----
         | Explosion Decay
-        | Double Drops:
+        | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

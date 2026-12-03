@@ -6,25 +6,32 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
       ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 3.53%
+        | Chance: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_boots x1 {Damage:0}
+        | Chance: 2.29%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant With Levels:
+        |   -> Levels: 20 to 39
+        |   -> Treasure: True
       ali:item minecraft:diamond_boots x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -36,15 +43,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_chestplate x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -56,15 +63,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_leggings x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -76,15 +83,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_helmet x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -96,15 +103,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_pickaxe x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -116,15 +123,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_shovel x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_shovel x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -136,15 +143,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_shovel x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_sword x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -156,15 +163,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_boots x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_boots x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -176,15 +183,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_boots x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_chestplate x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -196,15 +203,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_chestplate x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_leggings x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -216,15 +223,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_leggings x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_helmet x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_helmet x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -236,15 +243,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_helmet x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_pickaxe x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -256,15 +263,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_pickaxe x1 {Damage:0}
-        | Chance: 3.53%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_shovel x1 {Damage:0}
+        | Chance: 2.29%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_shovel x1 {Damage:0}
         | Chance: 1.24%
         | Count: 1
@@ -276,13 +283,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_shovel x1 {Damage:0}
-        | Chance: 3.53%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant With Levels:
-        |   -> Levels: 20 to 39
-        |   -> Treasure: True
     ali:item minecraft:gold_ingot x2-7
       | Chance: 17.65%
       | Count: max(0; U[2; 7])

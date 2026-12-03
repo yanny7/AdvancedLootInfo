@@ -3,6 +3,7 @@ package com.yanny.ali.lootjs.test;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IItemNode;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.lootjs.node.ItemTagNode;
 import com.yanny.ali.plugin.client.TooltipUtils;
@@ -26,7 +27,7 @@ import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 public class LootJsNodeTest {
     @Test
     public void testItemStackNodeTooltip() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), 0.5F, List.of(), List.of(), null);
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), given(0.5), List.of(), List.of(), null);
 
         assertTooltip(node.getTooltip(), List.of(
                 "Chance: 50%",
@@ -36,21 +37,21 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemStackNodePreservedCount() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), 1.0F, List.of(), List.of(), NumberExpr.range(2, 5));
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), given(1.0), List.of(), List.of(), NumberExpr.range(2, 5));
 
         Assertions.assertEquals("2-5", slot(node));
     }
 
     @Test
     public void testItemStackNodePreservedCountNotClampedToMaxStackSize() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND_SWORD), 1.0F, List.of(), List.of(), NumberExpr.range(3, 8));
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND_SWORD), given(1.0), List.of(), List.of(), NumberExpr.range(3, 8));
 
         Assertions.assertEquals("3-8", slot(node));
     }
 
     @Test
     public void testItemStackNodeModifiers() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F,
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), given(0.25),
                 List.of(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)).build()),
                 List.of(chance(0.25F)),
                 null
@@ -71,7 +72,7 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemStackNodeRetainItems() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F, List.of(), List.of(), null);
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), given(1.0), List.of(), List.of(), null);
 
         node.retainItems((stack) -> false);
         Assertions.assertTrue(node.getItems().isEmpty());
@@ -79,8 +80,8 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemStackNodeModifiedFlag() {
-        ItemStackNode modified = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F, true, List.of(), List.of(), null);
-        ItemStackNode plain = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F, List.of(), List.of(), null);
+        ItemStackNode modified = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), given(1.0), true, List.of(), List.of(), null);
+        ItemStackNode plain = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), given(1.0), List.of(), List.of(), null);
 
         Assertions.assertTrue(modified.isModified());
         Assertions.assertFalse(plain.isModified());
@@ -88,7 +89,7 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemTagNodeTooltip() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 0.5F, List.of(), List.of(), null);
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(0.5), List.of(), List.of(), null);
 
         assertTooltip(node.getTooltip(), List.of(
                 "Chance: 50%",
@@ -98,7 +99,7 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemTagNodeAppliesModifiersWithoutPreservedCount() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 1.0F,
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(0.25),
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(5)).build()), List.of(chance(0.25F)), null);
 
         Assertions.assertEquals("5", slot(node));
@@ -117,14 +118,14 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemTagNodePreservedCount() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 1.0F, List.of(), List.of(), NumberExpr.range(2, 5));
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(1.0), List.of(), List.of(), NumberExpr.range(2, 5));
 
         Assertions.assertEquals("2-5", slot(node));
     }
 
     @Test
     public void testItemTagNodePreservedCountWinsOverCountFunction() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 1.0F,
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(1.0),
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(5)).build()), List.of(), NumberExpr.constant(3));
 
         Assertions.assertEquals("3", slot(node));
@@ -135,6 +136,10 @@ public class LootJsNodeTest {
                 "  -> Count: 5",
                 "  -> Add: False"
         ));
+    }
+
+    private static LootCount given(double chance) {
+        return LootCount.of(NumberExpr.constant(chance));
     }
 
     private static LootItemCondition chance(float value) {

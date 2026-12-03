@@ -3,14 +3,13 @@ package com.yanny.alicompat.compat.supplementaries;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.common.nodes.ModifiedNode;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
@@ -25,7 +24,6 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Stream;
@@ -40,19 +38,17 @@ public class ReplaceRopeByConfigModifierAccessor extends BaseAccessor<ReplaceRop
 
     @Override
     public Optional<IPageLootModifier> getLootModifier(IServerUtils utils) {
-        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(conditions), (page, c) -> getReplaceOperations(utils, c)));
+        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(conditions), (page, c) -> getReplaceModifications(utils, c)));
     }
 
     @NotNull
-    private static List<IOperation> getReplaceOperations(IServerUtils utils, List<LootItemCondition> conditions) {
+    private static List<Modification> getReplaceModifications(IServerUtils utils, List<LootItemCondition> conditions) {
         if (CommonConfigs.Functional.ROPE_REPLACE_LOOT_TABLES.get() != CommonConfigs.ReplaceTableMode.REPLACE) {
-            return Collections.emptyList();
+            return List.of();
         }
 
-        return Collections.singletonList(new IOperation.ReplaceOperation(
-                ReplaceRopeByConfigModifierAccessor::isForeignRope,
-                (src) -> Collections.singletonList(getReplacedNode(utils, conditions, src))
-        ));
+        return List.of(new Modification.Replace(NodeUtils.getProbability(utils, conditions), ReplaceRopeByConfigModifierAccessor::isForeignRope,
+                (src, chance) -> getReplacedNode(utils, conditions, src, chance)));
     }
 
     private static boolean isForeignRope(ItemStack stack) {
@@ -60,17 +56,15 @@ public class ReplaceRopeByConfigModifierAccessor extends BaseAccessor<ReplaceRop
     }
 
     @NotNull
-    private static IDataNode getReplacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode src) {
+    private static IDataNode getReplacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode src, LootCount chance) {
         if (!(src instanceof IItemNode node)) {
             return src;
         }
 
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
         ItemStack rope = ModRegistry.ROPE_ITEM.get().getDefaultInstance();
-        LootCount chance = NodeUtils.getChance(utils, allConditions, node.getChance());
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(node.getCount()), NodeUtils.getCountLimit(rope), Collections.emptyList(), allConditions);
-        ItemNode replacement = new ItemNode(1, node.getCount(), rope, tooltip.build(), Collections.emptyList(), allConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(node.getCount()), NodeUtils.getCountLimit(rope), List.of(), allConditions);
 
-        return new ModifiedNode(utils, src, replacement);
+        return new ItemNode(NodeUtils.toFloat(chance.value()), node.getCount(), rope, tooltip.build(), List.of(), allConditions);
     }
 }

@@ -27,6 +27,11 @@ ali:loot_table
           | ----- Modifiers -----
           | Explosion Decay
         ali:item xycraft_world:raw_aluminum x1-4
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Component: xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1
           |   -> Fortune I: 1 to 2  ~1 (67%)
           |   -> Fortune II: 1 to 3  ~1 (50%)

@@ -5,10 +5,10 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item minecraft:sea_pickle x0-2
       | Chance: 72%
-      |   -> Looting LVL: 90% × [80%][LVL] | 90% + 10% × (LVL − 100%)
+      |   -> Looting LVL: [72%; 81%; 90%; 90%][min(LVL; 3)]
       |   -> Looting I: 81%
       |   -> Looting II: 90%
-      |   -> Looting III: 99%
+      |   -> Looting III: 90%
       | Count: max(0; U[0; 2])
       | ----- Predicates -----
       | Random Chance With Enchanted Bonus:
@@ -23,10 +23,10 @@ ali:entity_loot_table
       |   -> Add: False
     ali:item minecraft:kelp x0-2
       | Chance: 8%
-      |   -> Looting LVL: 10% × [80%][LVL] | 90% + 10% × (LVL − 100%)
+      |   -> Looting LVL: [8%; 9%; 10%; 10%][min(LVL; 3)]
       |   -> Looting I: 9%
       |   -> Looting II: 10%
-      |   -> Looting III: 11%
+      |   -> Looting III: 10%
       | Count: max(0; U[0; 2])
       | ----- Predicates -----
       | Random Chance With Enchanted Bonus:

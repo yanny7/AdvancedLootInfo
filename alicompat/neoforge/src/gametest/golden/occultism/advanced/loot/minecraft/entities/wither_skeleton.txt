@@ -52,19 +52,6 @@ ali:entity_loot_table
       |     -> Looting I: 0.035
       |     -> Looting II: 0.045
       |     -> Looting III: 0.055
-  ali:item minecraft:wither_skeleton_skull x1
-    | Chance: 15%
-    | Count: 1
-    | ----- Predicates -----
-    | Entity Properties:
-    |   -> Target: Attacker
-    |   -> Predicate:
-    |     -> Entity Equipment:
-    |       -> Main Hand:
-    |         -> Items:
-    |           -> Tag: Iesnium Knives
-    | Random Chance:
-    |   -> Chance: 0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -97,3 +84,16 @@ ali:entity_loot_table
       | Set Damage:
       |   -> Damage: U[0%; 100%)
       |   -> Add: False
+  ali:item minecraft:wither_skeleton_skull x1
+    | Chance: 15%
+    | Count: 1
+    | ----- Predicates -----
+    | Entity Properties:
+    |   -> Target: Attacker
+    |   -> Predicate:
+    |     -> Entity Equipment:
+    |       -> Main Hand:
+    |         -> Items:
+    |           -> Tag: Iesnium Knives
+    | Random Chance:
+    |   -> Chance: 0.15

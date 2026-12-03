@@ -33,7 +33,7 @@ public class ArtifactsCompat implements IGlmModCompat {
         PluginUtils.registerConditionTooltip(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
         PluginUtils.registerConditionTooltip(registry, ConfigValueCondition.class, ConfigValueConditionAccessor.class);
 
-        PluginUtils.registerChanceModifier(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
+        PluginUtils.registerConditionProbability(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
 
         registry.registerValueTooltip(ConfigValue.class, ArtifactsCompat::getConfigValueTooltip);
         registry.registerValueTooltip(Value.Constant.class, ArtifactsCompat::getConstantValueTooltip);

@@ -11,8 +11,10 @@ import com.yanny.ali.api.*;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.neoforge.mixin.*;
 import com.yanny.ali.plugin.common.NodeUtils;
+import com.yanny.ali.plugin.common.nodes.ReferenceNode;
 import com.yanny.ali.plugin.common.trades.ItemsToItemsNode;
 import com.yanny.ali.plugin.glm.*;
+import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.resources.RegistryOps;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -117,13 +119,20 @@ public class NeoForgePlugin implements IGlobalLootModifierPlugin {
         List<LootItemCondition> conditionList = Arrays.asList(((MixinLootModifier) modifier).getAliConditions());
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, modifier, conditionList, (page, c) -> {
-            TooltipNode tooltip = TooltipBuilder.array((b) -> b
-                            .add(TooltipBuilder.keyOnly(Lang.Group.ALL))
-                            .add(utils.getValueTooltip(utils, c))
-                    )
-                    .build();
-            IDataNode node = NodeUtils.getReferenceNode(utils, ((MixinAddTableLootModifier) modifier).getTable().location(), c, tooltip);
-            return List.of(new IOperation.AddOperation((i) -> true, node));
+            LootModel reference = NodeUtils.getReferenceModel(utils, ((MixinAddTableLootModifier) modifier).getTable().location(), Prob.ALWAYS, NumberExpr.constant(1),
+                    List.of(), c, (chance, node) -> {
+                        TooltipNode tooltip = TooltipBuilder.array((b) -> b
+                                        .add(TooltipBuilder.keyOnly(Lang.Group.ALL))
+                                        .add(TooltipUtils.getChanceTooltip(chance))
+                                        .add(utils.getValueTooltip(utils, c))
+                                )
+                                .build();
+
+                        return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.value()), tooltip);
+                    });
+            LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(reference), (children) -> children.getFirst());
+
+            return List.of(new Modification.Add(NodeUtils.getProbability(utils, c), new LootModel.Table(List.of(pool), (pools) -> pools.getFirst())));
         }));
     }
 

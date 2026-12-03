@@ -20,13 +20,13 @@ ali:loot_table
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
-                  ali:item aether:chainmail_gloves x1
-                    | Chance: 7.14%
+                  ali:item minecraft:chainmail_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
+                    | Chance:
+                    |   -> 28.57%
+                    |     -> Loot Table Id:
+                    |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+                    |   -> otherwise 21.43%
                     | Count: 1
-                    | ----- Predicates -----
-                    | Inverted:
-                    |   -> Loot Table Id:
-                    |     -> aether:chests/dungeon/gold/gold_dungeon_reward
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -43,9 +43,13 @@ ali:loot_table
                     |     -> Protection
                     |       -> Levels: 4
                     |   -> Add: False
-                  ali:item minecraft:chainmail_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
-                    | Chance: 28.57%
+                  ali:item aether:chainmail_gloves x1
+                    | Chance: 7.14%
                     | Count: 1
+                    | ----- Predicates -----
+                    | Inverted:
+                    |   -> Loot Table Id:
+                    |     -> aether:chests/dungeon/gold/gold_dungeon_reward
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -67,13 +71,13 @@ ali:loot_table
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
-                  ali:item aether:chainmail_gloves x1
-                    | Chance: 7.14%
+                  ali:item minecraft:chainmail_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
+                    | Chance:
+                    |   -> 28.57%
+                    |     -> Loot Table Id:
+                    |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+                    |   -> otherwise 21.43%
                     | Count: 1
-                    | ----- Predicates -----
-                    | Inverted:
-                    |   -> Loot Table Id:
-                    |     -> aether:chests/dungeon/gold/gold_dungeon_reward
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -90,9 +94,13 @@ ali:loot_table
                     |     -> Protection
                     |       -> Levels: 4
                     |   -> Add: False
-                  ali:item minecraft:chainmail_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
-                    | Chance: 28.57%
+                  ali:item aether:chainmail_gloves x1
+                    | Chance: 7.14%
                     | Count: 1
+                    | ----- Predicates -----
+                    | Inverted:
+                    |   -> Loot Table Id:
+                    |     -> aether:chests/dungeon/gold/gold_dungeon_reward
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -119,13 +127,13 @@ ali:loot_table
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
-                  ali:item aether:iron_gloves x1
-                    | Chance: 3.57%
+                  ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
+                    | Chance:
+                    |   -> 14.29%
+                    |     -> Loot Table Id:
+                    |       -> aether:chests/ruined_portal
+                    |   -> otherwise 10.71%
                     | Count: 1
-                    | ----- Predicates -----
-                    | Inverted:
-                    |   -> Loot Table Id:
-                    |     -> aether:chests/ruined_portal
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -142,9 +150,13 @@ ali:loot_table
                     |     -> Protection
                     |       -> Levels: 4
                     |   -> Add: False
-                  ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
-                    | Chance: 14.29%
+                  ali:item aether:iron_gloves x1
+                    | Chance: 3.57%
                     | Count: 1
+                    | ----- Predicates -----
+                    | Inverted:
+                    |   -> Loot Table Id:
+                    |     -> aether:chests/ruined_portal
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -166,13 +178,13 @@ ali:loot_table
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
-                  ali:item aether:iron_gloves x1
-                    | Chance: 3.57%
+                  ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
+                    | Chance:
+                    |   -> 14.29%
+                    |     -> Loot Table Id:
+                    |       -> aether:chests/ruined_portal
+                    |   -> otherwise 10.71%
                     | Count: 1
-                    | ----- Predicates -----
-                    | Inverted:
-                    |   -> Loot Table Id:
-                    |     -> aether:chests/ruined_portal
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:
@@ -189,9 +201,13 @@ ali:loot_table
                     |     -> Protection
                     |       -> Levels: 4
                     |   -> Add: False
-                  ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
-                    | Chance: 14.29%
+                  ali:item aether:iron_gloves x1
+                    | Chance: 3.57%
                     | Count: 1
+                    | ----- Predicates -----
+                    | Inverted:
+                    |   -> Loot Table Id:
+                    |     -> aether:chests/ruined_portal
                     | ----- Modifiers -----
                     | Set Components:
                     |   -> Components:

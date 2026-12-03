@@ -21,6 +21,8 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1
     ali:item #minecraft:logs_that_burn x0-2
+      | Chance: 100%
+      | Chance per item: 3.13%
       | Count: max(0; U[0; 2])
       | ----- Predicates -----
       | Entity Properties:

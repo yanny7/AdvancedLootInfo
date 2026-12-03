@@ -4,6 +4,21 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:pumpkin x1
+      | Chance:
+      |   -> 100%
+      |     -> All Of:
+      |       -> Match Tool:
+      |         -> Items:
+      |           -> Tag: Knives
+      |       -> Match Tool:
+      |         -> Item Predicates:
+      |           -> Enchantments:
+      |             -> Enchantment: Silk Touch
+      |   -> otherwise 0%
+      |     -> Match Tool:
+      |       -> Items:
+      |         -> Tag: Knives
+      |   -> otherwise 100%
       | Count: 1
       | ----- Predicates -----
       | Survives Explosion

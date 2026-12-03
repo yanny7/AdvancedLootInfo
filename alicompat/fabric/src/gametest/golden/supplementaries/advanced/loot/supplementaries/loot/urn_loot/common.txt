@@ -4,7 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item supplementaries:ash x2-8
-      | Chance: 54.55%
+      | Chance: 48.39%
       | Count: max(0; U[2; 8])
       | ----- Predicates -----
       | Data Conditions
@@ -14,9 +14,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:bone x2-6
       | Chance:
-      |   -> 27.27%
-      |     -> Data Conditions
-      |   -> otherwise 46.88%
+      |   -> 24.19%
       |     -> Data Conditions
       |   -> otherwise 60%
       | Count: max(0; U[2; 6])
@@ -26,9 +24,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:torch x4-12
       | Chance:
-      |   -> 18.18%
-      |     -> Data Conditions
-      |   -> otherwise 31.25%
+      |   -> 16.13%
       |     -> Data Conditions
       |   -> otherwise 40%
       | Count: max(0; U[4; 12])
@@ -37,7 +33,7 @@ ali:loot_table
       |   -> Count: 4 to 12
       |   -> Add: False
     ali:item supplementaries:flax_seeds x1-2
-      | Chance: 21.88%
+      | Chance: 11.29%
       | Count: max(0; U[1; 2])
       | ----- Predicates -----
       | Data Conditions

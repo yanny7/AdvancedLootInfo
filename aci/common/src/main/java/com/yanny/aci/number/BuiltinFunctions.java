@@ -41,6 +41,10 @@ public final class BuiltinFunctions {
                 .evaluate((v) -> v[0] / v[1])
                 .bounds((a) -> a.getFirst().dividedBy(a.get(1)))
                 .distribution((a) -> a.getFirst().dividedBy(a.get(1))));
+        register(NumberFunction.builder(RATIO).arity(2).infix("÷", NumberFunction.MULTIPLICATIVE, LEFT).units(PLAIN, PLAIN)
+                .evaluate((v) -> v[0] / v[1])
+                .bounds((a) -> a.getFirst().dividedBy(a.get(1)))
+                .distribution((a) -> a.getFirst().dividedBy(a.get(1))));
         register(NumberFunction.builder(NEG).arity(1).infix("−", NumberFunction.UNARY, PREFIX)
                 .evaluate((v) -> -v[0])
                 .bounds((a) -> a.getFirst().negate())

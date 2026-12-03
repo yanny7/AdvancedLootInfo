@@ -6,6 +6,12 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_boots x1 {Damage:0}
+        | Chance: 1.13%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+        |   -> Soul Speed
+      ali:item minecraft:iron_boots x1 {Damage:0}
         | Chance: 0.61%
         | Count: 1
         | ----- Modifiers -----
@@ -15,12 +21,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_boots x1 {Damage:0}
-        | Chance: 1.74%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
-        |   -> Soul Speed
     ali:item minecraft:obsidian x1
       | Chance: 8.71%
       | Count: 1

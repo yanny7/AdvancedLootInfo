@@ -1,8 +1,5 @@
 ali:entity_loot_table
   | Selects all entries
-  ali:item minecraft:diamond x1
-    | Chance: 1%
-    | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -71,3 +68,6 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Feather
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1

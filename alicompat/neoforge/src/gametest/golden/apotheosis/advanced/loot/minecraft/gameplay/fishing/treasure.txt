@@ -6,6 +6,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 10.83%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[0%; 25%)
+        |   -> Add: False
+        | Enchant With Levels:
+        |   -> Levels: 30
+        |   -> Options:
+        |     -> Tag: minecraft:on_random_loot
+      ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 5.83%
         | Count: 1
         | ----- Modifiers -----
@@ -18,17 +29,6 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 16.67%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[0%; 25%)
-        |   -> Add: False
-        | Enchant With Levels:
-        |   -> Levels: 30
-        |   -> Options:
-        |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:name_tag x1
       | Chance: 16.67%
       | Count: 1

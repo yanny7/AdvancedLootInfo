@@ -132,9 +132,9 @@ ali:loot_table
   ali:item deeperdarker:warden_upgrade_smithing_template x1
     | Chance: 44.72%
     | Count: 1
-  ali:item deeperdarker:warden_carapace x1
-    | Chance: 20%
-    | Count: 1
   ali:item deeperdarker:resonarium_upgrade_smithing_template x1
     | Chance: 44.72%
+    | Count: 1
+  ali:item deeperdarker:warden_carapace x1
+    | Chance: 20%
     | Count: 1

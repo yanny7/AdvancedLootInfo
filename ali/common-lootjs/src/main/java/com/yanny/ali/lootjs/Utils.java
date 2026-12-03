@@ -4,13 +4,19 @@ import com.almostreliable.lootjs.core.LootType;
 import com.almostreliable.lootjs.core.entry.LootEntry;
 import com.mojang.logging.LogUtils;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.lootjs.node.ItemTagNode;
 import com.yanny.ali.plugin.common.NodeUtils;
+import com.yanny.ali.plugin.common.chance.ChanceEvaluator;
 import com.yanny.ali.plugin.common.nodes.EmptyNode;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.plugin.common.nodes.MissingNode;
+import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -28,6 +34,7 @@ import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Predicate;
+import java.util.stream.Stream;
 
 public class Utils {
     private static final Logger LOGGER = LogUtils.getLogger();
@@ -75,7 +82,7 @@ public class Utils {
     }
 
     @NotNull
-    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, float chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         LootPoolEntryContainer vanillaEntry = entry.getVanillaEntry();
 
         switch (vanillaEntry) {
@@ -97,16 +104,46 @@ public class Utils {
                 return new ItemTagNode(utils, tagEntry.tag, chance, allFunctions, allConditions, preservedCount);
             }
             default -> {
+                if (utils.expandEntry(utils, vanillaEntry, functions, conditions) instanceof LootModel.Leaf leaf) {
+                    return leaf.factory().create(chance, chance);
+                }
+
                 LOGGER.warn("Unsupported replacement loot entry {}", vanillaEntry.getClass().getCanonicalName());
-                return utils.getEntryFactory(utils, vanillaEntry).create(utils, vanillaEntry, NumberExpr.constant(chance), NumberExpr.constant(1), List.of(), functions, conditions);
+                return new MissingNode(MissingTooltipUtils.getMissingEntryTooltip(utils, vanillaEntry).build());
             }
         }
     }
 
     @NotNull
-    private static IDataNode getEmptyNode(IServerUtils utils, float chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        LootCount chanceExpr = NodeUtils.getChance(utils, conditions, chance);
+    public static LootCount getEntryChance(IServerUtils utils, LootEntry entry) {
+        LootModel.Leaf leaf = new LootModel.Leaf(NodeUtils.getProbability(utils, entry.getVanillaEntry().conditions), NumberExpr.constant(1), 1, null, (chance, each) -> null);
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(leaf), List::getFirst);
 
-        return new EmptyNode(chance, TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chanceExpr, functions, conditions).build());
+        return ChanceEvaluator.evaluate(new LootModel.Table(List.of(pool), List::getFirst)).chance(leaf);
+    }
+
+    @NotNull
+    public static LootCount scaled(LootCount chance, LootCount factor) {
+        List<TooltipNode> conditions = Stream.concat(factor.conditions().stream(), chance.conditions().stream()).toList();
+
+        return new LootCount(product(factor.value(), chance.value().shiftConditions(factor.conditions().size())), conditions);
+    }
+
+    @NotNull
+    private static NumberExpr product(NumberExpr a, NumberExpr b) {
+        if (a instanceof NumberExpr.Cond cond) {
+            return NumberExpr.cond(cond.branches().stream().map((branch) -> new NumberExpr.Branch(branch.condition(), product(branch.value(), b))).toList(), product(cond.otherwise(), b));
+        } else if (a instanceof NumberExpr.Lookup lookup) {
+            return NumberExpr.lookup(lookup.index(), lookup.values().stream().map((v) -> product(v, b)).toList(), lookup.fallback() != null ? product(lookup.fallback(), b) : null);
+        } else if (b instanceof NumberExpr.Cond || b instanceof NumberExpr.Lookup) {
+            return product(b, a);
+        }
+
+        return NumberExpr.mul(a, b);
+    }
+
+    @NotNull
+    private static IDataNode getEmptyNode(IServerUtils utils, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return new EmptyNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
     }
 }

@@ -26,17 +26,6 @@ ali:entity_loot_table
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
       |   -> Value: 0 to 1
-  ali:item minecraft:skeleton_skull x1
-    | Chance: 25%
-    | Count: 1
-    | ----- Predicates -----
-    | Entity Properties:
-    |   -> Target: Attacker
-    |   -> Predicate:
-    |     -> Entity Equipment:
-    |       -> Main Hand:
-    |         -> Items:
-    |           -> Tag: Iesnium Knives
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -449,3 +438,14 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: 0% to 100%
         |   -> Add: False
+  ali:item minecraft:skeleton_skull x1
+    | Chance: 25%
+    | Count: 1
+    | ----- Predicates -----
+    | Entity Properties:
+    |   -> Target: Attacker
+    |   -> Predicate:
+    |     -> Entity Equipment:
+    |       -> Main Hand:
+    |         -> Items:
+    |           -> Tag: Iesnium Knives

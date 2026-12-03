@@ -47,23 +47,6 @@ ali:entity_loot_table
       | Random Chance With Looting:
       |   -> Percent: 0.025
       |   -> Multiplier: 0.01
-  ali:item supplementaries:ash x1
-    | Chance: 15%
-    | Count: 1
-    | ----- Predicates -----
-    | Random Chance:
-    |   -> Probability: 0.15
-    | Inverted:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: supplementaries:ash_blacklist
-    | Entity Properties:
-    |   -> Target: This Entity
-    |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -269,3 +252,20 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: U[0%; 100%)
         |   -> Add: False
+  ali:item supplementaries:ash x1
+    | Chance: 15%
+    | Count: 1
+    | ----- Predicates -----
+    | Random Chance:
+    |   -> Probability: 0.15
+    | Inverted:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Types:
+    |         -> Tag: supplementaries:ash_blacklist
+    | Entity Properties:
+    |   -> Target: This Entity
+    |   -> Predicate:
+    |     -> Entity Flags:
+    |       -> Is On Fire: True

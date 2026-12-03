@@ -11,7 +11,7 @@ ali:loot_table
     |   -> Luck 4: 3 to 5
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_regeneration"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -20,7 +20,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -29,7 +29,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -38,7 +38,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_healing"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -47,7 +47,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_night_vision"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -56,7 +56,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_strength"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -65,7 +65,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_invisibility"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -74,7 +74,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_water_breathing"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -84,7 +84,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"apothic_attributes:long_knowledge"}}
       | Quality: 1
       | Chance: 5.52%
-      |   -> luck: max(0%; 1000% + floor(luck)) ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 10 + floor(luck)) ÷ (max(0; 10 + floor(luck)) + 160 + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 5.06%
       |   -> Luck 1: 5.85%
       |   -> Luck 2: 6.15%
@@ -94,7 +94,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"apothic_attributes:strong_resistance"}}
       | Quality: 1
       | Chance: 5.52%
-      |   -> luck: max(0%; 1000% + floor(luck)) ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 10 + floor(luck)) ÷ (max(0; 10 + floor(luck)) + 160 + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 5.06%
       |   -> Luck 1: 5.85%
       |   -> Luck 2: 6.15%
@@ -104,7 +104,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"apothic_attributes:extra_long_flying"}}
       | Quality: 5
       | Chance: 0.55%
-      |   -> luck: max(0%; 100% + floor(500% × luck)) ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + 160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 3.19%
       |   -> Luck 2: 5.64%
@@ -123,61 +123,94 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.36%
+        | Quality: 5
+        | Chance: 2.53%
+        |   -> luck: [2.36%; 2.53%; 2.62%; 2.7%; 2.76%; 2.81%][min(luck + 1; 5)]
+        |   -> Bad Luck: 2.36%
+        |   -> Luck 1: 2.62%
+        |   -> Luck 2: 2.7%
+        |   -> Luck 3: 2.76%
+        |   -> Luck 4: 2.81%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 3.89%
-        |   -> luck: max(0%; 3000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 3.63%
-        |   -> Luck 1: 4.04%
-        |   -> Luck 2: 4.15%
-        |   -> Luck 3: 4.25%
-        |   -> Luck 4: 4.33%
+        | Chance: 1.36%
+        |   -> luck: [1.27%; 1.36%; 1.41%; 1.45%; 1.49%; 1.52%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.27%
+        |   -> Luck 1: 1.41%
+        |   -> Luck 2: 1.45%
+        |   -> Luck 3: 1.49%
+        |   -> Luck 4: 1.52%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.36%
+        | Quality: 5
+        | Chance: 2.53%
+        |   -> luck: [2.36%; 2.53%; 2.62%; 2.7%; 2.76%; 2.81%][min(luck + 1; 5)]
+        |   -> Bad Luck: 2.36%
+        |   -> Luck 1: 2.62%
+        |   -> Luck 2: 2.7%
+        |   -> Luck 3: 2.76%
+        |   -> Luck 4: 2.81%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 3.89%
-        |   -> luck: max(0%; 3000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 3.63%
-        |   -> Luck 1: 4.04%
-        |   -> Luck 2: 4.15%
-        |   -> Luck 3: 4.25%
-        |   -> Luck 4: 4.33%
+        | Chance: 1.36%
+        |   -> luck: [1.27%; 1.36%; 1.41%; 1.45%; 1.49%; 1.52%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.27%
+        |   -> Luck 1: 1.41%
+        |   -> Luck 2: 1.45%
+        |   -> Luck 3: 1.49%
+        |   -> Luck 4: 1.52%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
+        | Quality: 5
+        | Chance: 2.53%
+        |   -> luck: [2.36%; 2.53%; 2.62%; 2.7%; 2.76%; 2.81%][min(luck + 1; 5)]
+        |   -> Bad Luck: 2.36%
+        |   -> Luck 1: 2.62%
+        |   -> Luck 2: 2.7%
+        |   -> Luck 3: 2.76%
+        |   -> Luck 4: 2.81%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+        |   -> Enchantments:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Only Compatible: True
       ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.36%
+        |   -> luck: [1.27%; 1.36%; 1.41%; 1.45%; 1.49%; 1.52%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.27%
+        |   -> Luck 1: 1.41%
+        |   -> Luck 2: 1.45%
+        |   -> Luck 3: 1.49%
+        |   -> Luck 4: 1.52%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -186,79 +219,64 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 3.89%
-        |   -> luck: max(0%; 3000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 3.63%
-        |   -> Luck 1: 4.04%
-        |   -> Luck 2: 4.15%
-        |   -> Luck 3: 4.25%
-        |   -> Luck 4: 4.33%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
-        |   -> Enchantments:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Only Compatible: True
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 0.91%
+        | Quality: 5
+        | Chance: 1.69%
+        |   -> luck: [1.42%; 1.69%; 1.87%; 2.02%; 2.15%; 2.25%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 2.59%
-        |   -> luck: max(0%; 2000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
+        | Chance: 0.91%
+        |   -> luck: [0.76%; 0.91%; 1.01%; 1.09%; 1.16%; 1.21%][min(luck + 1; 5)]
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 0.91%
+        | Quality: 5
+        | Chance: 1.69%
+        |   -> luck: [1.42%; 1.69%; 1.87%; 2.02%; 2.15%; 2.25%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 2.59%
-        |   -> luck: max(0%; 2000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
-        |   -> Enchantments:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 0.91%
+        |   -> luck: [0.76%; 0.91%; 1.01%; 1.09%; 1.16%; 1.21%][min(luck + 1; 5)]
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -267,25 +285,31 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Quality: 5
-        | Chance: 2.59%
-        |   -> luck: max(0%; 2000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
+        | Chance: 1.69%
+        |   -> luck: [1.42%; 1.69%; 1.87%; 2.02%; 2.15%; 2.25%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
+      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 0.91%
+        |   -> luck: [0.76%; 0.91%; 1.01%; 1.09%; 1.16%; 1.21%][min(luck + 1; 5)]
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -294,24 +318,42 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Quality: 5
-        | Chance: 2.59%
-        |   -> luck: max(0%; 2000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
+        | Chance: 1.69%
+        |   -> luck: [1.42%; 1.69%; 1.87%; 2.02%; 2.15%; 2.25%][min(luck + 1; 5)]
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
+      ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 0.91%
+        |   -> luck: [0.76%; 0.91%; 1.01%; 1.09%; 1.16%; 1.21%][min(luck + 1; 5)]
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+        |   -> Enchantments:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Only Compatible: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:item minecraft:iron_ingot x2-5
       | Chance: 12.97%
-      |   -> luck: 10000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [14.51%; 12.97%; 11.53%; 10.38%; 9.44%; 8.66%][min(luck + 1; 5)]
       |   -> Bad Luck: 14.51%
       |   -> Luck 1: 11.53%
       |   -> Luck 2: 10.38%
@@ -320,7 +362,7 @@ ali:loot_table
       | Count: 2 to 5
     ali:item minecraft:gold_ingot x2-5
       | Chance: 12.97%
-      |   -> luck: 10000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [14.51%; 12.97%; 11.53%; 10.38%; 9.44%; 8.66%][min(luck + 1; 5)]
       |   -> Bad Luck: 14.51%
       |   -> Luck 1: 11.53%
       |   -> Luck 2: 10.38%
@@ -329,7 +371,7 @@ ali:loot_table
       | Count: 2 to 5
     ali:item minecraft:name_tag x1-2
       | Chance: 6.49%
-      |   -> luck: 5000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [7.26%; 6.49%; 5.77%; 5.19%; 4.72%; 4.33%][min(luck + 1; 5)]
       |   -> Bad Luck: 7.26%
       |   -> Luck 1: 5.77%
       |   -> Luck 2: 5.19%
@@ -338,7 +380,7 @@ ali:loot_table
       | Count: 1 to 2
     ali:item minecraft:lead x1-2
       | Chance: 6.49%
-      |   -> luck: 5000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [7.26%; 6.49%; 5.77%; 5.19%; 4.72%; 4.33%][min(luck + 1; 5)]
       |   -> Bad Luck: 7.26%
       |   -> Luck 1: 5.77%
       |   -> Luck 2: 5.19%
@@ -347,7 +389,7 @@ ali:loot_table
       | Count: 1 to 2
     ali:item minecraft:slime_ball x3-6
       | Chance: 6.49%
-      |   -> luck: 5000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [7.26%; 6.49%; 5.77%; 5.19%; 4.72%; 4.33%][min(luck + 1; 5)]
       |   -> Bad Luck: 7.26%
       |   -> Luck 1: 5.77%
       |   -> Luck 2: 5.19%
@@ -356,7 +398,7 @@ ali:loot_table
       | Count: 3 to 6
     ali:item minecraft:bucket x1-2
       | Chance: 6.49%
-      |   -> luck: 5000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [7.26%; 6.49%; 5.77%; 5.19%; 4.72%; 4.33%][min(luck + 1; 5)]
       |   -> Bad Luck: 7.26%
       |   -> Luck 1: 5.77%
       |   -> Luck 2: 5.19%
@@ -365,7 +407,7 @@ ali:loot_table
       | Count: 1 to 2
     ali:item minecraft:saddle x1-2
       | Chance: 5.19%
-      |   -> luck: 4000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [5.81%; 5.19%; 4.61%; 4.15%; 3.78%; 3.46%][min(luck + 1; 5)]
       |   -> Bad Luck: 5.81%
       |   -> Luck 1: 4.61%
       |   -> Luck 2: 4.15%
@@ -375,7 +417,7 @@ ali:loot_table
     ali:item minecraft:diamond_horse_armor x1
       | Quality: 3
       | Chance: 5.19%
-      |   -> luck: max(0%; 4000% + floor(300% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [5.37%; 5.19%; 4.96%; 4.78%; 4.63%; 4.5%][min(luck + 1; 5)]
       |   -> Bad Luck: 5.37%
       |   -> Luck 1: 4.96%
       |   -> Luck 2: 4.78%
@@ -385,7 +427,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-3
       | Quality: 4
       | Chance: 3.89%
-      |   -> luck: max(0%; 3000% + floor(400% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [3.77%; 3.89%; 3.92%; 3.95%; 3.97%; 3.98%][min(luck + 1; 5)]
       |   -> Bad Luck: 3.77%
       |   -> Luck 1: 3.92%
       |   -> Luck 2: 3.95%
@@ -395,7 +437,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-3
       | Quality: 4
       | Chance: 3.89%
-      |   -> luck: max(0%; 3000% + floor(400% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [3.77%; 3.89%; 3.92%; 3.95%; 3.97%; 3.98%][min(luck + 1; 5)]
       |   -> Bad Luck: 3.77%
       |   -> Luck 1: 3.92%
       |   -> Luck 2: 3.95%
@@ -405,7 +447,7 @@ ali:loot_table
     ali:item minecraft:enchanted_book x1
       | Quality: 5
       | Chance: 2.59%
-      |   -> luck: max(0%; 2000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [2.18%; 2.59%; 2.88%; 3.12%; 3.31%; 3.46%][min(luck + 1; 5)]
       |   -> Bad Luck: 2.18%
       |   -> Luck 1: 2.88%
       |   -> Luck 2: 3.12%
@@ -420,7 +462,7 @@ ali:loot_table
     ali:item apotheosis:gem x1
       | Quality: 15
       | Chance: 2.59%
-      |   -> luck: max(0%; 2000% + floor(1500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [0.73%; 2.59%; 4.04%; 5.19%; 6.14%; 6.93%][min(luck + 1; 5)]
       |   -> Bad Luck: 0.73%
       |   -> Luck 1: 4.04%
       |   -> Luck 2: 5.19%
@@ -430,7 +472,7 @@ ali:loot_table
     ali:empty
       | Quality: 15
       | Chance: 2.59%
-      |   -> luck: max(0%; 2000% + floor(1500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [0.73%; 2.59%; 4.04%; 5.19%; 6.14%; 6.93%][min(luck + 1; 5)]
       |   -> Bad Luck: 0.73%
       |   -> Luck 1: 4.04%
       |   -> Luck 2: 5.19%
@@ -440,7 +482,7 @@ ali:loot_table
     ali:item minecraft:enchanted_golden_apple x1
       | Quality: 15
       | Chance: 0.13%
-      |   -> luck: max(0%; 100% + floor(1500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 44000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 3000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(500% × luck)) + max(0%; 2000% + floor(1500% × luck)) + max(0%; 2000% + floor(1500% × luck)))
+      |   -> luck: [0%; 0.13%; 1.85%; 3.22%; 4.34%; 5.28%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 1.85%
       |   -> Luck 2: 3.22%

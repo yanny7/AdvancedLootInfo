@@ -6,6 +6,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.lootjs.Utils;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.plugin.client.TooltipUtils;
@@ -77,21 +78,21 @@ public class LootJsUtilsTest {
 
     @Test
     public void testGetEntryUsesEntryCount() {
-        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, itemEntry(Items.DIAMOND, 4), 1, List.of(), List.of(), null);
+        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, itemEntry(Items.DIAMOND, 4), given(1), List.of(), List.of(), null);
 
         Assertions.assertEquals("4", slot(node));
     }
 
     @Test
     public void testGetEntryPreservesCount() {
-        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, itemEntry(Items.DIAMOND, 4), 1, List.of(), List.of(), NumberExpr.constant(6));
+        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, itemEntry(Items.DIAMOND, 4), given(1), List.of(), List.of(), NumberExpr.constant(6));
 
         Assertions.assertEquals("6", slot(node));
     }
 
     @Test
     public void testGetEntryAirIsEmptyNode() {
-        IDataNode node = Utils.getEntry(UTILS, new ItemLootEntry((LootItem) LootItem.lootTableItem(Items.AIR).build()), 0.25F, List.of(), List.of(), null);
+        IDataNode node = Utils.getEntry(UTILS, new ItemLootEntry((LootItem) LootItem.lootTableItem(Items.AIR).build()), given(0.25), List.of(), List.of(), null);
 
         Assertions.assertEquals(EmptyNode.ID, node.getId());
         Assertions.assertEquals(0.25F, node.getChance());
@@ -107,7 +108,7 @@ public class LootJsUtilsTest {
                 .apply(SetItemCountFunction.setCount(ConstantValue.exactly(5)))
                 .when(LootItemRandomChanceCondition.randomChance(0.5F))
                 .build());
-        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, entry, 0.25F,
+        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, entry, given(0.03125),
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(2), true).build()),
                 List.of(LootItemRandomChanceCondition.randomChance(0.25F).build()),
                 null
@@ -130,6 +131,10 @@ public class LootJsUtilsTest {
                 "  -> Count: 2",
                 "  -> Add: True"
         ));
+    }
+
+    private static LootCount given(double chance) {
+        return LootCount.of(NumberExpr.constant(chance));
     }
 
     private static ItemLootEntry itemEntry(Item item, int count) {

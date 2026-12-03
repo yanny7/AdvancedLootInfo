@@ -14,21 +14,6 @@ ali:entity_loot_table
       | ----- Modifiers -----
       | Looting Enchant:
       |   -> Value: 0 to 1
-  ali:item supplementaries:ash x1
-    | Chance: 15%
-    | Count: 1
-    | ----- Predicates -----
-    | Inverted:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: supplementaries:ash_blacklist
-    | Entity Properties:
-    |   -> Target: This Entity
-    |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -49,3 +34,18 @@ ali:entity_loot_table
       | Set Damage:
       |   -> Damage: 0% to 100%
       |   -> Add: False
+  ali:item supplementaries:ash x1
+    | Chance: 15%
+    | Count: 1
+    | ----- Predicates -----
+    | Inverted:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Types:
+    |         -> Tag: supplementaries:ash_blacklist
+    | Entity Properties:
+    |   -> Target: This Entity
+    |   -> Predicate:
+    |     -> Entity Flags:
+    |       -> Is On Fire: True

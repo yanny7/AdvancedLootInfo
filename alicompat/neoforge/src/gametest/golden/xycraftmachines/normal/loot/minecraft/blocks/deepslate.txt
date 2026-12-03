@@ -22,6 +22,11 @@ ali:loot_table
           |   -> Component: xycraft_machines:auto_smelt
           | Survives Explosion
         ali:item minecraft:cobbled_deepslate x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Component: xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

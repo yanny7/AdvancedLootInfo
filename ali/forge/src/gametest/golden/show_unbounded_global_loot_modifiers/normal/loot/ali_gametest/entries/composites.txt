@@ -6,18 +6,18 @@ ali:loot_table
     ali:alternatives
       | Selects only first successful entry
       ali:item minecraft:shears x1
-        | Chance: 25%
+        | Chance: 37.5%
         | Count: 1
         | ----- Predicates -----
         | Match Tool:
         |   -> Item: Shears
       ali:item minecraft:emerald x1
-        | Chance: 25%
+        | Chance: 37.5%
         | Count: 1
         | ----- Predicates -----
         | Killed by player
       ali:item minecraft:dirt x1
-        | Chance: 25%
+        | Chance: 37.5%
         | Count: 1
       ali:item minecraft:gravel x1
         | Chance: 0%
@@ -30,10 +30,10 @@ ali:loot_table
           | Chance: 12.5%
           | Count: 1
         ali:item minecraft:cake x1
-          | Chance: 25%
+          | Chance: 12.5%
           | Count: 1
       ali:item minecraft:apple x1
-        | Chance: 25%
+        | Chance: 37.5%
         | Count: 1
   ali:item minecraft:diamond x1
     | Chance: 1%

@@ -100,6 +100,9 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Item Predicates:
+        |           -> Potions:
+        |             -> Potion of Healing
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Healing
@@ -116,6 +119,9 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Item Predicates:
+        |           -> Potions:
+        |             -> Potion of Fire Resistance
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Fire Resistance
@@ -132,6 +138,9 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Item Predicates:
+        |           -> Potions:
+        |             -> Potion of Swiftness
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Swiftness
@@ -148,6 +157,9 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Item Predicates:
+        |           -> Potions:
+        |             -> Potion of Water Breathing
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Water Breathing
