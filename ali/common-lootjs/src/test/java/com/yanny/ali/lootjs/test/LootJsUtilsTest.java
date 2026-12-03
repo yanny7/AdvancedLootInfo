@@ -8,6 +8,7 @@ import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.lootjs.Utils;
 import com.yanny.ali.lootjs.mixin.MixinLootEntry;
+import com.yanny.ali.lootjs.node.IngredientNode;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.lootjs.node.ItemTagNode;
 import com.yanny.ali.plugin.client.TooltipUtils;
@@ -101,6 +102,11 @@ public class LootJsUtilsTest {
         ItemTagNode node = (ItemTagNode) getEntry(new LootEntry.RandomIngredientGenerator(Ingredient.of(ItemTags.PLANKS)), 0.5, null);
 
         Assertions.assertEquals(0.5F, node.getChance());
+        assertTooltip(node.getTooltip(), List.of(
+                "Chance: 50%",
+                "Chance per item: 4.55%",
+                "Count: 1"
+        ));
     }
 
     @Test
@@ -112,16 +118,31 @@ public class LootJsUtilsTest {
     }
 
     @Test
-    public void testRandomIngredientGeneratorUnknownValue() throws NoSuchFieldException, IllegalAccessException {
+    public void testRandomIngredientGeneratorItemValuesShareOneSlot() {
+        IngredientNode node = (IngredientNode) getEntry(new LootEntry.RandomIngredientGenerator(Ingredient.of(Items.DIAMOND, Items.EMERALD)), 0.5, null);
+
+        Assertions.assertEquals(0.5F, node.getChance());
+        Assertions.assertEquals(2, node.nodes().size());
+        assertTooltip(node.nodes().get(1).getTooltip(), List.of(
+                "Chance: 50%",
+                "Chance per item: 25%",
+                "Count: 1"
+        ));
+    }
+
+    @Test
+    public void testRandomIngredientGeneratorCustomValue() throws NoSuchFieldException, IllegalAccessException {
         Ingredient ingredient = Ingredient.of(Items.DIAMOND);
+        Ingredient.Value value = Mockito.mock(Ingredient.Value.class);
         Field values = Ingredient.class.getDeclaredField("values");
 
+        Mockito.when(value.getItems()).thenReturn(List.of(new ItemStack(Items.DIAMOND), new ItemStack(Items.EMERALD), new ItemStack(Items.GOLD_INGOT)));
         values.setAccessible(true);
-        values.set(ingredient, new Ingredient.Value[]{Mockito.mock(Ingredient.Value.class)});
+        values.set(ingredient, new Ingredient.Value[]{value});
 
-        IDataNode node = getEntry(new LootEntry.RandomIngredientGenerator(ingredient), 1, null);
+        IngredientNode node = (IngredientNode) getEntry(new LootEntry.RandomIngredientGenerator(ingredient), 1, null);
 
-        Assertions.assertEquals(MissingNode.ID, node.getId());
+        Assertions.assertEquals(List.of(Items.DIAMOND, Items.EMERALD, Items.GOLD_INGOT), node.nodes().stream().map((n) -> ((ItemStackNode) n).getItems().get(0).getItem()).toList());
     }
 
     @Test

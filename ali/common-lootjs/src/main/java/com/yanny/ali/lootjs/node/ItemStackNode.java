@@ -42,10 +42,18 @@ public class ItemStackNode implements IDataNode, IItemNode {
     private final boolean hasPredicates;
 
     public ItemStackNode(IServerUtils utils, ItemStack itemStack, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
-       this(utils, itemStack, chance, false, functions, conditions, preservedCount);
+        this(utils, itemStack, chance, null, false, functions, conditions, preservedCount);
+    }
+
+    public ItemStackNode(IServerUtils utils, ItemStack itemStack, LootCount chance, @Nullable LootCount chancePerItem, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+        this(utils, itemStack, chance, chancePerItem, false, functions, conditions, preservedCount);
     }
 
     public ItemStackNode(IServerUtils utils, ItemStack itemStack, LootCount chance, boolean modified, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+        this(utils, itemStack, chance, null, modified, functions, conditions, preservedCount);
+    }
+
+    public ItemStackNode(IServerUtils utils, ItemStack itemStack, LootCount chance, @Nullable LootCount chancePerItem, boolean modified, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         this.conditions = conditions;
         this.functions = Utils.resolveFilteredFunctions(functions, Either.left(itemStack));
         this.itemStack = TooltipUtils.getItemStack(utils, itemStack.copyWithCount(1), this.functions);
@@ -62,7 +70,7 @@ public class ItemStackNode implements IDataNode, IItemNode {
             lootCount = NodeUtils.getCount(utils, NumberExpr.constant(itemStack.getCount()), this.functions);
         }
 
-        tooltip = getItemTooltip(utils, lootCount, getItem(), chance, this.functions, conditions);
+        tooltip = getItemTooltip(utils, lootCount, getItem(), chance, chancePerItem, this.functions, conditions);
         count = lootCount.value();
     }
 
@@ -151,7 +159,8 @@ public class ItemStackNode implements IDataNode, IItemNode {
     }
 
     @NotNull
-    private static TooltipNode getItemTooltip(IServerUtils utils, LootCount count, Either<ItemStack, TagKey<? extends ItemLike>> item, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, NodeUtils.getCountLimit(item), functions, conditions).build();
+    private static TooltipNode getItemTooltip(IServerUtils utils, LootCount count, Either<ItemStack, TagKey<? extends ItemLike>> item, LootCount chance, @Nullable LootCount chancePerItem,
+                                              List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, chancePerItem, count, NodeUtils.getCountLimit(item), functions, conditions).build();
     }
 }

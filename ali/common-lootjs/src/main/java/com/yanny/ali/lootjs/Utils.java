@@ -37,6 +37,7 @@ import com.yanny.ali.lootjs.modifier.CustomPlayerFunction;
 import com.yanny.ali.lootjs.modifier.DropExperienceFunction;
 import com.yanny.ali.lootjs.modifier.ExplodeFunction;
 import com.yanny.ali.lootjs.modifier.LightningStrikeFunction;
+import com.yanny.ali.lootjs.node.IngredientNode;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.lootjs.node.ItemTagNode;
 import com.yanny.ali.plugin.common.NodeUtils;
@@ -45,6 +46,7 @@ import com.yanny.ali.plugin.common.nodes.MissingNode;
 import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
@@ -98,22 +100,7 @@ public class Utils {
             LOGGER.warn("Unexpected wrapped entry type {}", entryContainer.getClass().getCanonicalName());
             return getMissingNode(utils, entryContainer);
         } else if (generator instanceof LootEntry.RandomIngredientGenerator ingredientGenerator) {
-            Ingredient ingredient = ingredientGenerator.ingredient();
-
-            if (ingredient.values.length > 0) {
-                Ingredient.Value value = ingredient.values[0];
-
-                if (value instanceof Ingredient.ItemValue itemValue) {
-                    return new ItemStackNode(utils, itemValue.item, chance, allFunctions, allConditions, preservedCount);
-                } else if (value instanceof Ingredient.TagValue tagValue) {
-                    return new ItemTagNode(utils, tagValue.tag, chance, allFunctions, allConditions, preservedCount);
-                } else {
-                    LOGGER.warn("Unexpected ingredient type {}", value.getClass().getCanonicalName());
-                    return getMissingNode(utils, value);
-                }
-            } else {
-                return getEmptyNode(utils, chance, allFunctions, allConditions);
-            }
+            return getIngredientNode(utils, ingredientGenerator.ingredient(), chance, allFunctions, allConditions, preservedCount);
         } else {
             LOGGER.warn("Unexpected generator type {}", generator.getClass().getCanonicalName());
             return getMissingNode(utils, generator);
@@ -322,14 +309,48 @@ public class Utils {
             } else if (lootEntry.entry() instanceof TagEntry tagEntry) {
                 return Either.right(tagEntry.tag);
             }
-        } else if (generator instanceof LootEntry.RandomIngredientGenerator ingredientGenerator && ingredientGenerator.ingredient().values.length > 0) {
-            Ingredient.Value value = ingredientGenerator.ingredient().values[0];
+        } else if (generator instanceof LootEntry.RandomIngredientGenerator ingredientGenerator) {
+            Ingredient ingredient = ingredientGenerator.ingredient();
+            TagKey<Item> tag = getTag(ingredient);
+            ItemStack[] items = ingredient.getItems();
 
-            if (value instanceof Ingredient.ItemValue itemValue) {
-                return Either.left(itemValue.item);
-            } else if (value instanceof Ingredient.TagValue tagValue) {
-                return Either.right(tagValue.tag);
+            if (tag != null) {
+                return Either.right(tag);
+            } else if (items.length == 1) {
+                return Either.left(items[0]);
             }
+        }
+
+        return null;
+    }
+
+    @NotNull
+    private static IDataNode getIngredientNode(IServerUtils utils, Ingredient ingredient, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions,
+                                               @Nullable NumberExpr preservedCount) {
+        ItemStack[] items = ingredient.getItems();
+        TagKey<Item> tag = getTag(ingredient);
+
+        if (items.length == 0) {
+            return getEmptyNode(utils, chance, functions, conditions);
+        }
+
+        LootCount each = items.length > 1 ? new LootCount(NumberExpr.div(chance.value(), NumberExpr.constant(items.length)), chance.conditions()) : null;
+
+        if (tag != null) {
+            return new ItemTagNode(utils, tag, chance, each, functions, conditions, preservedCount);
+        } else if (items.length == 1) {
+            return new ItemStackNode(utils, items[0], chance, functions, conditions, preservedCount);
+        }
+
+        List<IDataNode> options = Arrays.stream(items).map((item) -> (IDataNode) new ItemStackNode(utils, item, chance, each, functions, conditions, preservedCount)).toList();
+
+        return new IngredientNode(NodeUtils.toFloat(chance.value()), options);
+    }
+
+    @Nullable
+    private static TagKey<Item> getTag(Ingredient ingredient) {
+        if (ingredient.values.length == 1 && ingredient.values[0] instanceof Ingredient.TagValue tagValue) {
+            return tagValue.tag;
         }
 
         return null;

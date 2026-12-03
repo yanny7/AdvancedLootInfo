@@ -71,12 +71,14 @@ public class LootJsPlugin implements IPlugin {
         registry.registerDataNode(WeightedAddLootNode.ID, WeightedAddLootNode::new);
         registry.registerDataNode(ItemStackNode.ID, ItemStackNode::new);
         registry.registerDataNode(ItemTagNode.ID, ItemTagNode::new);
+        registry.registerDataNode(IngredientNode.ID, IngredientNode::new);
         registry.registerDataNode(GroupLootNode.ID, GroupLootNode::new);
 
         registry.registerWidget(AddLootNode.ID, AddLootWidget::new);
         registry.registerWidget(WeightedAddLootNode.ID, WeightedAddLootWidget::new);
         registry.registerWidget(ItemStackNode.ID, ItemStackWidget::new);
         registry.registerWidget(ItemTagNode.ID, ItemTagWidget::new);
+        registry.registerWidget(IngredientNode.ID, IngredientWidget::new);
         registry.registerWidget(GroupLootNode.ID, GroupedLootWidget::new);
     }
 
