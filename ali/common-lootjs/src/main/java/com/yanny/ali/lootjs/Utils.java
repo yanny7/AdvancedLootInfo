@@ -135,7 +135,7 @@ public class Utils {
                 return new LootModel.Leaf(guard, each, leaf.multiplicity(), leaf.item(), leaf.factory());
             }
 
-            LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(unguarded(inner)), (children) -> children.get(0));
+            LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(unguarded(uniform(inner))), (children) -> children.get(0));
 
             return new LootModel.SubTable(guard, weight, new LootModel.Table(List.of(pool), (pools) -> pools.get(0)), null, (chance, node) -> node);
         }
@@ -336,6 +336,18 @@ public class Utils {
     }
 
     @NotNull
+    private static LootModel uniform(LootModel model) {
+        if (model instanceof LootModel.Leaf leaf) {
+            return new LootModel.Leaf(leaf.guard(), NumberExpr.constant(1), leaf.multiplicity(), leaf.item(), leaf.factory());
+        } else if (model instanceof LootModel.SubTable subTable) {
+            return new LootModel.SubTable(subTable.guard(), NumberExpr.constant(1), subTable.table(), subTable.id(), subTable.factory());
+        } else if (model instanceof LootModel.Composite composite) {
+            return new LootModel.Composite(composite.mode(), composite.guard(), composite.children().stream().map(Utils::uniform).toList(), composite.factory());
+        }
+
+        return model;
+    }
+
     private static LootModel unguarded(LootModel model) {
         if (model instanceof LootModel.Leaf leaf) {
             return new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.factory());

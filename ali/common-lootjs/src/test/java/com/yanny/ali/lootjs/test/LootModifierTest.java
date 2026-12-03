@@ -31,6 +31,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.EntryGroup;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
@@ -181,6 +182,15 @@ public class LootModifierTest {
         Assertions.assertEquals(WeightedAddLootNode.ID, node(modifications, 1).getId());
         Assertions.assertEquals(GroupLootNode.ID, node(modifications, 2).getId());
         Assertions.assertTrue(modifications.get(0).target().test(new ItemStack(Items.STICK)));
+    }
+
+    @Test
+    public void testAddActionWithVanillaGroupPicksStacksUniformly() {
+        LootEntry group = vanillaEntry(EntryGroup.list(LootItem.lootTableItem(Items.EMERALD), LootItem.lootTableItem(Items.DIAMOND).setWeight(3)).build());
+        IDataNode node = child(node(modifications(addLootAction(group)), 0), 0);
+
+        Assertions.assertEquals(0.5F, child(node, 0).getChance());
+        Assertions.assertEquals(0.5F, child(node, 1).getChance());
     }
 
     @Test
