@@ -3,7 +3,7 @@
   "awi.block_generation.biomes": "%s 生態域",
   "awi.block_generation.biomes_list": "生態域",
   "awi.block_generation.chart": "各高度每個區塊嘗試次數",
-  "awi.block_generation.chart_air": "暴露於空气時捨棄",
+  "awi.block_generation.chart_air": "暴露於空氣時捨棄",
   "awi.block_generation.chart_excludes": "無固定高度的基礎地形、地表放置以及未知數量或高度的項目不會列入圖表",
   "awi.block_generation.chart_range": "Y %s 至 %s",
   "awi.block_generation.chart_terrain": "各高度基礎地形",
