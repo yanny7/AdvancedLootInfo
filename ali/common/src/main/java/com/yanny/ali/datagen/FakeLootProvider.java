@@ -9,6 +9,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -197,10 +198,10 @@ public class FakeLootProvider implements DataProvider {
         registerLoot(map, "entities/witch",
                 LootTable.lootTable().withPool(
                         LootPool.lootPool().add(AlternativesEntry.alternatives(
-                                addEquippedItem(Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.HEALING)),
-                                addEquippedItem(Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.FIRE_RESISTANCE)),
-                                addEquippedItem(Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.SWIFTNESS)),
-                                addEquippedItem(Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.WATER_BREATHING))
+                                addEquippedPotion(Potions.HEALING),
+                                addEquippedPotion(Potions.FIRE_RESISTANCE),
+                                addEquippedPotion(Potions.SWIFTNESS),
+                                addEquippedPotion(Potions.WATER_BREATHING)
                         ))
                 )
         );
@@ -330,9 +331,19 @@ public class FakeLootProvider implements DataProvider {
     }
 
     @NotNull
-    private static LootPoolSingletonContainer.Builder<?> addEquippedItem(ItemLike item, EquipmentSlot slot) {
-        ItemPredicate predicate = ItemPredicate.Builder.item().of(item).build();
+    private static LootPoolSingletonContainer.Builder<?> addEquippedPotion(Potion potion) {
+        ItemPredicate predicate = ItemPredicate.Builder.item().of(Items.POTION).isPotion(potion).build();
 
+        return addEquippedItem(Items.POTION, predicate, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(potion));
+    }
+
+    @NotNull
+    private static LootPoolSingletonContainer.Builder<?> addEquippedItem(ItemLike item, EquipmentSlot slot) {
+        return addEquippedItem(item, ItemPredicate.Builder.item().of(item).build(), slot);
+    }
+
+    @NotNull
+    private static LootPoolSingletonContainer.Builder<?> addEquippedItem(ItemLike item, ItemPredicate predicate, EquipmentSlot slot) {
         return addItem(item).when(
                 LootItemEntityPropertyCondition.hasProperties(
                         LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity().equipment(

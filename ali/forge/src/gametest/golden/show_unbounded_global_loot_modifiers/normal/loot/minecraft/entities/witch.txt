@@ -73,9 +73,6 @@ ali:entity_loot_table
       | ----- Modifiers -----
       | Looting Enchant:
       |   -> Value: 0 to 1
-  ali:item minecraft:diamond x1
-    | Chance: 1%
-    | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -94,6 +91,7 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Potion: Potion of Healing
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Healing
@@ -110,6 +108,7 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Potion: Potion of Fire Resistance
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Fire Resistance
@@ -126,6 +125,7 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Potion: Potion of Swiftness
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Swiftness
@@ -142,6 +142,10 @@ ali:entity_loot_table
         |     -> Entity Equipment:
         |       -> Main Hand:
         |         -> Item: Water Bottle
+        |         -> Potion: Potion of Water Breathing
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Water Breathing
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1

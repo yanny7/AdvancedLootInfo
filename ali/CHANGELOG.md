@@ -14,6 +14,7 @@
 - Fixed auto-detected global loot modifiers listing conditions the page already fulfils
 - Fletcher's tipped arrow trade says its potion is random
 - Fixed the minimum recipe viewer version not being checked
+- Fixed value checks on a random number missing from the drop chance
 - Fixed LootJS loot functions missing from counts and from loot the modifier leaves unchanged
 - Fixed LootJS replaced loot taking over the loot functions of the item it replaces
 - Fixed LootJS loot functions ignoring the conditions between them and the loot they change
@@ -21,8 +22,22 @@
 - Fixed LootJS `randomChanceWithEnchantment` missing from the drop chance
 - Fixed LootJS `functions` with an item filter not applied to the loot it matches
 - Fixed LootJS `addLoot` with several entries splitting the drop chance between them
+- Fixed LootJS `addAlternativesLoot` and `addSequenceLoot` ignoring whether earlier entries drop
+- Fixed LootJS loot replaced or modified behind a random chance keeping its full drop chance
+- Fixed LootJS loot removed behind a condition disappearing whatever the condition
 - Fixed drop chances in loot pools where some entries have conditions of their own
 - Fixed drop chances of items that drop only when an earlier item misses its random chance
+- Fixed drop chances in sequences, which stop at the first entry that fails
+- Fixed drop chances of entries in groups next to entries with a random chance
+- Fixed drop chances of entries whose conditions mix a random chance with other conditions
+- Fixed drop chances of entries behind an inverted or any-of random chance
+- Fixed drop chances in pools with a tag that drops one of its items
+- Fixed loot of a referenced loot table shown under conditions that contradict the reference
+- Fixed witch potion drops not naming the potion the witch holds
+- Drop chances that depend on random chances of many entries show an exact value instead of a range
+- Loot table references show their drop chance
+- Tags that drop one of their items show the chance of each item
+- Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
 
 ## [2.6.0]
 

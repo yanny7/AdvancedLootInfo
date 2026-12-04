@@ -1,7 +1,7 @@
 package com.yanny.ali.test;
 
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.storage.loot.functions.ApplyExplosionDecay;

@@ -11,6 +11,7 @@ import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 
+import java.lang.reflect.Field;
 import java.nio.file.Path;
 import java.util.List;
 
@@ -19,7 +20,14 @@ public class TestPlatformHelper implements IPlatformHelper {
 
     @Override
     public List<LootPool> getLootPools(LootTable table) {
-        return List.of();
+        try {
+            Field pools = LootTable.class.getDeclaredField("pools");
+
+            pools.setAccessible(true);
+            return List.of((LootPool[]) pools.get(table));
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException(e);
+        }
     }
 
     @Override

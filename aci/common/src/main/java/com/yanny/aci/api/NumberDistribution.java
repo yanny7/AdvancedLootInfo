@@ -21,6 +21,7 @@ public final class NumberDistribution {
     private static final double EPSILON = 1e-9;
     private static final double TIE = 1e-6;
     private static final double KEY_SCALE = 1e9;
+    private static final int INTEGRATION_STEPS = 2000;
 
     private final TreeMap<Double, Double> atoms;
     @Nullable
@@ -209,6 +210,43 @@ public final class NumberDistribution {
     @NotNull
     public OptionalDouble single() {
         return density == null && atoms.size() == 1 ? OptionalDouble.of(atoms.firstKey()) : OptionalDouble.empty();
+    }
+
+    public double mean() {
+        double mean = 0;
+
+        for (Map.Entry<Double, Double> atom : atoms.entrySet()) {
+            mean += atom.getKey() * atom.getValue();
+        }
+
+        if (density != null) {
+            mean += density.hi * density.mass - integrate(density.cdf, density.lo, density.hi);
+        }
+
+        return mean;
+    }
+
+    public double probability(NumberInterval interval) {
+        double probability = 0;
+
+        for (Map.Entry<Double, Double> atom : atoms.entrySet()) {
+            double value = atom.getKey();
+            boolean aboveLo = value > interval.lo() || (interval.loClosed() && value == interval.lo());
+            boolean belowHi = value < interval.hi() || (interval.hiClosed() && value == interval.hi());
+
+            if (aboveLo && belowHi) {
+                probability += atom.getValue();
+            }
+        }
+
+        if (density != null) {
+            double hi = Double.isInfinite(interval.hi()) && interval.hi() > 0 ? density.mass : density.cdf.applyAsDouble(interval.hi());
+            double lo = Double.isInfinite(interval.lo()) && interval.lo() < 0 ? 0 : density.cdf.applyAsDouble(interval.lo());
+
+            probability += hi - lo;
+        }
+
+        return probability;
     }
 
     @Nullable
@@ -566,6 +604,21 @@ public final class NumberDistribution {
         double key = Math.rint(value * KEY_SCALE) / KEY_SCALE;
 
         atoms.merge(key == 0 ? 0.0 : key, probability, Double::sum);
+    }
+
+    private static double integrate(DoubleUnaryOperator f, double lo, double hi) {
+        if (Double.isInfinite(lo) || Double.isInfinite(hi)) {
+            return Double.NaN;
+        }
+
+        double step = (hi - lo) / INTEGRATION_STEPS;
+        double sum = f.applyAsDouble(lo) + f.applyAsDouble(hi);
+
+        for (int i = 1; i < INTEGRATION_STEPS; i++) {
+            sum += (i % 2 == 1 ? 4 : 2) * f.applyAsDouble(lo + i * step);
+        }
+
+        return sum * step / 3;
     }
 
     private record WeightedDensity(double weight, Density density) {

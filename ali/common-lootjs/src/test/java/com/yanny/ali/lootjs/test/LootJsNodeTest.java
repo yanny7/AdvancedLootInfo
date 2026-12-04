@@ -9,11 +9,14 @@ import com.google.common.collect.ImmutableList;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.lootjs.mixin.*;
 import com.yanny.ali.lootjs.node.*;
 import com.yanny.ali.plugin.client.TooltipUtils;
+import com.yanny.ali.plugin.common.ModelNodeBuilder;
 import com.yanny.ali.plugin.common.nodes.EmptyNode;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.util.random.SimpleWeightedRandomList;
@@ -38,7 +41,7 @@ import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 public class LootJsNodeTest {
     @Test
     public void testItemStackNodeTooltip() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), 0.5F, List.of(), List.of(), null);
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), given(0.5), List.of(), List.of(), null);
 
         assertTooltip(node.getTooltip(), List.of(
                 "Chance: 50%",
@@ -48,21 +51,21 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemStackNodePreservedCount() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), 1.0F, List.of(), List.of(), NumberExpr.range(2, 5));
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND, 3), given(1.0), List.of(), List.of(), NumberExpr.range(2, 5));
 
         Assertions.assertEquals("2-5", slot(node));
     }
 
     @Test
     public void testItemStackNodePreservedCountClampedToMaxStackSize() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND_SWORD), 1.0F, List.of(), List.of(), NumberExpr.range(3, 8));
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND_SWORD), given(1.0), List.of(), List.of(), NumberExpr.range(3, 8));
 
         Assertions.assertEquals("1", slot(node));
     }
 
     @Test
     public void testItemStackNodeModifiers() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F,
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), given(0.25),
                 List.of(SetItemCountFunction.setCount(UniformGenerator.between(2, 4)).build()),
                 List.of(chance(0.25F)),
                 null
@@ -83,7 +86,7 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemStackNodeRetainItems() {
-        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), 1.0F, List.of(), List.of(), null);
+        ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND), given(1.0), List.of(), List.of(), null);
 
         node.retainItems((stack) -> false);
         Assertions.assertTrue(node.getItems().isEmpty());
@@ -91,7 +94,7 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemTagNodeTooltip() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 0.5F, List.of(), List.of(), null);
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(0.5), List.of(), List.of(), null);
 
         assertTooltip(node.getTooltip(), List.of(
                 "Chance: 50%",
@@ -101,7 +104,7 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemTagNodeAppliesModifiersWithoutPreservedCount() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 1.0F,
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(0.25),
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(5)).build()), List.of(chance(0.25F)), null);
 
         Assertions.assertEquals("5", slot(node));
@@ -120,14 +123,14 @@ public class LootJsNodeTest {
 
     @Test
     public void testItemTagNodePreservedCount() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 1.0F, List.of(), List.of(), NumberExpr.range(2, 5));
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(1.0), List.of(), List.of(), NumberExpr.range(2, 5));
 
         Assertions.assertEquals("2-5", slot(node));
     }
 
     @Test
     public void testItemTagNodePreservedCountWinsOverCountFunction() {
-        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, 1.0F,
+        ItemTagNode node = new ItemTagNode(UTILS, ItemTags.PLANKS, given(1.0),
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(5)).build()), List.of(), NumberExpr.constant(3));
 
         Assertions.assertEquals("3", slot(node));
@@ -142,10 +145,10 @@ public class LootJsNodeTest {
 
     @Test
     public void testAddLootNodeDefault() {
-        AddLootNode node = new AddLootNode(UTILS, addLootAction(AddLootAction.AddType.DEFAULT,
+        AddLootNode node = build(AddLootNode.getModel(UTILS, addLootAction(AddLootAction.AddType.DEFAULT,
                 itemEntry(new ItemStack(Items.DIAMOND), 1),
                 itemEntry(new ItemStack(Items.EMERALD), 3)
-        ), List.of(), List.of());
+        ), List.of(), List.of()));
 
         assertTooltip(node.getTooltip(), List.of("Selects all entries"));
         Assertions.assertEquals(1F, child(node, 0).getChance());
@@ -154,37 +157,37 @@ public class LootJsNodeTest {
 
     @Test
     public void testAddLootNodeSequence() {
-        AddLootNode node = new AddLootNode(UTILS, addLootAction(AddLootAction.AddType.SEQUENCE,
+        AddLootNode node = build(AddLootNode.getModel(UTILS, addLootAction(AddLootAction.AddType.SEQUENCE,
                 itemEntry(new ItemStack(Items.DIAMOND), 1)
-        ), List.of(), List.of());
+        ), List.of(), List.of()));
 
         assertTooltip(node.getTooltip(), List.of("Selects entries sequentially until first failed"));
     }
 
     @Test
     public void testAddLootNodeAlternatives() {
-        AddLootNode node = new AddLootNode(UTILS, addLootAction(AddLootAction.AddType.ALTERNATIVES,
+        AddLootNode node = build(AddLootNode.getModel(UTILS, addLootAction(AddLootAction.AddType.ALTERNATIVES,
                 itemEntry(new ItemStack(Items.DIAMOND), 1)
-        ), List.of(), List.of());
+        ), List.of(), List.of()));
 
         assertTooltip(node.getTooltip(), List.of("Selects only first successful entry"));
     }
 
     @Test
     public void testAddLootNodeEmptyItemEntry() {
-        AddLootNode node = new AddLootNode(UTILS, addLootAction(AddLootAction.AddType.SEQUENCE,
+        AddLootNode node = build(AddLootNode.getModel(UTILS, addLootAction(AddLootAction.AddType.SEQUENCE,
                 itemEntry(ItemStack.EMPTY, 1)
-        ), List.of(), List.of());
+        ), List.of(), List.of()));
 
         Assertions.assertEquals(EmptyNode.ID, child(node, 0).getId());
     }
 
     @Test
     public void testWeightedAddLootNodeTooltip() {
-        WeightedAddLootNode node = new WeightedAddLootNode(UTILS, weightedAddLootAction(
+        WeightedAddLootNode node = build(WeightedAddLootNode.getModel(UTILS, weightedAddLootAction(
                 itemEntry(new ItemStack(Items.DIAMOND), 1),
                 itemEntry(new ItemStack(Items.EMERALD), 3)
-        ), List.of(), List.of());
+        ), List.of(), List.of()));
 
         assertTooltip(node.getTooltip(), List.of(
                 "Selects random entry",
@@ -197,10 +200,10 @@ public class LootJsNodeTest {
 
     @Test
     public void testGroupLootNodeTooltip() {
-        GroupLootNode node = new GroupLootNode(UTILS, groupedLootAction(
+        GroupLootNode node = build(GroupLootNode.getModel(UTILS, groupedLootAction(
                 addLootAction(AddLootAction.AddType.DEFAULT, itemEntry(new ItemStack(Items.DIAMOND), 1)),
                 weightedAddLootAction(itemEntry(new ItemStack(Items.EMERALD), 1))
-        ), List.of(), List.of());
+        ), List.of(), List.of()));
 
         assertTooltip(node.getTooltip(), List.of(
                 "Selects random entry",
@@ -212,9 +215,18 @@ public class LootJsNodeTest {
 
     @Test
     public void testGroupLootNodeSkipsUnknownHandler() {
-        GroupLootNode node = new GroupLootNode(UTILS, groupedLootAction(Mockito.mock(ILootHandler.class)), List.of(), List.of());
+        GroupLootNode node = build(GroupLootNode.getModel(UTILS, groupedLootAction(Mockito.mock(ILootHandler.class)), List.of(), List.of()));
 
         Assertions.assertTrue(node.nodes().isEmpty());
+    }
+
+    @SuppressWarnings("unchecked")
+    private static <T extends IDataNode> T build(LootModel.Table table) {
+        return (T) ModelNodeBuilder.build(table);
+    }
+
+    private static LootCount given(double chance) {
+        return LootCount.of(NumberExpr.constant(chance));
     }
 
     private static IDataNode child(ListNode node, int index) {
