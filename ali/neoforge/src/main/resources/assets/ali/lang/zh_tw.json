@@ -1,5 +1,6 @@
 {
   "ali.description.chance": "機率：%s",
+  "ali.description.chance_per_item": "每個物品機率：%s",
   "ali.description.configured_loot": "由設定檔指派給該生物",
   "ali.description.count": "數量：%s",
   "ali.description.plugin_loot": "由模組指派給該生物",
@@ -398,7 +399,7 @@
   "ali.type.condition.any_of": "符合任一條件：",
   "ali.type.condition.block_entity": "方塊實體：",
   "ali.type.condition.block_state_property": "方塊狀態屬性：",
-  "ali.type.condition.can_item_perform_ability": "物品能否執行能力：",
+  "ali.type.condition.can_item_perform_ability": "物品能否執行能力：%s",
   "ali.type.condition.can_tool_perform_action": "工具能否執行動作：",
   "ali.type.condition.damage_source_properties": "傷害來源屬性：",
   "ali.type.condition.enchantment_active_check": "附魔啟用檢查：",
@@ -468,6 +469,7 @@
   "ali.type.function.limit_count": "限制數量：",
   "ali.type.function.modify_contents": "修改內容物：",
   "ali.type.function.player_action": "玩家動作：",
+  "ali.type.function.potion_randomly": "隨機藥水",
   "ali.type.function.preserve_components": "保留元件：",
   "ali.type.function.reference": "函數參照：",
   "ali.type.function.sequence": "序列：",
