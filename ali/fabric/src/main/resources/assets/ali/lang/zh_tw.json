@@ -1,5 +1,6 @@
 {
   "ali.description.chance": "機率：%s",
+  "ali.description.chance_per_item": "每個物品機率：%s",
   "ali.description.configured_loot": "由設定檔指派給該生物",
   "ali.description.count": "數量：%s",
   "ali.description.plugin_loot": "由模組指派給該生物",
@@ -348,6 +349,7 @@
   "ali.type.function.lightning_strike": "雷擊：",
   "ali.type.function.limit_count": "限制數量：",
   "ali.type.function.looting_enchant": "搶奪附魔加成：",
+  "ali.type.function.potion_randomly": "隨機藥水",
   "ali.type.function.set_attributes": "設定屬性：",
   "ali.type.function.set_banner_pattern": "設定旗幟圖樣：",
   "ali.type.function.set_contents": "設定內容物：",
