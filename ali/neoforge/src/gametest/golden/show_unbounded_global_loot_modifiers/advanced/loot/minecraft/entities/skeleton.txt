@@ -34,12 +34,6 @@ ali:entity_loot_table
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
       |   -> Count: U[0; 1)
-  ali:item minecraft:diamond x1
-    | Chance: 1%
-    | Count: 1
-    | ----- Predicates -----
-    | Random Chance:
-    |   -> Chance: 0.01
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -683,3 +677,9 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: U[0%; 100%)
         |   -> Add: False
+  ali:item minecraft:diamond x1
+    | Chance: 1%
+    | Count: 1
+    | ----- Predicates -----
+    | Random Chance:
+    |   -> Chance: 0.01

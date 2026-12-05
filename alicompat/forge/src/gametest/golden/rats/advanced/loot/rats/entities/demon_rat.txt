@@ -5,10 +5,10 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item rats:cooked_rat x1
       | Chance: 65%
-      |   -> Looting LVL: 65% + LVL × 20%
+      |   -> Looting LVL: [65%; 85%; 100%; 100%][min(LVL; 3)]
       |   -> Looting I: 85%
-      |   -> Looting II: 105%
-      |   -> Looting III: 125%
+      |   -> Looting II: 100%
+      |   -> Looting III: 100%
       | Count: 1
       | ----- Predicates -----
       | Random Chance With Looting:

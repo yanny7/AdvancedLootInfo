@@ -6,8 +6,8 @@ ali:loot_table
     ali:item supplementaries:antique_ink x1
       | Quality: 1
       | Chance: 100%
-      |   -> luck: max(0%; 100% + floor(luck)) ÷ max(0%; 100% + floor(luck))
-      |   -> Bad Luck: ?
+      |   -> luck: [0%; 100%; 100%; 100%; 100%; 100%][min(luck + 1; 5)]
+      |   -> Bad Luck: 0%
       |   -> Luck 1: 100%
       |   -> Luck 2: 100%
       |   -> Luck 3: 100%

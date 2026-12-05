@@ -1,10 +1,14 @@
 package com.yanny.alicompat.compat.apotheosis;
 
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
@@ -12,7 +16,6 @@ import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.glm.LootPage;
 import com.yanny.ali.plugin.glm.Verdict;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
@@ -43,7 +46,7 @@ public class AffixLootModifierAccessor extends BaseAccessor<AffixLootModifier> i
 
     @Override
     public Optional<IPageLootModifier> getLootModifier(IServerUtils utils) {
-        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> getOperations(utils, page, c)));
+        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> getModifications(utils, page, c)));
     }
 
     @NotNull
@@ -53,26 +56,28 @@ public class AffixLootModifierAccessor extends BaseAccessor<AffixLootModifier> i
     }
 
     @NotNull
-    private List<IOperation> getOperations(IServerUtils utils, LootPage page, List<LootItemCondition> conditions) {
+    private List<Modification> getModifications(IServerUtils utils, LootPage page, List<LootItemCondition> conditions) {
         AffixLootModifier.AffixTableEntry entry = matching(page.tableId());
 
         if (entry == null || entry.chance() <= 0) {
             return Collections.emptyList();
         }
 
-        return Collections.singletonList(new IOperation.AddOperation((itemStack) -> true, getNode(utils, conditions, entry)));
+        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.left(ApotheosisUtils.firstEntryStack(entry.entries())), (chance, each) -> getNode(utils, conditions, entry, chance));
+        LootModel.Table table = new LootModel.Table(List.of(new LootModel.Pool(Prob.ALWAYS, List.of(leaf), List::getFirst)), List::getFirst);
+
+        return Collections.singletonList(new Modification.Add(Prob.and(List.of(NodeUtils.getProbability(utils, conditions), Prob.constant(entry.chance()))), table));
     }
 
     @NotNull
-    private static IDataNode getNode(IServerUtils utils, List<LootItemCondition> conditions, AffixLootModifier.AffixTableEntry entry) {
-        LootCount chance = NodeUtils.getChance(utils, conditions, entry.chance());
+    private static IDataNode getNode(IServerUtils utils, List<LootItemCondition> conditions, AffixLootModifier.AffixTableEntry entry, LootCount chance) {
         TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(NumberExpr.constant(1)), NodeUtils.getCountLimit(ApotheosisUtils.firstEntryStack(entry.entries())), Collections.emptyList(), conditions);
 
         tooltip.add(TooltipBuilder.keyOnly(ApotheosisLang.Conditions.REQUIRES_PLAYER));
         tooltip.add(utils.getValueTooltip(utils, entry.rarities()).build(ApotheosisLang.Branch.RARITY));
         tooltip.add(utils.getValueTooltip(utils, entry.entries()).build(Lang.Branch.ENTRIES));
 
-        return new ItemNode(entry.chance(), NumberExpr.constant(1), ApotheosisUtils.firstEntryStack(entry.entries()), tooltip.build(), Collections.emptyList(), conditions);
+        return new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(1), ApotheosisUtils.firstEntryStack(entry.entries()), tooltip.build(), Collections.emptyList(), conditions);
     }
 
     @Nullable

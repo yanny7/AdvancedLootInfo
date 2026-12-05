@@ -1,8 +1,8 @@
 package com.yanny.alicompat.compat.relics;
 
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.glm.LootPage;
@@ -47,7 +47,7 @@ public class RelicLootModifierAccessor extends BaseAccessor<RelicLootModifier> i
             return Optional.empty();
         }
 
-        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> getOperations(utils, page, c)));
+        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> getModifications(utils, page, c)));
     }
 
     @NotNull
@@ -57,20 +57,19 @@ public class RelicLootModifierAccessor extends BaseAccessor<RelicLootModifier> i
     }
 
     @NotNull
-    private List<IOperation> getOperations(IServerUtils utils, LootPage page, List<LootItemCondition> conditions) {
-        List<IOperation> operations = new ArrayList<>();
+    private List<Modification> getModifications(IServerUtils utils, LootPage page, List<LootItemCondition> conditions) {
+        List<Modification> modifications = new ArrayList<>();
         List<Drop> matching = drops.stream().filter((drop) -> drop.matches(page.tableId())).toList();
         double totalWeight = matching.stream().mapToInt(Drop::weight).sum();
 
         if (totalWeight > 0) {
             double genChance = ReflectionUtils.copyClassData(LootConfigDataAccessor.class, RelicsConfigs.LOOT_CONFIG).relicGenChance;
 
-            matching.forEach((drop) -> operations.add(new IOperation.AddOperation((itemStack) -> true,
-                    GlmNodeUtils.addedNode(utils, conditions, drop.item().getDefaultInstance(),
-                            (float) (genChance * drop.weight() / totalWeight), NumberExpr.constant(1)))));
+            matching.forEach((drop) -> modifications.add(GlmNodeUtils.addItem(utils, conditions, drop.item().getDefaultInstance(),
+                    (float) (genChance * drop.weight() / totalWeight), NumberExpr.constant(1))));
         }
 
-        return operations;
+        return modifications;
     }
 
     @NotNull

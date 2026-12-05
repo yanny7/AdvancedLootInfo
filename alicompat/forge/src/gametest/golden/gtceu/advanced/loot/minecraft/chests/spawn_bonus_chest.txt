@@ -5,7 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:wooden_axe x1 {Damage:0}
       | Chance: 50%
-      |   -> luck: 300% ÷ (400% + max(0%; 200% + floor(luck)))
+      |   -> luck: 3 ÷ (4 + max(0; 2 + floor(luck)))
       |   -> Bad Luck: 60%
       |   -> Luck 1: 42.86%
       |   -> Luck 2: 37.5%
@@ -15,7 +15,7 @@ ali:loot_table
     ali:item gtceu:purple_drink x8-16
       | Quality: 1
       | Chance: 33.33%
-      |   -> luck: max(0%; 200% + floor(luck)) ÷ (400% + max(0%; 200% + floor(luck)))
+      |   -> luck: max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 4)
       |   -> Bad Luck: 20%
       |   -> Luck 1: 42.86%
       |   -> Luck 2: 50%
@@ -30,7 +30,7 @@ ali:loot_table
       |   -> Count: 8 to 16
     ali:item minecraft:stone_axe x1 {Damage:0}
       | Chance: 16.67%
-      |   -> luck: 100% ÷ (400% + max(0%; 200% + floor(luck)))
+      |   -> luck: 1 ÷ (4 + max(0; 2 + floor(luck)))
       |   -> Bad Luck: 20%
       |   -> Luck 1: 14.29%
       |   -> Luck 2: 12.5%

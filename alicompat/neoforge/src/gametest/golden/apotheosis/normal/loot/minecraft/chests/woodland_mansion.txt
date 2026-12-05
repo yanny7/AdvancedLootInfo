@@ -6,23 +6,23 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:chainmail_chestplate x1
+        | Chance: 6.07%
+        | Count: 1
+      ali:item minecraft:chainmail_chestplate x1
         | Chance: 3.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:chainmail_chestplate x1
-        | Chance: 9.35%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_chestplate x1
+        | Chance: 3.04%
+        | Count: 1
       ali:item minecraft:diamond_chestplate x1
         | Chance: 1.64%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_chestplate x1
-        | Chance: 4.67%
-        | Count: 1
     ali:item minecraft:lead x1
       | Chance: 18.69%
       | Count: 1

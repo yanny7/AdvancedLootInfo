@@ -25,7 +25,10 @@
                   "predicate": {
                     "equipment": {
                       "mainhand": {
-                        "items": "minecraft:potion"
+                        "items": "minecraft:potion",
+                        "predicates": {
+                          "minecraft:potion_contents": "minecraft:healing"
+                        }
                       }
                     }
                   }
@@ -58,7 +61,10 @@
                   "predicate": {
                     "equipment": {
                       "mainhand": {
-                        "items": "minecraft:potion"
+                        "items": "minecraft:potion",
+                        "predicates": {
+                          "minecraft:potion_contents": "minecraft:fire_resistance"
+                        }
                       }
                     }
                   }
@@ -91,7 +97,10 @@
                   "predicate": {
                     "equipment": {
                       "mainhand": {
-                        "items": "minecraft:potion"
+                        "items": "minecraft:potion",
+                        "predicates": {
+                          "minecraft:potion_contents": "minecraft:swiftness"
+                        }
                       }
                     }
                   }
@@ -124,7 +133,10 @@
                   "predicate": {
                     "equipment": {
                       "mainhand": {
-                        "items": "minecraft:potion"
+                        "items": "minecraft:potion",
+                        "predicates": {
+                          "minecraft:potion_contents": "minecraft:water_breathing"
+                        }
                       }
                     }
                   }

@@ -4,11 +4,12 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:cyan_carpet x1
-      | Count: 1
-      | ----- Predicates -----
-      | Survives Explosion
-      | Inverted:
-      |   -> All Of:
+      | Chance:
+      |   -> 0%
       |     -> Location Check:
       |       -> Location:
       |         -> Dimension: dimdungeons:dungeon_dimension
+      |   -> otherwise 100%
+      | Count: 1
+      | ----- Predicates -----
+      | Survives Explosion

@@ -6,13 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_axe x1
+        | Chance: 2.06%
+        | Count: 1
+      ali:item minecraft:stone_axe x1
         | Chance: 1.11%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:stone_axe x1
-        | Chance: 3.17%
-        | Count: 1
     ali:item minecraft:apple x1-3
       | Chance: 23.81%
       | Count: 1 to 3

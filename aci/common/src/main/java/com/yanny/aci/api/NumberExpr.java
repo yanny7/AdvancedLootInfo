@@ -159,6 +159,11 @@ public sealed interface NumberExpr {
     }
 
     @NotNull
+    static NumberExpr ratio(NumberExpr part, NumberExpr whole) {
+        return fn(NumberFunctions.RATIO, part, whole);
+    }
+
+    @NotNull
     static NumberExpr min(NumberExpr... args) {
         return fn(NumberFunctions.MIN, args);
     }

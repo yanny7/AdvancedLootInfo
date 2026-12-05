@@ -26,7 +26,23 @@ ali:loot_table
         |   -> Count: 2
         |   -> Add: False
       ali:item minecraft:wheat_seeds x1
-        | Chance: 12.5%
+        | Chance:
+        |   -> 12.5%
+        |     -> All Of:
+        |       -> Any Of:
+        |         -> Block State Property:
+        |           -> Block: Short Grass
+        |         -> Block State Property:
+        |           -> Block: Tall Grass
+        |       -> Match Tool:
+        |         -> Item: Shears
+        |   -> otherwise 0%
+        |     -> Any Of:
+        |       -> Block State Property:
+        |         -> Block: Short Grass
+        |       -> Block State Property:
+        |         -> Block: Tall Grass
+        |   -> otherwise 12.5%
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
@@ -43,16 +59,6 @@ ali:loot_table
         | Survives Explosion
         | Random Chance:
         |   -> Chance: 0.13
-        | Inverted:
-        |   -> All Of:
-        |     -> Any Of:
-        |       -> Block State Property:
-        |         -> Block: Short Grass
-        |       -> Block State Property:
-        |         -> Block: Tall Grass
-        |     -> Inverted:
-        |       -> Match Tool:
-        |         -> Item: Shears
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -79,7 +85,23 @@ ali:loot_table
         |   -> Count: 2
         |   -> Add: False
       ali:item minecraft:wheat_seeds x1
-        | Chance: 12.5%
+        | Chance:
+        |   -> 12.5%
+        |     -> All Of:
+        |       -> Any Of:
+        |         -> Block State Property:
+        |           -> Block: Short Grass
+        |         -> Block State Property:
+        |           -> Block: Tall Grass
+        |       -> Match Tool:
+        |         -> Item: Shears
+        |   -> otherwise 0%
+        |     -> Any Of:
+        |       -> Block State Property:
+        |         -> Block: Short Grass
+        |       -> Block State Property:
+        |         -> Block: Tall Grass
+        |   -> otherwise 12.5%
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
@@ -96,13 +118,3 @@ ali:loot_table
         | Survives Explosion
         | Random Chance:
         |   -> Chance: 0.13
-        | Inverted:
-        |   -> All Of:
-        |     -> Any Of:
-        |       -> Block State Property:
-        |         -> Block: Short Grass
-        |       -> Block State Property:
-        |         -> Block: Tall Grass
-        |     -> Inverted:
-        |       -> Match Tool:
-        |         -> Item: Shears

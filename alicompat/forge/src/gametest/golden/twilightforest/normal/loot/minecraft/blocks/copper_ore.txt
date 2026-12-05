@@ -17,6 +17,11 @@ ali:loot_table
           |     -> Enchantment: Silk Touch
           |     -> Level: ≥ 1
         ali:item minecraft:copper_ore x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:
@@ -37,6 +42,11 @@ ali:loot_table
           | ----- Modifiers -----
           | Explosion Decay
         ali:item minecraft:raw_copper x2-20
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 2 to 5
           |   -> Fortune I: 2 to 10  ~4 (25%)
           |   -> Fortune II: 2 to 15  ~4 (19%)

@@ -23,6 +23,7 @@ ali:loot_table
         | Explosion Decay
         | Double Drops
       ali:item aether:blue_berry x1-6
+        | Chance: 50%
         | Count: 1 to 3
         |   -> Fortune I: 1 to 4  ~2 to 3 (33%)
         |   -> Fortune II: 1 to 5  ~3 (33%)

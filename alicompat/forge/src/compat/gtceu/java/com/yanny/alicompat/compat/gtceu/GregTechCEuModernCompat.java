@@ -15,7 +15,7 @@ public class GregTechCEuModernCompat implements IModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntry(registry, LootEntryItemAccessor.class);
+        PluginUtils.registerEntryExpander(registry, LootEntryItemAccessor.class);
         PluginUtils.registerEntryTooltip(registry, LootEntryItemAccessor.class);
         PluginUtils.registerFunctionTooltip(registry, ChestGenHooks.RandomWeightLootFunction.class, RandomWeightLootFunctionAccessor.class);
         PluginUtils.registerCountModifier(registry, ChestGenHooks.RandomWeightLootFunction.class, RandomWeightLootFunctionAccessor.class);

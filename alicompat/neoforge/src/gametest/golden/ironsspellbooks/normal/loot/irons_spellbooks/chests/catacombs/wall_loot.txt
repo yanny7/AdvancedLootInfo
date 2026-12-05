@@ -28,7 +28,7 @@ ali:loot_table
       |     -> Force: False
     ali:reference
       | Selects all entries
-      | Chance: 25%
+      | Chance: 8.75%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

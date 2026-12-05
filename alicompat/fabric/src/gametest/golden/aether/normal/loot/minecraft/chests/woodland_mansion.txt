@@ -5,6 +5,13 @@ ali:loot_table
     | Rolls: 1 to 3
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:chainmail_chestplate x1
+        | Chance:
+        |   -> 7.87%
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 5.91%
+        | Count: 1
       ali:item aether:chainmail_gloves x1
         | Chance: 1.97%
         | Count: 1
@@ -12,9 +19,6 @@ ali:loot_table
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/dungeon/gold/gold_dungeon_reward
-      ali:item minecraft:chainmail_chestplate x1
-        | Chance: 7.87%
-        | Count: 1
     ali:item minecraft:lead x1
       | Chance: 15.75%
       | Count: 1

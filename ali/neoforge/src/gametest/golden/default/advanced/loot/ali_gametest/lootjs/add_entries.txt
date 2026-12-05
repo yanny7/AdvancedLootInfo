@@ -12,8 +12,6 @@ ali:loot_table
   ali:sequence
     | Selects entries sequentially until first failed
     ali:item minecraft:apple x1
-      | Chance: 83.33%
       | Count: 1
     ali:item minecraft:stick x1
-      | Chance: 16.67%
       | Count: 1

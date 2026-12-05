@@ -4,17 +4,17 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.common.nodes.ModifiedNode;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.glm.LootPage;
 import com.yanny.ali.plugin.glm.Verdict;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
@@ -30,7 +30,6 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCon
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Stream;
@@ -46,9 +45,13 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
     @Override
     public Optional<IPageLootModifier> getLootModifier(IServerUtils utils) {
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions),
-                (page, c) -> Collections.singletonList(new IOperation.ReplaceOperation(
-                        (itemStack) -> !LootCategory.forItem(itemStack).isNone(),
-                        (src) -> getNodes(utils, page, c, src)))));
+                (page, c) -> {
+                    float chance = ApotheosisUtils.chance(AdventureConfig.AFFIX_CONVERT_LOOT_RULES, page.tableId());
+
+                    return List.of(new Modification.Replace(Prob.and(List.of(NodeUtils.getProbability(utils, c), Prob.constant(chance))),
+                            (itemStack) -> !LootCategory.forItem(itemStack).isNone(),
+                            (src, itemChance) -> getNode(utils, chance, c, src, itemChance)));
+                }));
     }
 
     @NotNull
@@ -58,12 +61,13 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
     }
 
     @NotNull
-    private static List<IDataNode> getNodes(IServerUtils utils, LootPage page, List<LootItemCondition> conditions, IDataNode src) {
-        IItemNode node = (IItemNode) src;
-        float chance = ApotheosisUtils.chance(AdventureConfig.AFFIX_CONVERT_LOOT_RULES, page.tableId());
+    private static IDataNode getNode(IServerUtils utils, float chance, List<LootItemCondition> conditions, IDataNode src, LootCount itemChance) {
+        if (!(src instanceof IItemNode node)) {
+            return src;
+        }
+
         List<LootItemCondition> shownConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(shownConditions.stream(), Stream.of(LootItemRandomChanceCondition.randomChance(chance).build())).toList();
-        LootCount itemChance = NodeUtils.getChance(utils, allConditions, node.getChance());
         NumberExpr count = node.getCount();
         TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, itemChance, LootCount.of(count), NodeUtils.getCountLimit(node.getItem()), node.getFunctions(), shownConditions);
         RarityClamp rarities = AdventureConfig.AFFIX_CONVERT_RARITIES.get(utils.getServerLevel().dimension().location());
@@ -77,8 +81,6 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
             }
         }, ApotheosisLang.GlobalLootModifier.AFFIX_CONVERSION));
 
-        ItemNode replacement = new ItemNode(node.getChance(), count, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
-
-        return List.of(new ModifiedNode(utils, src, replacement));
+        return new ItemNode(NodeUtils.toFloat(itemChance.value()), count, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
     }
 }

@@ -1,10 +1,10 @@
 package com.yanny.alicompat.compat.mantle;
 
 import com.yanny.aci.tooltip.TooltipBuilder;
-import com.yanny.ali.plugin.glm.IGlobalLootModifierPlugin;
 import com.yanny.ali.api.IServerRegistry;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.language.Lang;
+import com.yanny.ali.plugin.glm.IGlobalLootModifierPlugin;
 import com.yanny.alicompat.IGlmModCompat;
 import com.yanny.alicompat.accessor.GlmAccessorUtils;
 import com.yanny.alicompat.accessor.PluginUtils;
@@ -36,7 +36,7 @@ public class MantleCompat implements IGlmModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntry(registry, TagPreferenceLootEntry.class, TagPreferenceLootEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, TagPreferenceLootEntry.class, TagPreferenceLootEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, TagPreferenceLootEntry.class, TagPreferenceLootEntryAccessor.class);
 
         PluginUtils.registerConditionTooltip(registry, BlockTagLootCondition.class, BlockTagLootConditionAccessor.class);

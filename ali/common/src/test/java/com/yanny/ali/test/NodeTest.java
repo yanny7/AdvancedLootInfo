@@ -4,9 +4,10 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IClientUtils;
 import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.plugin.common.ModelNodeBuilder;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
 import io.netty.buffer.Unpooled;
@@ -37,7 +38,6 @@ import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import java.util.Collections;
 import java.util.List;
 
 import static com.yanny.ali.test.TooltipTestSuite.LOOKUP;
@@ -49,17 +49,12 @@ import static org.mockito.Mockito.mock;
 public class NodeTest {
     @Test
     public void testSpiderStringDrop() {
-        IDataNode node = NodeUtils.getItemNode(
+        IDataNode node = NodeUtils.getEntryNode(
                 UTILS,
-                (LootItem) LootItem.lootTableItem(Items.STRING)
+                LootItem.lootTableItem(Items.STRING)
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(0, 2)))
                         .apply(EnchantedCountIncreaseFunction.lootingMultiplier(LOOKUP, UniformGenerator.between(0, 1)))
-                        .build(),
-                NumberExpr.constant(1),
-                NumberExpr.constant(1),
-                List.of(),
-                Collections.emptyList(),
-                Collections.emptyList()
+                        .build()
         );
 
         assertTooltip(node.getTooltip(), List.of(
@@ -84,7 +79,7 @@ public class NodeTest {
                 .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2), true))
                 .build();
         LootItemFunction tableFunction = LimitCount.limitCount(IntRange.upperBound(2)).build();
-        LootPoolNode node = NodeUtils.getLootPoolNode(UTILS, pool, NumberExpr.constant(1), List.of(), List.of(tableFunction), List.of());
+        LootPoolNode node = (LootPoolNode) ModelNodeBuilder.build(new LootModel.Table(List.of(NodeUtils.getPoolModel(UTILS, pool, List.of(tableFunction), List.of())), (p) -> p.get(0)));
 
         Assertions.assertEquals(List.of(SetItemCountFunction.class, SetItemCountFunction.class, LimitCount.class),
                 ((ItemNode) node.nodes().get(0)).getFunctions().stream().map(Object::getClass).toList());
@@ -104,18 +99,13 @@ public class NodeTest {
 
     @Test
     public void testSpiderEyeDrop() {
-        IDataNode node = NodeUtils.getItemNode(
+        IDataNode node = NodeUtils.getEntryNode(
                 UTILS,
-                (LootItem) LootItem.lootTableItem(Items.SPIDER_EYE)
+                LootItem.lootTableItem(Items.SPIDER_EYE)
                         .when(LootItemKilledByPlayerCondition.killedByPlayer())
                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(-1, 1)))
                         .apply(EnchantedCountIncreaseFunction.lootingMultiplier(LOOKUP, UniformGenerator.between(0, 1)))
-                        .build(),
-                NumberExpr.constant(1),
-                NumberExpr.constant(1),
-                List.of(),
-                Collections.emptyList(),
-                Collections.emptyList()
+                        .build()
         );
 
         assertTooltip(node.getTooltip(), List.of(
@@ -137,17 +127,12 @@ public class NodeTest {
 
     @Test
     public void testSaplingDrop() {
-        IDataNode node = NodeUtils.getItemNode(
+        IDataNode node = NodeUtils.getEntryNode(
                 UTILS,
-                (LootItem) LootItem.lootTableItem(Items.SPRUCE_SAPLING)
+                LootItem.lootTableItem(Items.SPRUCE_SAPLING)
                         .when(ExplosionCondition.survivesExplosion())
                         .when(BonusLevelTableCondition.bonusLevelFlatChance(LOOKUP.lookup(Registries.ENCHANTMENT).orElseThrow().get(Enchantments.FORTUNE).orElseThrow(), 0.05f, 0.0625f, 0.083333336f, 0.1f))
-                        .build(),
-                NumberExpr.constant(1),
-                NumberExpr.constant(1),
-                List.of(),
-                Collections.emptyList(),
-                Collections.emptyList()
+                        .build()
         );
 
         assertTooltip(node.getTooltip(), List.of(
@@ -165,91 +150,6 @@ public class NodeTest {
                 "    -> Fortune II: 8.33%",
                 "    -> Fortune III: 10%"
         ));
-    }
-
-    @Test
-    public void testRemoveKeepsNonItemLeaves() {
-        LootTableNode table = table(pool(item(Items.DIAMOND), item(Items.EMERALD), empty(), dynamic(), missing()));
-
-        NodeUtils.processOperations(List.of(removeDiamond()), table);
-
-        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
-        Assertions.assertEquals(List.of(ItemNode.ID, EmptyNode.ID, DynamicNode.ID, MissingNode.ID), ids(child(table, 0)));
-    }
-
-    @Test
-    public void testRemoveDropsPoolLeftWithEmptyOnly() {
-        LootTableNode table = table(pool(item(Items.DIAMOND), empty()), pool(item(Items.EMERALD)));
-
-        NodeUtils.processOperations(List.of(removeDiamond()), table);
-
-        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
-        Assertions.assertEquals(List.of(ItemNode.ID), ids(child(table, 0)));
-    }
-
-    @Test
-    public void testRemoveKeepsPoolLeftWithDynamicOnly() {
-        LootTableNode table = table(pool(item(Items.DIAMOND), dynamic()));
-
-        NodeUtils.processOperations(List.of(removeDiamond()), table);
-
-        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
-        Assertions.assertEquals(List.of(DynamicNode.ID), ids(child(table, 0)));
-    }
-
-    @Test
-    public void testRemoveKeepsGlobalLootModifierNode() {
-        LootTableNode table = table(pool(item(Items.DIAMOND)));
-
-        NodeUtils.processOperations(List.of(new IOperation.AddOperation((i) -> true, new GlobalLootModifierNode(TooltipNode.empty())), removeDiamond()), table);
-
-        Assertions.assertEquals(List.of(GlobalLootModifierNode.ID), ids(table));
-    }
-
-    @Test
-    public void testRemoveKeepsReferenceToMissingTable() {
-        LootTableNode table = table(pool(item(Items.DIAMOND), new ReferenceNode(List.of(missing()), 1, TooltipNode.empty())));
-
-        NodeUtils.processOperations(List.of(removeDiamond()), table);
-
-        Assertions.assertEquals(List.of(ReferenceNode.ID), ids(child(table, 0)));
-        Assertions.assertEquals(List.of(MissingNode.ID), ids(child(child(table, 0), 0)));
-    }
-
-    @Test
-    public void testReplaceWithNothingRemoves() {
-        LootTableNode table = table(pool(item(Items.DIAMOND)), pool(item(Items.DIAMOND), item(Items.EMERALD)));
-
-        NodeUtils.processOperations(List.of(new IOperation.ReplaceOperation((i) -> i.is(Items.DIAMOND), (n) -> List.of())), table);
-
-        Assertions.assertEquals(List.of(LootPoolNode.ID), ids(table));
-        Assertions.assertEquals(List.of(ItemNode.ID), ids(child(table, 0)));
-    }
-
-    @Test
-    public void testRemoveDropsEmptiedComposites() {
-        LootTableNode table = table(pool(
-                new GroupNode(List.of(item(Items.DIAMOND)), TooltipNode.empty()),
-                new AlternativesNode(List.of(item(Items.DIAMOND), empty()), TooltipNode.empty()),
-                new SequenceNode(List.of(item(Items.DIAMOND), dynamic()), TooltipNode.empty()),
-                item(Items.EMERALD)
-        ));
-
-        NodeUtils.processOperations(List.of(removeDiamond()), table);
-
-        Assertions.assertEquals(List.of(SequenceNode.ID, ItemNode.ID), ids(child(table, 0)));
-        Assertions.assertEquals(List.of(DynamicNode.ID), ids(child(child(table, 0), 0)));
-    }
-
-    @Test
-    public void testConditionalRemoveKeepsEmpty() {
-        ItemNode replacement = item(Items.DIAMOND);
-        LootTableNode table = table(pool(item(Items.DIAMOND), empty()));
-
-        NodeUtils.processOperations(List.of(new IOperation.RemoveOperation((i) -> i.is(Items.DIAMOND), (n) -> replacement)), table);
-
-        Assertions.assertEquals(List.of(ItemNode.ID, EmptyNode.ID), ids(child(table, 0)));
-        Assertions.assertSame(replacement, child(table, 0).nodes().getFirst());
     }
 
     @Test
@@ -282,10 +182,6 @@ public class NodeTest {
         Assertions.assertEquals(BlockTags.WOODEN_DOORS, decoded);
     }
 
-    private static IOperation removeDiamond() {
-        return new IOperation.RemoveOperation((i) -> i.is(Items.DIAMOND), (n) -> null);
-    }
-
     private static LootTableNode table(IDataNode... children) {
         return new LootTableNode(List.of(children), TooltipNode.empty());
     }
@@ -296,18 +192,6 @@ public class NodeTest {
 
     private static ItemNode item(Item item) {
         return new ItemNode(1, NumberExpr.constant(1), new ItemStack(item), TooltipNode.empty(), List.of(), List.of());
-    }
-
-    private static EmptyNode empty() {
-        return new EmptyNode(1, TooltipNode.empty());
-    }
-
-    private static DynamicNode dynamic() {
-        return new DynamicNode(1, TooltipNode.empty());
-    }
-
-    private static MissingNode missing() {
-        return new MissingNode(TooltipNode.empty());
     }
 
     private static ListNode child(ListNode node, int index) {

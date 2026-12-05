@@ -15,6 +15,11 @@ ali:loot_table
         |     -> Enchantment: Silk Touch
         |     -> Level: ≥ 1
       ali:item minecraft:cobblestone x1
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Nbt: {modules:[{id:"xycraft_machines:module_auto_smelt"}]}
+        |   -> otherwise 100%
         | Count: 1
         | ----- Predicates -----
         | Match Tool:

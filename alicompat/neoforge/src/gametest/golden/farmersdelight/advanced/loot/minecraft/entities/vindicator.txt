@@ -19,34 +19,6 @@ ali:entity_loot_table
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
       |   -> Value: U[0; 1)
-  ali:item farmersdelight:onion x1
-    | Chance: 2%
-    |   -> Looting LVL: [2%][LVL] | 3% + 1% × (LVL − 100%)
-    |   -> Looting I: 3%
-    |   -> Looting II: 4%
-    |   -> Looting III: 5%
-    | Count: 1
-    | ----- Predicates -----
-    | Any Of:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Pillager
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Evoker
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Vindicator
-    | Killed by player
-    | Random Chance With Enchanted Bonus:
-    |   -> Chance: 0.02
-    |     -> Looting LVL: [0.02][LVL] | 0.03 + 0.01 × (LVL − 1)
-    |     -> Looting I: 0.03
-    |     -> Looting II: 0.04
-    |     -> Looting III: 0.05
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -79,3 +51,31 @@ ali:entity_loot_table
       | Set Damage:
       |   -> Damage: U[0%; 100%)
       |   -> Add: False
+  ali:item farmersdelight:onion x1
+    | Chance: 2%
+    |   -> Looting LVL: [2%][LVL] | 3% + 1% × (LVL − 100%)
+    |   -> Looting I: 3%
+    |   -> Looting II: 4%
+    |   -> Looting III: 5%
+    | Count: 1
+    | ----- Predicates -----
+    | Any Of:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Pillager
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Evoker
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Vindicator
+    | Killed by player
+    | Random Chance With Enchanted Bonus:
+    |   -> Chance: 0.02
+    |     -> Looting LVL: [0.02][LVL] | 0.03 + 0.01 × (LVL − 1)
+    |     -> Looting I: 0.03
+    |     -> Looting II: 0.04
+    |     -> Looting III: 0.05

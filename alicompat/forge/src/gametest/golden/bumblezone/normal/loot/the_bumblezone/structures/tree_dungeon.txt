@@ -22,6 +22,7 @@ ali:loot_table
           | Rolls: 1
           ali:item #minecraft:flowers x1
             | Chance: 10.99%
+            | Chance per item: 0.46%
             | Count: 1
             | ----- Modifiers -----
             | Tag Item Removals:

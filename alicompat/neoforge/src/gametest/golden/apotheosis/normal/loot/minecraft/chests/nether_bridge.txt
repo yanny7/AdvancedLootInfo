@@ -6,23 +6,23 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_sword x1
+        | Chance: 4.17%
+        | Count: 1
+      ali:item minecraft:golden_sword x1
         | Chance: 2.24%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_sword x1
-        | Chance: 6.41%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_chestplate x1
+        | Chance: 4.17%
+        | Count: 1
+      ali:item minecraft:golden_chestplate x1
         | Chance: 2.24%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_chestplate x1
-        | Chance: 6.41%
-        | Count: 1
     ali:item minecraft:gold_ingot x1-3
       | Chance: 19.23%
       | Count: 1 to 3
