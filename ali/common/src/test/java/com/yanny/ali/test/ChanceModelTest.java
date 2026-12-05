@@ -15,6 +15,7 @@ import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.SlotNode;
 import net.minecraft.advancements.predicates.ItemPredicate;
 import net.minecraft.core.Holder;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
@@ -28,13 +29,18 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.item.enchantment.LevelBasedValue;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.storage.loot.FloatRangePredicate;
 import net.minecraft.world.level.storage.loot.IntRangePredicate;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.*;
 import net.minecraft.world.level.storage.loot.predicates.*;
+import net.minecraft.world.level.storage.loot.providers.number.DispatcherProvider;
+import net.minecraft.world.level.storage.loot.providers.number.floats.ConditionalValue;
+import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProvider;
 import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProviders;
 import net.minecraft.world.level.storage.loot.providers.number.floats.FromInt;
+import net.minecraft.world.level.storage.loot.providers.number.floats.NumberDispatcher;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
@@ -375,6 +381,66 @@ public class ChanceModelTest {
         assertChance(table, Items.DIRT, "Chance: 50%");
     }
 
+    @Test
+    public void holderSetSingle() {
+        LootTable table = holderSetSingleTable();
+
+        assertChance(table, Items.APPLE, "Chance: 25%");
+        assertChance(table, Items.STONE, "Chance: 75%");
+    }
+
+    @Test
+    public void holderSetExpanded() {
+        LootTable table = holderSetExpandedTable();
+
+        assertChance(table, Items.APPLE, "Chance: 16.67%");
+        assertChance(table, Items.BREAD, "Chance: 16.67%");
+        assertChance(table, Items.STONE, "Chance: 66.67%");
+    }
+
+    @Test
+    public void holderSetGroup() {
+        LootTable table = holderSetGroupTable();
+
+        assertChance(table, Items.APPLE, "Chance: 25%");
+        assertChance(table, Items.BREAD, "Chance: 25%");
+        assertChance(table, Items.STONE, "Chance: 75%");
+    }
+
+    @Test
+    public void floatValueCheck() {
+        LootTable table = floatValueCheckTable();
+
+        assertChance(table, Items.STONE, "Chance: 25%");
+    }
+
+    @Test
+    public void conditionalChance() {
+        LootTable table = conditionalChanceTable();
+
+        assertChance(table, Items.APPLE, "Chance: 16.67%");
+        assertChance(table, Items.BREAD, "Chance: 21.67%");
+        assertChance(table, Items.STONE, "Chance: 61.67%");
+    }
+
+    @Test
+    public void conditionalEnchanted() {
+        LootTable table = conditionalEnchantedTable();
+
+        assertChance(table, Items.APPLE,
+                "Chance: 5%",
+                "  -> Looting I: 10%",
+                "  -> Looting II: 20%",
+                "  -> Looting III: 30%"
+        );
+        assertChance(table, Items.STONE,
+                "Chance: 95%",
+                "  -> Looting I: 90%",
+                "  -> Looting II: 80%",
+                "  -> Looting III: 70%"
+        );
+    }
+
     static LootTable plainWeightsTable() {
         return table(LootPool.lootPool().add(item(Items.STONE, 1)).add(item(Items.DIRT, 3)));
     }
@@ -555,6 +621,47 @@ public class ChanceModelTest {
                         item(Items.STONE, 1)
                 ))
                 .add(item(Items.DIRT, 1)));
+    }
+
+    static LootTable holderSetSingleTable() {
+        return table(LootPool.lootPool()
+                .add(TagEntry.tagContents(HolderSet.direct(BuiltInRegistries.ITEM.wrapAsHolder(Items.APPLE))).setWeight(1))
+                .add(item(Items.STONE, 3)));
+    }
+
+    static LootTable holderSetExpandedTable() {
+        return table(LootPool.lootPool()
+                .add(TagEntry.expandTag(HolderSet.direct(BuiltInRegistries.ITEM.wrapAsHolder(Items.APPLE), BuiltInRegistries.ITEM.wrapAsHolder(Items.BREAD))).setWeight(2).when(LootItemRandomChanceCondition.randomChance(0.5f)))
+                .add(item(Items.STONE, 2)));
+    }
+
+    static LootTable holderSetGroupTable() {
+        return table(LootPool.lootPool()
+                .add(TagEntry.tagContents(HolderSet.direct(BuiltInRegistries.ITEM.wrapAsHolder(Items.APPLE), BuiltInRegistries.ITEM.wrapAsHolder(Items.BREAD))).setWeight(1).when(LootItemRandomChanceCondition.randomChance(0.5f)))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable floatValueCheckTable() {
+        return table(LootPool.lootPool().add(item(Items.STONE, 1).when(FloatValueCheck.hasValue(ContextFloatProviders.between(0, 2), FloatRangePredicate.range(0.5f, 1f)))));
+    }
+
+    static LootTable conditionalChanceTable() {
+        Holder<ContextFloatProvider> conditional = Holder.direct(new ConditionalValue(Holder.direct(LootItemRandomChanceCondition.randomChance(0.25f).build()), ContextFloatProviders.exactly(1f), ContextFloatProviders.exactly(0.2f)));
+        Holder<ContextFloatProvider> dispatcher = Holder.direct(new NumberDispatcher(List.of(new DispatcherProvider.Case<>(Holder.direct(LootItemRandomChanceCondition.randomChance(0.5f).build()), ContextFloatProviders.exactly(0.1f))), ContextFloatProviders.exactly(0.9f)));
+
+        return table(LootPool.lootPool()
+                .add(item(Items.APPLE, 1).when(LootItemRandomChanceCondition.randomChance(conditional)))
+                .add(item(Items.BREAD, 1).when(LootItemRandomChanceCondition.randomChance(dispatcher)))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable conditionalEnchantedTable() {
+        LootItemCondition bonus = new LootItemRandomChanceWithEnchantedBonusCondition(0.1f, LevelBasedValue.perLevel(0.2f), LOOKUP.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.LOOTING));
+        Holder<ContextFloatProvider> conditional = Holder.direct(new ConditionalValue(Holder.direct(bonus), ContextFloatProviders.exactly(1f), ContextFloatProviders.exactly(0f)));
+
+        return table(LootPool.lootPool()
+                .add(item(Items.APPLE, 1).when(LootItemRandomChanceCondition.randomChance(conditional)))
+                .add(item(Items.STONE, 1)));
     }
 
     static Map<Identifier, LootTable> referencedTables() {
