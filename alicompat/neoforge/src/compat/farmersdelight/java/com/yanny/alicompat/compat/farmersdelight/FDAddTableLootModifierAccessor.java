@@ -1,7 +1,5 @@
 package com.yanny.alicompat.compat.farmersdelight;
 
-import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -33,8 +31,7 @@ public class FDAddTableLootModifierAccessor extends BaseAccessor<FDAddTableLootM
         List<LootItemCondition> conditionList = Arrays.asList(this.conditions);
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, conditionList, (page, c) -> {
-            IDataNode node = GlmNodeUtils.referenceNode(utils, c, lootTable.identifier());
-            return Collections.singletonList(new IOperation.AddOperation((itemStack) -> true, node));
+            return Collections.singletonList(GlmNodeUtils.addTable(utils, c, lootTable.location()));
         }));
     }
 }

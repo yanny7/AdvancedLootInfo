@@ -11,7 +11,7 @@ ali:loot_table
     |   -> Luck 4: 1
     ali:item minecraft:raw_copper x3-11
       | Chance: 28.99%
-      |   -> luck: 10000% ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: 100 ÷ (200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 29.67%
       |   -> Luck 1: 28.33%
       |   -> Luck 2: 27.7%
@@ -48,7 +48,7 @@ ali:loot_table
     ali:item minecraft:raw_iron x3-11
       | Quality: 1
       | Chance: 28.99%
-      |   -> luck: max(0%; 10000% + floor(luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 100 + floor(luck)) ÷ (max(0; 100 + floor(luck)) + 200 + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 29.38%
       |   -> Luck 1: 28.61%
       |   -> Luck 2: 28.25%
@@ -84,7 +84,7 @@ ali:loot_table
       |     -> Probability: 0.08
     ali:item minecraft:coal x2-16
       | Chance: 28.99%
-      |   -> luck: 10000% ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: 100 ÷ (200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 29.67%
       |   -> Luck 1: 28.33%
       |   -> Luck 2: 27.7%
@@ -121,7 +121,7 @@ ali:loot_table
     ali:item minecraft:raw_gold x2-11
       | Quality: 2
       | Chance: 5.8%
-      |   -> luck: max(0%; 2000% + floor(200% × luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 20 + floor(2 × luck)) ÷ (max(0; 20 + floor(2 × luck)) + 200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 5.34%
       |   -> Luck 1: 6.23%
       |   -> Luck 2: 6.65%
@@ -158,7 +158,7 @@ ali:loot_table
     ali:item minecraft:lapis_lazuli x2-13
       | Quality: 2
       | Chance: 5.8%
-      |   -> luck: max(0%; 2000% + floor(200% × luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 20 + floor(2 × luck)) ÷ (max(0; 20 + floor(2 × luck)) + 200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 5.34%
       |   -> Luck 1: 6.23%
       |   -> Luck 2: 6.65%
@@ -195,7 +195,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-5
       | Quality: 3
       | Chance: 1.45%
-      |   -> luck: max(0%; 500% + floor(300% × luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 5 + floor(3 × luck)) ÷ (max(0; 5 + floor(3 × luck)) + 200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)))
       |   -> Bad Luck: 0.59%
       |   -> Luck 1: 2.27%
       |   -> Luck 2: 3.05%
@@ -235,7 +235,7 @@ ali:loot_table
     |   -> Luck 4: 1
     ali:item minecraft:copper_ore x1-3
       | Chance: 28.99%
-      |   -> luck: 10000% ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: 100 ÷ (200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 29.67%
       |   -> Luck 1: 28.33%
       |   -> Luck 2: 27.7%
@@ -256,7 +256,7 @@ ali:loot_table
     ali:item minecraft:iron_ore x1-3
       | Quality: 1
       | Chance: 28.99%
-      |   -> luck: max(0%; 10000% + floor(luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 100 + floor(luck)) ÷ (max(0; 100 + floor(luck)) + 200 + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 29.38%
       |   -> Luck 1: 28.61%
       |   -> Luck 2: 28.25%
@@ -276,7 +276,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:coal_ore x2-5
       | Chance: 28.99%
-      |   -> luck: 10000% ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: 100 ÷ (200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 29.67%
       |   -> Luck 1: 28.33%
       |   -> Luck 2: 27.7%
@@ -297,7 +297,7 @@ ali:loot_table
     ali:item minecraft:gold_ore x1-3
       | Quality: 2
       | Chance: 5.8%
-      |   -> luck: max(0%; 2000% + floor(200% × luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 20 + floor(2 × luck)) ÷ (max(0; 20 + floor(2 × luck)) + 200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 5.34%
       |   -> Luck 1: 6.23%
       |   -> Luck 2: 6.65%
@@ -318,7 +318,7 @@ ali:loot_table
     ali:item minecraft:lapis_ore x2-5
       | Quality: 2
       | Chance: 5.8%
-      |   -> luck: max(0%; 2000% + floor(200% × luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 20 + floor(2 × luck)) ÷ (max(0; 20 + floor(2 × luck)) + 200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 5 + floor(3 × luck)))
       |   -> Bad Luck: 5.34%
       |   -> Luck 1: 6.23%
       |   -> Luck 2: 6.65%
@@ -339,7 +339,7 @@ ali:loot_table
     ali:item minecraft:diamond_ore x1
       | Quality: 3
       | Chance: 1.45%
-      |   -> luck: max(0%; 500% + floor(300% × luck)) ÷ (20000% + max(0%; 10000% + floor(luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 2000% + floor(200% × luck)) + max(0%; 500% + floor(300% × luck)))
+      |   -> luck: max(0; 5 + floor(3 × luck)) ÷ (max(0; 5 + floor(3 × luck)) + 200 + max(0; 100 + floor(luck)) + max(0; 20 + floor(2 × luck)) + max(0; 20 + floor(2 × luck)))
       |   -> Bad Luck: 0.59%
       |   -> Luck 1: 2.27%
       |   -> Luck 2: 3.05%

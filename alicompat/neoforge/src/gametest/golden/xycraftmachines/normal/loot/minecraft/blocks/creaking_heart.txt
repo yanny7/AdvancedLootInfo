@@ -30,6 +30,13 @@ ali:loot_table
           | ----- Modifiers -----
           | Explosion Decay
         ali:item minecraft:resin_clump x1-6
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Components:
+          |         -> Expected Components:
+          |           -> xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1 to 3
           |   -> Fortune I: 1 to 4  ~2 to 3 (33%)
           |   -> Fortune II: 1 to 5  ~3 (33%)

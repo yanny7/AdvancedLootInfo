@@ -1,17 +1,15 @@
 package com.yanny.alicompat.compat.moonlight;
 
 import com.mojang.datafixers.util.Either;
-import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
-import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
-import com.yanny.alicompat.accessor.IEntry;
+import com.yanny.alicompat.accessor.IEntryExpander;
 import com.yanny.alicompat.accessor.IEntryTooltip;
 import net.mehvahdjukaar.moonlight.core.loot.ConfigItemPoolEntry;
 import net.minecraft.world.item.Item;
@@ -21,7 +19,7 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 
 import java.util.List;
 
-public class ConfigItemPoolEntryAccessor extends BaseAccessor<ConfigItemPoolEntry> implements IEntry, IEntryTooltip {
+public class ConfigItemPoolEntryAccessor extends BaseAccessor<ConfigItemPoolEntry> implements IEntryExpander, IEntryTooltip {
     @FieldAccessor
     private Item item;
 
@@ -33,8 +31,8 @@ public class ConfigItemPoolEntryAccessor extends BaseAccessor<ConfigItemPoolEntr
     }
 
     @Override
-    public IDataNode create(IServerUtils utils, NumberExpr chance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return NodeUtils.getItemNode(utils, parent, (f) -> Either.left(TooltipUtils.getItemStack(utils, getItemStack(), f)), chance, sumWeight, chanceConditions, functions, conditions);
+    public LootModel expand(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return NodeUtils.getItemModel(utils, parent, 1, (f) -> Either.left(TooltipUtils.getItemStack(utils, getItemStack(), f)), functions, conditions);
     }
 
     @Override

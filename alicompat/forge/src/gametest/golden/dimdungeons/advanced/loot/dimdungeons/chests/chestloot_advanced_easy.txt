@@ -6,7 +6,7 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Chance: 80%
-      |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck)))
+      |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck)))
       |   -> Bad Luck: 100%
       |   -> Luck 1: 66.67%
       |   -> Luck 2: 57.14%
@@ -20,7 +20,7 @@ ali:loot_table
           ali:reference
             | Selects all entries
             | Chance: 25.86%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 32.32%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32%
             |   -> Bad Luck: 32.32%
             |   -> Luck 1: 21.55%
             |   -> Luck 2: 18.47%
@@ -33,7 +33,7 @@ ali:loot_table
                 | Rolls: 1
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:efficiency",lvl:5}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -45,7 +45,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:efficiency",lvl:5}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:unbreaking",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -57,7 +57,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:unbreaking",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:fortune",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -69,7 +69,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:fortune",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:protection",lvl:4}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -81,7 +81,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:protection",lvl:4}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:respiration",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -93,7 +93,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:respiration",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:thorns",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -105,7 +105,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:thorns",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:depth_strider",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -117,7 +117,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:depth_strider",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:sharpness",lvl:5}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -129,7 +129,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:sharpness",lvl:5}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:fire_aspect",lvl:2}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -141,7 +141,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:fire_aspect",lvl:2}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:looting",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -153,7 +153,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:looting",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:sweeping",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -165,7 +165,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:sweeping",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:power",lvl:5}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -177,7 +177,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:power",lvl:5}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:loyalty",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -189,7 +189,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:loyalty",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:impaling",lvl:5}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -201,7 +201,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:impaling",lvl:5}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:piercing",lvl:4}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -213,7 +213,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:piercing",lvl:4}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:quick_charge",lvl:3}]}
                   | Chance: 1.62%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 32.32% × 6.25%
                   |   -> Bad Luck: 2.02%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.15%
@@ -226,7 +226,7 @@ ali:loot_table
           ali:reference
             | Selects all entries
             | Chance: 16.16%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 20.2%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2%
             |   -> Bad Luck: 20.2%
             |   -> Luck 1: 13.47%
             |   -> Luck 2: 11.54%
@@ -240,7 +240,7 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.37%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67%
                   |   -> Bad Luck: 3.37%
                   |   -> Luck 1: 2.24%
                   |   -> Luck 2: 1.92%
@@ -253,7 +253,7 @@ ali:loot_table
                       | Rolls: 27
                       ali:item minecraft:cooked_beef x1
                         | Chance: 0.85%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 1.06%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 31.58%
                         |   -> Bad Luck: 1.06%
                         |   -> Luck 1: 0.71%
                         |   -> Luck 2: 0.61%
@@ -266,7 +266,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:carrot x1
                         | Chance: 0.28%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.35%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10.53%
                         |   -> Bad Luck: 0.35%
                         |   -> Luck 1: 0.24%
                         |   -> Luck 2: 0.2%
@@ -279,7 +279,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:sweet_berries x1
                         | Chance: 0.28%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.35%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10.53%
                         |   -> Bad Luck: 0.35%
                         |   -> Luck 1: 0.24%
                         |   -> Luck 2: 0.2%
@@ -292,7 +292,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cooked_cod x1
                         | Chance: 0.28%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.35%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10.53%
                         |   -> Bad Luck: 0.35%
                         |   -> Luck 1: 0.24%
                         |   -> Luck 2: 0.2%
@@ -305,7 +305,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:bread x1
                         | Chance: 0.21%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.27%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 7.89%
                         |   -> Bad Luck: 0.27%
                         |   -> Luck 1: 0.18%
                         |   -> Luck 2: 0.15%
@@ -318,7 +318,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:glow_berries x1
                         | Chance: 0.21%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.27%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 7.89%
                         |   -> Bad Luck: 0.27%
                         |   -> Luck 1: 0.18%
                         |   -> Luck 2: 0.15%
@@ -331,7 +331,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:honey_bottle x1
                         | Chance: 0.21%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.27%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 7.89%
                         |   -> Bad Luck: 0.27%
                         |   -> Luck 1: 0.18%
                         |   -> Luck 2: 0.15%
@@ -344,7 +344,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:apple x1
                         | Chance: 0.21%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.27%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 7.89%
                         |   -> Bad Luck: 0.27%
                         |   -> Luck 1: 0.18%
                         |   -> Luck 2: 0.15%
@@ -357,7 +357,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cookie x1
                         | Chance: 0.14%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.18%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 5.26%
                         |   -> Bad Luck: 0.18%
                         |   -> Luck 1: 0.12%
                         |   -> Luck 2: 0.1%
@@ -371,7 +371,7 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.37%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67%
                   |   -> Bad Luck: 3.37%
                   |   -> Luck 1: 2.24%
                   |   -> Luck 2: 1.92%
@@ -384,7 +384,7 @@ ali:loot_table
                       | Rolls: 27
                       ali:item minecraft:white_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -397,7 +397,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:orange_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -410,7 +410,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:magenta_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -423,7 +423,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_blue_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -436,7 +436,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:yellow_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -449,7 +449,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:lime_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -462,7 +462,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:pink_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -475,7 +475,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:gray_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -488,7 +488,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_gray_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -501,7 +501,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cyan_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -514,7 +514,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:purple_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -527,7 +527,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:blue_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -540,7 +540,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:brown_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -553,7 +553,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:green_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -566,7 +566,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:red_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -579,7 +579,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:black_concrete x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -592,7 +592,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:white_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -605,7 +605,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:orange_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -618,7 +618,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:magenta_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -631,7 +631,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_blue_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -644,7 +644,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:yellow_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -657,7 +657,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:lime_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -670,7 +670,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:pink_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -683,7 +683,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:gray_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -696,7 +696,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_gray_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -709,7 +709,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cyan_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -722,7 +722,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:purple_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -735,7 +735,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:blue_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -748,7 +748,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:brown_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -761,7 +761,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:green_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -774,7 +774,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:red_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -787,7 +787,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:black_terracotta x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -801,7 +801,7 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.37%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67%
                   |   -> Bad Luck: 3.37%
                   |   -> Luck 1: 2.24%
                   |   -> Luck 2: 1.92%
@@ -814,7 +814,7 @@ ali:loot_table
                       | Rolls: 27
                       ali:item minecraft:tinted_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -827,7 +827,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:white_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -840,7 +840,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:orange_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -853,7 +853,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:magenta_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -866,7 +866,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_blue_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -879,7 +879,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:yellow_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -892,7 +892,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:lime_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -905,7 +905,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:pink_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -918,7 +918,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:gray_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -931,7 +931,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_gray_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -944,7 +944,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cyan_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -957,7 +957,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:purple_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -970,7 +970,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:blue_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -983,7 +983,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:brown_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -996,7 +996,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:green_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1009,7 +1009,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:red_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1022,7 +1022,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:black_stained_glass x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1035,7 +1035,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:white_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1048,7 +1048,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:orange_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1061,7 +1061,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:magenta_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1074,7 +1074,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_blue_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1087,7 +1087,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:yellow_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1100,7 +1100,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:lime_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1113,7 +1113,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:pink_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1126,7 +1126,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:gray_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1139,7 +1139,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_gray_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1152,7 +1152,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cyan_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1165,7 +1165,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:purple_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1178,7 +1178,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:blue_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1191,7 +1191,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:brown_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1204,7 +1204,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:green_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1217,7 +1217,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:red_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1230,7 +1230,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:black_stained_glass_pane x5-9
                         | Chance: 0.082%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.1%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.03%
                         |   -> Bad Luck: 0.1%
                         |   -> Luck 1: 0.068%
                         |   -> Luck 2: 0.058%
@@ -1244,7 +1244,7 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.37%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67%
                   |   -> Bad Luck: 3.37%
                   |   -> Luck 1: 2.24%
                   |   -> Luck 2: 1.92%
@@ -1257,7 +1257,7 @@ ali:loot_table
                       | Rolls: 27
                       ali:item minecraft:redstone x1
                         | Chance: 1.58%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 1.98%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 58.82%
                         |   -> Bad Luck: 1.98%
                         |   -> Luck 1: 1.32%
                         |   -> Luck 2: 1.13%
@@ -1270,7 +1270,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:hopper x1
                         | Chance: 0.32%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.4%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 11.76%
                         |   -> Bad Luck: 0.4%
                         |   -> Luck 1: 0.26%
                         |   -> Luck 2: 0.23%
@@ -1283,7 +1283,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:redstone_torch x1
                         | Chance: 0.16%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.2%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 5.88%
                         |   -> Bad Luck: 0.2%
                         |   -> Luck 1: 0.13%
                         |   -> Luck 2: 0.11%
@@ -1296,7 +1296,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:repeater x1
                         | Chance: 0.16%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.2%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 5.88%
                         |   -> Bad Luck: 0.2%
                         |   -> Luck 1: 0.13%
                         |   -> Luck 2: 0.11%
@@ -1309,7 +1309,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:piston x1
                         | Chance: 0.079%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.099%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 2.94%
                         |   -> Bad Luck: 0.099%
                         |   -> Luck 1: 0.066%
                         |   -> Luck 2: 0.057%
@@ -1322,7 +1322,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:sticky_piston x1
                         | Chance: 0.079%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.099%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 2.94%
                         |   -> Bad Luck: 0.099%
                         |   -> Luck 1: 0.066%
                         |   -> Luck 2: 0.057%
@@ -1335,7 +1335,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:comparator x1
                         | Chance: 0.079%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.099%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 2.94%
                         |   -> Bad Luck: 0.099%
                         |   -> Luck 1: 0.066%
                         |   -> Luck 2: 0.057%
@@ -1348,7 +1348,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:daylight_detector x1
                         | Chance: 0.079%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.099%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 2.94%
                         |   -> Bad Luck: 0.099%
                         |   -> Luck 1: 0.066%
                         |   -> Luck 2: 0.057%
@@ -1361,7 +1361,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:redstone_lamp x1
                         | Chance: 0.079%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.099%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 2.94%
                         |   -> Bad Luck: 0.099%
                         |   -> Luck 1: 0.066%
                         |   -> Luck 2: 0.057%
@@ -1374,7 +1374,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:observer x1
                         | Chance: 0.079%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.099%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 2.94%
                         |   -> Bad Luck: 0.099%
                         |   -> Luck 1: 0.066%
                         |   -> Luck 2: 0.057%
@@ -1388,7 +1388,7 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.37%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67%
                   |   -> Bad Luck: 3.37%
                   |   -> Luck 1: 2.24%
                   |   -> Luck 2: 1.92%
@@ -1401,7 +1401,7 @@ ali:loot_table
                       | Rolls: 27
                       ali:item minecraft:white_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1414,7 +1414,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:orange_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1427,7 +1427,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:magenta_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1440,7 +1440,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_blue_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1453,7 +1453,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:yellow_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1466,7 +1466,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:lime_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1479,7 +1479,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:pink_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1492,7 +1492,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:gray_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1505,7 +1505,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_gray_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1518,7 +1518,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cyan_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1531,7 +1531,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:purple_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1544,7 +1544,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:blue_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1557,7 +1557,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:brown_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1570,7 +1570,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:green_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1583,7 +1583,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:red_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1596,7 +1596,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:black_wool x5-9
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1609,7 +1609,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:white_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1622,7 +1622,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:orange_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1635,7 +1635,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:magenta_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1648,7 +1648,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_blue_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1661,7 +1661,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:yellow_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1674,7 +1674,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:lime_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1687,7 +1687,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:pink_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1700,7 +1700,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:gray_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1713,7 +1713,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:light_gray_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1726,7 +1726,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:cyan_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1739,7 +1739,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:purple_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1752,7 +1752,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:blue_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1765,7 +1765,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:brown_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1778,7 +1778,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:green_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1791,7 +1791,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:red_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1804,7 +1804,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:black_banner x1
                         | Chance: 0.084%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.11%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 3.13%
                         |   -> Bad Luck: 0.11%
                         |   -> Luck 1: 0.07%
                         |   -> Luck 2: 0.06%
@@ -1818,7 +1818,7 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.37%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67%
                   |   -> Bad Luck: 3.37%
                   |   -> Luck 1: 2.24%
                   |   -> Luck 2: 1.92%
@@ -1831,7 +1831,7 @@ ali:loot_table
                       | Rolls: 27
                       ali:item minecraft:brick x5-9
                         | Chance: 0.81%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 1.01%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 30%
                         |   -> Bad Luck: 1.01%
                         |   -> Luck 1: 0.67%
                         |   -> Luck 2: 0.58%
@@ -1844,7 +1844,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:clay_ball x5-9
                         | Chance: 0.54%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.67%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 20%
                         |   -> Bad Luck: 0.67%
                         |   -> Luck 1: 0.45%
                         |   -> Luck 2: 0.38%
@@ -1857,7 +1857,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:clay x2-4
                         | Chance: 0.27%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.34%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10%
                         |   -> Bad Luck: 0.34%
                         |   -> Luck 1: 0.22%
                         |   -> Luck 2: 0.19%
@@ -1870,7 +1870,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:flower_pot x5-9
                         | Chance: 0.27%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.34%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10%
                         |   -> Bad Luck: 0.34%
                         |   -> Luck 1: 0.22%
                         |   -> Luck 2: 0.19%
@@ -1883,7 +1883,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:decorated_pot x1
                         | Chance: 0.27%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.34%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10%
                         |   -> Bad Luck: 0.34%
                         |   -> Luck 1: 0.22%
                         |   -> Luck 2: 0.19%
@@ -1896,7 +1896,7 @@ ali:loot_table
                         |   -> Add: False
                       ali:item minecraft:furnace x1
                         | Chance: 0.27%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.34%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10%
                         |   -> Bad Luck: 0.34%
                         |   -> Luck 1: 0.22%
                         |   -> Luck 2: 0.19%
@@ -1910,7 +1910,7 @@ ali:loot_table
                       ali:reference
                         | Selects all entries
                         | Chance: 0.27%
-                        |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.34%
+                        |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10%
                         |   -> Bad Luck: 0.34%
                         |   -> Luck 1: 0.22%
                         |   -> Luck 2: 0.19%
@@ -1923,7 +1923,7 @@ ali:loot_table
                             | Rolls: 1
                             ali:item minecraft:angler_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1932,7 +1932,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:archer_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1941,7 +1941,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:arms_up_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1950,7 +1950,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:blade_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1959,7 +1959,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:brewer_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1968,7 +1968,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:burn_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1977,7 +1977,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:danger_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1986,7 +1986,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:explorer_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -1995,7 +1995,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:friend_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2004,7 +2004,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:heart_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2013,7 +2013,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:heartbreak_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2022,7 +2022,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:howl_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2031,7 +2031,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:miner_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2040,7 +2040,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:mourner_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2049,7 +2049,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:plenty_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2058,7 +2058,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:prize_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2067,7 +2067,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:sheaf_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2076,7 +2076,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:shelter_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2085,7 +2085,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:skull_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2094,7 +2094,7 @@ ali:loot_table
                               | Count: 1
                             ali:item minecraft:snort_pottery_sherd x1
                               | Chance: 0.013%
-                              |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.017%
+                              |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 20.2% × 16.67% × 10% × 5%
                               |   -> Bad Luck: 0.017%
                               |   -> Luck 1: 0.011%
                               |   -> Luck 2: 0.0096%
@@ -2103,7 +2103,7 @@ ali:loot_table
                               | Count: 1
           ali:item dimdungeons:item_portal_key x1
             | Chance: 3.23%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 4.04%
             |   -> Bad Luck: 4.04%
             |   -> Luck 1: 2.69%
             |   -> Luck 2: 2.31%
@@ -2116,7 +2116,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:emerald x12-24
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2129,7 +2129,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:lapis_block x3-5
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2142,7 +2142,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:honey_block x6-12
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2155,7 +2155,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:tnt x10-20
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2168,7 +2168,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:golden_apple x1-2
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2181,7 +2181,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:turtle_egg x1-2
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2194,7 +2194,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:potion x1 {Potion:"minecraft:luck"}
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2209,7 +2209,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:splash_potion x1 {Potion:"minecraft:strong_harming"}
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2221,7 +2221,7 @@ ali:loot_table
             |   -> Tag: {Potion:"minecraft:strong_harming"}
           ali:item minecraft:potion x1 {Potion:"minecraft:strong_leaping"}
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2236,7 +2236,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:potion x1 {Potion:"minecraft:regeneration"}
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2251,7 +2251,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:potion x1 {Potion:"minecraft:invisibility"}
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2266,7 +2266,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:firework_rocket x24-40 {Fireworks:{Flight:1b}}
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2279,7 +2279,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:dragon_breath x3-6
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2292,7 +2292,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:ender_pearl x4-6
             | Chance: 2.42%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 3.03%
             |   -> Bad Luck: 3.03%
             |   -> Luck 1: 2.02%
             |   -> Luck 2: 1.73%
@@ -2306,7 +2306,7 @@ ali:loot_table
           ali:reference
             | Selects all entries
             | Chance: 0.81%
-            |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 1.01%
+            |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01%
             |   -> Bad Luck: 1.01%
             |   -> Luck 1: 0.67%
             |   -> Luck 2: 0.58%
@@ -2319,7 +2319,7 @@ ali:loot_table
                 | Rolls: 1
                 ali:item dimdungeons:item_trophy_1 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"1UP Mushroom"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2338,7 +2338,7 @@ ali:loot_table
                   |   -> Name: 1UP Mushroom
                 ali:item dimdungeons:item_trophy_2 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Master Sword"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2357,7 +2357,7 @@ ali:loot_table
                   |   -> Name: Master Sword
                 ali:item dimdungeons:item_trophy_3 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Ist Rune"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2376,7 +2376,7 @@ ali:loot_table
                   |   -> Name: Ist Rune
                 ali:item dimdungeons:item_trophy_4 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"The Terrarian"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2395,7 +2395,7 @@ ali:loot_table
                   |   -> Name: The Terrarian
                 ali:item dimdungeons:item_trophy_5 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Matter Manipulator"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2414,7 +2414,7 @@ ali:loot_table
                   |   -> Name: Matter Manipulator
                 ali:item dimdungeons:item_trophy_6 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Sunlight Medal"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2433,7 +2433,7 @@ ali:loot_table
                   |   -> Name: Sunlight Medal
                 ali:item dimdungeons:item_trophy_7 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Pink Arrow Panel"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2452,7 +2452,7 @@ ali:loot_table
                   |   -> Name: Pink Arrow Panel
                 ali:item dimdungeons:item_trophy_8 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Ultros Painting"}'}}
                   | Chance: 0.1%
-                  |   -> luck: 400% ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: 4 ÷ (4 + max(0; 1 + floor(luck))) × 1.01% × 12.5%
                   |   -> Bad Luck: 0.13%
                   |   -> Luck 1: 0.084%
                   |   -> Luck 2: 0.072%
@@ -2473,7 +2473,7 @@ ali:loot_table
       | Selects all entries
       | Quality: 1
       | Chance: 20%
-      |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck)))
+      |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4)
       |   -> Bad Luck: 0%
       |   -> Luck 1: 33.33%
       |   -> Luck 2: 42.86%
@@ -2487,7 +2487,7 @@ ali:loot_table
           ali:reference
             | Selects all entries
             | Chance: 6.46%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 32.32%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 10.77%
             |   -> Luck 2: 13.85%
@@ -2500,7 +2500,7 @@ ali:loot_table
                 | Rolls: 1
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:unbreaking",lvl:3},{id:"minecraft:mending",lvl:1}]}
                   | Chance: 0.81%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 1.35%
                   |   -> Luck 2: 1.73%
@@ -2512,7 +2512,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:unbreaking",lvl:3},{id:"minecraft:mending",lvl:1}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:unbreaking",lvl:3},{id:"minecraft:silk_touch",lvl:1}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2524,7 +2524,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:unbreaking",lvl:3},{id:"minecraft:silk_touch",lvl:1}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:efficiency",lvl:5},{id:"minecraft:fortune",lvl:3}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2536,7 +2536,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:efficiency",lvl:5},{id:"minecraft:fortune",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:protection",lvl:4},{id:"minecraft:feather_falling",lvl:4}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2548,7 +2548,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:protection",lvl:4},{id:"minecraft:feather_falling",lvl:4}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:respiration",lvl:3},{id:"minecraft:aqua_affinity",lvl:1}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2560,7 +2560,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:respiration",lvl:3},{id:"minecraft:aqua_affinity",lvl:1}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:protection",lvl:4},{id:"minecraft:thorns",lvl:3}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2572,7 +2572,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:protection",lvl:4},{id:"minecraft:thorns",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:efficiency",lvl:5},{id:"minecraft:sharpness",lvl:5}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2584,7 +2584,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:efficiency",lvl:5},{id:"minecraft:sharpness",lvl:5}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:power",lvl:5},{id:"minecraft:infinity",lvl:1}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2596,7 +2596,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:power",lvl:5},{id:"minecraft:infinity",lvl:1}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:power",lvl:5},{id:"minecraft:mending",lvl:1}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2608,7 +2608,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:power",lvl:5},{id:"minecraft:mending",lvl:1}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:quick_charge",lvl:3},{id:"minecraft:piercing",lvl:4}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2620,7 +2620,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:quick_charge",lvl:3},{id:"minecraft:piercing",lvl:4}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:quick_charge",lvl:3},{id:"minecraft:multishot",lvl:1}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2632,7 +2632,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:quick_charge",lvl:3},{id:"minecraft:multishot",lvl:1}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:impaling",lvl:5},{id:"minecraft:loyalty",lvl:3}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2644,7 +2644,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:impaling",lvl:5},{id:"minecraft:loyalty",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:impaling",lvl:5},{id:"minecraft:riptide",lvl:3}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2656,7 +2656,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:impaling",lvl:5},{id:"minecraft:riptide",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:sharpness",lvl:5},{id:"minecraft:looting",lvl:3}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2668,7 +2668,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:sharpness",lvl:5},{id:"minecraft:looting",lvl:3}]}
                 ali:item minecraft:enchanted_book x1 {StoredEnchantments:[{id:"minecraft:sharpness",lvl:5},{id:"minecraft:sweeping",lvl:3}]}
                   | Chance: 0.4%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 2.02%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 32.32% × 6.25%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.67%
                   |   -> Luck 2: 0.87%
@@ -2680,7 +2680,7 @@ ali:loot_table
                   |   -> Tag: {StoredEnchantments:[{id:"minecraft:sharpness",lvl:5},{id:"minecraft:sweeping",lvl:3}]}
           ali:item dimdungeons:item_portal_key x1
             | Chance: 1.41%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 7.07%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 7.07%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.36%
             |   -> Luck 2: 3.03%
@@ -2693,7 +2693,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:diamond_chestplate x1 {Damage:0}
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2706,7 +2706,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item minecraft:diamond_helmet x1 {Damage:0}
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2719,7 +2719,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item minecraft:diamond_leggings x1 {Damage:0}
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2732,7 +2732,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item minecraft:diamond_boots x1 {Damage:0}
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2745,7 +2745,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item minecraft:diamond_pickaxe x1 {Damage:0}
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2758,7 +2758,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item dimdungeons:item_secret_bell x1
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2771,7 +2771,7 @@ ali:loot_table
             |   -> Add: False
           ali:item dimdungeons:block_key_charger x1
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2784,7 +2784,7 @@ ali:loot_table
             |   -> Add: False
           ali:item dimdungeons:item_blank_teleporter_key x1
             | Chance: 0.81%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 4.04%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 4.04%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.35%
             |   -> Luck 2: 1.73%
@@ -2797,7 +2797,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:ancient_debris x1-3
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2810,7 +2810,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:totem_of_undying x1
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2823,7 +2823,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:shulker_box x1
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2836,7 +2836,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:ghast_tear x3-6
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2849,7 +2849,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:trident x1 {Damage:0}
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2862,7 +2862,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:enchanted_golden_apple x1
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2875,7 +2875,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:diamond_sword x1 {Damage:0}
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2888,7 +2888,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item minecraft:crossbow x1 {Damage:0}
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2901,7 +2901,7 @@ ali:loot_table
             |   -> Treasure: False
           ali:item minecraft:bow x1 {Damage:0}
             | Chance: 0.61%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 3.03%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 3.03%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1.01%
             |   -> Luck 2: 1.3%
@@ -2915,7 +2915,7 @@ ali:loot_table
           ali:reference
             | Selects all entries
             | Chance: 0.2%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 1.01%
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 0.34%
             |   -> Luck 2: 0.43%
@@ -2928,7 +2928,7 @@ ali:loot_table
                 | Rolls: 1
                 ali:item dimdungeons:item_trophy_1 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"1UP Mushroom"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -2947,7 +2947,7 @@ ali:loot_table
                   |   -> Name: 1UP Mushroom
                 ali:item dimdungeons:item_trophy_2 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Master Sword"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -2966,7 +2966,7 @@ ali:loot_table
                   |   -> Name: Master Sword
                 ali:item dimdungeons:item_trophy_3 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Ist Rune"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -2985,7 +2985,7 @@ ali:loot_table
                   |   -> Name: Ist Rune
                 ali:item dimdungeons:item_trophy_4 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"The Terrarian"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -3004,7 +3004,7 @@ ali:loot_table
                   |   -> Name: The Terrarian
                 ali:item dimdungeons:item_trophy_5 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Matter Manipulator"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -3023,7 +3023,7 @@ ali:loot_table
                   |   -> Name: Matter Manipulator
                 ali:item dimdungeons:item_trophy_6 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Sunlight Medal"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -3042,7 +3042,7 @@ ali:loot_table
                   |   -> Name: Sunlight Medal
                 ali:item dimdungeons:item_trophy_7 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Pink Arrow Panel"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%
@@ -3061,7 +3061,7 @@ ali:loot_table
                   |   -> Name: Pink Arrow Panel
                 ali:item dimdungeons:item_trophy_8 x1 {display:{Name:'{"bold":true,"color":"yellow","text":"Ultros Painting"}'}}
                   | Chance: 0.025%
-                  |   -> luck: max(0%; 100% + floor(luck)) ÷ (400% + max(0%; 100% + floor(luck))) × 0.13%
+                  |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 4) × 1.01% × 12.5%
                   |   -> Bad Luck: 0%
                   |   -> Luck 1: 0.042%
                   |   -> Luck 2: 0.054%

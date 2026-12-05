@@ -13,6 +13,7 @@ ali:loot_table
           | Rolls: 1
           ali:item #irons_spellbooks:lootable_focus x1-5
             | Chance: 66.67%
+            | Chance per item: 9.52%
             | Count: 1 to 5
     ali:item irons_spellbooks:arcane_essence x1-2
       | Chance: 16.67%

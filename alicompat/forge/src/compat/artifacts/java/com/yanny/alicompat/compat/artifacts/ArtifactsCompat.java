@@ -30,7 +30,7 @@ public class ArtifactsCompat implements IGlmModCompat {
         registry.registerConditionTooltip(IsAprilFools.class, ArtifactsCompat::getAprilFoolsTooltip);
         PluginUtils.registerConditionTooltip(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
 
-        PluginUtils.registerChanceModifier(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
+        PluginUtils.registerConditionProbability(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
 
         PluginUtils.registerPageResolver(registry, SmeltOresWithPickaxeHeaterModifier.class, SmeltOresWithPickaxeHeaterModifierAccessor.class);
     }

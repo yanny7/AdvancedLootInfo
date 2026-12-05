@@ -76,41 +76,28 @@ ali:entity_loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 2.5%
+      |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
+      |   -> Looting I: 3.5%
+      |   -> Looting II: 4.5%
+      |   -> Looting III: 5.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:cod x1
-            | Chance:
-            |   -> 0.79%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: 6000% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
-            |     -> Bad Luck: 0.81%
-            |     -> Luck 1: 0.77%
-            |     -> Luck 2: 0.75%
-            |     -> Luck 3: 0.73%
-            |     -> Luck 4: 0.71%
-            |     -> Looting LVL: 31.58% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 1.11%
-            |     -> Looting II: 1.42%
-            |     -> Looting III: 1.74%
-            |   -> otherwise 0.86%
-            |     -> luck: 6000% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
-            |     -> Bad Luck: 0.87%
-            |     -> Luck 1: 0.84%
-            |     -> Luck 2: 0.83%
-            |     -> Luck 3: 0.82%
-            |     -> Luck 4: 0.8%
-            |     -> Looting LVL: 34.29% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 1.2%
-            |     -> Looting II: 1.54%
-            |     -> Looting III: 1.89%
+            | Chance: 0.86%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 34.29%
+            |   -> Looting I: 1.2%
+            |   -> Looting II: 1.54%
+            |   -> Looting III: 1.89%
+            |   -> luck: 2.5% × 60 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.87%
+            |   -> Luck 1: 0.84%
+            |   -> Luck 2: 0.83%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 0.8%
             | Count: 1
             | ----- Predicates -----
             | Killed by player
@@ -141,27 +128,17 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 1
-            | Chance:
-            |   -> 15.79%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
-            |     -> Bad Luck: 15.68%
-            |     -> Luck 1: 15.9%
-            |     -> Luck 2: 16%
-            |     -> Luck 3: 16.1%
-            |     -> Luck 4: 16.19%
-            |   -> otherwise 17.14%
-            |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
-            |     -> Bad Luck: 16.86%
-            |     -> Luck 1: 17.42%
-            |     -> Luck 2: 17.68%
-            |     -> Luck 3: 17.93%
-            |     -> Luck 4: 18.18%
+            | Chance: 0.43%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 17.14%
+            |   -> Looting I: 0.6%
+            |   -> Looting II: 0.77%
+            |   -> Looting III: 0.94%
+            |   -> luck: 2.5% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.42%
+            |   -> Luck 1: 0.44%
+            |   -> Luck 2: 0.44%
+            |   -> Luck 3: 0.45%
+            |   -> Luck 4: 0.45%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
@@ -176,27 +153,56 @@ ali:entity_loot_table
                   |         -> Entity Sub Predicate:
                   |           -> Fishing Hook:
                   |             -> Is In Open Water: True
-                  |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 15.79%
+                  |     -> Looting I: 0.55%
+                  |     -> Looting II: 0.71%
+                  |     -> Looting III: 0.87%
+                  |     -> luck: 2.5% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
                   |     -> Bad Luck: 0.39%
                   |     -> Luck 1: 0.4%
                   |     -> Luck 2: 0.4%
                   |     -> Luck 3: 0.4%
                   |     -> Luck 4: 0.4%
-                  |     -> Looting LVL: 15.79% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |     -> Looting I: 0.55%
-                  |     -> Looting II: 0.71%
-                  |     -> Looting III: 0.87%
                   |   -> otherwise 0.43%
-                  |     -> luck: max(0%; 3000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 17.14%
+                  |     -> Looting I: 0.6%
+                  |     -> Looting II: 0.77%
+                  |     -> Looting III: 0.94%
+                  |     -> luck: 2.5% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |     -> Bad Luck: 0.42%
                   |     -> Luck 1: 0.44%
                   |     -> Luck 2: 0.44%
                   |     -> Luck 3: 0.45%
                   |     -> Luck 4: 0.45%
-                  |     -> Looting LVL: 17.14% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |     -> Looting I: 0.6%
-                  |     -> Looting II: 0.77%
-                  |     -> Looting III: 0.94%
+                  | Chance per item:
+                  |   -> 0.011%
+                  |     -> Entity Properties:
+                  |       -> Target: This Entity
+                  |       -> Predicate:
+                  |         -> Entity Sub Predicate:
+                  |           -> Fishing Hook:
+                  |             -> Is In Open Water: True
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.44%
+                  |     -> Looting I: 0.015%
+                  |     -> Looting II: 0.02%
+                  |     -> Looting III: 0.024%
+                  |     -> luck: 0.069% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
+                  |     -> Bad Luck: 0.011%
+                  |     -> Luck 1: 0.011%
+                  |     -> Luck 2: 0.011%
+                  |     -> Luck 3: 0.011%
+                  |     -> Luck 4: 0.011%
+                  |   -> otherwise 0.012%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.48%
+                  |     -> Looting I: 0.017%
+                  |     -> Looting II: 0.021%
+                  |     -> Looting III: 0.026%
+                  |     -> luck: 0.069% × max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + 100 + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+                  |     -> Bad Luck: 0.012%
+                  |     -> Luck 1: 0.012%
+                  |     -> Luck 2: 0.012%
+                  |     -> Luck 3: 0.012%
+                  |     -> Luck 4: 0.013%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -225,35 +231,17 @@ ali:entity_loot_table
                   |                   -> Enchantments:
                   |                     -> Tag: minecraft:smelts_loot
           ali:item minecraft:salmon x1
-            | Chance:
-            |   -> 0.33%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: 2500% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
-            |     -> Bad Luck: 0.34%
-            |     -> Luck 1: 0.32%
-            |     -> Luck 2: 0.31%
-            |     -> Luck 3: 0.3%
-            |     -> Luck 4: 0.3%
-            |     -> Looting LVL: 13.16% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 0.46%
-            |     -> Looting II: 0.59%
-            |     -> Looting III: 0.72%
-            |   -> otherwise 0.36%
-            |     -> luck: 2500% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
-            |     -> Bad Luck: 0.36%
-            |     -> Luck 1: 0.35%
-            |     -> Luck 2: 0.35%
-            |     -> Luck 3: 0.34%
-            |     -> Luck 4: 0.33%
-            |     -> Looting LVL: 14.29% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 0.5%
-            |     -> Looting II: 0.64%
-            |     -> Looting III: 0.79%
+            | Chance: 0.36%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 14.29%
+            |   -> Looting I: 0.5%
+            |   -> Looting II: 0.64%
+            |   -> Looting III: 0.79%
+            |   -> luck: 2.5% × 25 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.36%
+            |   -> Luck 1: 0.35%
+            |   -> Luck 2: 0.35%
+            |   -> Luck 3: 0.34%
+            |   -> Luck 4: 0.33%
             | Count: 1
             | ----- Predicates -----
             | Killed by player
@@ -284,27 +272,17 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 1
-            | Chance:
-            |   -> 13.16%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
-            |     -> Bad Luck: 12.97%
-            |     -> Luck 1: 13.33%
-            |     -> Luck 2: 13.5%
-            |     -> Luck 3: 13.66%
-            |     -> Luck 4: 13.81%
-            |   -> otherwise 14.29%
-            |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
-            |     -> Bad Luck: 13.95%
-            |     -> Luck 1: 14.61%
-            |     -> Luck 2: 14.92%
-            |     -> Luck 3: 15.22%
-            |     -> Luck 4: 15.51%
+            | Chance: 0.36%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 14.29%
+            |   -> Looting I: 0.5%
+            |   -> Looting II: 0.64%
+            |   -> Looting III: 0.79%
+            |   -> luck: 2.5% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.35%
+            |   -> Luck 1: 0.37%
+            |   -> Luck 2: 0.37%
+            |   -> Luck 3: 0.38%
+            |   -> Luck 4: 0.39%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
@@ -319,27 +297,56 @@ ali:entity_loot_table
                   |         -> Entity Sub Predicate:
                   |           -> Fishing Hook:
                   |             -> Is In Open Water: True
-                  |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 13.16%
+                  |     -> Looting I: 0.46%
+                  |     -> Looting II: 0.59%
+                  |     -> Looting III: 0.72%
+                  |     -> luck: 2.5% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
                   |     -> Bad Luck: 0.32%
                   |     -> Luck 1: 0.33%
                   |     -> Luck 2: 0.34%
                   |     -> Luck 3: 0.34%
                   |     -> Luck 4: 0.35%
-                  |     -> Looting LVL: 13.16% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |     -> Looting I: 0.46%
-                  |     -> Looting II: 0.59%
-                  |     -> Looting III: 0.72%
                   |   -> otherwise 0.36%
-                  |     -> luck: max(0%; 2500% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 14.29%
+                  |     -> Looting I: 0.5%
+                  |     -> Looting II: 0.64%
+                  |     -> Looting III: 0.79%
+                  |     -> luck: 2.5% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)))
                   |     -> Bad Luck: 0.35%
                   |     -> Luck 1: 0.37%
                   |     -> Luck 2: 0.37%
                   |     -> Luck 3: 0.38%
                   |     -> Luck 4: 0.39%
-                  |     -> Looting LVL: 14.29% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |     -> Looting I: 0.5%
-                  |     -> Looting II: 0.64%
-                  |     -> Looting III: 0.79%
+                  | Chance per item:
+                  |   -> 0.027%
+                  |     -> Entity Properties:
+                  |       -> Target: This Entity
+                  |       -> Predicate:
+                  |         -> Entity Sub Predicate:
+                  |           -> Fishing Hook:
+                  |             -> Is In Open Water: True
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.1%
+                  |     -> Looting I: 0.038%
+                  |     -> Looting II: 0.049%
+                  |     -> Looting III: 0.06%
+                  |     -> luck: 0.21% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)) + max(0; 15 + floor(2 × luck)))
+                  |     -> Bad Luck: 0.027%
+                  |     -> Luck 1: 0.028%
+                  |     -> Luck 2: 0.028%
+                  |     -> Luck 3: 0.028%
+                  |     -> Luck 4: 0.029%
+                  |   -> otherwise 0.03%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.19%
+                  |     -> Looting I: 0.042%
+                  |     -> Looting II: 0.054%
+                  |     -> Looting III: 0.065%
+                  |     -> luck: 0.21% × max(0; 25 + floor(luck)) ÷ (max(0; 25 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 20 + floor(luck)))
+                  |     -> Bad Luck: 0.029%
+                  |     -> Luck 1: 0.03%
+                  |     -> Luck 2: 0.031%
+                  |     -> Luck 3: 0.032%
+                  |     -> Luck 4: 0.032%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -370,27 +377,17 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 1
-            | Chance:
-            |   -> 10.53%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
-            |     -> Bad Luck: 10.27%
-            |     -> Luck 1: 10.77%
-            |     -> Luck 2: 11%
-            |     -> Luck 3: 11.22%
-            |     -> Luck 4: 11.43%
-            |   -> otherwise 11.43%
-            |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)))
-            |     -> Bad Luck: 11.05%
-            |     -> Luck 1: 11.8%
-            |     -> Luck 2: 12.15%
-            |     -> Luck 3: 12.5%
-            |     -> Luck 4: 12.83%
+            | Chance: 0.29%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 11.43%
+            |   -> Looting I: 0.4%
+            |   -> Looting II: 0.51%
+            |   -> Looting III: 0.63%
+            |   -> luck: 2.5% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)))
+            |   -> Bad Luck: 0.28%
+            |   -> Luck 1: 0.29%
+            |   -> Luck 2: 0.3%
+            |   -> Luck 3: 0.31%
+            |   -> Luck 4: 0.32%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
@@ -405,27 +402,56 @@ ali:entity_loot_table
                   |         -> Entity Sub Predicate:
                   |           -> Fishing Hook:
                   |             -> Is In Open Water: True
-                  |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 10.53%
+                  |     -> Looting I: 0.37%
+                  |     -> Looting II: 0.47%
+                  |     -> Looting III: 0.58%
+                  |     -> luck: 2.5% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 15 + floor(2 × luck)))
                   |     -> Bad Luck: 0.26%
                   |     -> Luck 1: 0.27%
                   |     -> Luck 2: 0.28%
                   |     -> Luck 3: 0.28%
                   |     -> Luck 4: 0.29%
-                  |     -> Looting LVL: 10.53% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |     -> Looting I: 0.37%
-                  |     -> Looting II: 0.47%
-                  |     -> Looting III: 0.58%
                   |   -> otherwise 0.29%
-                  |     -> luck: max(0%; 2000% + floor(luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 11.43%
+                  |     -> Looting I: 0.4%
+                  |     -> Looting II: 0.51%
+                  |     -> Looting III: 0.63%
+                  |     -> luck: 2.5% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)))
                   |     -> Bad Luck: 0.28%
                   |     -> Luck 1: 0.29%
                   |     -> Luck 2: 0.3%
                   |     -> Luck 3: 0.31%
                   |     -> Luck 4: 0.32%
-                  |     -> Looting LVL: 11.43% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |     -> Looting I: 0.4%
-                  |     -> Looting II: 0.51%
-                  |     -> Looting III: 0.63%
+                  | Chance per item:
+                  |   -> 0.038%
+                  |     -> Entity Properties:
+                  |       -> Target: This Entity
+                  |       -> Predicate:
+                  |         -> Entity Sub Predicate:
+                  |           -> Fishing Hook:
+                  |             -> Is In Open Water: True
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.5%
+                  |     -> Looting I: 0.053%
+                  |     -> Looting II: 0.068%
+                  |     -> Looting III: 0.083%
+                  |     -> luck: 0.36% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 15 + floor(2 × luck)))
+                  |     -> Bad Luck: 0.037%
+                  |     -> Luck 1: 0.038%
+                  |     -> Luck 2: 0.039%
+                  |     -> Luck 3: 0.04%
+                  |     -> Luck 4: 0.041%
+                  |   -> otherwise 0.041%
+                  |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.63%
+                  |     -> Looting I: 0.057%
+                  |     -> Looting II: 0.073%
+                  |     -> Looting III: 0.09%
+                  |     -> luck: 0.36% × max(0; 20 + floor(luck)) ÷ (max(0; 20 + floor(luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)))
+                  |     -> Bad Luck: 0.039%
+                  |     -> Luck 1: 0.042%
+                  |     -> Luck 2: 0.043%
+                  |     -> Luck 3: 0.045%
+                  |     -> Luck 4: 0.046%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -456,13 +482,17 @@ ali:entity_loot_table
           ali:reference
             | Selects all entries
             | Quality: 2
-            | Chance: 7.89%
-            |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck)))
-            |   -> Bad Luck: 7.03%
-            |   -> Luck 1: 8.72%
-            |   -> Luck 2: 9.5%
-            |   -> Luck 3: 10.24%
-            |   -> Luck 4: 10.95%
+            | Chance: 0.2%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 7.89%
+            |   -> Looting I: 0.28%
+            |   -> Looting II: 0.36%
+            |   -> Looting III: 0.43%
+            |   -> luck: 2.5% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.18%
+            |   -> Luck 1: 0.22%
+            |   -> Luck 2: 0.24%
+            |   -> Luck 3: 0.26%
+            |   -> Luck 4: 0.27%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
@@ -470,16 +500,16 @@ ali:entity_loot_table
                 | Rolls: 1
                 ali:item hybrid_aquatic:crab_pot x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -515,16 +545,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:hybrid_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -560,16 +590,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:oak_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -605,16 +635,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:spruce_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -650,16 +680,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:birch_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -695,16 +725,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:dark_oak_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -740,16 +770,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:acacia_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -785,16 +815,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:jungle_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -830,16 +860,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:bamboo_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -875,16 +905,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:mangrove_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -920,16 +950,16 @@ ali:entity_loot_table
                   |                     -> Tag: minecraft:smelts_loot
                 ali:item hybrid_aquatic:cherry_crate x1
                   | Chance: 0.018%
-                  |   -> luck: max(0%; 1500% + floor(200% × luck)) ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 0.23%
+                  |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.72%
+                  |   -> Looting I: 0.025%
+                  |   -> Looting II: 0.032%
+                  |   -> Looting III: 0.039%
+                  |   -> luck: 0.23% × max(0; 15 + floor(2 × luck)) ÷ (max(0; 15 + floor(2 × luck)) + 100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
                   |   -> Bad Luck: 0.016%
                   |   -> Luck 1: 0.02%
                   |   -> Luck 2: 0.022%
                   |   -> Luck 3: 0.023%
                   |   -> Luck 4: 0.025%
-                  |   -> Looting LVL: 0.72% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-                  |   -> Looting I: 0.025%
-                  |   -> Looting II: 0.032%
-                  |   -> Looting III: 0.039%
                   | Count: 1
                   | ----- Predicates -----
                   | Killed by player
@@ -964,35 +994,17 @@ ali:entity_loot_table
                   |                   -> Enchantments:
                   |                     -> Tag: minecraft:smelts_loot
           ali:item minecraft:pufferfish x1
-            | Chance:
-            |   -> 0.17%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: 1300% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
-            |     -> Bad Luck: 0.18%
-            |     -> Luck 1: 0.17%
-            |     -> Luck 2: 0.16%
-            |     -> Luck 3: 0.16%
-            |     -> Luck 4: 0.15%
-            |     -> Looting LVL: 6.84% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 0.24%
-            |     -> Looting II: 0.31%
-            |     -> Looting III: 0.38%
-            |   -> otherwise 0.19%
-            |     -> luck: 1300% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
-            |     -> Bad Luck: 0.19%
-            |     -> Luck 1: 0.18%
-            |     -> Luck 2: 0.18%
-            |     -> Luck 3: 0.18%
-            |     -> Luck 4: 0.17%
-            |     -> Looting LVL: 7.43% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 0.26%
-            |     -> Looting II: 0.33%
-            |     -> Looting III: 0.41%
+            | Chance: 0.19%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 7.43%
+            |   -> Looting I: 0.26%
+            |   -> Looting II: 0.33%
+            |   -> Looting III: 0.41%
+            |   -> luck: 2.5% × 13 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.19%
+            |   -> Luck 1: 0.18%
+            |   -> Luck 2: 0.18%
+            |   -> Luck 3: 0.18%
+            |   -> Luck 4: 0.17%
             | Count: 1
             | ----- Predicates -----
             | Killed by player
@@ -1021,35 +1033,17 @@ ali:entity_loot_table
             |                   -> Enchantments:
             |                     -> Tag: minecraft:smelts_loot
           ali:item minecraft:tropical_fish x1
-            | Chance:
-            |   -> 0.026%
-            |     -> Entity Properties:
-            |       -> Target: This Entity
-            |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: 200% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck)) + max(0%; 1500% + floor(200% × luck))) × 2.5%
-            |     -> Bad Luck: 0.027%
-            |     -> Luck 1: 0.026%
-            |     -> Luck 2: 0.025%
-            |     -> Luck 3: 0.024%
-            |     -> Luck 4: 0.024%
-            |     -> Looting LVL: 1.05% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 0.037%
-            |     -> Looting II: 0.047%
-            |     -> Looting III: 0.058%
-            |   -> otherwise 0.029%
-            |     -> luck: 200% ÷ (10000% + max(0%; 3000% + floor(luck)) + max(0%; 2500% + floor(luck)) + max(0%; 2000% + floor(luck))) × 2.5%
-            |     -> Bad Luck: 0.029%
-            |     -> Luck 1: 0.028%
-            |     -> Luck 2: 0.028%
-            |     -> Luck 3: 0.027%
-            |     -> Luck 4: 0.027%
-            |     -> Looting LVL: 1.14% × [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
-            |     -> Looting I: 0.04%
-            |     -> Looting II: 0.051%
-            |     -> Looting III: 0.063%
+            | Chance: 0.029%
+            |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.14%
+            |   -> Looting I: 0.04%
+            |   -> Looting II: 0.051%
+            |   -> Looting III: 0.063%
+            |   -> luck: 2.5% × 2 ÷ (100 + max(0; 30 + floor(luck)) + max(0; 25 + floor(luck)) + max(0; 20 + floor(luck)))
+            |   -> Bad Luck: 0.029%
+            |   -> Luck 1: 0.028%
+            |   -> Luck 2: 0.028%
+            |   -> Luck 3: 0.027%
+            |   -> Luck 4: 0.027%
             | Count: 1
             | ----- Predicates -----
             | Killed by player

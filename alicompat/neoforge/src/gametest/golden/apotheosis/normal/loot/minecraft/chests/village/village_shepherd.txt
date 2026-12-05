@@ -6,13 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:shears x1
+        | Chance: 2.83%
+        | Count: 1
+      ali:item minecraft:shears x1
         | Chance: 1.52%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:shears x1
-        | Chance: 4.35%
-        | Count: 1
     ali:item minecraft:white_wool x1-8
       | Chance: 26.09%
       | Count: 1 to 8

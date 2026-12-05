@@ -7,13 +7,13 @@ ali:entity_loot_table
       | Chance: 72%
       |   -> Looting I: 81%
       |   -> Looting II: 90%
-      |   -> Looting III: 99%
+      |   -> Looting III: 90%
       | Count: 0 to 2
     ali:item minecraft:kelp x0-2
       | Chance: 8%
       |   -> Looting I: 9%
       |   -> Looting II: 10%
-      |   -> Looting III: 11%
+      |   -> Looting III: 10%
       | Count: 0 to 2
   ali:loot_pool
     | Selects random entry

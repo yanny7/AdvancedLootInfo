@@ -186,8 +186,8 @@ ali:loot_table
           ali:item supplementaries:bomb_blue x1
             | Quality: 1
             | Chance: 1%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ max(0%; 100% + floor(luck)) × 1%
-            |   -> Bad Luck: ?
+            |   -> luck: [0%; 1%; 1%; 1%; 1%; 1%][min(luck + 1; 5)]
+            |   -> Bad Luck: 0%
             |   -> Luck 1: 1%
             |   -> Luck 2: 1%
             |   -> Luck 3: 1%

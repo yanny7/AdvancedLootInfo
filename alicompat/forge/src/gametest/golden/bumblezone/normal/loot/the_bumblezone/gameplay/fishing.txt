@@ -19,11 +19,6 @@ ali:loot_table
       |     -> Luck 3: 85.14%
       |     -> Luck 4: 81.94%
       |   -> otherwise 100%
-      |     -> Bad Luck: 100%
-      |     -> Luck 1: 100%
-      |     -> Luck 2: 100%
-      |     -> Luck 3: 100%
-      |     -> Luck 4: 100%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -31,123 +26,525 @@ ali:loot_table
           | Rolls: 1
           ali:item the_bumblezone:bee_stinger x1
             | Chance:
-            |   -> 14.36% to 15.78%
+            |   -> 13.17%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 13.54%
+            |     -> Luck 1: 12.79%
+            |     -> Luck 2: 12.39%
+            |     -> Luck 3: 11.96%
+            |     -> Luck 4: 11.51%
+            |   -> otherwise 14.05%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 14.36%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 14.75%
+            |     -> Luck 1: 13.94%
+            |     -> Luck 2: 13.5%
+            |     -> Luck 3: 13.04%
+            |     -> Luck 4: 12.55%
+            |   -> otherwise 14.36%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 14.75%
+            |     -> Luck 1: 13.94%
+            |     -> Luck 2: 13.5%
+            |     -> Luck 3: 13.04%
+            |     -> Luck 4: 12.55%
+            |   -> otherwise 15.32%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 15.32%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 15.78%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 14.75% to 16.22%
-            |     -> Luck 1: 13.94% to 15.32%
-            |     -> Luck 2: 13.5% to 14.84%
-            |     -> Luck 3: 13.04% to 14.33%
-            |     -> Luck 4: 12.55% to 13.79%
-            |   -> otherwise 15.32% to 16.83%
-            |     -> Bad Luck: 15.32% to 16.83%
-            |     -> Luck 1: 15.32% to 16.83%
-            |     -> Luck 2: 15.32% to 16.83%
-            |     -> Luck 3: 15.32% to 16.83%
-            |     -> Luck 4: 15.32% to 16.83%
+            |     -> Bad Luck: 16.22%
+            |     -> Luck 1: 15.32%
+            |     -> Luck 2: 14.84%
+            |     -> Luck 3: 14.33%
+            |     -> Luck 4: 13.79%
+            |   -> otherwise 16.83%
             | Count: 1
           ali:item the_bumblezone:dirt_pellet x1
             | Chance:
-            |   -> 8.45% to 9.28%
+            |   -> 7.75%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 7.96%
+            |     -> Luck 1: 7.52%
+            |     -> Luck 2: 7.29%
+            |     -> Luck 3: 7.04%
+            |     -> Luck 4: 6.77%
+            |   -> otherwise 8.26%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 8.68% to 9.54%
-            |     -> Luck 1: 8.2% to 9.01%
-            |     -> Luck 2: 7.94% to 8.73%
-            |     -> Luck 3: 7.67% to 8.43%
-            |     -> Luck 4: 7.38% to 8.11%
-            |   -> otherwise 9.01% to 9.9%
-            |     -> Bad Luck: 9.01% to 9.9%
-            |     -> Luck 1: 9.01% to 9.9%
-            |     -> Luck 2: 9.01% to 9.9%
-            |     -> Luck 3: 9.01% to 9.9%
-            |     -> Luck 4: 9.01% to 9.9%
+            |     -> Bad Luck: 9.54%
+            |     -> Luck 1: 9.01%
+            |     -> Luck 2: 8.73%
+            |     -> Luck 3: 8.43%
+            |     -> Luck 4: 8.11%
+            |   -> otherwise 9.9%
             | Count: 1
           ali:item the_bumblezone:honey_crystal_shards x1
             | Chance:
-            |   -> 8.45% to 9.28%
+            |   -> 7.75%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 7.96%
+            |     -> Luck 1: 7.52%
+            |     -> Luck 2: 7.29%
+            |     -> Luck 3: 7.04%
+            |     -> Luck 4: 6.77%
+            |   -> otherwise 8.26%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 8.68% to 9.54%
-            |     -> Luck 1: 8.2% to 9.01%
-            |     -> Luck 2: 7.94% to 8.73%
-            |     -> Luck 3: 7.67% to 8.43%
-            |     -> Luck 4: 7.38% to 8.11%
-            |   -> otherwise 9.01% to 9.9%
-            |     -> Bad Luck: 9.01% to 9.9%
-            |     -> Luck 1: 9.01% to 9.9%
-            |     -> Luck 2: 9.01% to 9.9%
-            |     -> Luck 3: 9.01% to 9.9%
-            |     -> Luck 4: 9.01% to 9.9%
+            |     -> Bad Luck: 9.54%
+            |     -> Luck 1: 9.01%
+            |     -> Luck 2: 8.73%
+            |     -> Luck 3: 8.43%
+            |     -> Luck 4: 8.11%
+            |   -> otherwise 9.9%
             | Count: 1
           ali:item minecraft:string x1
             | Chance:
-            |   -> 8.45% to 9.28%
+            |   -> 7.75%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 7.96%
+            |     -> Luck 1: 7.52%
+            |     -> Luck 2: 7.29%
+            |     -> Luck 3: 7.04%
+            |     -> Luck 4: 6.77%
+            |   -> otherwise 8.26%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 8.68% to 9.54%
-            |     -> Luck 1: 8.2% to 9.01%
-            |     -> Luck 2: 7.94% to 8.73%
-            |     -> Luck 3: 7.67% to 8.43%
-            |     -> Luck 4: 7.38% to 8.11%
-            |   -> otherwise 9.01% to 9.9%
-            |     -> Bad Luck: 9.01% to 9.9%
-            |     -> Luck 1: 9.01% to 9.9%
-            |     -> Luck 2: 9.01% to 9.9%
-            |     -> Luck 3: 9.01% to 9.9%
-            |     -> Luck 4: 9.01% to 9.9%
+            |     -> Bad Luck: 9.54%
+            |     -> Luck 1: 9.01%
+            |     -> Luck 2: 8.73%
+            |     -> Luck 3: 8.43%
+            |     -> Luck 4: 8.11%
+            |   -> otherwise 9.9%
             | Count: 1
           ali:item the_bumblezone:sugar_water_bottle x1
             | Chance:
-            |   -> 8.45% to 9.28%
+            |   -> 7.75%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 7.96%
+            |     -> Luck 1: 7.52%
+            |     -> Luck 2: 7.29%
+            |     -> Luck 3: 7.04%
+            |     -> Luck 4: 6.77%
+            |   -> otherwise 8.26%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 8.68% to 9.54%
-            |     -> Luck 1: 8.2% to 9.01%
-            |     -> Luck 2: 7.94% to 8.73%
-            |     -> Luck 3: 7.67% to 8.43%
-            |     -> Luck 4: 7.38% to 8.11%
-            |   -> otherwise 9.01% to 9.9%
-            |     -> Bad Luck: 9.01% to 9.9%
-            |     -> Luck 1: 9.01% to 9.9%
-            |     -> Luck 2: 9.01% to 9.9%
-            |     -> Luck 3: 9.01% to 9.9%
-            |     -> Luck 4: 9.01% to 9.9%
+            |     -> Bad Luck: 9.54%
+            |     -> Luck 1: 9.01%
+            |     -> Luck 2: 8.73%
+            |     -> Luck 3: 8.43%
+            |     -> Luck 4: 8.11%
+            |   -> otherwise 9.9%
             | Count: 1
           ali:item minecraft:bowl x1
             | Chance:
-            |   -> 8.45% to 9.28%
+            |   -> 7.75%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 7.96%
+            |     -> Luck 1: 7.52%
+            |     -> Luck 2: 7.29%
+            |     -> Luck 3: 7.04%
+            |     -> Luck 4: 6.77%
+            |   -> otherwise 8.26%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 8.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 8.68%
+            |     -> Luck 1: 8.2%
+            |     -> Luck 2: 7.94%
+            |     -> Luck 3: 7.67%
+            |     -> Luck 4: 7.38%
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 9.01%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 8.68% to 9.54%
-            |     -> Luck 1: 8.2% to 9.01%
-            |     -> Luck 2: 7.94% to 8.73%
-            |     -> Luck 3: 7.67% to 8.43%
-            |     -> Luck 4: 7.38% to 8.11%
-            |   -> otherwise 9.01% to 9.9%
-            |     -> Bad Luck: 9.01% to 9.9%
-            |     -> Luck 1: 9.01% to 9.9%
-            |     -> Luck 2: 9.01% to 9.9%
-            |     -> Luck 3: 9.01% to 9.9%
-            |     -> Luck 4: 9.01% to 9.9%
+            |     -> Bad Luck: 9.54%
+            |     -> Luck 1: 9.01%
+            |     -> Luck 2: 8.73%
+            |     -> Luck 3: 8.43%
+            |     -> Luck 4: 8.11%
+            |   -> otherwise 9.9%
             | Count: 1
           ali:item the_bumblezone:dirt_pellet x1
             | Chance:
@@ -163,11 +560,6 @@ ali:loot_table
             |     -> Luck 3: 7.67%
             |     -> Luck 4: 7.38%
             |   -> otherwise 9.01%
-            |     -> Bad Luck: 9.01%
-            |     -> Luck 1: 9.01%
-            |     -> Luck 2: 9.01%
-            |     -> Luck 3: 9.01%
-            |     -> Luck 4: 9.01%
             | Count: 1
             | ----- Predicates -----
             | Any Of:
@@ -188,11 +580,6 @@ ali:loot_table
             |     -> Luck 3: 7.67%
             |     -> Luck 4: 7.38%
             |   -> otherwise 9.01%
-            |     -> Bad Luck: 9.01%
-            |     -> Luck 1: 9.01%
-            |     -> Luck 2: 9.01%
-            |     -> Luck 3: 9.01%
-            |     -> Luck 4: 9.01%
             | Count: 1
             | ----- Predicates -----
             | Any Of:
@@ -201,63 +588,264 @@ ali:loot_table
             |       -> Biome: Crystal Canyon
           ali:item minecraft:tripwire_hook x1
             | Chance:
-            |   -> 6.76% to 7.43%
+            |   -> 6.2%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.37%
+            |     -> Luck 1: 6.02%
+            |     -> Luck 2: 5.83%
+            |     -> Luck 3: 5.63%
+            |     -> Luck 4: 5.42%
+            |   -> otherwise 6.61%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 6.94% to 7.63%
-            |     -> Luck 1: 6.56% to 7.21%
-            |     -> Luck 2: 6.35% to 6.98%
-            |     -> Luck 3: 6.14% to 6.74%
-            |     -> Luck 4: 5.91% to 6.49%
-            |   -> otherwise 7.21% to 7.92%
-            |     -> Bad Luck: 7.21% to 7.92%
-            |     -> Luck 1: 7.21% to 7.92%
-            |     -> Luck 2: 7.21% to 7.92%
-            |     -> Luck 3: 7.21% to 7.92%
-            |     -> Luck 4: 7.21% to 7.92%
+            |     -> Bad Luck: 7.63%
+            |     -> Luck 1: 7.21%
+            |     -> Luck 2: 6.98%
+            |     -> Luck 3: 6.74%
+            |     -> Luck 4: 6.49%
+            |   -> otherwise 7.92%
             | Count: 1
           ali:item minecraft:stick x1
             | Chance:
-            |   -> 6.76% to 7.43%
+            |   -> 6.2%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.37%
+            |     -> Luck 1: 6.02%
+            |     -> Luck 2: 5.83%
+            |     -> Luck 3: 5.63%
+            |     -> Luck 4: 5.42%
+            |   -> otherwise 6.61%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 6.94% to 7.63%
-            |     -> Luck 1: 6.56% to 7.21%
-            |     -> Luck 2: 6.35% to 6.98%
-            |     -> Luck 3: 6.14% to 6.74%
-            |     -> Luck 4: 5.91% to 6.49%
-            |   -> otherwise 7.21% to 7.92%
-            |     -> Bad Luck: 7.21% to 7.92%
-            |     -> Luck 1: 7.21% to 7.92%
-            |     -> Luck 2: 7.21% to 7.92%
-            |     -> Luck 3: 7.21% to 7.92%
-            |     -> Luck 4: 7.21% to 7.92%
+            |     -> Bad Luck: 7.63%
+            |     -> Luck 1: 7.21%
+            |     -> Luck 2: 6.98%
+            |     -> Luck 3: 6.74%
+            |     -> Luck 4: 6.49%
+            |   -> otherwise 7.92%
             | Count: 1
           ali:item minecraft:leather_boots x1 {Damage:0}
             | Chance:
-            |   -> 6.76% to 7.43%
+            |   -> 6.2%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.37%
+            |     -> Luck 1: 6.02%
+            |     -> Luck 2: 5.83%
+            |     -> Luck 3: 5.63%
+            |     -> Luck 4: 5.42%
+            |   -> otherwise 6.61%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 6.94% to 7.63%
-            |     -> Luck 1: 6.56% to 7.21%
-            |     -> Luck 2: 6.35% to 6.98%
-            |     -> Luck 3: 6.14% to 6.74%
-            |     -> Luck 4: 5.91% to 6.49%
-            |   -> otherwise 7.21% to 7.92%
-            |     -> Bad Luck: 7.21% to 7.92%
-            |     -> Luck 1: 7.21% to 7.92%
-            |     -> Luck 2: 7.21% to 7.92%
-            |     -> Luck 3: 7.21% to 7.92%
-            |     -> Luck 4: 7.21% to 7.92%
+            |     -> Bad Luck: 7.63%
+            |     -> Luck 1: 7.21%
+            |     -> Luck 2: 6.98%
+            |     -> Luck 3: 6.74%
+            |     -> Luck 4: 6.49%
+            |   -> otherwise 7.92%
             | Count: 1
             | ----- Modifiers -----
             | Set Damage:
@@ -265,43 +853,177 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:honeycomb x1
             | Chance:
-            |   -> 6.76% to 7.43%
+            |   -> 6.2%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.37%
+            |     -> Luck 1: 6.02%
+            |     -> Luck 2: 5.83%
+            |     -> Luck 3: 5.63%
+            |     -> Luck 4: 5.42%
+            |   -> otherwise 6.61%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 6.76%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 6.94%
+            |     -> Luck 1: 6.56%
+            |     -> Luck 2: 6.35%
+            |     -> Luck 3: 6.14%
+            |     -> Luck 4: 5.91%
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 7.21%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 6.94% to 7.63%
-            |     -> Luck 1: 6.56% to 7.21%
-            |     -> Luck 2: 6.35% to 6.98%
-            |     -> Luck 3: 6.14% to 6.74%
-            |     -> Luck 4: 5.91% to 6.49%
-            |   -> otherwise 7.21% to 7.92%
-            |     -> Bad Luck: 7.21% to 7.92%
-            |     -> Luck 1: 7.21% to 7.92%
-            |     -> Luck 2: 7.21% to 7.92%
-            |     -> Luck 3: 7.21% to 7.92%
-            |     -> Luck 4: 7.21% to 7.92%
+            |     -> Bad Luck: 7.63%
+            |     -> Luck 1: 7.21%
+            |     -> Luck 2: 6.98%
+            |     -> Luck 3: 6.74%
+            |     -> Luck 4: 6.49%
+            |   -> otherwise 7.92%
             | Count: 1
           ali:item minecraft:fishing_rod x1 {Damage:0}
             | Chance:
-            |   -> 1.69% to 1.86%
+            |   -> 1.55%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 1.59%
+            |     -> Luck 1: 1.5%
+            |     -> Luck 2: 1.46%
+            |     -> Luck 3: 1.41%
+            |     -> Luck 4: 1.35%
+            |   -> otherwise 1.65%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |   -> otherwise 1.69%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Floral Meadows
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 1.74%
+            |     -> Luck 1: 1.64%
+            |     -> Luck 2: 1.59%
+            |     -> Luck 3: 1.53%
+            |     -> Luck 4: 1.48%
+            |   -> otherwise 1.69%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Crystal Canyon
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> Bad Luck: 1.74%
+            |     -> Luck 1: 1.64%
+            |     -> Luck 2: 1.59%
+            |     -> Luck 3: 1.53%
+            |     -> Luck 4: 1.48%
+            |   -> otherwise 1.8%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Floral Meadows
+            |   -> otherwise 1.8%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Crystal Canyon
+            |   -> otherwise 1.86%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
             |           -> Is In Open Water: True
-            |     -> Bad Luck: 1.74% to 1.91%
-            |     -> Luck 1: 1.64% to 1.8%
-            |     -> Luck 2: 1.59% to 1.75%
-            |     -> Luck 3: 1.53% to 1.69%
-            |     -> Luck 4: 1.48% to 1.62%
-            |   -> otherwise 1.8% to 1.98%
-            |     -> Bad Luck: 1.8% to 1.98%
-            |     -> Luck 1: 1.8% to 1.98%
-            |     -> Luck 2: 1.8% to 1.98%
-            |     -> Luck 3: 1.8% to 1.98%
-            |     -> Luck 4: 1.8% to 1.98%
+            |     -> Bad Luck: 1.91%
+            |     -> Luck 1: 1.8%
+            |     -> Luck 2: 1.75%
+            |     -> Luck 3: 1.69%
+            |     -> Luck 4: 1.62%
+            |   -> otherwise 1.98%
             | Count: 1
             | ----- Modifiers -----
             | Set Damage:
@@ -322,23 +1044,12 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:name_tag x1
-            | Chance:
-            |   -> 0.87%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.53%
-            |     -> Luck 1: 1.21%
-            |     -> Luck 2: 1.54%
-            |     -> Luck 3: 1.88%
-            |     -> Luck 4: 2.21%
-            |   -> otherwise 0.94%
-            |     -> Bad Luck: 0.57%
-            |     -> Luck 1: 1.3%
-            |     -> Luck 2: 1.65%
-            |     -> Luck 3: 2%
-            |     -> Luck 4: 2.36%
+            | Chance: 0.82%
+            |   -> Bad Luck: 0.5%
+            |   -> Luck 1: 1.15%
+            |   -> Luck 2: 1.47%
+            |   -> Luck 3: 1.78%
+            |   -> Luck 4: 2.1%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -347,23 +1058,12 @@ ali:loot_table
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
           ali:item minecraft:enchanted_book x1
-            | Chance:
-            |   -> 0.87%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.53%
-            |     -> Luck 1: 1.21%
-            |     -> Luck 2: 1.54%
-            |     -> Luck 3: 1.88%
-            |     -> Luck 4: 2.21%
-            |   -> otherwise 0.94%
-            |     -> Bad Luck: 0.57%
-            |     -> Luck 1: 1.3%
-            |     -> Luck 2: 1.65%
-            |     -> Luck 3: 2%
-            |     -> Luck 4: 2.36%
+            | Chance: 0.82%
+            |   -> Bad Luck: 0.5%
+            |   -> Luck 1: 1.15%
+            |   -> Luck 2: 1.47%
+            |   -> Luck 3: 1.78%
+            |   -> Luck 4: 2.1%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -375,24 +1075,33 @@ ali:loot_table
             | Enchant With Levels:
             |   -> Levels: 30
             |   -> Treasure: True
+          ali:item #the_bumblezone:music_discs x1
+            | Chance: 0.82%
+            |   -> Bad Luck: 0.5%
+            |   -> Luck 1: 1.15%
+            |   -> Luck 2: 1.47%
+            |   -> Luck 3: 1.78%
+            |   -> Luck 4: 2.1%
+            | Chance per item: 0.069%
+            |   -> Bad Luck: 0.042%
+            |   -> Luck 1: 0.095%
+            |   -> Luck 2: 0.12%
+            |   -> Luck 3: 0.15%
+            |   -> Luck 4: 0.18%
+            | Count: 1
+            | ----- Predicates -----
+            | Entity Properties:
+            |   -> Target: This Entity
+            |   -> Predicate:
+            |     -> Entity Sub Predicate:
+            |       -> Is In Open Water: True
           ali:item minecraft:fishing_rod x1 {Damage:0}
-            | Chance:
-            |   -> 0.73%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.44%
-            |     -> Luck 1: 1.01%
-            |     -> Luck 2: 1.29%
-            |     -> Luck 3: 1.56%
-            |     -> Luck 4: 1.84%
-            |   -> otherwise 0.78%
-            |     -> Bad Luck: 0.48%
-            |     -> Luck 1: 1.08%
-            |     -> Luck 2: 1.38%
-            |     -> Luck 3: 1.67%
-            |     -> Luck 4: 1.96%
+            | Chance: 0.69%
+            |   -> Bad Luck: 0.42%
+            |   -> Luck 1: 0.95%
+            |   -> Luck 2: 1.22%
+            |   -> Luck 3: 1.49%
+            |   -> Luck 4: 1.75%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -408,23 +1117,12 @@ ali:loot_table
             |   -> Levels: 30
             |   -> Treasure: True
           ali:item minecraft:saddle x1
-            | Chance:
-            |   -> 0.73%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.44%
-            |     -> Luck 1: 1.01%
-            |     -> Luck 2: 1.29%
-            |     -> Luck 3: 1.56%
-            |     -> Luck 4: 1.84%
-            |   -> otherwise 0.78%
-            |     -> Bad Luck: 0.48%
-            |     -> Luck 1: 1.08%
-            |     -> Luck 2: 1.38%
-            |     -> Luck 3: 1.67%
-            |     -> Luck 4: 1.96%
+            | Chance: 0.69%
+            |   -> Bad Luck: 0.42%
+            |   -> Luck 1: 0.95%
+            |   -> Luck 2: 1.22%
+            |   -> Luck 3: 1.49%
+            |   -> Luck 4: 1.75%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -433,23 +1131,12 @@ ali:loot_table
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
           ali:item the_bumblezone:buzzing_briefcase x1
-            | Chance:
-            |   -> 0.73%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.44%
-            |     -> Luck 1: 1.01%
-            |     -> Luck 2: 1.29%
-            |     -> Luck 3: 1.56%
-            |     -> Luck 4: 1.84%
-            |   -> otherwise 0.78%
-            |     -> Bad Luck: 0.48%
-            |     -> Luck 1: 1.08%
-            |     -> Luck 2: 1.38%
-            |     -> Luck 3: 1.67%
-            |     -> Luck 4: 1.96%
+            | Chance: 0.69%
+            |   -> Bad Luck: 0.42%
+            |   -> Luck 1: 0.95%
+            |   -> Luck 2: 1.22%
+            |   -> Luck 3: 1.49%
+            |   -> Luck 4: 1.75%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -458,23 +1145,12 @@ ali:loot_table
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
           ali:item the_bumblezone:bee_cannon x1 {Damage:0}
-            | Chance:
-            |   -> 0.73%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.44%
-            |     -> Luck 1: 1.01%
-            |     -> Luck 2: 1.29%
-            |     -> Luck 3: 1.56%
-            |     -> Luck 4: 1.84%
-            |   -> otherwise 0.78%
-            |     -> Bad Luck: 0.48%
-            |     -> Luck 1: 1.08%
-            |     -> Luck 2: 1.38%
-            |     -> Luck 3: 1.67%
-            |     -> Luck 4: 1.96%
+            | Chance: 0.69%
+            |   -> Bad Luck: 0.42%
+            |   -> Luck 1: 0.95%
+            |   -> Luck 2: 1.22%
+            |   -> Luck 3: 1.49%
+            |   -> Luck 4: 1.75%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -490,23 +1166,12 @@ ali:loot_table
             |   -> Levels: 30
             |   -> Treasure: True
           ali:item the_bumblezone:crystal_cannon x1 {Damage:0}
-            | Chance:
-            |   -> 0.44%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.26%
-            |     -> Luck 1: 0.61%
-            |     -> Luck 2: 0.77%
-            |     -> Luck 3: 0.94%
-            |     -> Luck 4: 1.11%
-            |   -> otherwise 0.47%
-            |     -> Bad Luck: 0.29%
-            |     -> Luck 1: 0.65%
-            |     -> Luck 2: 0.83%
-            |     -> Luck 3: 1%
-            |     -> Luck 4: 1.18%
+            | Chance: 0.41%
+            |   -> Bad Luck: 0.25%
+            |   -> Luck 1: 0.57%
+            |   -> Luck 2: 0.73%
+            |   -> Luck 3: 0.89%
+            |   -> Luck 4: 1.05%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -522,12 +1187,12 @@ ali:loot_table
             |   -> Levels: 30
             |   -> Treasure: True
           ali:item the_bumblezone:crystalline_flower x1
-            | Chance: 0.44%
-            |   -> Bad Luck: 0.26%
-            |   -> Luck 1: 0.61%
-            |   -> Luck 2: 0.77%
-            |   -> Luck 3: 0.94%
-            |   -> Luck 4: 1.11%
+            | Chance: 0.39%
+            |   -> Bad Luck: 0.23%
+            |   -> Luck 1: 0.54%
+            |   -> Luck 2: 0.69%
+            |   -> Luck 3: 0.84%
+            |   -> Luck 4: 0.99%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -540,23 +1205,12 @@ ali:loot_table
             |     -> Location:
             |       -> Biome: Crystal Canyon
           ali:item the_bumblezone:honey_compass x1
-            | Chance:
-            |   -> 0.15%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.088%
-            |     -> Luck 1: 0.2%
-            |     -> Luck 2: 0.26%
-            |     -> Luck 3: 0.31%
-            |     -> Luck 4: 0.37%
-            |   -> otherwise 0.16%
-            |     -> Bad Luck: 0.095%
-            |     -> Luck 1: 0.22%
-            |     -> Luck 2: 0.28%
-            |     -> Luck 3: 0.33%
-            |     -> Luck 4: 0.39%
+            | Chance: 0.14%
+            |   -> Bad Luck: 0.083%
+            |   -> Luck 1: 0.19%
+            |   -> Luck 2: 0.24%
+            |   -> Luck 3: 0.3%
+            |   -> Luck 4: 0.35%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -566,23 +1220,12 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_mystery_structure",Locked:1b}
             | Quality: 1
-            | Chance:
-            |   -> 0.15%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.044%
-            |     -> Luck 1: 0.3%
-            |     -> Luck 2: 0.51%
-            |     -> Luck 3: 0.78%
-            |     -> Luck 4: 1.11%
-            |   -> otherwise 0.16%
-            |     -> Bad Luck: 0.048%
-            |     -> Luck 1: 0.32%
-            |     -> Luck 2: 0.55%
-            |     -> Luck 3: 0.84%
-            |     -> Luck 4: 1.18%
+            | Chance: 0.14%
+            |   -> Bad Luck: 0.042%
+            |   -> Luck 1: 0.29%
+            |   -> Luck 2: 0.49%
+            |   -> Luck 3: 0.74%
+            |   -> Luck 4: 1.05%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -603,23 +1246,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure",Locked:1b}
             | Quality: 1
-            | Chance:
-            |   -> 0.15%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.044%
-            |     -> Luck 1: 0.3%
-            |     -> Luck 2: 0.51%
-            |     -> Luck 3: 0.78%
-            |     -> Luck 4: 1.11%
-            |   -> otherwise 0.16%
-            |     -> Bad Luck: 0.048%
-            |     -> Luck 1: 0.32%
-            |     -> Luck 2: 0.55%
-            |     -> Luck 3: 0.84%
-            |     -> Luck 4: 1.18%
+            | Chance: 0.14%
+            |   -> Bad Luck: 0.042%
+            |   -> Luck 1: 0.29%
+            |   -> Luck 2: 0.49%
+            |   -> Luck 3: 0.74%
+            |   -> Luck 4: 1.05%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -638,49 +1270,13 @@ ali:loot_table
             |   -> Destination: the_bumblezone:honey_compass/lesser_misc_locating
             |   -> Search Radius: 50
             |   -> Skip Known Structures: False
-          ali:item #the_bumblezone:music_discs x1
-            | Chance:
-            |   -> 0.073%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.044%
-            |     -> Luck 1: 0.1%
-            |     -> Luck 2: 0.13%
-            |     -> Luck 3: 0.16%
-            |     -> Luck 4: 0.18%
-            |   -> otherwise 0.078%
-            |     -> Bad Luck: 0.048%
-            |     -> Luck 1: 0.11%
-            |     -> Luck 2: 0.14%
-            |     -> Luck 3: 0.17%
-            |     -> Luck 4: 0.2%
-            | Count: 1
-            | ----- Predicates -----
-            | Entity Properties:
-            |   -> Target: This Entity
-            |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
           ali:item the_bumblezone:sentry_watcher_spawn_egg x1
-            | Chance:
-            |   -> 0.073%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.044%
-            |     -> Luck 1: 0.1%
-            |     -> Luck 2: 0.13%
-            |     -> Luck 3: 0.16%
-            |     -> Luck 4: 0.18%
-            |   -> otherwise 0.078%
-            |     -> Bad Luck: 0.048%
-            |     -> Luck 1: 0.11%
-            |     -> Luck 2: 0.14%
-            |     -> Luck 3: 0.17%
-            |     -> Luck 4: 0.2%
+            | Chance: 0.069%
+            |   -> Bad Luck: 0.042%
+            |   -> Luck 1: 0.095%
+            |   -> Luck 2: 0.12%
+            |   -> Luck 3: 0.15%
+            |   -> Luck 4: 0.18%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -690,23 +1286,12 @@ ali:loot_table
             |       -> Is In Open Water: True
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_throne_description",CustomName:"item.the_bumblezone.honey_compass_throne_structure",Locked:1b}
             | Quality: 1
-            | Chance:
-            |   -> 0.073%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0%
-            |     -> Luck 1: 0.2%
-            |     -> Luck 2: 0.39%
-            |     -> Luck 3: 0.63%
-            |     -> Luck 4: 0.92%
-            |   -> otherwise 0.078%
-            |     -> Bad Luck: 0%
-            |     -> Luck 1: 0.22%
-            |     -> Luck 2: 0.41%
-            |     -> Luck 3: 0.67%
-            |     -> Luck 4: 0.98%
+            | Chance: 0.069%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.19%
+            |   -> Luck 2: 0.37%
+            |   -> Luck 3: 0.59%
+            |   -> Luck 4: 0.88%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -727,23 +1312,12 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:reference
             | Selects all entries
-            | Chance:
-            |   -> 0.073%
-            |     -> Any Of:
-            |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
-            |     -> Bad Luck: 0.044%
-            |     -> Luck 1: 0.1%
-            |     -> Luck 2: 0.13%
-            |     -> Luck 3: 0.16%
-            |     -> Luck 4: 0.18%
-            |   -> otherwise 0.078%
-            |     -> Bad Luck: 0.048%
-            |     -> Luck 1: 0.11%
-            |     -> Luck 2: 0.14%
-            |     -> Luck 3: 0.17%
-            |     -> Luck 4: 0.2%
+            | Chance: 0.069%
+            |   -> Bad Luck: 0.042%
+            |   -> Luck 1: 0.095%
+            |   -> Luck 2: 0.12%
+            |   -> Luck 3: 0.15%
+            |   -> Luck 4: 0.18%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
@@ -752,22 +1326,22 @@ ali:loot_table
                 ali:empty
                   | Drops nothing
                   | Chance:
-                  |   -> 0.067%
+                  |   -> 0.06%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
-                  |     -> Bad Luck: 0.044%
-                  |     -> Luck 1: 0.087%
-                  |     -> Luck 2: 0.1%
-                  |     -> Luck 3: 0.12%
-                  |     -> Luck 4: 0.13%
-                  |   -> otherwise 0.072%
-                  |     -> Bad Luck: 0.048%
-                  |     -> Luck 1: 0.093%
-                  |     -> Luck 2: 0.11%
-                  |     -> Luck 3: 0.13%
-                  |     -> Luck 4: 0.14%
+                  |     -> Bad Luck: 0.039%
+                  |     -> Luck 1: 0.077%
+                  |     -> Luck 2: 0.092%
+                  |     -> Luck 3: 0.11%
+                  |     -> Luck 4: 0.12%
+                  |   -> otherwise 0.064%
+                  |     -> Bad Luck: 0.042%
+                  |     -> Luck 1: 0.082%
+                  |     -> Luck 2: 0.098%
+                  |     -> Luck 3: 0.11%
+                  |     -> Luck 4: 0.12%
                   | ----- Predicates -----
                   | Entity Properties:
                   |   -> Target: This Entity
@@ -778,22 +1352,22 @@ ali:loot_table
                 ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
                   | Quality: 1
                   | Chance:
-                  |   -> 0.00091%
+                  |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0023%
-                  |     -> Luck 2: 0.0042%
-                  |     -> Luck 3: 0.0064%
-                  |     -> Luck 4: 0.0089%
-                  |   -> otherwise 0.00098%
+                  |     -> Luck 1: 0.0021%
+                  |     -> Luck 2: 0.0037%
+                  |     -> Luck 3: 0.0057%
+                  |     -> Luck 4: 0.008%
+                  |   -> otherwise 0.00086%
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0025%
-                  |     -> Luck 2: 0.0045%
-                  |     -> Luck 3: 0.0068%
-                  |     -> Luck 4: 0.0094%
+                  |     -> Luck 1: 0.0022%
+                  |     -> Luck 2: 0.004%
+                  |     -> Luck 3: 0.0061%
+                  |     -> Luck 4: 0.0084%
                   | Count: 1
                   | ----- Predicates -----
                   | Entity Properties:
@@ -816,22 +1390,22 @@ ali:loot_table
                 ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
                   | Quality: 1
                   | Chance:
-                  |   -> 0.00091%
+                  |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0023%
-                  |     -> Luck 2: 0.0042%
-                  |     -> Luck 3: 0.0064%
-                  |     -> Luck 4: 0.0089%
-                  |   -> otherwise 0.00098%
+                  |     -> Luck 1: 0.0021%
+                  |     -> Luck 2: 0.0037%
+                  |     -> Luck 3: 0.0057%
+                  |     -> Luck 4: 0.008%
+                  |   -> otherwise 0.00086%
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0025%
-                  |     -> Luck 2: 0.0045%
-                  |     -> Luck 3: 0.0068%
-                  |     -> Luck 4: 0.0094%
+                  |     -> Luck 1: 0.0022%
+                  |     -> Luck 2: 0.004%
+                  |     -> Luck 3: 0.0061%
+                  |     -> Luck 4: 0.0084%
                   | Count: 1
                   | ----- Predicates -----
                   | Entity Properties:
@@ -854,22 +1428,22 @@ ali:loot_table
                 ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
                   | Quality: 1
                   | Chance:
-                  |   -> 0.00091%
+                  |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0023%
-                  |     -> Luck 2: 0.0042%
-                  |     -> Luck 3: 0.0064%
-                  |     -> Luck 4: 0.0089%
-                  |   -> otherwise 0.00098%
+                  |     -> Luck 1: 0.0021%
+                  |     -> Luck 2: 0.0037%
+                  |     -> Luck 3: 0.0057%
+                  |     -> Luck 4: 0.008%
+                  |   -> otherwise 0.00086%
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0025%
-                  |     -> Luck 2: 0.0045%
-                  |     -> Luck 3: 0.0068%
-                  |     -> Luck 4: 0.0094%
+                  |     -> Luck 1: 0.0022%
+                  |     -> Luck 2: 0.004%
+                  |     -> Luck 3: 0.0061%
+                  |     -> Luck 4: 0.0084%
                   | Count: 1
                   | ----- Predicates -----
                   | Entity Properties:
@@ -892,22 +1466,22 @@ ali:loot_table
                 ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
                   | Quality: 1
                   | Chance:
-                  |   -> 0.00091%
+                  |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0023%
-                  |     -> Luck 2: 0.0042%
-                  |     -> Luck 3: 0.0064%
-                  |     -> Luck 4: 0.0089%
-                  |   -> otherwise 0.00098%
+                  |     -> Luck 1: 0.0021%
+                  |     -> Luck 2: 0.0037%
+                  |     -> Luck 3: 0.0057%
+                  |     -> Luck 4: 0.008%
+                  |   -> otherwise 0.00086%
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0025%
-                  |     -> Luck 2: 0.0045%
-                  |     -> Luck 3: 0.0068%
-                  |     -> Luck 4: 0.0094%
+                  |     -> Luck 1: 0.0022%
+                  |     -> Luck 2: 0.004%
+                  |     -> Luck 3: 0.0061%
+                  |     -> Luck 4: 0.0084%
                   | Count: 1
                   | ----- Predicates -----
                   | Entity Properties:
@@ -930,22 +1504,22 @@ ali:loot_table
                 ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
                   | Quality: 1
                   | Chance:
-                  |   -> 0.00091%
+                  |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0023%
-                  |     -> Luck 2: 0.0042%
-                  |     -> Luck 3: 0.0064%
-                  |     -> Luck 4: 0.0089%
-                  |   -> otherwise 0.00098%
+                  |     -> Luck 1: 0.0021%
+                  |     -> Luck 2: 0.0037%
+                  |     -> Luck 3: 0.0057%
+                  |     -> Luck 4: 0.008%
+                  |   -> otherwise 0.00086%
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0025%
-                  |     -> Luck 2: 0.0045%
-                  |     -> Luck 3: 0.0068%
-                  |     -> Luck 4: 0.0094%
+                  |     -> Luck 1: 0.0022%
+                  |     -> Luck 2: 0.004%
+                  |     -> Luck 3: 0.0061%
+                  |     -> Luck 4: 0.0084%
                   | Count: 1
                   | ----- Predicates -----
                   | Entity Properties:
@@ -968,22 +1542,22 @@ ali:loot_table
                 ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
                   | Quality: 1
                   | Chance:
-                  |   -> 0.00091%
+                  |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
                   |         -> Location:
                   |           -> Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0023%
-                  |     -> Luck 2: 0.0042%
-                  |     -> Luck 3: 0.0064%
-                  |     -> Luck 4: 0.0089%
-                  |   -> otherwise 0.00098%
+                  |     -> Luck 1: 0.0021%
+                  |     -> Luck 2: 0.0037%
+                  |     -> Luck 3: 0.0057%
+                  |     -> Luck 4: 0.008%
+                  |   -> otherwise 0.00086%
                   |     -> Bad Luck: 0%
-                  |     -> Luck 1: 0.0025%
-                  |     -> Luck 2: 0.0045%
-                  |     -> Luck 3: 0.0068%
-                  |     -> Luck 4: 0.0094%
+                  |     -> Luck 1: 0.0022%
+                  |     -> Luck 2: 0.004%
+                  |     -> Luck 3: 0.0061%
+                  |     -> Luck 4: 0.0084%
                   | Count: 1
                   | ----- Predicates -----
                   | Entity Properties:

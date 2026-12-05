@@ -2,7 +2,6 @@ package com.yanny.alicompat.compat.cognition;
 
 import com.cyanogen.cognition.loot_modifiers.AddSingleItem;
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -40,7 +39,7 @@ public class AddSingleItemAccessor extends BaseAccessor<AddSingleItem> implement
         NumberExpr count = getCount(parent.min, parent.max, parent.bias);
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions),
-                (page, c) -> List.of(new IOperation.AddOperation((itemStack) -> true, GlmNodeUtils.addedNode(utils, c, item.getDefaultInstance(), appearChance, count)))));
+                (page, c) -> List.of(GlmNodeUtils.addItem(utils, c, item.getDefaultInstance(), appearChance, count))));
     }
 
     @NotNull

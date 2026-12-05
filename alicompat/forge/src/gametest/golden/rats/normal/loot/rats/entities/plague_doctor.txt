@@ -7,7 +7,7 @@ ali:entity_loot_table
       | Chance: 29.17%
       |   -> Looting I: 27.5%
       |   -> Looting II: 25.83%
-      |   -> Looting III: 24.17%
+      |   -> Looting III: 25%
       | Count: 0 to 2
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
       |   -> Looting II: 0 to 4  ~2 (33%)
@@ -20,13 +20,13 @@ ali:entity_loot_table
       | Chance: 29.17%
       |   -> Looting I: 27.5%
       |   -> Looting II: 25.83%
-      |   -> Looting III: 24.17%
+      |   -> Looting III: 25%
       | Count: 1 to 2
     ali:item minecraft:rotten_flesh x1-5
       | Chance: 29.17%
       |   -> Looting I: 27.5%
       |   -> Looting II: 25.83%
-      |   -> Looting III: 24.17%
+      |   -> Looting III: 25%
       | Count: 1 to 2
       |   -> Looting I: 1 to 3  ~2 (50%)
       |   -> Looting II: 1 to 4  ~2 to 3 (38%)
@@ -39,7 +39,7 @@ ali:entity_loot_table
       | Chance: 12.5%
       |   -> Looting I: 17.5%
       |   -> Looting II: 22.5%
-      |   -> Looting III: 27.5%
+      |   -> Looting III: 25%
       | Count: 1
   ali:item rats:tiny_coin x1
     | Count: 1

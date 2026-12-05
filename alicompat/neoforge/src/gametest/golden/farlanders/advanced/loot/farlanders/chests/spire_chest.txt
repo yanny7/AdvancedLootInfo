@@ -4,6 +4,8 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item #farlanders:mystic_wands x1
+      | Chance: 100%
+      | Chance per item: 16.67%
       | Count: 1
   ali:loot_pool
     | Selects random entry
@@ -54,6 +56,7 @@ ali:loot_table
     | Rolls: 1
     ali:item #minecraft:creeper_drop_music_discs x1
       | Chance: 30%
+      | Chance per item: 2.5%
       | Count: 1
       | ----- Predicates -----
       | Random Chance:

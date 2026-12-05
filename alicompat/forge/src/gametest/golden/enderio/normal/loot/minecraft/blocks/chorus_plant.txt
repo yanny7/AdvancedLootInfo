@@ -15,6 +15,13 @@ ali:loot_table
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:chorus_fruit x0-1
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Enchantments:
+        |         -> Enchantment: Auto Smelt
+        |         -> Level: ≥ 1
+        |   -> otherwise 100%
         | Count: 0 to 1
         | ----- Modifiers -----
         | Explosion Decay

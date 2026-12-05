@@ -1,3 +1,8 @@
+## []
+
+- Fixed drop chances of loot that other mods remove, replace or change behind a random chance
+- Loot tables that other mods add show their drop chance
+
 ## [1.3.1]
 
 - Grimoire of Gaia dwarf and minotaurus variants and mimic chests show their loot under their mob instead of gameplay loot

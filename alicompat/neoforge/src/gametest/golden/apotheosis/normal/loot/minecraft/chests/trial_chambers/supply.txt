@@ -6,6 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_pickaxe x1
+        | Chance: 7.22%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: 15% to 80%
+        |   -> Add: False
+      ali:item minecraft:stone_pickaxe x1
         | Chance: 3.89%
         | Count: 1
         | ----- Modifiers -----
@@ -14,13 +21,6 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:stone_pickaxe x1
-        | Chance: 11.11%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: 15% to 80%
-        |   -> Add: False
     ali:item minecraft:arrow x4-14
       | Chance: 11.11%
       | Count: 4 to 14
