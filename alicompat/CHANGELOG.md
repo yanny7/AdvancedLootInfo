@@ -1,3 +1,8 @@
+## []
+
+- Fixed drop chances of loot that other mods remove, replace or change behind a random chance
+- Loot tables that other mods add show their drop chance
+
 ## [1.3.1]
 
 - Fixed a stray colon after loot functions that carry no values (Farmer's Delight, Sophisticated Backpacks and Sophisticated Storage)

@@ -33,27 +33,27 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1 {Damage:0}
+        | Chance: 2.83%
+        | Count: 1
+      ali:item minecraft:leather_chestplate x1 {Damage:0}
         | Chance: 1.52%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:leather_chestplate x1 {Damage:0}
-        | Chance: 4.35%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_helmet x1 {Damage:0}
+        | Chance: 2.83%
+        | Count: 1
+      ali:item minecraft:golden_helmet x1 {Damage:0}
         | Chance: 1.52%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_helmet x1 {Damage:0}
-        | Chance: 4.35%
-        | Count: 1
     ali:item minecraft:map x1 {display:{Name:'{"translate":"filled_map.buried_treasure"}'}}
       | Chance: 43.48%
       | Count: 1

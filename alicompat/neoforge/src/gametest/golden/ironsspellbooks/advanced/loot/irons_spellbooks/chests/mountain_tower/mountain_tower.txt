@@ -63,6 +63,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 30%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

@@ -6,13 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1
+        | Chance: 4.58%
+        | Count: 1
+      ali:item minecraft:iron_pickaxe x1
         | Chance: 2.46%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_pickaxe x1
-        | Chance: 7.04%
-        | Count: 1
     ali:item minecraft:name_tag x1
       | Chance: 42.25%
       | Count: 1

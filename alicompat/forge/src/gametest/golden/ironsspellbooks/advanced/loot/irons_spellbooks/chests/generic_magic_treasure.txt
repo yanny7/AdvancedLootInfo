@@ -39,6 +39,8 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item #irons_spellbooks:lootable_focus x1-2
+            | Chance: 100%
+            | Chance per item: 14.29%
             | Count: max(0; U[1; 2])
             | ----- Modifiers -----
             | Set Count:
@@ -49,6 +51,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 20%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

@@ -584,6 +584,7 @@ public final class Lang {
     public enum Description implements ITooltipKey {
         ROLLS("rolls", "Rolls: %s"),
         CHANCE("chance", "Chance: %s"),
+        CHANCE_PER_ITEM("chance_per_item", "Chance per item: %s"),
         COUNT("count", "Count: %s"),
         QUALITY("quality", "Quality: %s"),
         RANDOM_TRADE_SELECTION("random_trade_selection", "Randomly Selects %s Of These Trades"),

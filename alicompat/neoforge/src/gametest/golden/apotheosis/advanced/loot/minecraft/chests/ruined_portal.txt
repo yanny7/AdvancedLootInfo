@@ -6,25 +6,33 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.32%
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:golden_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+        | Chance: 1.32%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+        |   -> Enchantments:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Only Compatible: True
       ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -35,16 +43,16 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_shovel x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_shovel x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -55,16 +63,16 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_shovel x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -75,16 +83,16 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -95,16 +103,16 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -115,16 +123,16 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -135,16 +143,16 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.45%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.32%
         | Count: 1
@@ -155,14 +163,6 @@ ali:loot_table
         |   -> Only Compatible: True
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.77%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
-        |   -> Enchantments:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Only Compatible: True
     ali:item minecraft:obsidian x1-2
       | Chance: 10.05%
       | Count: max(0; U[1; 2])

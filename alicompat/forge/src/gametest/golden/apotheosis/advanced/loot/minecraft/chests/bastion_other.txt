@@ -6,27 +6,34 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 2.36%
+        | Chance: 4.38%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
         | Enchant Randomly:
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 6.74%
+        | Chance: 2.36%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
         | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_shovel x1 {Damage:0}
+        | Chance: 4.38%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Count:
+        |   -> Count: 1
+        |   -> Add: False
       ali:item minecraft:diamond_shovel x1 {Damage:0}
         | Chance: 2.36%
         | Count: 1
@@ -38,15 +45,16 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_shovel x1 {Damage:0}
-        | Chance: 6.74%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Count:
-        |   -> Count: 1
-        |   -> Add: False
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:crossbow x1 {Damage:0}
+        | Chance: 4.38%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[10%; 90%)
+        |   -> Add: False
+        | Enchant Randomly:
       ali:item minecraft:crossbow x1 {Damage:0}
         | Chance: 2.36%
         | Count: 1
@@ -59,14 +67,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:crossbow x1 {Damage:0}
-        | Chance: 6.74%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[10%; 90%)
-        |   -> Add: False
-        | Enchant Randomly:
     ali:item minecraft:ancient_debris x1
       | Chance: 13.48%
       | Count: 1
@@ -128,6 +128,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {Damage:0}
+        | Chance: 6.5%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: U[10%; 90%)
+        |   -> Add: False
+        | Set Count:
+        |   -> Count: 1
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:iron_sword x1 {Damage:0}
         | Chance: 3.5%
         | Count: 1
         | ----- Modifiers -----
@@ -142,19 +153,17 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 10%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_boots x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: U[10%; 90%)
-        |   -> Add: False
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
         | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
+        |   -> Soul Speed
       ali:item minecraft:golden_boots x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -168,17 +177,16 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_boots x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_axe x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
         | Enchant Randomly:
-        |   -> Soul Speed
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_axe x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -191,16 +199,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_axe x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:crossbow x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-        | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:crossbow x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -212,15 +219,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:crossbow x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_sword x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_sword x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -232,15 +239,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_sword x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_chestplate x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_chestplate x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -252,15 +259,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_chestplate x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_helmet x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_helmet x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -272,15 +279,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_helmet x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_leggings x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_leggings x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -292,15 +299,15 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_leggings x1 {Damage:0}
-        | Chance: 5%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:golden_boots x1 {Damage:0}
+        | Chance: 3.25%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:golden_boots x1 {Damage:0}
         | Chance: 1.75%
         | Count: 1
@@ -312,13 +319,6 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_boots x1 {Damage:0}
-        | Chance: 5%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Count:
-        |   -> Count: 1
-        |   -> Add: False
     ali:item minecraft:iron_block x1
       | Chance: 10%
       | Count: 1

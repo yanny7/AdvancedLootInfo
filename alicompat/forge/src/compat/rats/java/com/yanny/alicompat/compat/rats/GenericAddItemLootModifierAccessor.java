@@ -2,8 +2,8 @@ package com.yanny.alicompat.compat.rats;
 
 import com.github.alexthe666.rats.server.loot.GenericAddItemLootModifier;
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.alicompat.accessor.BaseAccessor;
@@ -36,15 +36,14 @@ public class GenericAddItemLootModifierAccessor extends BaseAccessor<GenericAddI
         float chance = makeNewPool && items.size() > 1 ? 1F / items.size() : 1F;
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> {
-            List<IOperation> operations = new ArrayList<>();
+            List<Modification> modifications = new ArrayList<>();
 
             if (makeNewPool) {
-                operations.add(new IOperation.RemoveOperation((itemStack) -> true, (src) -> GlmNodeUtils.keptNode(utils, c, src)));
+                modifications.add(GlmNodeUtils.remove(utils, c, (itemStack) -> true));
             }
 
-            items.forEach((item, count) -> operations.add(new IOperation.AddOperation((itemStack) -> true,
-                    GlmNodeUtils.addedNode(utils, c, item.getDefaultInstance(), chance, NumberExpr.constant(count)))));
-            return operations;
+            items.forEach((item, count) -> modifications.add(GlmNodeUtils.addItem(utils, c, item.getDefaultInstance(), chance, NumberExpr.constant(count))));
+            return modifications;
         }));
     }
 }

@@ -5,6 +5,13 @@ ali:loot_table
     | Rolls: 2 to 6
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:iron_horse_armor x1
+        | Chance:
+        |   -> 1.14%
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.85%
+        | Count: 1
       ali:item aether:iron_gloves x1
         | Chance: 0.28%
         | Count: 1
@@ -14,9 +21,6 @@ ali:loot_table
         |     -> aether:chests/ruined_portal
         | Random Chance:
         |   -> Chance: 0.25
-      ali:item minecraft:iron_horse_armor x1
-        | Chance: 1.14%
-        | Count: 1
     ali:item minecraft:bone x4-6
       | Chance: 22.73%
       | Count: max(0; U[4; 6])

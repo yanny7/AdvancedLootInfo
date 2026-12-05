@@ -6,43 +6,43 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1
-        | Chance: 4.37%
+        | Chance: 8.13%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:leather_chestplate x1
-        | Chance: 12.5%
+        | Chance: 4.37%
         | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:leather_boots x1
+        | Chance: 8.13%
+        | Count: 1
       ali:item minecraft:leather_boots x1
         | Chance: 4.37%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:leather_boots x1
-        | Chance: 12.5%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:leather_helmet x1
+        | Chance: 8.13%
+        | Count: 1
       ali:item minecraft:leather_helmet x1
         | Chance: 4.37%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:leather_helmet x1
-        | Chance: 12.5%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:leather_leggings x1
+        | Chance: 8.13%
+        | Count: 1
       ali:item minecraft:leather_leggings x1
         | Chance: 4.37%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:leather_leggings x1
-        | Chance: 12.5%
-        | Count: 1
     ali:item minecraft:bread x1-4
       | Chance: 31.25%
       | Count: 1 to 4

@@ -9,6 +9,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
@@ -58,36 +59,11 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static NumberExpr applyRandomChance(IServerUtils utils, LootItemRandomChanceCondition condition, NumberExpr chance, List<TooltipNode> conditions) {
-        return NumberExpr.mul(chance, utils.convertNumber(utils, condition.chance(), conditions));
-    }
-
-    @NotNull
-    public static NumberExpr applyRandomChanceWithLooting(IServerUtils utils, LootItemRandomChanceWithEnchantedBonusCondition condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        return NumberExpr.mul(chance, getEnchantedBonusChance(utils, condition));
-    }
-
-    @NotNull
     public static NumberExpr getEnchantedBonusChance(IServerUtils utils, LootItemRandomChanceWithEnchantedBonusCondition condition) {
         NumberExpr level = level(condition.enchantment());
         NumberExpr enchanted = utils.convertLevelBasedValue(utils, condition.enchantedChance(), level);
 
         return NumberExpr.lookup(level, List.of(NumberExpr.constant(condition.unenchantedChance())), enchanted);
-    }
-
-    @NotNull
-    public static NumberExpr applyTableBonus(IServerUtils ignoredUtils, BonusLevelTableCondition condition, NumberExpr chance, List<TooltipNode> ignoredConditions) {
-        if (condition.values().isEmpty()) {
-            return chance;
-        }
-
-        List<NumberExpr> values = new ArrayList<>();
-
-        for (float value : condition.values()) {
-            values.add(NumberExpr.constant(value));
-        }
-
-        return NumberExpr.mul(chance, NumberExpr.lookup(level(condition.enchantment()), values, null));
     }
 
     @NotNull
@@ -471,9 +447,22 @@ public class TooltipUtils {
     @NotNull
     public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootCount chance, LootCount count, @Nullable NumberInterval countLimit,
                                             List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return getTooltip(utils, quality, chance, null, count, countLimit, functions, conditions);
+    }
+
+    @NotNull
+    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootCount chance, @Nullable LootCount chancePerItem, LootCount count,
+                                            @Nullable NumberInterval countLimit, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(getQualityTooltip(quality));
-            b.add(getChanceTooltip(chance));
+
+            if (chancePerItem != null) {
+                b.add(getPercentTooltip(chance, Lang.Description.CHANCE));
+                b.add(getPercentTooltip(chancePerItem, Lang.Description.CHANCE_PER_ITEM));
+            } else {
+                b.add(getChanceTooltip(chance));
+            }
+
             b.add(getCountTooltip(count, countLimit));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
@@ -504,10 +493,15 @@ public class TooltipUtils {
             return TooltipBuilder.empty();
         }
 
+        return getPercentTooltip(chance, Lang.Description.CHANCE);
+    }
+
+    @NotNull
+    private static TooltipBuilder getPercentTooltip(LootCount chance, Lang.Description key) {
         TooltipBuilder builder = TooltipBuilder.percent(chance.value());
 
         chance.conditions().forEach(builder::add);
-        return builder.key(Lang.Description.CHANCE);
+        return builder.key(key);
     }
 
     @NotNull

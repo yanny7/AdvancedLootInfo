@@ -11,7 +11,7 @@ ali:loot_table
     |   -> Luck 4: 2 to 3
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_regeneration"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -20,7 +20,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -29,7 +29,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_fire_resistance"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -38,7 +38,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_healing"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -47,7 +47,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_night_vision"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -56,7 +56,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_strength"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -65,7 +65,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_invisibility"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -74,7 +74,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_water_breathing"}}
       | Chance: 11.05%
-      |   -> luck: 2000% ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: 20 ÷ (160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 11.24%
       |   -> Luck 1: 10.64%
       |   -> Luck 2: 10.26%
@@ -84,7 +84,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"apothic_attributes:long_knowledge"}}
       | Quality: 1
       | Chance: 5.52%
-      |   -> luck: max(0%; 1000% + floor(luck)) ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 10 + floor(luck)) ÷ (max(0; 10 + floor(luck)) + 160 + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 5.06%
       |   -> Luck 1: 5.85%
       |   -> Luck 2: 6.15%
@@ -94,7 +94,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"apothic_attributes:strong_resistance"}}
       | Quality: 1
       | Chance: 5.52%
-      |   -> luck: max(0%; 1000% + floor(luck)) ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 10 + floor(luck)) ÷ (max(0; 10 + floor(luck)) + 160 + max(0; 10 + floor(luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 5.06%
       |   -> Luck 1: 5.85%
       |   -> Luck 2: 6.15%
@@ -104,7 +104,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"apothic_attributes:extra_long_flying"}}
       | Quality: 5
       | Chance: 0.55%
-      |   -> luck: max(0%; 100% + floor(500% × luck)) ÷ (16000% + max(0%; 1000% + floor(luck)) + max(0%; 1000% + floor(luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + 160 + max(0; 10 + floor(luck)) + max(0; 10 + floor(luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 3.19%
       |   -> Luck 2: 5.64%
@@ -122,7 +122,7 @@ ali:loot_table
     |   -> Luck 4: 4 to 7
     ali:item minecraft:iron_ingot x2-5
       | Chance: 11.75%
-      |   -> luck: 10000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: 100 ÷ (340 + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 12.25%
       |   -> Luck 1: 11.11%
       |   -> Luck 2: 10.54%
@@ -131,7 +131,7 @@ ali:loot_table
       | Count: 2 to 5
     ali:item minecraft:gold_ingot x2-5
       | Chance: 11.75%
-      |   -> luck: 10000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: 100 ÷ (340 + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 12.25%
       |   -> Luck 1: 11.11%
       |   -> Luck 2: 10.54%
@@ -141,7 +141,7 @@ ali:loot_table
     ali:empty
       | Quality: 2
       | Chance: 11.75%
-      |   -> luck: max(0%; 10000% + floor(200% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 100 + floor(2 × luck)) ÷ (max(0; 100 + floor(2 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)))
       |   -> Bad Luck: 12.01%
       |   -> Luck 1: 11.33%
       |   -> Luck 2: 10.96%
@@ -151,7 +151,7 @@ ali:loot_table
     ali:item apotheosis:gem x1
       | Quality: 3
       | Chance: 9.4%
-      |   -> luck: max(0%; 8000% + floor(300% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 80 + floor(3 × luck)) ÷ (max(0; 80 + floor(3 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 9.44%
       |   -> Luck 1: 9.22%
       |   -> Luck 2: 9.06%
@@ -161,7 +161,7 @@ ali:loot_table
     ali:item apotheosis:gem x1
       | Quality: 3
       | Chance: 9.4%
-      |   -> luck: max(0%; 8000% + floor(300% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 80 + floor(3 × luck)) ÷ (max(0; 80 + floor(3 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 9.44%
       |   -> Luck 1: 9.22%
       |   -> Luck 2: 9.06%
@@ -171,7 +171,7 @@ ali:loot_table
     ali:empty
       | Quality: 2
       | Chance: 7.05%
-      |   -> luck: max(0%; 6000% + floor(200% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 60 + floor(2 × luck)) ÷ (max(0; 60 + floor(2 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 7.11%
       |   -> Luck 1: 6.89%
       |   -> Luck 2: 6.74%
@@ -180,7 +180,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:name_tag x1-2
       | Chance: 5.88%
-      |   -> luck: 5000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: 50 ÷ (340 + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 6.13%
       |   -> Luck 1: 5.56%
       |   -> Luck 2: 5.27%
@@ -189,7 +189,7 @@ ali:loot_table
       | Count: 1 to 2
     ali:item minecraft:lead x1-2
       | Chance: 5.88%
-      |   -> luck: 5000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: 50 ÷ (340 + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 6.13%
       |   -> Luck 1: 5.56%
       |   -> Luck 2: 5.27%
@@ -198,7 +198,7 @@ ali:loot_table
       | Count: 1 to 2
     ali:item minecraft:saddle x1-2
       | Chance: 4.7%
-      |   -> luck: 4000% ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: 40 ÷ (340 + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 4.9%
       |   -> Luck 1: 4.44%
       |   -> Luck 2: 4.21%
@@ -208,7 +208,7 @@ ali:loot_table
     ali:item minecraft:diamond_horse_armor x1
       | Quality: 3
       | Chance: 4.7%
-      |   -> luck: max(0%; 4000% + floor(300% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 40 + floor(3 × luck)) ÷ (max(0; 40 + floor(3 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 4.53%
       |   -> Luck 1: 4.78%
       |   -> Luck 2: 4.85%
@@ -218,7 +218,7 @@ ali:loot_table
     ali:item minecraft:enchanted_book x1
       | Quality: 5
       | Chance: 4.7%
-      |   -> luck: max(0%; 4000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 40 + floor(5 × luck)) ÷ (max(0; 40 + floor(5 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 4.29%
       |   -> Luck 1: 5%
       |   -> Luck 2: 5.27%
@@ -233,7 +233,7 @@ ali:loot_table
     ali:empty
       | Quality: 3
       | Chance: 4.7%
-      |   -> luck: max(0%; 4000% + floor(300% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 40 + floor(3 × luck)) ÷ (max(0; 40 + floor(3 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 4.53%
       |   -> Luck 1: 4.78%
       |   -> Luck 2: 4.85%
@@ -243,7 +243,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-3
       | Quality: 4
       | Chance: 3.53%
-      |   -> luck: max(0%; 3000% + floor(400% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 30 + floor(4 × luck)) ÷ (max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 3.19%
       |   -> Luck 1: 3.78%
       |   -> Luck 2: 4%
@@ -253,7 +253,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-3
       | Quality: 4
       | Chance: 3.53%
-      |   -> luck: max(0%; 3000% + floor(400% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 30 + floor(4 × luck)) ÷ (max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 3.19%
       |   -> Luck 1: 3.78%
       |   -> Luck 2: 4%
@@ -263,7 +263,7 @@ ali:loot_table
     ali:empty
       | Quality: 5
       | Chance: 1.18%
-      |   -> luck: max(0%; 1000% + floor(500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 10 + floor(5 × luck)) ÷ (max(0; 10 + floor(5 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 1 + floor(15 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 0.61%
       |   -> Luck 1: 1.67%
       |   -> Luck 2: 2.11%
@@ -273,7 +273,7 @@ ali:loot_table
     ali:item minecraft:enchanted_golden_apple x1
       | Quality: 15
       | Chance: 0.12%
-      |   -> luck: max(0%; 100% + floor(1500% × luck)) ÷ (max(0%; 3000% + floor(400% × luck)) + max(0%; 3000% + floor(400% × luck)) + 34000% + max(0%; 100% + floor(1500% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 4000% + floor(500% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 8000% + floor(300% × luck)) + max(0%; 6000% + floor(200% × luck)) + max(0%; 4000% + floor(300% × luck)) + max(0%; 1000% + floor(500% × luck)) + max(0%; 10000% + floor(200% × luck)))
+      |   -> luck: max(0; 1 + floor(15 × luck)) ÷ (max(0; 1 + floor(15 × luck)) + max(0; 30 + floor(4 × luck)) + max(0; 30 + floor(4 × luck)) + 340 + max(0; 40 + floor(3 × luck)) + max(0; 40 + floor(5 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 80 + floor(3 × luck)) + max(0; 60 + floor(2 × luck)) + max(0; 40 + floor(3 × luck)) + max(0; 10 + floor(5 × luck)) + max(0; 100 + floor(2 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 1.78%
       |   -> Luck 2: 3.27%

@@ -1,22 +1,5 @@
 ali:entity_loot_table
   | Selects all entries
-  ali:item supplementaries:ash x1
-    | Chance: 15%
-    | Count: 1
-    | ----- Predicates -----
-    | Random Chance:
-    |   -> Chance: 0.15
-    | Inverted:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: Can't Turn To Ash
-    | Entity Properties:
-    |   -> Target: This Entity
-    |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -65,3 +48,20 @@ ali:entity_loot_table
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Invisibility
+  ali:item supplementaries:ash x1
+    | Chance: 15%
+    | Count: 1
+    | ----- Predicates -----
+    | Random Chance:
+    |   -> Chance: 0.15
+    | Inverted:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Types:
+    |         -> Tag: Can't Turn To Ash
+    | Entity Properties:
+    |   -> Target: This Entity
+    |   -> Predicate:
+    |     -> Entity Flags:
+    |       -> Is On Fire: True

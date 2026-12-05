@@ -3,33 +3,13 @@ ali:loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
-    ali:item minecraft:red_dye x1
-      | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
-      |   -> Looting I: 89.4%
-      |   -> Looting II: 88.47%
-      |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
-      |   -> Fortune I: 85.67%
-      |   -> Fortune II: 76.33%
-      |   -> Fortune III: 76.33%
-      | Count: 1
-      | ----- Predicates -----
-      | Any Of:
-      |   -> Match Tool:
-      |     -> Item: Shears
-      |   -> All Of:
-      |     -> Killed by player
-      |     -> Inverted:
-      |       -> Random Chance:
-      |         -> Chance: 0.3
     ali:item minecraft:lime_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -47,11 +27,11 @@ ali:loot_table
       |       -> Is Baby: False
     ali:item minecraft:green_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -65,11 +45,11 @@ ali:loot_table
       |   -> Offset: [X: 0, Y: 1, Z: 0]
     ali:item minecraft:cyan_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -80,11 +60,11 @@ ali:loot_table
       |   -> Value: 0 to 12000
     ali:item minecraft:light_blue_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -95,11 +75,11 @@ ali:loot_table
       |   -> Range: ≥ 5
     ali:item minecraft:blue_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -110,11 +90,11 @@ ali:loot_table
       |   -> Is Thundering: False
     ali:item minecraft:purple_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -126,11 +106,11 @@ ali:loot_table
       |     -> age: 7
     ali:item minecraft:magenta_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -141,11 +121,11 @@ ali:loot_table
       |     -> Is: minecraft:is_fire
     ali:item minecraft:pink_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
@@ -158,184 +138,57 @@ ali:loot_table
       |       -> Limit: ≥ 3
     ali:item minecraft:white_dye x1
       | Chance: 90.33%
-      |   -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 95%
+      |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
       |   -> Looting I: 89.4%
       |   -> Looting II: 88.47%
       |   -> Looting III: 87.53%
-      |   -> Fortune LVL: 10% × ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) + 90% × ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)])
+      |   -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
       |   -> Fortune I: 85.67%
       |   -> Fortune II: 76.33%
       |   -> Fortune III: 76.33%
       | Count: 1
       | ----- Predicates -----
       | Survives Explosion
-    ali:item minecraft:orange_dye x1
+    ali:item minecraft:red_dye x1
       | Chance:
-      |   -> 4.83%
-      |     -> Any Of:
-      |       -> Match Tool:
-      |         -> Item: Shears
-      |       -> All Of:
-      |         -> Killed by player
-      |         -> Inverted:
-      |           -> Random Chance:
-      |             -> Chance: 0.3
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Entity Properties:
-      |       -> Target: This Entity
-      |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
-      |         -> Mob Effects:
-      |           -> Poison
-      |             -> Amplifier: ≥ 1
-      |         -> Entity Flags:
-      |           -> Is Baby: False
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Location Check:
-      |       -> Location:
-      |         -> Position:
-      |           -> Y: 60 to 80
-      |         -> Biome: Desert
-      |       -> Offset: [X: 0, Y: 1, Z: 0]
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Time Check:
-      |       -> Period: 24000
-      |       -> Value: 0 to 12000
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Value Check:
-      |       -> Provider: score(gametest; points)
-      |       -> Range: ≥ 5
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Weather Check:
-      |       -> Is Raining: True
-      |       -> Is Thundering: False
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Block State Property:
-      |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Damage Source Properties:
-      |       -> Tags:
-      |         -> Is: minecraft:is_fire
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Entity Scores:
-      |       -> Target: Attacker
-      |       -> Scores:
-      |         -> kills
-      |           -> Limit: ≥ 3
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 4.83%
-      |     -> Survives Explosion
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 33.33% + (100% − [10%; 20%; 40%][min(LVL; 2)]) × 50%) × 10%
-      |     -> Fortune I: 4.67%
-      |     -> Fortune II: 4.33%
-      |     -> Fortune III: 4.33%
-      |     -> Looting LVL: 48.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 5.8%
-      |     -> Looting II: 6.77%
-      |     -> Looting III: 7.73%
-      |   -> otherwise 9.5%
-      |     -> Fortune LVL: ([10%; 20%; 40%][min(LVL; 2)] × 50% + 100% − [10%; 20%; 40%][min(LVL; 2)]) × 10%
-      |     -> Fortune I: 9%
-      |     -> Fortune II: 8%
-      |     -> Fortune III: 8%
-      |     -> Looting LVL: 95% × [10%][LVL] | 12% + 2% × (LVL − 100%)
-      |     -> Looting I: 11.4%
-      |     -> Looting II: 13.3%
-      |     -> Looting III: 15.2%
+      |   -> 90.33%
+      |     -> Match Tool:
+      |       -> Item: Shears
+      |     -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
+      |     -> Looting I: 89.4%
+      |     -> Looting II: 88.47%
+      |     -> Looting III: 87.53%
+      |     -> Fortune LVL: 90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]
+      |     -> Fortune I: 85.67%
+      |     -> Fortune II: 76.33%
+      |     -> Fortune III: 76.33%
+      |   -> otherwise 63.23%
+      |     -> Killed by player
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%) × 70%
+      |     -> Looting I: 62.58%
+      |     -> Looting II: 61.93%
+      |     -> Looting III: 61.27%
+      |     -> Fortune LVL: (90% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 45% × [10%; 20%; 40%][min(LVL; 2)] + 5% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 3.33% × [10%; 20%; 40%][min(LVL; 2)]) × 70%
+      |     -> Fortune I: 59.97%
+      |     -> Fortune II: 53.43%
+      |     -> Fortune III: 53.43%
+      |   -> otherwise 0%
       | Count: 1
       | ----- Predicates -----
-      | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.1
-      |     -> Looting LVL: [0.1][LVL] | 0.12 + 0.02 × (LVL − 1)
-      |     -> Looting I: 0.12
-      |     -> Looting II: 0.14
-      |     -> Looting III: 0.16
+      | Any Of:
+      |   -> Match Tool:
+      |     -> Item: Shears
+      |   -> All Of:
+      |     -> Killed by player
+      |     -> Inverted:
+      |       -> Random Chance:
+      |         -> Chance: 0.3
     ali:item minecraft:yellow_dye x1
       | Chance:
       |   -> 4.83%
-      |     -> Any Of:
-      |       -> Match Tool:
-      |         -> Item: Shears
-      |       -> All Of:
-      |         -> Killed by player
-      |         -> Inverted:
-      |           -> Random Chance:
-      |             -> Chance: 0.3
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Match Tool:
+      |       -> Item: Shears
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -343,6 +196,16 @@ ali:loot_table
       |     -> Fortune I: 9.67%
       |     -> Fortune II: 19.33%
       |     -> Fortune III: 19.33%
+      |   -> otherwise 6.23%
+      |     -> Killed by player
+      |     -> Looting LVL: (30% × (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) + 15% × [10%][LVL] | 12% + 2% × (LVL − 100%) + 35% × (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) + 23.33% × [10%][LVL] | 12% + 2% × (LVL − 100%)) × 10%
+      |     -> Looting I: 6.18%
+      |     -> Looting II: 6.13%
+      |     -> Looting III: 6.07%
+      |     -> Fortune LVL: 62.33% × [10%; 20%; 40%][min(LVL; 2)]
+      |     -> Fortune I: 12.47%
+      |     -> Fortune II: 24.93%
+      |     -> Fortune III: 24.93%
       |   -> otherwise 4.83%
       |     -> Entity Properties:
       |       -> Target: This Entity
@@ -354,7 +217,7 @@ ali:loot_table
       |             -> Amplifier: ≥ 1
       |         -> Entity Flags:
       |           -> Is Baby: False
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -369,7 +232,7 @@ ali:loot_table
       |           -> Y: 60 to 80
       |         -> Biome: Desert
       |       -> Offset: [X: 0, Y: 1, Z: 0]
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -381,7 +244,7 @@ ali:loot_table
       |     -> Time Check:
       |       -> Period: 24000
       |       -> Value: 0 to 12000
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -393,7 +256,7 @@ ali:loot_table
       |     -> Value Check:
       |       -> Provider: score(gametest; points)
       |       -> Range: ≥ 5
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -405,7 +268,7 @@ ali:loot_table
       |     -> Weather Check:
       |       -> Is Raining: True
       |       -> Is Thundering: False
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -418,7 +281,7 @@ ali:loot_table
       |       -> Block: Wheat Crops
       |       -> Properties:
       |         -> age: 7
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -430,7 +293,7 @@ ali:loot_table
       |     -> Damage Source Properties:
       |       -> Tags:
       |         -> Is: minecraft:is_fire
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -444,7 +307,7 @@ ali:loot_table
       |       -> Scores:
       |         -> kills
       |           -> Limit: ≥ 3
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -454,7 +317,7 @@ ali:loot_table
       |     -> Fortune III: 19.33%
       |   -> otherwise 4.83%
       |     -> Survives Explosion
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50%) × 10%
+      |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -463,7 +326,7 @@ ali:loot_table
       |     -> Fortune II: 19.33%
       |     -> Fortune III: 19.33%
       |   -> otherwise 9.5%
-      |     -> Looting LVL: ([10%][LVL] | 12% + 2% × (LVL − 100%) × 50% + 100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 10%
+      |     -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%) + [10%][LVL] | 12% + 2% × (LVL − 100%) × 50%) × 10%
       |     -> Looting I: 9.4%
       |     -> Looting II: 9.3%
       |     -> Looting III: 9.2%
@@ -480,6 +343,165 @@ ali:loot_table
       |     -> Fortune I: 20%
       |     -> Fortune II: 40%
       |     -> Fortune III: 40%
+    ali:item minecraft:orange_dye x1
+      | Chance:
+      |   -> 4.83%
+      |     -> Match Tool:
+      |       -> Item: Shears
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 6.23%
+      |     -> Killed by player
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 62.33%
+      |     -> Looting I: 7.48%
+      |     -> Looting II: 8.73%
+      |     -> Looting III: 9.97%
+      |     -> Fortune LVL: 10% × (30% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 15% × [10%; 20%; 40%][min(LVL; 2)] + 35% × (100% − [10%; 20%; 40%][min(LVL; 2)]) + 23.33% × [10%; 20%; 40%][min(LVL; 2)])
+      |     -> Fortune I: 5.97%
+      |     -> Fortune II: 5.43%
+      |     -> Fortune III: 5.43%
+      |   -> otherwise 4.83%
+      |     -> Entity Properties:
+      |       -> Target: This Entity
+      |       -> Predicate:
+      |         -> Entity Types:
+      |           -> Tag: minecraft:skeletons
+      |         -> Mob Effects:
+      |           -> Poison
+      |             -> Amplifier: ≥ 1
+      |         -> Entity Flags:
+      |           -> Is Baby: False
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Position:
+      |           -> Y: 60 to 80
+      |         -> Biome: Desert
+      |       -> Offset: [X: 0, Y: 1, Z: 0]
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Time Check:
+      |       -> Period: 24000
+      |       -> Value: 0 to 12000
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Value Check:
+      |       -> Provider: score(gametest; points)
+      |       -> Range: ≥ 5
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Weather Check:
+      |       -> Is Raining: True
+      |       -> Is Thundering: False
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Block State Property:
+      |       -> Block: Wheat Crops
+      |       -> Properties:
+      |         -> age: 7
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Damage Source Properties:
+      |       -> Tags:
+      |         -> Is: minecraft:is_fire
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Entity Scores:
+      |       -> Target: Attacker
+      |       -> Scores:
+      |         -> kills
+      |           -> Limit: ≥ 3
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 4.83%
+      |     -> Survives Explosion
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
+      |     -> Looting I: 5.8%
+      |     -> Looting II: 6.77%
+      |     -> Looting III: 7.73%
+      |     -> Fortune LVL: 10% × ((100% − [10%; 20%; 40%][min(LVL; 2)]) × 50% + [10%; 20%; 40%][min(LVL; 2)] × 33.33%)
+      |     -> Fortune I: 4.67%
+      |     -> Fortune II: 4.33%
+      |     -> Fortune III: 4.33%
+      |   -> otherwise 9.5%
+      |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 95%
+      |     -> Looting I: 11.4%
+      |     -> Looting II: 13.3%
+      |     -> Looting III: 15.2%
+      |     -> Fortune LVL: 10% × (100% − [10%; 20%; 40%][min(LVL; 2)] + [10%; 20%; 40%][min(LVL; 2)] × 50%)
+      |     -> Fortune I: 9%
+      |     -> Fortune II: 8%
+      |     -> Fortune III: 8%
+      | Count: 1
+      | ----- Predicates -----
+      | Random Chance With Enchanted Bonus:
+      |   -> Chance: 0.1
+      |     -> Looting LVL: [0.1][LVL] | 0.12 + 0.02 × (LVL − 1)
+      |     -> Looting I: 0.12
+      |     -> Looting II: 0.14
+      |     -> Looting III: 0.16
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

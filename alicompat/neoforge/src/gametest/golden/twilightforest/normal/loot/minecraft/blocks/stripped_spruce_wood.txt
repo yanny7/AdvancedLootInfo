@@ -12,6 +12,11 @@ ali:loot_table
         |   -> Item: Fiery Pickaxe
         | Survives Explosion
       ali:item minecraft:stripped_spruce_wood x1
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Item: Fiery Pickaxe
+        |   -> otherwise 100%
         | Count: 1
         | ----- Predicates -----
         | Survives Explosion

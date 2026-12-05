@@ -31,28 +31,20 @@ ali:entity_loot_table
       | Random Chance With Looting:
       |   -> Percent: 0.11
       |   -> Multiplier: 0.02
-  ali:item supplementaries:ash x1
-    | Chance: 15%
-    | Count: 1
-    | ----- Predicates -----
-    | Random Chance:
-    |   -> Probability: 0.15
-    | Inverted:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: supplementaries:ash_blacklist
-    | Entity Properties:
-    |   -> Target: This Entity
-    |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:alternatives
       | Selects only first successful entry
+      ali:item minecraft:nautilus_shell x1
+        | Count: 1
+        | ----- Predicates -----
+        | Entity Properties:
+        |   -> Target: This Entity
+        |   -> Predicate:
+        |     -> Entity Equipment:
+        |       -> Main Hand:
+        |         -> Item: Nautilus Shell
       ali:item minecraft:trident x1 {Damage:0}
         | Chance: 8.5%
         |   -> Looting LVL: 8.5% + LVL × 1%
@@ -103,12 +95,20 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: U[0%; 100%)
         |   -> Add: False
-      ali:item minecraft:nautilus_shell x1
-        | Count: 1
-        | ----- Predicates -----
-        | Entity Properties:
-        |   -> Target: This Entity
-        |   -> Predicate:
-        |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Nautilus Shell
+  ali:item supplementaries:ash x1
+    | Chance: 15%
+    | Count: 1
+    | ----- Predicates -----
+    | Random Chance:
+    |   -> Probability: 0.15
+    | Inverted:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Types:
+    |         -> Tag: supplementaries:ash_blacklist
+    | Entity Properties:
+    |   -> Target: This Entity
+    |   -> Predicate:
+    |     -> Entity Flags:
+    |       -> Is On Fire: True

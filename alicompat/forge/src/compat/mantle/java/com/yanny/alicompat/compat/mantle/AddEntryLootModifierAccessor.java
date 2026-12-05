@@ -1,25 +1,22 @@
 package com.yanny.alicompat.compat.mantle;
 
-import com.yanny.aci.api.NumberExpr;
-import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
+import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
 import com.yanny.alicompat.accessor.IGlobalLootModifierAccessor;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
-import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
 import slimeknights.mantle.loot.AddEntryLootModifier;
 
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 
@@ -41,14 +38,13 @@ public class AddEntryLootModifierAccessor extends BaseAccessor<AddEntryLootModif
         List<LootItemCondition> conditionList = Arrays.asList(conditions);
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, conditionList,
-                (page, c) -> Collections.singletonList(new IOperation.AddOperation((itemStack) -> true, getEntryNode(utils, c)))));
+                (page, c) -> List.of(new Modification.Add(NodeUtils.getProbability(utils, c), getEntryModel(utils, c)))));
     }
 
     @NotNull
-    private IDataNode getEntryNode(IServerUtils utils, List<LootItemCondition> conditions) {
-        List<TooltipNode> chanceConditions = new ArrayList<>();
-        NumberExpr sumWeight = utils.getEntryWeight(utils, entry, chanceConditions);
+    private LootModel.Table getEntryModel(IServerUtils utils, List<LootItemCondition> conditions) {
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(utils.expandEntry(utils, entry, Arrays.asList(functions), conditions)), (children) -> children.get(0));
 
-        return utils.getEntryFactory(utils, entry).create(utils, entry, NumberExpr.constant(1), sumWeight, chanceConditions, Arrays.asList(functions), conditions);
+        return new LootModel.Table(List.of(pool), (pools) -> pools.get(0));
     }
 }

@@ -59,27 +59,27 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1 {Damage:0}
+        | Chance: 32.5%
+        | Count: 1
+      ali:item minecraft:leather_chestplate x1 {Damage:0}
         | Chance: 17.5%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:leather_chestplate x1 {Damage:0}
-        | Chance: 50%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {Damage:0}
+        | Chance: 32.5%
+        | Count: 1
+      ali:item minecraft:iron_sword x1 {Damage:0}
         | Chance: 17.5%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 50%
-        | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
