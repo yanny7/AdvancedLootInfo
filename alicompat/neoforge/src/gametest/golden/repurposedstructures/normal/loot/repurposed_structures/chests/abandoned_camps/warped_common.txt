@@ -88,6 +88,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Basalt Abandoned Camp Map"}}
+      | Chance: 20%
       | Count: 1
       | ----- Predicates -----
       | Inverted:
@@ -116,6 +117,7 @@ ali:loot_table
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Crimson Abandoned Camp Map"}}
+      | Chance: 20%
       | Count: 1
       | ----- Predicates -----
       | Inverted:
@@ -144,6 +146,7 @@ ali:loot_table
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Nether Brick Abandoned Camp Map"}}
+      | Chance: 20%
       | Count: 1
       | ----- Predicates -----
       | Inverted:
@@ -172,6 +175,7 @@ ali:loot_table
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Soul Abandoned Camp Map"}}
+      | Chance: 20%
       | Count: 1
       | ----- Predicates -----
       | Inverted:
@@ -200,6 +204,7 @@ ali:loot_table
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Warped Abandoned Camp Map"}}
+      | Chance: 20%
       | Count: 1
       | ----- Predicates -----
       | Inverted:
@@ -1338,6 +1343,7 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.bamboo_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1365,6 +1371,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.cherry_grove_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1392,6 +1399,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.birch_forest_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1419,6 +1427,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.dappled_forest_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1446,6 +1455,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.flower_forest_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1473,6 +1483,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.pale_garden_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1500,6 +1511,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.swamp_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:
@@ -1527,6 +1539,7 @@ ali:loot_table
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.windswept_forest_camp_map"}}
+          | Chance: 12.5%
           | Count: 1
           | ----- Predicates -----
           | Inverted:

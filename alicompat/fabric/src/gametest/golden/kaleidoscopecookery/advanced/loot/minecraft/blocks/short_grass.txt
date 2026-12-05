@@ -32,37 +32,14 @@ ali:loot_table
     ali:empty
       | Drops nothing
       | Chance:
-      |   -> 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
-      |     -> Breaker Equipment:
-      |       -> Equipment Slot: Head
-      |       -> Items:
-      |         -> Tag: kaleidoscope_cookery:straw_hat
-      |   -> otherwise 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
-      |     -> Breaker Equipment:
-      |       -> Equipment Slot: Head
-      |       -> Items:
-      |         -> Tag: kaleidoscope_cookery:straw_hat
-      |   -> otherwise 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
-      |     -> Breaker Equipment:
-      |       -> Equipment Slot: Head
-      |       -> Items:
-      |         -> Tag: kaleidoscope_cookery:straw_hat
-      |   -> otherwise 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
+      |   -> 84.82%
       |     -> Breaker Equipment:
       |       -> Equipment Slot: Head
       |       -> Items:
       |         -> Tag: kaleidoscope_cookery:straw_hat
       |   -> otherwise 100%
     ali:item kaleidoscope_cookery:tomato_seed x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -81,7 +58,7 @@ ali:loot_table
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 2
     ali:item kaleidoscope_cookery:chili_seed x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -100,7 +77,7 @@ ali:loot_table
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 2
     ali:item kaleidoscope_cookery:lettuce_seed x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -119,7 +96,7 @@ ali:loot_table
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 2
     ali:item kaleidoscope_cookery:wild_rice x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -143,37 +120,14 @@ ali:loot_table
     ali:empty
       | Drops nothing
       | Chance:
-      |   -> 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
-      |     -> Breaker Equipment:
-      |       -> Equipment Slot: Head
-      |       -> Items:
-      |         -> Tag: kaleidoscope_cookery:straw_hat
-      |   -> otherwise 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
-      |     -> Breaker Equipment:
-      |       -> Equipment Slot: Head
-      |       -> Items:
-      |         -> Tag: kaleidoscope_cookery:straw_hat
-      |   -> otherwise 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
-      |     -> Breaker Equipment:
-      |       -> Equipment Slot: Head
-      |       -> Items:
-      |         -> Tag: kaleidoscope_cookery:straw_hat
-      |   -> otherwise 95.83%
-      |     -> Random Chance:
-      |       -> Chance: 0.13
+      |   -> 84.82%
       |     -> Breaker Equipment:
       |       -> Equipment Slot: Head
       |       -> Items:
       |         -> Tag: kaleidoscope_cookery:straw_hat
       |   -> otherwise 100%
     ali:item kaleidoscope_cookery:tomato_seed x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -192,7 +146,7 @@ ali:loot_table
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 2
     ali:item kaleidoscope_cookery:chili_seed x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -211,7 +165,7 @@ ali:loot_table
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 2
     ali:item kaleidoscope_cookery:lettuce_seed x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3
@@ -230,7 +184,7 @@ ali:loot_table
       |   -> Formula: minecraft:uniform_bonus_count
       |     -> Bonus Multiplier: 2
     ali:item kaleidoscope_cookery:wild_rice x1-7
-      | Chance: 4.17%
+      | Chance: 3.8%
       | Count: 1
       |   -> Fortune LVL: 1 + U[0; 2 × LVL]
       |   -> Fortune I: 1 to 3

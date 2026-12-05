@@ -1,3 +1,8 @@
+## []
+
+- Fixed drop chances of loot that other mods remove, replace or change behind a random chance
+- Loot tables that other mods add show their drop chance
+
 ## [1.4.0]
 
 - Added Snow! Real Magic! support on Fabric

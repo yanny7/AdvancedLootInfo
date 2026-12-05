@@ -5,7 +5,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item minecraft:poppy x1
       | Chance: 95%
-      |   -> Looting LVL: (10% + LVL × 1%) × 50% + 100% − (10% + LVL × 1%)
+      |   -> Looting LVL: 100% − (10% + LVL × 1%) + (10% + LVL × 1%) × 50%
       |   -> Looting I: 94.5%
       |   -> Looting II: 94%
       |   -> Looting III: 93.5%

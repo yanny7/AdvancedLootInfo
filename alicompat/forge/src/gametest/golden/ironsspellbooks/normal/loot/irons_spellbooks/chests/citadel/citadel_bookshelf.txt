@@ -72,5 +72,6 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 50%
       ali:missing
         | Loot Table: irons_spellbooks:chests/citadel/citadel_tomes

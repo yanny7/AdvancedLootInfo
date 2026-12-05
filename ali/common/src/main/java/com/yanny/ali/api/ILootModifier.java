@@ -11,7 +11,7 @@ public interface ILootModifier<T> {
     boolean predicate(T value);
 
     @NotNull
-    List<IOperation> getOperations();
+    List<Modification> getModifications();
 
     @NotNull
     IType<T> getType();

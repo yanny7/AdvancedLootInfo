@@ -66,10 +66,9 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
 
     // factories
-    private final ManagedRegistry<Class<?>, EntryFactory<?>> entryFactories = registerClassKeyed("entry factories", true, HashMap::new, BuiltInRegistries.LOOT_POOL_ENTRY_TYPE);
+    private final ManagedRegistry<Class<?>, EntryExpander<?>> entryExpanders = registerClassKeyed("entry expanders", true, HashMap::new, BuiltInRegistries.LOOT_POOL_ENTRY_TYPE);
     // converters
-    private final ManagedRegistry<Class<?>, NumberConverter<IServerUtils, LootPoolEntryContainer>> entryWeights = registerClassKeyed("entry weights", true, ClassKeyedMap::new, null);
-    private final ManagedRegistry<Class<?>, BiFunction<IServerUtils, LootPoolEntryContainer, List<LootPoolEntryContainer>>> entryChildren = registerClassKeyed("entry children", false, ClassKeyedMap::new, null);
+    private final ManagedRegistry<Class<?>, BiFunction<IServerUtils, LootItemCondition, Prob>> conditionProbabilities = registerClassKeyed("condition probabilities", false, HashMap::new, null);
     private final ManagedRegistry<Class<?>, NumberConverter<IServerUtils, ContextIntProvider>> contextIntConverters = registerClassKeyed("context int converters", true, HashMap::new, BuiltInRegistries.CONTEXT_INT_PROVIDER_TYPE);
     private final ManagedRegistry<Class<?>, NumberConverter<IServerUtils, ContextFloatProvider>> contextFloatConverters = registerClassKeyed("context float converters", true, HashMap::new, BuiltInRegistries.CONTEXT_FLOAT_PROVIDER_TYPE);
     private final ManagedRegistry<Class<?>, TriFunction<IServerUtils, LevelBasedValue, NumberExpr, NumberExpr>> levelBasedValueConverters = registerClassKeyed("level based value converters", true, HashMap::new, BuiltInRegistries.ENCHANTMENT_LEVEL_BASED_VALUE_TYPE);
@@ -87,7 +86,6 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     private final ManagedRegistry<Class<?>, BiFunction<IServerUtils, ConsumeEffect, TooltipBuilder>> consumeEffectTooltips = registerClassKeyed("consume effect tooltips", true, HashMap::new, BuiltInRegistries.CONSUME_EFFECT_TYPE);
     private final ManagedRegistry<Class<?>, BiFunction<IServerUtils, SlotSource, TooltipBuilder>> slotSourceTooltips = registerClassKeyed("slot source tooltips", true, HashMap::new, BuiltInRegistries.SLOT_SOURCE_TYPE);
     // modifiers
-    private final ManagedRegistry<Class<?>, NumberModifier<LootItemCondition>> chanceModifiers = registerClassKeyed("chance modifiers", false, HashMap::new, null);
     private final ManagedRegistry<Class<?>, NumberModifier<LootItemFunction>> countModifiers = registerClassKeyed("count modifiers", false, HashMap::new, null);
     private final ManagedRegistry<Class<?>, TriFunction<IServerUtils, LootItemFunction, ItemStack, ItemStack>> itemStackModifiers = registerClassKeyed("item stack modifiers", false, HashMap::new, null);
     // unwrappers
@@ -121,7 +119,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     public void clearData() {
         super.clearData();
         loggedOnce.clear();
-        NodeUtils.clearFailedOperations();
+        NodeUtils.clearFailedModifications();
         lootTableMap.clear();
         ingredientUnwrappers.clear();
         lootModifierGetters.clear();
@@ -153,18 +151,13 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     }
 
     @Override
-    public <T extends LootPoolEntryContainer> void registerEntry(Class<T> type, EntryFactory<T> entry) {
-        entryFactories.put(type, entry);
+    public <T extends LootPoolEntryContainer> void registerEntryExpander(Class<T> type, EntryExpander<T> expander) {
+        entryExpanders.put(type, expander);
     }
 
     @Override
-    public <T extends LootPoolEntryContainer> void registerEntryWeight(Class<T> type, NumberConverter<IServerUtils, T> weight) {
-        entryWeights.put(type, (u, e, c) -> weight.convert(u, type.cast(e), c));
-    }
-
-    @Override
-    public <T extends LootPoolEntryContainer> void registerEntryChildren(Class<T> type, BiFunction<IServerUtils, T, List<LootPoolEntryContainer>> children) {
-        entryChildren.put(type, (u, e) -> children.apply(u, type.cast(e)));
+    public <T extends LootItemCondition> void registerConditionProbability(Class<T> type, BiFunction<IServerUtils, T, Prob> probability) {
+        conditionProbabilities.put(type, (u, c) -> probability.apply(u, type.cast(c)));
     }
 
     @Override
@@ -237,11 +230,6 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     @Override
     public <T extends LootItemFunction> void registerCountModifier(Class<T> type, NumberModifier<T> modifier) {
         countModifiers.put(type, (u, f, v, c) -> modifier.apply(u, type.cast(f), v, c));
-    }
-
-    @Override
-    public <T extends LootItemCondition> void registerChanceModifier(Class<T> type, NumberModifier<T> modifier) {
-        chanceModifiers.put(type, (u, c, v, l) -> modifier.apply(u, type.cast(c), v, l));
     }
 
     @Override
@@ -326,31 +314,29 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
 
     @NotNull
     @Override
-    public <T extends LootPoolEntryContainer> EntryFactory<T> getEntryFactory(IServerUtils utils, T type) {
-        EntryFactory<T> missing = (u, e, c, s, l, f, o) -> new MissingNode(MissingTooltipUtils.getMissingEntryTooltip(u, e).build());
+    public <T extends LootPoolEntryContainer> LootModel expandEntry(IServerUtils utils, T entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        Supplier<LootModel> missing = () -> NodeUtils.getMissingModel(utils, entry, functions, conditions);
 
         //noinspection unchecked
-        return entryFactories.get(type.getClass())
-                .<EntryFactory<T>>map((factory) -> (u, e, c, s, l, f, o) -> guarded("entry", e, () -> ((EntryFactory<T>) factory).create(u, e, c, s, l, f, o), () -> missing.create(u, e, c, s, l, f, o)))
-                .orElse(missing);
+        return entryExpanders.get(entry.getClass())
+                .map((expander) -> guarded("entry", entry, () -> ((EntryExpander<T>) expander).expand(utils, entry, functions, conditions), missing))
+                .orElseGet(missing);
     }
 
     @NotNull
     @Override
-    public <T extends LootPoolEntryContainer> NumberExpr getEntryWeight(IServerUtils utils, T entry, List<TooltipNode> conditions) {
-        if (entryWeights.get(entry.getClass()).isEmpty()) {
-            return NumberExpr.constant(0);
+    public <T extends LootItemCondition> Prob getConditionProbability(IServerUtils utils, T condition) {
+        List<LootItemCondition> leaves = unwrapCondition(utils, condition);
+
+        if (leaves.size() != 1 || leaves.get(0) != condition) {
+            return Prob.and(leaves.stream().map((c) -> getConditionProbability(utils, c)).toList());
         }
 
-        return NumberConverters.convert(getModId(), entryWeights, utils, entry, conditions, (e) -> String.valueOf(BuiltInRegistries.LOOT_POOL_ENTRY_TYPE.getKey(e.codec())));
-    }
+        Supplier<Prob> atom = () -> Prob.atom(utils.getConditionTooltip(utils, condition).build());
 
-    @NotNull
-    @Override
-    public <T extends LootPoolEntryContainer> List<LootPoolEntryContainer> getEntryChildren(IServerUtils utils, T entry) {
-        return entryChildren.get(entry.getClass())
-                .map((c) -> guarded("entry children", entry, () -> c.apply(utils, entry), List::<LootPoolEntryContainer>of))
-                .orElseGet(List::of);
+        return conditionProbabilities.get(condition.getClass())
+                .map((p) -> guarded("condition probability", condition, () -> p.apply(utils, condition), atom))
+                .orElseGet(atom);
     }
 
     @NotNull
@@ -477,29 +463,6 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
                     String id = String.valueOf(BuiltInRegistries.LOOT_FUNCTION_TYPE.getKey(f.codec()));
 
                     LOGGER.warn("Failed to apply count modifier {}: {}", id, e.getMessage(), e);
-                    result = NumberExpr.opaque(id);
-                }
-            }
-        }
-
-        return result;
-    }
-
-    @Override
-    @NotNull
-    public <T extends LootItemCondition> NumberExpr applyChanceModifier(IServerUtils utils, T condition, NumberExpr chance, List<TooltipNode> conditions) {
-        NumberExpr result = chance;
-
-        for (LootItemCondition c : unwrapCondition(utils, condition)) {
-            Optional<NumberModifier<LootItemCondition>> modifier = chanceModifiers.get(c.getClass());
-
-            if (modifier.isPresent()) {
-                try {
-                    result = modifier.get().apply(utils, c, result, conditions);
-                } catch (Throwable e) {
-                    String id = String.valueOf(BuiltInRegistries.LOOT_CONDITION_TYPE.getKey(c.codec()));
-
-                    LOGGER.warn("Failed to apply chance modifier {}: {}", id, e.getMessage(), e);
                     result = NumberExpr.opaque(id);
                 }
             }
@@ -652,12 +615,16 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
                 .orElse(null);
     }
 
-    public IDataNode parseTable(List<IOperation> operations, LootTable lootTable) {
-        return NodeUtils.getLootTableNode(operations, this, lootTable, 1, Collections.emptyList(), Collections.emptyList());
+    public IDataNode parseTable(LootTable lootTable) {
+        return NodeUtils.getLootTableNode(this, lootTable, Collections.emptyList(), Collections.emptyList());
     }
 
-    public IDataNode parseTable(List<IOperation> operations) {
-        return NodeUtils.getLootTableNode(operations);
+    public IDataNode parseTable(LootModel.Table model, List<Modification> modifications) {
+        return NodeUtils.getLootTableNode(this, model, modifications);
+    }
+
+    public IDataNode parseTable(List<Modification> modifications) {
+        return NodeUtils.getLootTableNode(this, modifications);
     }
 
     public TradeNode parseTrade(Identifier traderId, Trades trades) {

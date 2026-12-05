@@ -2,12 +2,16 @@ package com.yanny.ali.datagen;
 
 import com.google.gson.JsonElement;
 import com.mojang.serialization.JsonOps;
+import net.minecraft.advancements.predicates.DataComponentMatchers;
 import net.minecraft.advancements.predicates.ItemPredicate;
 import net.minecraft.advancements.predicates.NbtPredicate;
 import net.minecraft.advancements.predicates.entity.EntityEquipmentPredicate;
 import net.minecraft.advancements.predicates.entity.EntityPredicate;
 import net.minecraft.advancements.predicates.entity.EntityTypePredicate;
+import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.component.predicates.DataComponentPredicates;
+import net.minecraft.core.component.predicates.PotionsPredicate;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
@@ -18,6 +22,7 @@ import net.minecraft.resources.RegistryOps;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.Potion;
 import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -249,10 +254,10 @@ public class FakeLootProvider implements DataProvider {
         registerLoot(map, "entities/witch",
                 LootTable.lootTable().withPool(
                         LootPool.lootPool().add(AlternativesEntry.alternatives(
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.HEALING)),
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.FIRE_RESISTANCE)),
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.SWIFTNESS)),
-                                addEquippedItem(provider, Items.POTION, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(Potions.WATER_BREATHING))
+                                addEquippedPotion(provider, Potions.HEALING),
+                                addEquippedPotion(provider, Potions.FIRE_RESISTANCE),
+                                addEquippedPotion(provider, Potions.SWIFTNESS),
+                                addEquippedPotion(provider, Potions.WATER_BREATHING)
                         ))
                 )
         );
@@ -382,9 +387,20 @@ public class FakeLootProvider implements DataProvider {
     }
 
     @NotNull
-    private static UniformContainerBase.Builder<?> addEquippedItem(HolderLookup.Provider provider, ItemLike item, EquipmentSlot slot) {
-        ItemPredicate.Builder predicate = ItemPredicate.Builder.item().of(provider.lookupOrThrow(Registries.ITEM), item);
+    private static UniformContainerBase.Builder<?> addEquippedPotion(HolderLookup.Provider provider, Holder<Potion> potion) {
+        ItemPredicate.Builder predicate = ItemPredicate.Builder.item().of(provider.lookupOrThrow(Registries.ITEM), Items.POTION)
+                .withComponents(DataComponentMatchers.Builder.components().partial(DataComponentPredicates.POTIONS, PotionsPredicate.ofPotion(potion)).build());
 
+        return addEquippedItem(provider, Items.POTION, predicate, EquipmentSlot.MAINHAND).apply(SetPotionFunction.setPotion(potion));
+    }
+
+    @NotNull
+    private static UniformContainerBase.Builder<?> addEquippedItem(HolderLookup.Provider provider, ItemLike item, EquipmentSlot slot) {
+        return addEquippedItem(provider, item, ItemPredicate.Builder.item().of(provider.lookupOrThrow(Registries.ITEM), item), slot);
+    }
+
+    @NotNull
+    private static UniformContainerBase.Builder<?> addEquippedItem(HolderLookup.Provider provider, ItemLike item, ItemPredicate.Builder predicate, EquipmentSlot slot) {
         return addItem(provider, item).when(
                 LootItemEntityPropertyCondition.hasProperties(
                         LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity().equipment(

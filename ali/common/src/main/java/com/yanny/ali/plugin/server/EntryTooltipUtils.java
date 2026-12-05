@@ -2,6 +2,7 @@ package com.yanny.ali.plugin.server;
 
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import net.minecraft.world.item.slot.SlotSource;
 import net.minecraft.world.level.storage.loot.entries.*;

@@ -26,7 +26,12 @@
                     "predicate": {
                       "minecraft:equipment": {
                         "mainhand": {
-                          "items": "minecraft:potion"
+                          "items": "minecraft:potion",
+                          "predicates": {
+                            "minecraft:potion_contents": {
+                              "potions": "minecraft:healing"
+                            }
+                          }
                         }
                       }
                     }
@@ -60,7 +65,12 @@
                     "predicate": {
                       "minecraft:equipment": {
                         "mainhand": {
-                          "items": "minecraft:potion"
+                          "items": "minecraft:potion",
+                          "predicates": {
+                            "minecraft:potion_contents": {
+                              "potions": "minecraft:fire_resistance"
+                            }
+                          }
                         }
                       }
                     }
@@ -94,7 +104,12 @@
                     "predicate": {
                       "minecraft:equipment": {
                         "mainhand": {
-                          "items": "minecraft:potion"
+                          "items": "minecraft:potion",
+                          "predicates": {
+                            "minecraft:potion_contents": {
+                              "potions": "minecraft:swiftness"
+                            }
+                          }
                         }
                       }
                     }
@@ -128,7 +143,12 @@
                     "predicate": {
                       "minecraft:equipment": {
                         "mainhand": {
-                          "items": "minecraft:potion"
+                          "items": "minecraft:potion",
+                          "predicates": {
+                            "minecraft:potion_contents": {
+                              "potions": "minecraft:water_breathing"
+                            }
+                          }
                         }
                       }
                     }

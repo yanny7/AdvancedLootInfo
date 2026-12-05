@@ -15,7 +15,7 @@ import com.yanny.ali.api.ListNode;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.resources.Identifier;

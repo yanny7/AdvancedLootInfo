@@ -17,6 +17,8 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1
     ali:item #minecraft:creeper_drop_music_discs x1
+      | Chance: 100%
+      | Chance per item: 8.33%
       | Count: 1
       | ----- Predicates -----
       | Entity Properties:
@@ -24,17 +26,6 @@ ali:entity_loot_table
       |   -> Predicate:
       |     -> Entity Types:
       |       -> Tag: minecraft:skeletons
-  ali:item minecraft:creeper_head x1
-    | Chance: 25%
-    | Count: 1
-    | ----- Predicates -----
-    | Entity Properties:
-    |   -> Target: Attacker
-    |   -> Predicate:
-    |     -> Equipment:
-    |       -> Main Hand:
-    |         -> Items:
-    |           -> Tag: Iesnium Knives
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -46,3 +37,14 @@ ali:entity_loot_table
       |   -> Predicate:
       |     -> Entity Type: Creeper
       |     -> Nbt: {powered:1b}
+  ali:item minecraft:creeper_head x1
+    | Chance: 25%
+    | Count: 1
+    | ----- Predicates -----
+    | Entity Properties:
+    |   -> Target: Attacker
+    |   -> Predicate:
+    |     -> Equipment:
+    |       -> Main Hand:
+    |         -> Items:
+    |           -> Tag: Iesnium Knives

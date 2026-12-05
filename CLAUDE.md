@@ -142,6 +142,7 @@ Run all tests (JUnit 5 via `junit-platform-suite`, in `common` modules only — 
 ./gradlew :aci:common:test
 ./gradlew :ali:common:test
 ./gradlew :awi:common:test
+./gradlew :alicompat:common:test
 ```
 
 `ali:common` and `awi:common` declare `includeEngines 'junit-platform-suite'`, so **only `@Suite` classes are runnable there** — a `--tests` filter naming an individual test class matches nothing and fails the task with `No tests found for given includes`. Narrow to the suite instead, and use the IDE (which runs the JUnit engine directly) to execute a single class:

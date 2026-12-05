@@ -13,7 +13,7 @@ ali:loot_table
       |       -> Level: ≥ 1
       | ----- Modifiers -----
       | Explosion Decay
-      | Double Drops:
+      | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -28,7 +28,7 @@ ali:loot_table
       |         -> Level: ≥ 1
       | ----- Modifiers -----
       | Explosion Decay
-      | Double Drops:
+      | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -57,4 +57,4 @@ ali:loot_table
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:ore_drops
       | Explosion Decay
-      | Double Drops:
+      | Double Drops

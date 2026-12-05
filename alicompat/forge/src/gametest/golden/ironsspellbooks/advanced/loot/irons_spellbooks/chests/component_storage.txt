@@ -13,6 +13,7 @@ ali:loot_table
           | Rolls: 1
           ali:item #irons_spellbooks:lootable_focus x1-5
             | Chance: 66.67%
+            | Chance per item: 9.52%
             | Count: max(0; U[1; 5])
             | ----- Modifiers -----
             | Set Count:

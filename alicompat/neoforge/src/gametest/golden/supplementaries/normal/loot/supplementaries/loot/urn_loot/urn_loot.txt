@@ -18,31 +18,24 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item supplementaries:ash x2-8
-            | Chance: 32.73%
-            |   -> Bad Luck: 34.09%
-            |   -> Luck 1: 30%
-            |   -> Luck 2: 27.27%
-            |   -> Luck 3: 24.55%
-            |   -> Luck 4: 21.82%
+            | Chance: 29.03%
+            |   -> Bad Luck: 30.24%
+            |   -> Luck 1: 26.61%
+            |   -> Luck 2: 24.19%
+            |   -> Luck 3: 21.77%
+            |   -> Luck 4: 19.35%
             | Count: 2 to 8
             | ----- Predicates -----
             | Data Conditions
           ali:item minecraft:bone x2-6
             | Chance:
-            |   -> 16.36%
+            |   -> 14.52%
             |     -> Data Conditions
-            |     -> Bad Luck: 17.05%
-            |     -> Luck 1: 15%
-            |     -> Luck 2: 13.64%
-            |     -> Luck 3: 12.27%
-            |     -> Luck 4: 10.91%
-            |   -> otherwise 28.13%
-            |     -> Data Conditions
-            |     -> Bad Luck: 29.3%
-            |     -> Luck 1: 25.78%
-            |     -> Luck 2: 23.44%
-            |     -> Luck 3: 21.09%
-            |     -> Luck 4: 18.75%
+            |     -> Bad Luck: 15.12%
+            |     -> Luck 1: 13.31%
+            |     -> Luck 2: 12.1%
+            |     -> Luck 3: 10.89%
+            |     -> Luck 4: 9.68%
             |   -> otherwise 36%
             |     -> Bad Luck: 37.5%
             |     -> Luck 1: 33%
@@ -52,20 +45,13 @@ ali:loot_table
             | Count: 2 to 6
           ali:item minecraft:torch x4-12
             | Chance:
-            |   -> 10.91%
+            |   -> 9.68%
             |     -> Data Conditions
-            |     -> Bad Luck: 11.36%
-            |     -> Luck 1: 10%
-            |     -> Luck 2: 9.09%
-            |     -> Luck 3: 8.18%
-            |     -> Luck 4: 7.27%
-            |   -> otherwise 18.75%
-            |     -> Data Conditions
-            |     -> Bad Luck: 19.53%
-            |     -> Luck 1: 17.19%
-            |     -> Luck 2: 15.63%
-            |     -> Luck 3: 14.06%
-            |     -> Luck 4: 12.5%
+            |     -> Bad Luck: 10.08%
+            |     -> Luck 1: 8.87%
+            |     -> Luck 2: 8.06%
+            |     -> Luck 3: 7.26%
+            |     -> Luck 4: 6.45%
             |   -> otherwise 24%
             |     -> Bad Luck: 25%
             |     -> Luck 1: 22%
@@ -74,12 +60,12 @@ ali:loot_table
             |     -> Luck 4: 16%
             | Count: 4 to 12
           ali:item supplementaries:flax_seeds x1-2
-            | Chance: 13.13%
-            |   -> Bad Luck: 13.67%
-            |   -> Luck 1: 12.03%
-            |   -> Luck 2: 10.94%
-            |   -> Luck 3: 9.84%
-            |   -> Luck 4: 8.75%
+            | Chance: 6.77%
+            |   -> Bad Luck: 7.06%
+            |   -> Luck 1: 6.21%
+            |   -> Luck 2: 5.65%
+            |   -> Luck 3: 5.08%
+            |   -> Luck 4: 4.52%
             | Count: 1 to 2
             | ----- Predicates -----
             | Data Conditions
@@ -99,27 +85,13 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:emerald x2-6
             | Chance:
-            |   -> 8.14%
+            |   -> 6.08%
             |     -> Data Conditions
-            |     -> Bad Luck: 8.31%
-            |     -> Luck 1: 7.63%
-            |     -> Luck 2: 7.12%
-            |     -> Luck 3: 6.61%
-            |     -> Luck 4: 6.1%
-            |   -> otherwise 8.14%
-            |     -> Data Conditions
-            |     -> Bad Luck: 8.31%
-            |     -> Luck 1: 7.63%
-            |     -> Luck 2: 7.12%
-            |     -> Luck 3: 6.61%
-            |     -> Luck 4: 6.1%
-            |   -> otherwise 8.14%
-            |     -> Data Conditions
-            |     -> Bad Luck: 8.31%
-            |     -> Luck 1: 7.63%
-            |     -> Luck 2: 7.12%
-            |     -> Luck 3: 6.61%
-            |     -> Luck 4: 6.1%
+            |     -> Bad Luck: 6.21%
+            |     -> Luck 1: 5.7%
+            |     -> Luck 2: 5.32%
+            |     -> Luck 3: 4.94%
+            |     -> Luck 4: 4.56%
             |   -> otherwise 9.8%
             |     -> Bad Luck: 10.01%
             |     -> Luck 1: 9.18%
@@ -129,27 +101,13 @@ ali:loot_table
             | Count: 2 to 6
           ali:item minecraft:iron_nugget x8-32
             | Chance:
-            |   -> 5.42%
+            |   -> 4.05%
             |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
+            |     -> Bad Luck: 4.14%
+            |     -> Luck 1: 3.8%
+            |     -> Luck 2: 3.54%
+            |     -> Luck 3: 3.29%
+            |     -> Luck 4: 3.04%
             |   -> otherwise 6.53%
             |     -> Bad Luck: 6.67%
             |     -> Luck 1: 6.12%
@@ -159,27 +117,13 @@ ali:loot_table
             | Count: 8 to 32
           ali:item minecraft:gold_nugget x8-32
             | Chance:
-            |   -> 5.42%
+            |   -> 4.05%
             |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
+            |     -> Bad Luck: 4.14%
+            |     -> Luck 1: 3.8%
+            |     -> Luck 2: 3.54%
+            |     -> Luck 3: 3.29%
+            |     -> Luck 4: 3.04%
             |   -> otherwise 6.53%
             |     -> Bad Luck: 6.67%
             |     -> Luck 1: 6.12%
@@ -189,27 +133,13 @@ ali:loot_table
             | Count: 8 to 32
           ali:item minecraft:bone x2-4
             | Chance:
-            |   -> 5.42%
+            |   -> 4.05%
             |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
+            |     -> Bad Luck: 4.14%
+            |     -> Luck 1: 3.8%
+            |     -> Luck 2: 3.54%
+            |     -> Luck 3: 3.29%
+            |     -> Luck 4: 3.04%
             |   -> otherwise 6.53%
             |     -> Bad Luck: 6.67%
             |     -> Luck 1: 6.12%
@@ -218,58 +148,44 @@ ali:loot_table
             |     -> Luck 4: 4.9%
             | Count: 2 to 4
           ali:item supplementaries:ash x2-6
-            | Chance: 5.42%
-            |   -> Bad Luck: 5.54%
-            |   -> Luck 1: 5.08%
-            |   -> Luck 2: 4.75%
-            |   -> Luck 3: 4.41%
-            |   -> Luck 4: 4.07%
+            | Chance: 4.05%
+            |   -> Bad Luck: 4.14%
+            |   -> Luck 1: 3.8%
+            |   -> Luck 2: 3.54%
+            |   -> Luck 3: 3.29%
+            |   -> Luck 4: 3.04%
             | Count: 2 to 6
             | ----- Predicates -----
             | Data Conditions
           ali:item supplementaries:flax_seeds x1-4
-            | Chance: 5.42%
-            |   -> Bad Luck: 5.54%
-            |   -> Luck 1: 5.08%
-            |   -> Luck 2: 4.75%
-            |   -> Luck 3: 4.41%
-            |   -> Luck 4: 4.07%
+            | Chance: 4.05%
+            |   -> Bad Luck: 4.14%
+            |   -> Luck 1: 3.8%
+            |   -> Luck 2: 3.54%
+            |   -> Luck 3: 3.29%
+            |   -> Luck 4: 3.04%
             | Count: 1 to 4
             | ----- Predicates -----
             | Data Conditions
           ali:item supplementaries:antique_ink x1-3
-            | Chance: 5.42%
-            |   -> Bad Luck: 5.54%
-            |   -> Luck 1: 5.08%
-            |   -> Luck 2: 4.75%
-            |   -> Luck 3: 4.41%
-            |   -> Luck 4: 4.07%
+            | Chance: 4.05%
+            |   -> Bad Luck: 4.14%
+            |   -> Luck 1: 3.8%
+            |   -> Luck 2: 3.54%
+            |   -> Luck 3: 3.29%
+            |   -> Luck 4: 3.04%
             | Count: 1 to 3
             | ----- Predicates -----
             | Data Conditions
           ali:item minecraft:skeleton_skull x1
             | Chance:
-            |   -> 1.08%
+            |   -> 0.81%
             |     -> Data Conditions
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
+            |     -> Bad Luck: 0.83%
+            |     -> Luck 1: 0.76%
+            |     -> Luck 2: 0.71%
+            |     -> Luck 3: 0.66%
+            |     -> Luck 4: 0.61%
             |   -> otherwise 1.31%
             |     -> Bad Luck: 1.33%
             |     -> Luck 1: 1.22%
@@ -279,27 +195,13 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:zombie_head x1
             | Chance:
-            |   -> 1.08%
+            |   -> 0.81%
             |     -> Data Conditions
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
+            |     -> Bad Luck: 0.83%
+            |     -> Luck 1: 0.76%
+            |     -> Luck 2: 0.71%
+            |     -> Luck 3: 0.66%
+            |     -> Luck 4: 0.61%
             |   -> otherwise 1.31%
             |     -> Bad Luck: 1.33%
             |     -> Luck 1: 1.22%

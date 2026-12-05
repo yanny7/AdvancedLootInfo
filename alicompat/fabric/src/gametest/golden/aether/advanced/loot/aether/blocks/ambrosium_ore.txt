@@ -14,7 +14,7 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
         | ----- Modifiers -----
-        | Double Drops:
+        | Double Drops
       ali:item aether:ambrosium_shard x1-4
         | Count: max(1; U[0; 1])
         |   -> Fortune LVL: max(1; U[0; LVL + 1])
@@ -27,4 +27,4 @@ ali:loot_table
         |   -> Enchantment: Fortune
         |   -> Formula: minecraft:ore_drops
         | Explosion Decay
-        | Double Drops:
+        | Double Drops

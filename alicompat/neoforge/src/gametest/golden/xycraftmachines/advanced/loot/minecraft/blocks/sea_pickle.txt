@@ -43,6 +43,13 @@ ali:loot_table
         |         -> pickles: 4
         | Explosion Decay
       ali:item minecraft:sea_pickle x1-4
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Components:
+        |         -> Expected Components:
+        |           -> xycraft_machines:auto_smelt
+        |   -> otherwise 100%
         | Count:
         |   -> 4
         |     -> Block State Property:

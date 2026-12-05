@@ -35,7 +35,7 @@ ali:loot_table
       | Count: 4 to 16
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -58,7 +58,7 @@ ali:loot_table
             | Count: 8 to 40
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -75,7 +75,7 @@ ali:loot_table
             | Count: 6 to 16
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -104,7 +104,7 @@ ali:loot_table
             | Count: 2 to 8
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -133,7 +133,7 @@ ali:loot_table
             | Count: 4 to 16
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -150,7 +150,7 @@ ali:loot_table
             | Count: 1 to 4
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -179,7 +179,7 @@ ali:loot_table
             | Count: 2 to 12
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -205,7 +205,7 @@ ali:loot_table
             | Count: 1 to 4
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -219,7 +219,7 @@ ali:loot_table
             | Count: 16 to 64
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -239,7 +239,7 @@ ali:loot_table
             | Count: 2 to 5
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

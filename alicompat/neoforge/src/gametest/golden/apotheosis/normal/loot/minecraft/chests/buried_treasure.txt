@@ -35,33 +35,33 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1
-        | Chance: 11.67%
+        | Chance: 21.67%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:leather_chestplate x1
-        | Chance: 33.33%
+        | Chance: 11.67%
         | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:iron_sword x1
+        | Chance: 21.67%
+        | Count: 1
       ali:item minecraft:iron_sword x1
         | Chance: 11.67%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_sword x1
-        | Chance: 33.33%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:iron_spear x1
+        | Chance: 21.67%
+        | Count: 1
       ali:item minecraft:iron_spear x1
         | Chance: 11.67%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_spear x1
-        | Chance: 33.33%
-        | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 2

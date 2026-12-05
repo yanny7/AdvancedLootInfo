@@ -1,5 +1,6 @@
 {
   "ali.description.chance": "Chance: %s",
+  "ali.description.chance_per_item": "Chance per item: %s",
   "ali.description.configured_loot": "Assigned to the mob by configuration",
   "ali.description.count": "Count: %s",
   "ali.description.plugin_loot": "Assigned to the mob by a mod",

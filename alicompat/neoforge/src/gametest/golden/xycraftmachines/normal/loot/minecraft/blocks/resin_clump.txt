@@ -63,6 +63,13 @@ ali:loot_table
         |         -> east: true
         | Explosion Decay
       ali:item minecraft:resin_clump x0-6
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Components:
+        |         -> Expected Components:
+        |           -> xycraft_machines:auto_smelt
+        |   -> otherwise 100%
         | Count: 0 to 6
         |   -> Block State Property:
         |     -> Block: Resin Clump

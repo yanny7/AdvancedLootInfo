@@ -23,7 +23,7 @@ import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.nodes.MissingNode;
 import com.yanny.ali.plugin.common.trades.ItemsToItemsNode;
 import com.yanny.ali.plugin.common.trades.TradeUtils;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.Utils;

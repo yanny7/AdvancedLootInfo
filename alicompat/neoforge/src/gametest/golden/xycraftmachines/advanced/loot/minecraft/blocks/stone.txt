@@ -21,6 +21,13 @@ ali:loot_table
           |         -> Enchantment: Silk Touch
           |         -> Level: ≥ 1
         ali:item minecraft:stone x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Components:
+          |         -> Expected Components:
+          |           -> xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:
@@ -40,6 +47,13 @@ ali:loot_table
           |       -> xycraft_machines:auto_smelt
           | Survives Explosion
         ali:item minecraft:cobblestone x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Components:
+          |         -> Expected Components:
+          |           -> xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

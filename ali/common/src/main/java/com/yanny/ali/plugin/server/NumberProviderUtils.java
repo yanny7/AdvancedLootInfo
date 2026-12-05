@@ -17,11 +17,9 @@ import net.minecraft.world.attribute.EnvironmentAttribute;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.providers.number.*;
-import net.minecraft.world.level.storage.loot.providers.number.floats.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.score.ContextScoreboardNameProvider;
 import net.minecraft.world.level.storage.loot.providers.score.FixedScoreboardNameProvider;
 import net.minecraft.world.level.storage.loot.providers.score.ScoreboardNameProvider;
-import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.ArrayList;
@@ -70,22 +68,44 @@ public class NumberProviderUtils {
         NumberExpr onTrue = convert(utils, provider.onTrue(), converter, conditions);
         NumberExpr onFalse = convert(utils, provider.onFalse(), converter, conditions);
 
-        if (provider.condition().isBound() && provider.condition().value() instanceof LootItemRandomChanceCondition(Holder<?> chance)
-                && chance.isBound() && chance.value() instanceof ConstantValue(float probability)) {
-            if (probability >= 1) {
-                return onTrue;
-            } else if (probability <= 0) {
-                return onFalse;
-            }
+        double probability = getConstantProbability(utils, provider.condition());
 
-            return NumberExpr.weighted(List.of(new NumberExpr.WeightedEntry(probability, onTrue), new NumberExpr.WeightedEntry(1 - probability, onFalse)));
+        if (Double.isNaN(probability)) {
+            return NumberExpr.cond(List.of(branch(utils, provider.condition(), onTrue, conditions)), onFalse);
+        } else if (probability >= 1) {
+            return onTrue;
+        } else if (probability <= 0) {
+            return onFalse;
         }
 
-        return NumberExpr.cond(List.of(branch(utils, provider.condition(), onTrue, conditions)), onFalse);
+        return NumberExpr.weighted(List.of(new NumberExpr.WeightedEntry(probability, onTrue), new NumberExpr.WeightedEntry(1 - probability, onFalse)));
     }
 
     @NotNull
     public static <T> NumberExpr dispatcher(IServerUtils utils, DispatcherProvider<?> provider, List<TooltipNode> conditions, NumberConverter<IServerUtils, Holder<T>> converter) {
+        List<Double> probabilities = provider.cases().stream().map((c) -> getConstantProbability(utils, c.condition())).toList();
+
+        if (probabilities.stream().noneMatch((p) -> Double.isNaN(p))) {
+            List<NumberExpr.WeightedEntry> entries = new ArrayList<>();
+            double reached = 1;
+
+            for (int i = 0; i < probabilities.size() && reached > 0; i++) {
+                double probability = Math.min(Math.max(probabilities.get(i), 0), 1);
+
+                if (probability > 0) {
+                    entries.add(new NumberExpr.WeightedEntry(reached * probability, convert(utils, provider.cases().get(i).value(), converter, conditions)));
+                }
+
+                reached *= 1 - probability;
+            }
+
+            if (reached > 0) {
+                entries.add(new NumberExpr.WeightedEntry(reached, convert(utils, provider.defaultValue(), converter, conditions)));
+            }
+
+            return entries.size() == 1 ? entries.getFirst().value() : NumberExpr.weighted(entries);
+        }
+
         List<NumberExpr.Branch> branches = new ArrayList<>();
 
         for (DispatcherProvider.Case<?> aCase : provider.cases()) {
@@ -137,6 +157,10 @@ public class NumberProviderUtils {
     public static NumberExpr environmentAttribute(EnvironmentAttribute<?> attribute) {
         return new NumberExpr.Var(TooltipUtils.ENVIRONMENT_ATTRIBUTE, List.of(NumberText.str(String.valueOf(BuiltInRegistries.ENVIRONMENT_ATTRIBUTE.getKey(attribute)))),
                 Double.NEGATIVE_INFINITY, Double.POSITIVE_INFINITY);
+    }
+
+    private static double getConstantProbability(IServerUtils utils, Holder<LootItemCondition> condition) {
+        return condition.isBound() ? ConditionProbabilityUtils.getConstantProbability(utils.getConditionProbability(utils, condition.value())) : Double.NaN;
     }
 
     @NotNull

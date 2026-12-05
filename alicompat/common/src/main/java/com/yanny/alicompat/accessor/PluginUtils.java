@@ -22,13 +22,13 @@ import java.util.function.Function;
 public class PluginUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
 
-    public static <U extends LootPoolEntryContainer, T extends BaseAccessor<?> & IEntry> void registerEntry(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
+    public static <U extends LootPoolEntryContainer, T extends BaseAccessor<?> & IEntryExpander> void registerEntryExpander(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
         if (isValid(clazz, targetClass)) {
-            registry.registerEntry(targetClass, (u, e, r, w, l, f, c) -> ReflectionUtils.copyClassData(clazz, e, targetClass).create(u, r, w, l, f, c));
+            registry.registerEntryExpander(targetClass, (u, e, f, c) -> ReflectionUtils.copyClassData(clazz, e, targetClass).expand(u, f, c));
         }
     }
 
-    public static <T extends BaseAccessor<?> & IEntry> void registerEntry(IServerRegistry registry, Class<T> clazz) {
+    public static <T extends BaseAccessor<?> & IEntryExpander> void registerEntryExpander(IServerRegistry registry, Class<T> clazz) {
         ClassAccessor classAnnotation = clazz.getAnnotation(ClassAccessor.class);
 
         if (classAnnotation != null) {
@@ -36,17 +36,17 @@ public class PluginUtils {
                 //noinspection unchecked
                 Class<LootPoolEntryContainer> entryClass = (Class<LootPoolEntryContainer>) Class.forName(classAnnotation.value());
                 ReflectionUtils.validate(clazz, entryClass);
-                registry.registerEntry(entryClass, (u, e, r, w, l, f, c) -> ReflectionUtils.copyClassData(clazz, e).create(u, r, w, l, f, c));
+                registry.registerEntryExpander(entryClass, (u, e, f, c) -> ReflectionUtils.copyClassData(clazz, e).expand(u, f, c));
             } catch (Throwable e) {
-                LOGGER.warn("Failed to register entry for {} with error {}", classAnnotation.value(), e.getMessage(), e);
+                LOGGER.warn("Failed to register entry expander for {} with error {}", classAnnotation.value(), e.getMessage(), e);
             }
         } else {
-            throw new IllegalStateException("Missing ClassAccessor annotation for entry " + clazz.getName());
+            throw new IllegalStateException("Missing ClassAccessor annotation for entry expander " + clazz.getName());
         }
     }
 
-    public static <U extends LootPoolEntryContainer, T extends IEntry> void registerEntry(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
-        registry.registerEntry(targetClass, (u, e, r, w, l, f, c) -> factory.apply(e).create(u, r, w, l, f, c));
+    public static <U extends LootPoolEntryContainer, T extends IEntryExpander> void registerEntryExpander(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
+        registry.registerEntryExpander(targetClass, (u, e, f, c) -> factory.apply(e).expand(u, f, c));
     }
 
     public static <U extends LootPoolEntryContainer, T extends BaseAccessor<?> & IEntryTooltip> void registerEntryTooltip(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
@@ -74,60 +74,6 @@ public class PluginUtils {
 
     public static <U extends LootPoolEntryContainer, T extends IEntryTooltip> void registerEntryTooltip(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
         registry.registerEntryTooltip(targetClass, (u, c) -> factory.apply(c).getTooltip(u));
-    }
-
-    public static <U extends LootPoolEntryContainer, T extends BaseAccessor<?> & IEntryWeight> void registerEntryWeight(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
-        if (isValid(clazz, targetClass)) {
-            registry.registerEntryWeight(targetClass, (u, e, l) -> ReflectionUtils.copyClassData(clazz, e, targetClass).getEntryWeight(u, l));
-        }
-    }
-
-    public static <T extends BaseAccessor<?> & IEntryWeight> void registerEntryWeight(IServerRegistry registry, Class<T> clazz) {
-        ClassAccessor classAnnotation = clazz.getAnnotation(ClassAccessor.class);
-
-        if (classAnnotation != null) {
-            try {
-                //noinspection unchecked
-                Class<LootPoolEntryContainer> entryClass = (Class<LootPoolEntryContainer>) Class.forName(classAnnotation.value());
-                ReflectionUtils.validate(clazz, entryClass);
-                registry.registerEntryWeight(entryClass, (u, e, l) -> ReflectionUtils.copyClassData(clazz, e).getEntryWeight(u, l));
-            } catch (Throwable e) {
-                LOGGER.warn("Failed to register entry weight for {} with error {}", classAnnotation.value(), e.getMessage(), e);
-            }
-        } else {
-            throw new IllegalStateException("Missing ClassAccessor annotation for entry weight " + clazz.getName());
-        }
-    }
-
-    public static <U extends LootPoolEntryContainer, T extends IEntryWeight> void registerEntryWeight(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
-        registry.registerEntryWeight(targetClass, (u, e, l) -> factory.apply(e).getEntryWeight(u, l));
-    }
-
-    public static <U extends LootPoolEntryContainer, T extends BaseAccessor<?> & IEntryChildren> void registerEntryChildren(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
-        if (isValid(clazz, targetClass)) {
-            registry.registerEntryChildren(targetClass, (u, e) -> ReflectionUtils.copyClassData(clazz, e, targetClass).getEntryChildren(u));
-        }
-    }
-
-    public static <T extends BaseAccessor<?> & IEntryChildren> void registerEntryChildren(IServerRegistry registry, Class<T> clazz) {
-        ClassAccessor classAnnotation = clazz.getAnnotation(ClassAccessor.class);
-
-        if (classAnnotation != null) {
-            try {
-                //noinspection unchecked
-                Class<LootPoolEntryContainer> entryClass = (Class<LootPoolEntryContainer>) Class.forName(classAnnotation.value());
-                ReflectionUtils.validate(clazz, entryClass);
-                registry.registerEntryChildren(entryClass, (u, e) -> ReflectionUtils.copyClassData(clazz, e).getEntryChildren(u));
-            } catch (Throwable e) {
-                LOGGER.warn("Failed to register entry children for {} with error {}", classAnnotation.value(), e.getMessage(), e);
-            }
-        } else {
-            throw new IllegalStateException("Missing ClassAccessor annotation for entry children " + clazz.getName());
-        }
-    }
-
-    public static <U extends LootPoolEntryContainer, T extends IEntryChildren> void registerEntryChildren(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
-        registry.registerEntryChildren(targetClass, (u, e) -> factory.apply(e).getEntryChildren(u));
     }
 
     public static <U extends LootItemFunction, T extends BaseAccessor<?> & IFunctionTooltip> void registerFunctionTooltip(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
@@ -374,13 +320,13 @@ public class PluginUtils {
         registry.registerCountModifier(targetClass, (u, c, m, l) -> factory.apply(c).applyCountModifier(u, m, l));
     }
 
-    public static <U extends LootItemCondition, T extends BaseAccessor<?> & IChanceModifier> void registerChanceModifier(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
+    public static <U extends LootItemCondition, T extends BaseAccessor<?> & IConditionProbability> void registerConditionProbability(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {
         if (isValid(clazz, targetClass)) {
-            registry.registerChanceModifier(targetClass, (u, c, m, l) -> ReflectionUtils.copyClassData(clazz, c, targetClass).applyChanceModifier(u, m, l));
+            registry.registerConditionProbability(targetClass, (u, c) -> ReflectionUtils.copyClassData(clazz, c, targetClass).getProbability(u));
         }
     }
 
-    public static <T extends BaseAccessor<?> & IChanceModifier> void registerChanceModifier(IServerRegistry registry, Class<T> clazz) {
+    public static <T extends BaseAccessor<?> & IConditionProbability> void registerConditionProbability(IServerRegistry registry, Class<T> clazz) {
         ClassAccessor classAnnotation = clazz.getAnnotation(ClassAccessor.class);
 
         if (classAnnotation != null) {
@@ -388,17 +334,17 @@ public class PluginUtils {
                 //noinspection unchecked
                 Class<LootItemCondition> conditionClass = (Class<LootItemCondition>) Class.forName(classAnnotation.value());
                 ReflectionUtils.validate(clazz, conditionClass);
-                registry.registerChanceModifier(conditionClass, (u, c, m, l) -> ReflectionUtils.copyClassData(clazz, c).applyChanceModifier(u, m, l));
+                registry.registerConditionProbability(conditionClass, (u, c) -> ReflectionUtils.copyClassData(clazz, c).getProbability(u));
             } catch (Throwable e) {
-                LOGGER.warn("Failed to register chance modifier for {} with error {}", classAnnotation.value(), e.getMessage(), e);
+                LOGGER.warn("Failed to register condition probability for {} with error {}", classAnnotation.value(), e.getMessage(), e);
             }
         } else {
-            throw new IllegalStateException("Missing ClassAccessor annotation for chance modifier " + clazz.getName());
+            throw new IllegalStateException("Missing ClassAccessor annotation for condition probability " + clazz.getName());
         }
     }
 
-    public static <U extends LootItemCondition, T extends IChanceModifier> void registerChanceModifier(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
-        registry.registerChanceModifier(targetClass, (u, c, m, l) -> factory.apply(c).applyChanceModifier(u, m, l));
+    public static <U extends LootItemCondition, T extends IConditionProbability> void registerConditionProbability(IServerRegistry registry, Class<U> targetClass, Function<U, T> factory) {
+        registry.registerConditionProbability(targetClass, (u, c) -> factory.apply(c).getProbability(u));
     }
 
     public static <U extends LootItemFunction, T extends BaseAccessor<?> & IItemStackModifier> void registerItemStackModifier(IServerRegistry registry, Class<U> targetClass, Class<T> clazz) {

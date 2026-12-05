@@ -1,31 +1,27 @@
 package com.yanny.alicompat.compat.ironsspellbooks;
 
-import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
-import com.yanny.ali.plugin.common.nodes.MissingNode;
 import com.yanny.ali.plugin.common.nodes.ReferenceNode;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.server.GenericTooltipUtils;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
 import com.yanny.alicompat.accessor.IGlobalLootModifierAccessor;
 import io.redspace.ironsspellbooks.loot.ReplaceLootModifier;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 
@@ -48,23 +44,18 @@ public class ReplaceLootModifierAccessor extends BaseAccessor<ReplaceLootModifie
         float chance = (float) chanceToReplace;
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, conditionList, (page, c) -> {
-            TooltipNode tooltip = TooltipBuilder.array((b) -> {
-                b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
-                b.add(TooltipUtils.getChanceTooltip(LootCount.of(NumberExpr.constant(chance))));
-                b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, c));
-            }).build();
-            LootTable table = utils.getLootTable(Either.left(lootTable));
-            IDataNode child;
+            LootModel reference = NodeUtils.getReferenceModel(utils, lootTable, Prob.ALWAYS, NumberExpr.constant(1), List.of(), c, (tableChance, node) -> {
+                TooltipNode tooltip = TooltipBuilder.array((b) -> {
+                    b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
+                    b.add(TooltipUtils.getChanceTooltip(tableChance));
+                    b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, c));
+                }).build();
 
-            if (table != null) {
-                child = NodeUtils.getLootTableNode(Collections.emptyList(), utils, table, chance, Collections.emptyList(), c);
-            } else {
-                child = new MissingNode(utils.getValueTooltip(utils, lootTable).build(Lang.Value.LOOT_TABLE));
-            }
+                return new ReferenceNode(List.of(node), NodeUtils.toFloat(tableChance.value()), tooltip);
+            });
+            LootModel.Table table = new LootModel.Table(List.of(new LootModel.Pool(Prob.ALWAYS, List.of(reference), List::getFirst)), List::getFirst);
 
-            IDataNode node = new ReferenceNode(Collections.singletonList(child), chance, tooltip);
-
-            return Collections.singletonList(new IOperation.AddOperation((itemStack) -> true, node));
+            return List.of(new Modification.Add(Prob.and(List.of(NodeUtils.getProbability(utils, c), Prob.constant(chance))), table));
         }));
     }
 }

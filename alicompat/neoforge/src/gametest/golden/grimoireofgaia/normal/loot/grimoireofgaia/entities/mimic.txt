@@ -27,6 +27,7 @@ ali:entity_loot_table
           | Rolls: 1
           ali:item #minecraft:creeper_drop_music_discs x1
             | Chance: 16.67%
+            | Chance per item: 1.39%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:

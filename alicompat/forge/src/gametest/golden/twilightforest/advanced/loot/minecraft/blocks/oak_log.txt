@@ -14,12 +14,25 @@ ali:loot_table
       ali:modified
         | Selects only first successful entry
         ali:item minecraft:charcoal x1
+          | Chance:
+          |   -> 0%
+          |     -> Giant Pick Used:
+          |       -> This Entity
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:
           |   -> Item: Fiery Pickaxe
           | Survives Explosion
         ali:item minecraft:oak_log x1
+          | Chance:
+          |   -> 0%
+          |     -> Giant Pick Used:
+          |       -> This Entity
+          |   -> otherwise 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

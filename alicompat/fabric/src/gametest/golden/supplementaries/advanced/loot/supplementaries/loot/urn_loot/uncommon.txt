@@ -5,11 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:emerald x2-6
       | Chance:
-      |   -> 25.42%
-      |     -> Data Conditions
-      |   -> otherwise 25.42%
-      |     -> Data Conditions
-      |   -> otherwise 25.42%
+      |   -> 18.99%
       |     -> Data Conditions
       |   -> otherwise 30.61%
       | Count: max(0; U[2; 6])
@@ -19,11 +15,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:iron_nugget x8-32
       | Chance:
-      |   -> 16.95%
-      |     -> Data Conditions
-      |   -> otherwise 16.95%
-      |     -> Data Conditions
-      |   -> otherwise 16.95%
+      |   -> 12.66%
       |     -> Data Conditions
       |   -> otherwise 20.41%
       | Count: max(0; U[8; 32])
@@ -33,11 +25,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:gold_nugget x8-32
       | Chance:
-      |   -> 16.95%
-      |     -> Data Conditions
-      |   -> otherwise 16.95%
-      |     -> Data Conditions
-      |   -> otherwise 16.95%
+      |   -> 12.66%
       |     -> Data Conditions
       |   -> otherwise 20.41%
       | Count: max(0; U[8; 32])
@@ -47,11 +35,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:bone x2-4
       | Chance:
-      |   -> 16.95%
-      |     -> Data Conditions
-      |   -> otherwise 16.95%
-      |     -> Data Conditions
-      |   -> otherwise 16.95%
+      |   -> 12.66%
       |     -> Data Conditions
       |   -> otherwise 20.41%
       | Count: max(0; U[2; 4])
@@ -60,7 +44,7 @@ ali:loot_table
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item supplementaries:ash x2-6
-      | Chance: 16.95%
+      | Chance: 12.66%
       | Count: max(0; U[2; 6])
       | ----- Predicates -----
       | Data Conditions
@@ -69,7 +53,7 @@ ali:loot_table
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item supplementaries:flax_seeds x1-4
-      | Chance: 16.95%
+      | Chance: 12.66%
       | Count: max(0; U[1; 4])
       | ----- Predicates -----
       | Data Conditions
@@ -78,7 +62,7 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item supplementaries:antique_ink x1-3
-      | Chance: 16.95%
+      | Chance: 12.66%
       | Count: max(0; U[1; 3])
       | ----- Predicates -----
       | Data Conditions
@@ -88,21 +72,13 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:skeleton_skull x1
       | Chance:
-      |   -> 3.39%
-      |     -> Data Conditions
-      |   -> otherwise 3.39%
-      |     -> Data Conditions
-      |   -> otherwise 3.39%
+      |   -> 2.53%
       |     -> Data Conditions
       |   -> otherwise 4.08%
       | Count: 1
     ali:item minecraft:zombie_head x1
       | Chance:
-      |   -> 3.39%
-      |     -> Data Conditions
-      |   -> otherwise 3.39%
-      |     -> Data Conditions
-      |   -> otherwise 3.39%
+      |   -> 2.53%
       |     -> Data Conditions
       |   -> otherwise 4.08%
       | Count: 1

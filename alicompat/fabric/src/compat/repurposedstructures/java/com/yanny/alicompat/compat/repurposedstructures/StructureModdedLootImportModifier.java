@@ -2,24 +2,27 @@ package com.yanny.alicompat.compat.repurposedstructures;
 
 import com.telepathicgrunt.repurposedstructures.configs.RSMainModdedLootConfig;
 import com.telepathicgrunt.repurposedstructures.misc.lootmanager.StructureModdedLootImporter;
+import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
+import com.yanny.ali.plugin.common.nodes.ReferenceNode;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.glm.LootPage;
 import com.yanny.ali.plugin.glm.Match;
 import com.yanny.ali.plugin.glm.PageMatch;
+import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.storage.loot.LootTable;
 import org.jetbrains.annotations.NotNull;
 
-import java.util.Collections;
 import java.util.List;
 
 public record StructureModdedLootImportModifier(IServerUtils utils) implements IPageLootModifier {
@@ -35,24 +38,30 @@ public record StructureModdedLootImportModifier(IServerUtils utils) implements I
 
     @NotNull
     @Override
-    public List<IOperation> getOperations(LootPage page, PageMatch ignoredMatch) {
+    public List<Modification> getModifications(LootPage page, PageMatch ignoredMatch) {
         ResourceKey<LootTable> imported = StructureModdedLootImporter.TABLE_IMPORTS.get(tableKey(page.tableId()));
 
         if (imported == null) {
-            return Collections.emptyList();
+            return List.of();
         }
 
-        return Collections.singletonList(new IOperation.AddOperation((itemStack) -> true, getImportNode(imported.identifier())));
+        return List.of(new Modification.Add(Prob.ALWAYS, getImportModel(imported.identifier())));
     }
 
     @NotNull
-    private IDataNode getImportNode(Identifier imported) {
-        TooltipNode tooltip = TooltipBuilder.array((b) -> {
-            b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
-            b.add(TooltipBuilder.keyOnly(RepurposedStructuresLang.Value.MODDED_ITEMS_ONLY));
-        }).build();
+    private LootModel.Table getImportModel(Identifier imported) {
+        LootModel reference = NodeUtils.getReferenceModel(utils, imported, Prob.ALWAYS, NumberExpr.constant(1), List.of(), List.of(), (chance, node) -> {
+            TooltipNode tooltip = TooltipBuilder.array((b) -> {
+                b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
+                b.add(TooltipBuilder.keyOnly(RepurposedStructuresLang.Value.MODDED_ITEMS_ONLY));
+                b.add(TooltipUtils.getChanceTooltip(chance));
+            }).build();
 
-        return NodeUtils.getReferenceNode(utils, imported, List.of(), tooltip);
+            return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.value()), tooltip);
+        });
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(reference), (children) -> children.getFirst());
+
+        return new LootModel.Table(List.of(pool), (pools) -> pools.getFirst());
     }
 
     private static boolean isImported(Identifier location) {

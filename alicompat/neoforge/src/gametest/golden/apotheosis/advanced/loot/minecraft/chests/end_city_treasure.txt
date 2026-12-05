@@ -6,7 +6,7 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.18%
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -14,10 +14,8 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+        | Chance: 1.18%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -25,8 +23,19 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_spear x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant With Levels:
+        |   -> Levels: 20 to 39
+        |   -> Options:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Include Additional Cost Component: False
       ali:item minecraft:diamond_spear x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -38,8 +47,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_spear x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -47,8 +58,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -60,8 +69,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -69,8 +80,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -82,8 +91,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -91,8 +102,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -104,8 +113,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -113,8 +124,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -126,8 +135,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -135,8 +146,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -148,8 +157,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_shovel x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -157,8 +168,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_shovel x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -170,8 +179,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_shovel x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -179,8 +190,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -192,8 +201,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -201,8 +212,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -214,8 +223,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -223,8 +234,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -236,8 +245,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -245,8 +256,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -258,8 +267,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -267,8 +278,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -280,8 +289,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -289,8 +300,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -302,8 +311,10 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:iron_shovel x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 2.19%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -311,8 +322,6 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_shovel x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.18%
         | Count: 1
@@ -324,15 +333,6 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_shovel x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.37%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant With Levels:
-        |   -> Levels: 20 to 39
-        |   -> Options:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Include Additional Cost Component: False
     ali:item minecraft:gold_ingot x2-7
       | Chance: 16.85%
       | Count: max(0; U[2; 7])

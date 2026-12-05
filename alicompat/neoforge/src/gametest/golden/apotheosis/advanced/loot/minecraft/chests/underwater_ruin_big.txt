@@ -6,13 +6,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_spear x1
+        | Chance: 3.94%
+        | Count: 1
+      ali:item minecraft:stone_spear x1
         | Chance: 2.12%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:stone_spear x1
-        | Chance: 6.06%
-        | Count: 1
     ali:item minecraft:coal x1-4
       | Chance: 30.3%
       | Count: max(0; U[1; 4])
@@ -43,23 +43,23 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1
+        | Chance: 2.83%
+        | Count: 1
+      ali:item minecraft:leather_chestplate x1
         | Chance: 1.52%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:leather_chestplate x1
-        | Chance: 4.35%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_helmet x1
+        | Chance: 2.83%
+        | Count: 1
+      ali:item minecraft:golden_helmet x1
         | Chance: 1.52%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:golden_helmet x1
-        | Chance: 4.35%
-        | Count: 1
     ali:item minecraft:map x1 {"minecraft:item_name":{translate:"filled_map.buried_treasure"}}
       | Chance: 43.48%
       | Count: 1

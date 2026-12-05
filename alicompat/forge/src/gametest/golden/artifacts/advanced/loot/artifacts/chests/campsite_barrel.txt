@@ -105,7 +105,7 @@ ali:loot_table
       |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -152,7 +152,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -183,7 +183,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -254,7 +254,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -325,7 +325,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -363,7 +363,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -441,7 +441,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -505,7 +505,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -533,7 +533,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -581,7 +581,7 @@ ali:loot_table
             |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 5%
+      | Chance: 3.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

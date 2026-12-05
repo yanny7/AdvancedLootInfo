@@ -18,6 +18,11 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
         ali:item minecraft:deepslate_diamond_ore x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Match Tool:

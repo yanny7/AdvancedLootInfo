@@ -143,7 +143,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.36%
+        | Quality: 5
+        | Chance: 2.53%
+        |   -> Bad Luck: 2.36%
+        |   -> Luck 1: 2.62%
+        |   -> Luck 2: 2.7%
+        |   -> Luck 3: 2.76%
+        |   -> Luck 4: 2.81%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -151,16 +157,13 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 3.89%
-        |   -> Bad Luck: 3.63%
-        |   -> Luck 1: 4.04%
-        |   -> Luck 2: 4.15%
-        |   -> Luck 3: 4.25%
-        |   -> Luck 4: 4.33%
+        | Chance: 1.36%
+        |   -> Bad Luck: 1.27%
+        |   -> Luck 1: 1.41%
+        |   -> Luck 2: 1.45%
+        |   -> Luck 3: 1.49%
+        |   -> Luck 4: 1.52%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -168,10 +171,18 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.36%
+        | Quality: 5
+        | Chance: 2.53%
+        |   -> Bad Luck: 2.36%
+        |   -> Luck 1: 2.62%
+        |   -> Luck 2: 2.7%
+        |   -> Luck 3: 2.76%
+        |   -> Luck 4: 2.81%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -179,16 +190,13 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 3.89%
-        |   -> Bad Luck: 3.63%
-        |   -> Luck 1: 4.04%
-        |   -> Luck 2: 4.15%
-        |   -> Luck 3: 4.25%
-        |   -> Luck 4: 4.33%
+        | Chance: 1.36%
+        |   -> Bad Luck: 1.27%
+        |   -> Luck 1: 1.41%
+        |   -> Luck 2: 1.45%
+        |   -> Luck 3: 1.49%
+        |   -> Luck 4: 1.52%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -196,10 +204,32 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
+        | Quality: 5
+        | Chance: 2.53%
+        |   -> Bad Luck: 2.36%
+        |   -> Luck 1: 2.62%
+        |   -> Luck 2: 2.7%
+        |   -> Luck 3: 2.76%
+        |   -> Luck 4: 2.81%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+        |   -> Enchantments:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Only Compatible: True
+        |   -> Include Additional Cost Component: False
       ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 1.36%
+        |   -> Bad Luck: 1.27%
+        |   -> Luck 1: 1.41%
+        |   -> Luck 2: 1.45%
+        |   -> Luck 3: 1.49%
+        |   -> Luck 4: 1.52%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -209,25 +239,16 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 3.89%
-        |   -> Bad Luck: 3.63%
-        |   -> Luck 1: 4.04%
-        |   -> Luck 2: 4.15%
-        |   -> Luck 3: 4.25%
-        |   -> Luck 4: 4.33%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
-        |   -> Enchantments:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Only Compatible: True
-        |   -> Include Additional Cost Component: False
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 0.91%
+        | Quality: 5
+        | Chance: 1.69%
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -235,16 +256,13 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 2.59%
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
+        | Chance: 0.91%
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -252,10 +270,18 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 0.91%
+        | Quality: 5
+        | Chance: 1.69%
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -263,27 +289,13 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Quality: 5
-        | Chance: 2.59%
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant Randomly:
-        |   -> Enchantments:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Only Compatible: True
-        |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 0.91%
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -293,14 +305,16 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Quality: 5
-        | Chance: 2.59%
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
+        | Chance: 1.69%
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -308,10 +322,13 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
+      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 0.91%
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -321,14 +338,16 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Quality: 5
-        | Chance: 2.59%
-        |   -> Bad Luck: 2.18%
-        |   -> Luck 1: 2.88%
-        |   -> Luck 2: 3.12%
-        |   -> Luck 3: 3.31%
-        |   -> Luck 4: 3.46%
+        | Chance: 1.69%
+        |   -> Bad Luck: 1.42%
+        |   -> Luck 1: 1.87%
+        |   -> Luck 2: 2.02%
+        |   -> Luck 3: 2.15%
+        |   -> Luck 4: 2.25%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
@@ -336,6 +355,22 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+      ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 0.91%
+        |   -> Bad Luck: 0.76%
+        |   -> Luck 1: 1.01%
+        |   -> Luck 2: 1.09%
+        |   -> Luck 3: 1.16%
+        |   -> Luck 4: 1.21%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant Randomly:
+        |   -> Enchantments:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Only Compatible: True
+        |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:item minecraft:iron_ingot x2-5
       | Chance: 12.97%
       |   -> Bad Luck: 14.51%
