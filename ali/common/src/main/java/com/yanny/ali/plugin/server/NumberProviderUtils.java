@@ -9,6 +9,7 @@ import com.yanny.aci.language.ITooltipKey;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.Prob;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.util.random.Weighted;
@@ -21,11 +22,16 @@ import net.minecraft.world.level.storage.loot.providers.score.ContextScoreboardN
 import net.minecraft.world.level.storage.loot.providers.score.FixedScoreboardNameProvider;
 import net.minecraft.world.level.storage.loot.providers.score.ScoreboardNameProvider;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.Optional;
 import java.util.function.BiFunction;
 import java.util.function.Function;
+import java.util.function.IntFunction;
 
 public class NumberProviderUtils {
     @NotNull
@@ -67,25 +73,27 @@ public class NumberProviderUtils {
     public static <T> NumberExpr conditional(IServerUtils utils, ConditionalProvider<?> provider, List<TooltipNode> conditions, NumberConverter<IServerUtils, Holder<T>> converter) {
         NumberExpr onTrue = convert(utils, provider.onTrue(), converter, conditions);
         NumberExpr onFalse = convert(utils, provider.onFalse(), converter, conditions);
+        NumberExpr weighted = weighted(List.of(getProbability(utils, provider.condition())), (probabilities) -> {
+            double probability = probabilities.getFirst();
 
-        double probability = getConstantProbability(utils, provider.condition());
+            if (probability >= 1) {
+                return onTrue;
+            } else if (probability <= 0) {
+                return onFalse;
+            }
 
-        if (Double.isNaN(probability)) {
-            return NumberExpr.cond(List.of(branch(utils, provider.condition(), onTrue, conditions)), onFalse);
-        } else if (probability >= 1) {
-            return onTrue;
-        } else if (probability <= 0) {
-            return onFalse;
-        }
+            return NumberExpr.weighted(List.of(new NumberExpr.WeightedEntry(probability, onTrue), new NumberExpr.WeightedEntry(1 - probability, onFalse)));
+        });
 
-        return NumberExpr.weighted(List.of(new NumberExpr.WeightedEntry(probability, onTrue), new NumberExpr.WeightedEntry(1 - probability, onFalse)));
+        return weighted != null ? weighted : NumberExpr.cond(List.of(branch(utils, provider.condition(), onTrue, conditions)), onFalse);
     }
 
     @NotNull
     public static <T> NumberExpr dispatcher(IServerUtils utils, DispatcherProvider<?> provider, List<TooltipNode> conditions, NumberConverter<IServerUtils, Holder<T>> converter) {
-        List<Double> probabilities = provider.cases().stream().map((c) -> getConstantProbability(utils, c.condition())).toList();
-
-        if (probabilities.stream().noneMatch((p) -> Double.isNaN(p))) {
+        List<? extends DispatcherProvider.Case<?>> cases = provider.cases();
+        Map<Integer, NumberExpr> converted = new HashMap<>();
+        IntFunction<NumberExpr> value = (i) -> converted.computeIfAbsent(i, (j) -> convert(utils, j < cases.size() ? cases.get(j).value() : provider.defaultValue(), converter, conditions));
+        NumberExpr weighted = weighted(cases.stream().map((c) -> getProbability(utils, c.condition())).toList(), (probabilities) -> {
             List<NumberExpr.WeightedEntry> entries = new ArrayList<>();
             double reached = 1;
 
@@ -93,26 +101,30 @@ public class NumberProviderUtils {
                 double probability = Math.min(Math.max(probabilities.get(i), 0), 1);
 
                 if (probability > 0) {
-                    entries.add(new NumberExpr.WeightedEntry(reached * probability, convert(utils, provider.cases().get(i).value(), converter, conditions)));
+                    entries.add(new NumberExpr.WeightedEntry(reached * probability, value.apply(i)));
                 }
 
                 reached *= 1 - probability;
             }
 
             if (reached > 0) {
-                entries.add(new NumberExpr.WeightedEntry(reached, convert(utils, provider.defaultValue(), converter, conditions)));
+                entries.add(new NumberExpr.WeightedEntry(reached, value.apply(cases.size())));
             }
 
-            return entries.size() == 1 ? entries.getFirst().value() : NumberExpr.weighted(entries);
+            return NumberExpr.weighted(entries);
+        });
+
+        if (weighted != null) {
+            return weighted;
         }
 
         List<NumberExpr.Branch> branches = new ArrayList<>();
 
-        for (DispatcherProvider.Case<?> aCase : provider.cases()) {
-            branches.add(branch(utils, aCase.condition(), convert(utils, aCase.value(), converter, conditions), conditions));
+        for (int i = 0; i < cases.size(); i++) {
+            branches.add(branch(utils, cases.get(i).condition(), value.apply(i), conditions));
         }
 
-        return NumberExpr.cond(branches, convert(utils, provider.defaultValue(), converter, conditions));
+        return NumberExpr.cond(branches, value.apply(cases.size()));
     }
 
     @NotNull
@@ -159,8 +171,48 @@ public class NumberProviderUtils {
                 Double.NEGATIVE_INFINITY, Double.POSITIVE_INFINITY);
     }
 
-    private static double getConstantProbability(IServerUtils utils, Holder<LootItemCondition> condition) {
-        return condition.isBound() ? ConditionProbabilityUtils.getConstantProbability(utils.getConditionProbability(utils, condition.value())) : Double.NaN;
+    @NotNull
+    private static Prob getProbability(IServerUtils utils, Holder<LootItemCondition> condition) {
+        return condition.isBound() ? utils.getConditionProbability(utils, condition.value()) : Prob.atom(TooltipNode.empty());
+    }
+
+    @Nullable
+    private static NumberExpr weighted(List<Prob> probabilities, Function<List<Double>, NumberExpr> factory) {
+        return lookup(probabilities, (p) -> NumberExpr.constant(0)) != null ? lookup(probabilities, factory) : null;
+    }
+
+    @Nullable
+    private static NumberExpr lookup(List<Prob> probabilities, Function<List<Double>, NumberExpr> factory) {
+        List<Double> constants = probabilities.stream().map(ConditionProbabilityUtils::getConstantProbability).toList();
+
+        if (constants.stream().noneMatch((p) -> Double.isNaN(p))) {
+            return factory.apply(constants);
+        }
+
+        Optional<NumberExpr.Var> variable = ConditionProbabilityUtils.getVariables(probabilities).stream().filter(NumberProviderUtils::isIndex).findFirst();
+
+        if (variable.isEmpty()) {
+            return null;
+        }
+
+        List<NumberExpr> values = new ArrayList<>();
+
+        for (int level = 0; level <= variable.get().max(); level++) {
+            int bound = level;
+            NumberExpr value = lookup(probabilities.stream().map((p) -> ConditionProbabilityUtils.bind(p, variable.get(), bound)).toList(), factory);
+
+            if (value == null) {
+                return null;
+            }
+
+            values.add(value);
+        }
+
+        return values.stream().distinct().count() == 1 ? values.getFirst() : NumberExpr.lookup(variable.get(), values, null);
+    }
+
+    private static boolean isIndex(NumberExpr.Var variable) {
+        return variable.min() == 0 && Double.isFinite(variable.max()) && variable.max() == Math.floor(variable.max());
     }
 
     @NotNull

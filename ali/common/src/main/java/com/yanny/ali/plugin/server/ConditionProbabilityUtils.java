@@ -15,7 +15,9 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 import org.jetbrains.annotations.NotNull;
 
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Set;
 
 public class ConditionProbabilityUtils {
     @NotNull
@@ -122,6 +124,42 @@ public class ConditionProbabilityUtils {
 
                 yield distribution == null ? Double.NaN : distribution.probability(range);
             }
+        };
+    }
+
+    @NotNull
+    public static Set<NumberExpr.Var> getVariables(List<Prob> probs) {
+        Set<NumberExpr.Var> variables = new LinkedHashSet<>();
+
+        for (Prob prob : probs) {
+            switch (prob) {
+                case Prob.Const ignored -> {
+                }
+                case Prob.Atom ignored -> {
+                }
+                case Prob.Not(Prob term) -> variables.addAll(getVariables(List.of(term)));
+                case Prob.And(List<Prob> terms) -> variables.addAll(getVariables(terms));
+                case Prob.Or(List<Prob> terms) -> variables.addAll(getVariables(terms));
+                case Prob.If(Prob test, Prob onTrue, Prob onFalse) -> variables.addAll(getVariables(List.of(test, onTrue, onFalse)));
+                case Prob.Chance(NumberExpr value) -> variables.addAll(value.vars());
+                case Prob.InRange(NumberExpr value, NumberInterval ignored) -> variables.addAll(value.vars());
+            }
+        }
+
+        return variables;
+    }
+
+    @NotNull
+    public static Prob bind(Prob prob, NumberExpr.Var variable, double value) {
+        return switch (prob) {
+            case Prob.Const ignored -> prob;
+            case Prob.Atom ignored -> prob;
+            case Prob.Not(Prob term) -> new Prob.Not(bind(term, variable, value));
+            case Prob.And(List<Prob> terms) -> new Prob.And(terms.stream().map((t) -> bind(t, variable, value)).toList());
+            case Prob.Or(List<Prob> terms) -> new Prob.Or(terms.stream().map((t) -> bind(t, variable, value)).toList());
+            case Prob.If(Prob test, Prob onTrue, Prob onFalse) -> new Prob.If(bind(test, variable, value), bind(onTrue, variable, value), bind(onFalse, variable, value));
+            case Prob.Chance(NumberExpr expr) -> new Prob.Chance(expr.bind(variable, value));
+            case Prob.InRange(NumberExpr expr, NumberInterval range) -> new Prob.InRange(expr.bind(variable, value), range);
         };
     }
 

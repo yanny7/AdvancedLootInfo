@@ -1,0 +1,98 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": [
+            "ali_gametest:references/holder_set_a",
+            "ali_gametest:references/holder_set_b"
+          ],
+          "expand": true
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": [
+            "ali_gametest:references/holder_set_a",
+            "ali_gametest:references/holder_set_b"
+          ],
+          "expand": false
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": {
+            "pools": [
+              {
+                "rolls": 1,
+                "bonus_rolls": 0,
+                "entries": [
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:melon_slice"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": [
+            "ali_gametest:references/holder_set_b",
+            {
+              "pools": [
+                {
+                  "rolls": 1,
+                  "bonus_rolls": 0,
+                  "entries": [
+                    {
+                      "type": "minecraft:item",
+                      "name": "minecraft:melon_slice"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "expand": true
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone"
+        }
+      ]
+    }
+  ]
+}
