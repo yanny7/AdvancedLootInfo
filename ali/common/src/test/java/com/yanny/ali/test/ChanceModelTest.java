@@ -24,13 +24,17 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.item.enchantment.LevelBasedValue;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.IntRangePredicate;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.*;
 import net.minecraft.world.level.storage.loot.predicates.*;
+import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProviders;
+import net.minecraft.world.level.storage.loot.providers.number.floats.FromInt;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
@@ -327,6 +331,50 @@ public class ChanceModelTest {
         );
     }
 
+    @Test
+    public void numberChance() {
+        LootTable table = numberChanceTable();
+
+        assertChance(table, Items.APPLE, "Chance: 25.97%");
+        assertChance(table, Items.BREAD, "Chance: 33.06%");
+        assertChance(table, Items.STONE, "Chance: 40.97%");
+    }
+
+    @Test
+    public void enchantedBonus() {
+        LootTable table = enchantedBonusTable();
+
+        assertChance(table, Items.DYE.orange(),
+                "Chance: 2.33%",
+                "  -> Looting I: 11.25%",
+                "  -> Looting II: 24.17%",
+                "  -> Looting III: 30%"
+        );
+        assertChance(table, Items.DYE.yellow(),
+                "Chance: 9.83%",
+                "  -> Looting I: 13.75%",
+                "  -> Looting II: 4.17%",
+                "  -> Looting III: 22.5%"
+        );
+        assertChance(table, Items.STONE,
+                "Chance: 87.83%",
+                "  -> Looting I: 75%",
+                "  -> Looting II: 71.67%",
+                "  -> Looting III: 47.5%"
+        );
+    }
+
+    @Test
+    public void inlineTable() {
+        LootTable table = inlineTableTable();
+
+        assertChance(table, Items.APPLE, "Chance: 12.5%");
+        assertChance(table, Items.BREAD, "Chance: 12.5%");
+        assertChance(table, Items.EMERALD, "Chance: 12.5%");
+        assertChance(table, Items.STONE, "Chance: 25%");
+        assertChance(table, Items.DIRT, "Chance: 50%");
+    }
+
     static LootTable plainWeightsTable() {
         return table(LootPool.lootPool().add(item(Items.STONE, 1)).add(item(Items.DIRT, 3)));
     }
@@ -475,6 +523,38 @@ public class ChanceModelTest {
                         ))
                 )))
                 .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable numberChanceTable() {
+        return table(LootPool.lootPool()
+                .add(item(Items.APPLE, 1).when(LootItemRandomChanceCondition.randomChance(ContextFloatProviders.between(0.2f, 1.4f))))
+                .add(item(Items.BREAD, 1).when(LootItemRandomChanceCondition.randomChance(Holder.direct(new FromInt(ContextIntProviders.binomial(3, 0.5f))))))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable enchantedBonusTable() {
+        Holder<Enchantment> looting = LOOKUP.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.LOOTING);
+        LevelBasedValue quarter = new LevelBasedValue.Fraction(LevelBasedValue.perLevel(1), LevelBasedValue.constant(4));
+        LevelBasedValue lookup = LevelBasedValue.lookup(List.of(0.3f, 0.1f), LevelBasedValue.constant(0.6f));
+
+        return table(LootPool.lootPool()
+                .add(item(Items.DYE.orange(), 1).when(() -> new LootItemRandomChanceWithEnchantedBonusCondition(0.05f, quarter, looting)))
+                .add(item(Items.DYE.yellow(), 1).when(() -> new LootItemRandomChanceWithEnchantedBonusCondition(0.2f, lookup, looting)))
+                .add(item(Items.STONE, 1)));
+    }
+
+    static LootTable inlineTableTable() {
+        LootTable inner = LootTable.lootTable()
+                .withPool(LootPool.lootPool().add(item(Items.APPLE, 1)).add(item(Items.BREAD, 1)))
+                .withPool(LootPool.lootPool().add(item(Items.EMERALD, 1)).when(LootItemRandomChanceCondition.randomChance(0.5f)))
+                .build();
+
+        return table(LootPool.lootPool()
+                .add(AlternativesEntry.alternatives(
+                        NestedLootTable.inlineLootTable(inner).setWeight(1).when(LootItemRandomChanceCondition.randomChance(0.5f)),
+                        item(Items.STONE, 1)
+                ))
+                .add(item(Items.DIRT, 1)));
     }
 
     static Map<Identifier, LootTable> referencedTables() {
