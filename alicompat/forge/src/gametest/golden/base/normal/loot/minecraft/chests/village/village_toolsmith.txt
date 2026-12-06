@@ -4,26 +4,34 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:stick x1-3
-      | Chance: 37.74%
+      | Chance: 89.96%
       | Count: 1 to 3
+      | Average: 4.15
     ali:item minecraft:bread x1-3
-      | Chance: 28.3%
+      | Chance: 81.24%
       | Count: 1 to 3
+      | Average: 3.11
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 9.43%
+      | Chance: 41.18%
       | Count: 1 to 5
+      | Average: 1.56
     ali:item minecraft:iron_pickaxe x1 {Damage:0}
-      | Chance: 9.43%
+      | Chance: 41.18%
       | Count: 1
+      | Average: 0.52
     ali:item minecraft:iron_shovel x1 {Damage:0}
-      | Chance: 9.43%
+      | Chance: 41.18%
       | Count: 1
+      | Average: 0.52
     ali:item minecraft:diamond x1-3
-      | Chance: 1.89%
+      | Chance: 9.9%
       | Count: 1 to 3
+      | Average: 0.21
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 1.89%
+      | Chance: 9.9%
       | Count: 1 to 3
+      | Average: 0.21
     ali:item minecraft:coal x1-3
-      | Chance: 1.89%
+      | Chance: 9.9%
       | Count: 1 to 3
+      | Average: 0.21

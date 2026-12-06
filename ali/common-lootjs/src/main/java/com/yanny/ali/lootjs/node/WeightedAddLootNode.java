@@ -76,7 +76,7 @@ public class WeightedAddLootNode extends ListNode {
             if (own.equals(Prob.ALWAYS)) {
                 entries.add(leaf);
             } else {
-                LootModel.Leaf failed = new LootModel.Leaf(Prob.ALWAYS, weight, 1, null, (chance, each) -> null);
+                LootModel.Leaf failed = new LootModel.Leaf(Prob.ALWAYS, weight, 1, null, null, (chance) -> null);
 
                 entries.add(new LootModel.Composite(LootModel.Mode.FIRST, Prob.ALWAYS, List.of(leaf, failed), (children) -> children.get(0)));
             }

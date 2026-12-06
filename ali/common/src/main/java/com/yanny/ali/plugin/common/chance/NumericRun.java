@@ -2,7 +2,10 @@ package com.yanny.ali.plugin.common.chance;
 
 import com.yanny.aci.api.NumberDistribution;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.api.NumberInterval;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.Guarded;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
 import org.jetbrains.annotations.NotNull;
@@ -19,6 +22,8 @@ final class NumericRun {
     private final Map<Guarded, Double> forced;
     private final Map<Prob, Double> probabilities = new IdentityHashMap<>();
     private final Map<LootModel.Candidate, Double> weights = new IdentityHashMap<>();
+    private final Map<LootModel.Candidate, Double> picks = new IdentityHashMap<>();
+    private final Map<LootModel.Pool, Shape> rolls = new IdentityHashMap<>();
 
     NumericRun(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<Guarded, Double> forced) {
         this.analysis = analysis;
@@ -27,11 +32,9 @@ final class NumericRun {
         this.forced = forced;
     }
 
-    void table(LootModel.Table table, double factor, Map<LootModel, Double> chances) {
+    void table(LootModel.Table table) {
         for (LootModel.Pool pool : table.pools()) {
-            double guard = guard(pool);
-
-            if (guard == 0) {
+            if (guard(pool) == 0) {
                 continue;
             }
 
@@ -57,16 +60,112 @@ final class NumericRun {
 
                 for (LootModel.Candidate target : targets) {
                     Map<State, Double> states = combine(before.get(i), offers(entries.get(i), target));
-                    double chance = factor * guard * share(states, after.get(i + 1), weight(target));
+                    double pick = share(states, after.get(i + 1), weight(target));
 
-                    chances.put(target, chance);
+                    picks.put(target, pick);
 
-                    if (target instanceof LootModel.SubTable subTable && chance != 0) {
-                        table(subTable.table(), chance, chances);
+                    if (target instanceof LootModel.SubTable subTable && pick != 0) {
+                        table(subTable.table());
                     }
                 }
             }
         }
+    }
+
+    @NotNull
+    Fold fold(LootModel.Candidate target, int factor, boolean high) {
+        List<Guarded> chain = analysis.info(target).chain();
+        List<Integer> pools = new ArrayList<>();
+
+        for (int i = 0; i < chain.size(); i++) {
+            if (chain.get(i) instanceof LootModel.Pool) {
+                pools.add(i);
+            }
+        }
+
+        double success = Math.min(1, factor * picks.getOrDefault(target, 0.0));
+        double expected = success;
+        Fold fold = new Fold(0, 0, 0);
+
+        for (int j = pools.size() - 1; j >= 0; j--) {
+            LootModel.Pool pool = (LootModel.Pool) chain.get(pools.get(j));
+            double guard = guard(pool);
+            Shape shape = rolls.computeIfAbsent(pool, (p) -> Shape.of(resolve(p.rolls(), analysis.variables(), values)));
+
+            fold = new Fold(guard * success, guard * (1 - shape.generating(1 - success, high)), guard * shape.mean(high) * expected);
+
+            if (j > 0) {
+                double pick = picks.getOrDefault(ModelAnalysis.marked(chain, pools.get(j - 1), target), 0.0);
+
+                success = Math.min(1, pick * fold.once());
+                expected = pick * fold.expected();
+            }
+        }
+
+        return fold;
+    }
+
+    @NotNull
+    NumberExpr resolve(LootCount number, List<NumberExpr.Var> variables, double[] values) {
+        NumberExpr bound = number.value();
+
+        for (int i = 0; i < variables.size(); i++) {
+            bound = bound.bind(variables.get(i), values[i]);
+        }
+
+        return bound.transform((e) -> e instanceof NumberExpr.Cond cond ? decide(cond, number.conditions()) : e);
+    }
+
+    record Shape(NumberExpr value, @Nullable NumberDistribution distribution, NumberInterval bounds) {
+        @NotNull
+        static Shape of(NumberExpr value) {
+            if (value instanceof NumberExpr.Const) {
+                return new Shape(value, null, value.bounds());
+            }
+
+            return new Shape(value, value.distribution(), value.bounds());
+        }
+
+        double mean(boolean high) {
+            if (value instanceof NumberExpr.Const c) {
+                return c.value();
+            } else if (distribution != null) {
+                return distribution.mean();
+            } else if (!bounds.isBounded()) {
+                return Double.NaN;
+            }
+
+            return high ? bounds.hi() : bounds.lo();
+        }
+
+        double generating(double x, boolean high) {
+            if (value instanceof NumberExpr.Const c) {
+                return Math.pow(x, Math.max(0, c.value()));
+            } else if (distribution != null && distribution.isDiscrete()) {
+                double result = 0;
+
+                for (Map.Entry<Double, Double> atom : distribution.atoms().entrySet()) {
+                    result += atom.getValue() * Math.pow(x, Math.max(0, atom.getKey()));
+                }
+
+                return result;
+            } else if (!bounds.isBounded()) {
+                return Double.NaN;
+            }
+
+            return Math.pow(x, Math.max(0, Math.floor(high ? bounds.hi() : bounds.lo())));
+        }
+    }
+
+    @NotNull
+    private NumberExpr decide(NumberExpr.Cond cond, List<TooltipNode> conditions) {
+        for (NumberExpr.Branch branch : cond.branches()) {
+            if (branch.condition() >= 0 && scenario.contains(analysis.atoms().indexOf(conditions.get(branch.condition())))) {
+                return branch.value();
+            }
+        }
+
+        return cond.otherwise();
     }
 
     double chain(LootModel.Candidate target) {
@@ -297,6 +396,9 @@ final class NumericRun {
         }
 
         return bound;
+    }
+
+    record Fold(double roll, double once, double expected) {
     }
 
     private record State(boolean passed, boolean marked, double sum) {

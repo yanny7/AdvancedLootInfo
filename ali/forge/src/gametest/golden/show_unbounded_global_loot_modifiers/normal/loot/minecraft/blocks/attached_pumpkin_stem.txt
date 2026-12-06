@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x0-3
       | Count: 0 to 3  ~2 (40%)
       |   [chart 0..3 0-3 base=true modes=[false, false, true, false] heights=0.2552,0.8750,1.0000,0.3810]
+      | Average: 1.6
       | ----- Modifiers -----
       | Explosion Decay
   ali:item minecraft:diamond x1

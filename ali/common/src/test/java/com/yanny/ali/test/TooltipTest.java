@@ -1,5 +1,6 @@
 package com.yanny.ali.test;
 
+import com.yanny.ali.api.LootChance;
 import com.google.gson.JsonObject;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.plugin.server.TooltipUtils;
@@ -299,6 +300,6 @@ public class TooltipTest {
     @NotNull
     private static TooltipNode itemTooltip(List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipUtils.getTooltip(UTILS, LootPoolSingletonContainer.DEFAULT_QUALITY,
-                chance(UTILS, conditions, 1), getCount(UTILS, functions), null, functions, conditions).build();
+                LootChance.of(chance(UTILS, conditions, 1)), getCount(UTILS, functions), null, functions, conditions).build();
     }
 }

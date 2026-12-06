@@ -1,6 +1,7 @@
 package com.yanny.ali.test;
 
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.world.item.enchantment.Enchantments;
@@ -50,7 +51,7 @@ public class EntryTooltipTest {
 
     @Test
     public void testDynamicTooltip() {
-        assertTooltip(TooltipUtils.getDynamicTooltip(UTILS, 10, LootCount.of(NumberExpr.constant(0.3f)), List.of(), List.of()).build(), List.of(
+        assertTooltip(TooltipUtils.getDynamicTooltip(UTILS, 10, LootChance.of(LootCount.of(NumberExpr.constant(0.3f))), List.of(), List.of()).build(), List.of(
                 "Dynamic block-specific drops",
                 "Quality: 10",
                 "Chance: 30%"
@@ -83,7 +84,7 @@ public class EntryTooltipTest {
         assertTooltip(TooltipUtils.getTooltip(
                 UTILS,
                 3,
-                LootCount.of(chance),
+                LootChance.of(LootCount.of(chance)),
                 count,
                 null,
                 List.of(ApplyExplosionDecay.explosionDecay().build()),
@@ -106,7 +107,7 @@ public class EntryTooltipTest {
         assertTooltip(TooltipUtils.getTooltip(
                 UTILS,
                 3,
-                LootCount.of(chance),
+                LootChance.of(LootCount.of(chance)),
                 count,
                 null,
                 List.of(ApplyExplosionDecay.explosionDecay().build()),

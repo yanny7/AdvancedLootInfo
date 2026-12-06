@@ -9,6 +9,7 @@ import com.google.common.collect.ImmutableList;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.IItemNode;
@@ -225,8 +226,8 @@ public class LootJsNodeTest {
         return (T) ModelNodeBuilder.build(table);
     }
 
-    private static LootCount given(double chance) {
-        return LootCount.of(NumberExpr.constant(chance));
+    private static LootChance given(double chance) {
+        return LootChance.of(LootCount.of(NumberExpr.constant(chance)));
     }
 
     private static IDataNode child(ListNode node, int index) {

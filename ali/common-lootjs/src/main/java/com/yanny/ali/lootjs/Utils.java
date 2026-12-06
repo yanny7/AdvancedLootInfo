@@ -18,6 +18,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
@@ -54,7 +55,7 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class Utils {
-    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
         ItemStack itemStack = mixinLootEntry.getItemStack();
         List<LootItemFunction> allFunctions = resolveFilteredFunctions(Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList(), Either.left(itemStack));
@@ -69,10 +70,18 @@ public class Utils {
 
     @NotNull
     public static LootModel.Leaf getEntryLeaf(IServerUtils utils, LootEntry entry, Prob guard, NumberExpr weight, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        ItemStack itemStack = ((MixinLootEntry) entry).getItemStack();
+        MixinLootEntry mixinLootEntry = (MixinLootEntry) entry;
+        ItemStack itemStack = mixinLootEntry.getItemStack();
         Either<ItemStack, TagKey<? extends ItemLike>> item = itemStack.isEmpty() ? null : Either.left(itemStack);
+        LootCount count = null;
 
-        return new LootModel.Leaf(guard, weight, 1, item, (chance, each) -> getEntry(utils, entry, chance, functions, conditions, null));
+        if (item != null) {
+            List<LootItemFunction> allFunctions = resolveFilteredFunctions(Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList(), item);
+
+            count = NodeUtils.getCount(utils, NumberExpr.constant(itemStack.getCount()), allFunctions);
+        }
+
+        return new LootModel.Leaf(guard, weight, 1, item, count, (chance) -> getEntry(utils, entry, chance, functions, conditions, null));
     }
 
     @NotNull
@@ -223,7 +232,7 @@ public class Utils {
     }
 
     @NotNull
-    private static IDataNode getEmptyNode(IServerUtils utils, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return new EmptyNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
+    private static IDataNode getEmptyNode(IServerUtils utils, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return new EmptyNode(NodeUtils.toFloat(chance.chance().value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
     }
 }

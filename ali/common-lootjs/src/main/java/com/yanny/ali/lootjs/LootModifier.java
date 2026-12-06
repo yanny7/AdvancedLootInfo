@@ -98,7 +98,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, node.getCount(), entryFunctions).value() : null;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
-                return Utils.getEntry(utils, entry, chance, functions, allConditions, preservedCount);
+                return Utils.getEntry(utils, entry, LootChance.of(chance), functions, allConditions, preservedCount);
             };
 
             modifications.add(new Modification.Replace(Prob.and(List.of(event, Utils.getEntryProbability(utils, lootAction.getLootEntry()))), lootAction.getPredicate(), factory));
@@ -158,7 +158,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 count = getCount(utils, allFunctions);
             }
 
-            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, getCountLimit(i.getItem()), allFunctions, allConditions);
+            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, LootChance.of(chance), count, getCountLimit(i.getItem()), allFunctions, allConditions);
 
             return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), i.getItem(), tooltip.build(), allFunctions, allConditions);
         };
@@ -168,8 +168,8 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
 
     private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, LootCount chance, NumberExpr preservedCount, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return either.map(
-                (itemStack) -> new ItemStackNode(utils, itemStack, chance, true, functions, conditions, preservedCount),
-                (tagKey) -> new ItemTagNode(utils, tagKey, chance, true, functions, conditions, preservedCount)
+                (itemStack) -> new ItemStackNode(utils, itemStack, LootChance.of(chance), true, functions, conditions, preservedCount),
+                (tagKey) -> new ItemTagNode(utils, tagKey, LootChance.of(chance), true, functions, conditions, preservedCount)
         );
     }
 }

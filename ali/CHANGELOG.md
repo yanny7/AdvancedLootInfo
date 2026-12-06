@@ -38,6 +38,9 @@
 - Loot table references show their drop chance
 - Tags that drop one of their items show the chance of each item
 - Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
+- Drop chances include every roll of the loot pool and of referenced loot tables
+- Added the average number of items a drop gives per loot
+- Added the chance per roll to advanced tooltips
 
 ## [2.6.0]
 

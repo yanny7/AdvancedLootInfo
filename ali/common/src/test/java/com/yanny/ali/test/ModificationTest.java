@@ -130,7 +130,7 @@ public class ModificationTest {
 
     @Test
     public void nonItemLeafIsNeverMatched() {
-        LootModel.Leaf dynamic = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, null, (chance, each) -> new DynamicNode(NodeUtils.toFloat(chance.value()), TooltipNode.empty()));
+        LootModel.Leaf dynamic = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, null, null, (chance) -> new DynamicNode(NodeUtils.toFloat(chance.chance().value()), TooltipNode.empty()));
         LootTableNode node = build(table(pool(item("diamond", Items.DIAMOND, 1), dynamic)), new Modification.Remove(Prob.ALWAYS, (stack) -> true));
 
         assertEquals(1, pool(node, 0).nodes().size());
@@ -176,17 +176,17 @@ public class ModificationTest {
 
     @NotNull
     private LootModel.Leaf item(String label, Item item, double weight) {
-        return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(weight), 1, Either.left(new ItemStack(item)), (chance, each) -> {
-            built.computeIfAbsent(label, (l) -> new ArrayList<>()).add(chance);
-            return itemNode(item, chance);
+        return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(weight), 1, Either.left(new ItemStack(item)), null, (chance) -> {
+            built.computeIfAbsent(label, (l) -> new ArrayList<>()).add(chance.chance());
+            return itemNode(item, chance.chance());
         });
     }
 
     @NotNull
     private LootModel.Leaf tag(String label, TagKey<? extends ItemLike> tag) {
-        return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.right(tag), (chance, each) -> {
-            built.computeIfAbsent(label, (l) -> new ArrayList<>()).add(chance);
-            return new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(1), tag, TooltipNode.empty(), List.of(), List.of());
+        return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.right(tag), null, (chance) -> {
+            built.computeIfAbsent(label, (l) -> new ArrayList<>()).add(chance.chance());
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), NumberExpr.constant(1), tag, TooltipNode.empty(), List.of(), List.of());
         });
     }
 

@@ -22,8 +22,8 @@ public sealed interface LootModel extends Guarded {
         NumberExpr weight();
     }
 
-    record Leaf(Prob guard, NumberExpr weight, int multiplicity, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, LeafFactory factory)
-            implements Candidate {
+    record Leaf(Prob guard, NumberExpr weight, int multiplicity, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, @Nullable LootCount count,
+                LeafFactory factory) implements Candidate {
     }
 
     record Composite(Mode mode, Prob guard, List<LootModel> children, Function<List<IDataNode>, IDataNode> factory) implements LootModel {
@@ -38,9 +38,13 @@ public sealed interface LootModel extends Guarded {
     record SubTable(Prob guard, NumberExpr weight, Table table, @Nullable ResourceLocation id, SubTableFactory factory) implements Candidate {
     }
 
-    record Pool(Prob guard, List<LootModel> entries, Function<List<IDataNode>, IDataNode> factory) implements Guarded {
+    record Pool(Prob guard, LootCount rolls, List<LootModel> entries, Function<List<IDataNode>, IDataNode> factory) implements Guarded {
         public Pool {
             entries = List.copyOf(entries);
+        }
+
+        public Pool(Prob guard, List<LootModel> entries, Function<List<IDataNode>, IDataNode> factory) {
+            this(guard, LootCount.of(NumberExpr.constant(1)), entries, factory);
         }
     }
 
@@ -53,13 +57,13 @@ public sealed interface LootModel extends Guarded {
     @FunctionalInterface
     interface LeafFactory {
         @Nullable
-        IDataNode create(LootCount chance, LootCount each);
+        IDataNode create(LootChance chance);
     }
 
     @FunctionalInterface
     interface SubTableFactory {
         @Nullable
-        IDataNode create(LootCount chance, IDataNode table);
+        IDataNode create(LootChance chance, IDataNode table);
     }
 
     @FunctionalInterface

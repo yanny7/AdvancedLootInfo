@@ -5,11 +5,9 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:lime_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -27,11 +25,9 @@ ali:loot_table
       |       -> Is Baby: False
     ali:item minecraft:green_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -44,11 +40,9 @@ ali:loot_table
       |   -> Offset: [X: 0, Y: 1, Z: 0]
     ali:item minecraft:cyan_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -59,11 +53,9 @@ ali:loot_table
       |   -> Value: 0 to 12000
     ali:item minecraft:light_blue_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -74,11 +66,9 @@ ali:loot_table
       |   -> Range: ≥ 5
     ali:item minecraft:blue_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -89,11 +79,9 @@ ali:loot_table
       |   -> Is Thundering: False
     ali:item minecraft:purple_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -105,11 +93,9 @@ ali:loot_table
       |     -> age: 7
     ali:item minecraft:magenta_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -119,11 +105,9 @@ ali:loot_table
       |   -> Is Fire: True
     ali:item minecraft:pink_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
@@ -136,11 +120,9 @@ ali:loot_table
       |       -> Limit: ≥ 3
     ali:item minecraft:white_dye x1
       | Chance: 59.83%
-      |   -> Looting LVL: [59.83%; 59.32%; 58.82%; 58.32%][min(LVL; 3)]
       |   -> Looting I: 59.32%
       |   -> Looting II: 58.82%
       |   -> Looting III: 58.32%
-      |   -> Fortune LVL: [59.83%; 57.32%; 52.3%; 52.3%][min(LVL; 3)]
       |   -> Fortune I: 57.32%
       |   -> Fortune II: 52.3%
       |   -> Fortune III: 52.3%
