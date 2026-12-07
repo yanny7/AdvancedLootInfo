@@ -60,7 +60,6 @@ public class GenericTooltipTest {
                 0,
                 LootChance.of(LootCount.of(NumberExpr.constant(0.025))),
                 LootCount.of(NumberExpr.range(2, 10)),
-                null,
                 List.of(),
                 List.of()
         ).build(), List.of(
@@ -72,7 +71,6 @@ public class GenericTooltipTest {
                 5,
                 LootChance.of(LootCount.of(chance)),
                 count,
-                null,
                 List.of(ApplyExplosionDecay.explosionDecay().when(ExplosionCondition.survivesExplosion()).build(), SmeltItemFunction.smelted().build()),
                 List.of(LootItemKilledByPlayerCondition.killedByPlayer().build())
         ).build(), List.of(

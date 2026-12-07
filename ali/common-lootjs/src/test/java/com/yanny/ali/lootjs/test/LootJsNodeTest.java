@@ -58,10 +58,10 @@ public class LootJsNodeTest {
     }
 
     @Test
-    public void testItemStackNodePreservedCountClampedToMaxStackSize() {
+    public void testItemStackNodePreservedCountIsNotClampedToMaxStackSize() {
         ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND_SWORD), given(1.0), List.of(), List.of(), NumberExpr.range(3, 8));
 
-        Assertions.assertEquals("1", slot(node));
+        Assertions.assertEquals("3-8", slot(node));
     }
 
     @Test
@@ -195,8 +195,8 @@ public class LootJsNodeTest {
                 "Rolls: 2",
                 "Allow Duplicate Loot: true"
         ));
-        Assertions.assertEquals(0.25F, child(node, 0).getChance());
-        Assertions.assertEquals(0.75F, child(node, 1).getChance());
+        Assertions.assertEquals(0.4375F, child(node, 0).getChance());
+        Assertions.assertEquals(0.9375F, child(node, 1).getChance());
     }
 
     @Test

@@ -1,7 +1,6 @@
 package com.yanny.ali.plugin.common.chance;
 
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
@@ -10,7 +9,6 @@ import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
-import com.yanny.ali.plugin.common.NodeUtils;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
@@ -248,12 +246,6 @@ public final class ChanceEvaluator {
 
         NumericRun run = evaluate(scenario, new double[analysis.variables().size()]);
         NumberExpr count = run.resolve(target.count(), List.of(), new double[0]);
-        NumberInterval limit = target.item() != null ? NodeUtils.getCountLimit(target.item()) : null;
-
-        if (limit != null && !(count.bounds().hi() <= limit.hi())) {
-            return null;
-        }
-
         NumberExpr meanCount = Expectation.mean(count);
         NumberExpr meanRolls = Expectation.mean(run.resolve(info.pools().get(0).rolls(), List.of(), new double[0]));
 
@@ -304,14 +296,7 @@ public final class ChanceEvaluator {
             case ONCE -> new double[]{low.once(), high.once()};
             case AVERAGE -> {
                 LootModel.Leaf leaf = (LootModel.Leaf) target;
-                NumberExpr count = run.resolve(leaf.count(), variables, values);
-                NumberInterval limit = leaf.item() != null ? NodeUtils.getCountLimit(leaf.item()) : null;
-
-                if (limit != null) {
-                    count = NumberExpr.min(count, NumberExpr.constant(limit.hi()));
-                }
-
-                NumericRun.Shape shape = NumericRun.Shape.of(count);
+                NumericRun.Shape shape = NumericRun.Shape.of(run.resolve(leaf.count(), variables, values));
 
                 yield new double[]{low.expected() * shape.mean(false), high.expected() * shape.mean(true)};
             }

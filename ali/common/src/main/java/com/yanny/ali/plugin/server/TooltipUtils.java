@@ -4,7 +4,6 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberFunctions;
-import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
@@ -42,6 +41,7 @@ import java.util.*;
 
 public class TooltipUtils {
     public static final ResourceLocation LUCK = Utils.modLoc("luck");
+    public static final ResourceLocation MAX_STACK = Utils.modLoc("max_stack");
 
     public static ItemStack getItemStack(IServerUtils utils, ItemStack itemStack, List<LootItemFunction> functions) {
         for (LootItemFunction function : functions) {
@@ -55,7 +55,7 @@ public class TooltipUtils {
     public static NumberExpr applySetCount(IServerUtils utils, SetItemCountFunction function, NumberExpr count, List<TooltipNode> conditions) {
         NumberExpr value = utils.convertIntNumber(utils, function.value, conditions);
 
-        return NumberExpr.max(NumberExpr.constant(0), function.add ? NumberExpr.add(count, value) : value);
+        return NumberExpr.min(NumberExpr.max(NumberExpr.constant(0), function.add ? NumberExpr.add(count, value) : value), maxStack());
     }
 
     @NotNull
@@ -203,6 +203,11 @@ public class TooltipUtils {
     @NotNull
     public static NumberExpr.Var luck() {
         return new NumberExpr.Var(LUCK, List.of(), -1, 4);
+    }
+
+    @NotNull
+    public static NumberExpr.Var maxStack() {
+        return new NumberExpr.Var(MAX_STACK, List.of(), 1, Double.POSITIVE_INFINITY);
     }
 
     @NotNull
@@ -394,8 +399,8 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootChance chance, LootCount count, @Nullable NumberInterval countLimit,
-                                            List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootChance chance, LootCount count, List<LootItemFunction> functions,
+                                            List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(getQualityTooltip(quality));
 
@@ -407,7 +412,7 @@ public class TooltipUtils {
             }
 
             b.add(getPerRollTooltip(chance));
-            b.add(getCountTooltip(count, countLimit));
+            b.add(getCountTooltip(count));
             b.add(getAverageTooltip(chance));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
@@ -470,8 +475,8 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getCountTooltip(LootCount count, @Nullable NumberInterval limit) {
-        TooltipBuilder builder = TooltipBuilder.number(count.value(), false, limit);
+    public static TooltipBuilder getCountTooltip(LootCount count) {
+        TooltipBuilder builder = TooltipBuilder.number(count.value());
 
         count.conditions().forEach(builder::add);
         return builder.key(Lang.Description.COUNT);

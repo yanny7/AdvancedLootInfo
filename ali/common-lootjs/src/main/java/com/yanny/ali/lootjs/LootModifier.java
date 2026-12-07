@@ -37,7 +37,6 @@ import java.util.function.Predicate;
 import java.util.stream.Stream;
 
 import static com.yanny.ali.plugin.common.NodeUtils.getCount;
-import static com.yanny.ali.plugin.common.NodeUtils.getCountLimit;
 
 public abstract class LootModifier<T> implements ILootModifier<T> {
     protected static final Logger LOGGER = CommonLogUtils.getLogger(com.yanny.ali.Utils.MOD_ID);
@@ -94,11 +93,12 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 }
 
                 LootEntry entry = lootAction.getLootEntry();
-                List<LootItemFunction> entryFunctions = Utils.resolveFilteredFunctions(functions, Either.left(((MixinLootEntry) entry).getItemStack()));
-                NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, node.getCount(), entryFunctions).value() : null;
+                Either<ItemStack, TagKey<? extends ItemLike>> replacement = Either.left(((MixinLootEntry) entry).getItemStack());
+                List<LootItemFunction> entryFunctions = Utils.resolveFilteredFunctions(functions, replacement);
+                NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, replacement, node.getCount(), entryFunctions).value() : null;
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
-                return Utils.getEntry(utils, entry, LootChance.of(chance), functions, allConditions, preservedCount);
+                return Utils.getEntry(utils, entry, new LootChance(chance.chance(), chance.perRoll(), null, null), functions, allConditions, preservedCount);
             };
 
             modifications.add(new Modification.Replace(Prob.and(List.of(event, Utils.getEntryProbability(utils, lootAction.getLootEntry()))), lootAction.getPredicate(), factory));
@@ -112,7 +112,7 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
                 List<LootItemFunction> allFunctions = new ArrayList<>(node.getFunctions());
                 Either<ItemStack, TagKey<? extends ItemLike>> either = node.getItem();
-                NumberExpr count = getCount(utils, node.getCount(), Utils.resolveFilteredFunctions(functions, either)).value();
+                NumberExpr count = getCount(utils, either, node.getCount(), Utils.resolveFilteredFunctions(functions, either)).value();
 
                 allFunctions.add(new ModifiedItemFunction());
                 allFunctions.addAll(functions);
@@ -153,23 +153,23 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
             allFunctions.addAll(functions);
 
             if (i.getFunctions().isEmpty()) {
-                count = getCount(utils, i.getCount(), functions);
+                count = getCount(utils, i.getItem(), i.getCount(), functions);
             } else {
-                count = getCount(utils, allFunctions);
+                count = getCount(utils, i.getItem(), allFunctions);
             }
 
-            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, LootChance.of(chance), count, getCountLimit(i.getItem()), allFunctions, allConditions);
+            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, allFunctions, allConditions);
 
-            return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), i.getItem(), tooltip.build(), allFunctions, allConditions);
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), i.getItem(), tooltip.build(), allFunctions, allConditions);
         };
 
         modifications.add(new Modification.Replace(NodeUtils.getProbability(utils, conditions), predicate, factory));
     }
 
-    private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, LootCount chance, NumberExpr preservedCount, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, LootChance chance, NumberExpr preservedCount, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return either.map(
-                (itemStack) -> new ItemStackNode(utils, itemStack, LootChance.of(chance), true, functions, conditions, preservedCount),
-                (tagKey) -> new ItemTagNode(utils, tagKey, LootChance.of(chance), true, functions, conditions, preservedCount)
+                (itemStack) -> new ItemStackNode(utils, itemStack, chance, true, functions, conditions, preservedCount),
+                (tagKey) -> new ItemTagNode(utils, tagKey, chance, true, functions, conditions, preservedCount)
         );
     }
 }

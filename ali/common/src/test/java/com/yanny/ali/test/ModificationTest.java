@@ -4,6 +4,7 @@ import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Modification;
@@ -75,7 +76,7 @@ public class ModificationTest {
 
     @Test
     public void replacedItemShowsBothOutcomes() {
-        List<LootCount> effects = new ArrayList<>();
+        List<LootChance> effects = new ArrayList<>();
         LootTableNode node = build(table(pool(item("stone", Items.STONE, 1))), new Modification.Replace(Prob.constant(0.5), (stack) -> stack.is(Items.STONE), (original, chance) -> {
             effects.add(chance);
             assertEquals(Items.STONE, ((ItemNode) original).getItem().left().orElseThrow().getItem());
@@ -88,7 +89,7 @@ public class ModificationTest {
         assertEquals(Items.STONE, item(modified.nodes().get(1)));
         assertChances("stone", 0.5, 0.5);
         assertEquals(1, effects.size());
-        assertConstant(0.5, effects.get(0).value());
+        assertConstant(0.5, effects.get(0).chance().value());
     }
 
     @Test
@@ -178,7 +179,7 @@ public class ModificationTest {
     private LootModel.Leaf item(String label, Item item, double weight) {
         return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(weight), 1, Either.left(new ItemStack(item)), null, (chance) -> {
             built.computeIfAbsent(label, (l) -> new ArrayList<>()).add(chance.chance());
-            return itemNode(item, chance.chance());
+            return itemNode(item, chance);
         });
     }
 
@@ -211,8 +212,8 @@ public class ModificationTest {
     }
 
     @NotNull
-    private static IDataNode itemNode(Item item, LootCount chance) {
-        return new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(1), new ItemStack(item), TooltipNode.empty(), List.of(), List.of());
+    private static IDataNode itemNode(Item item, LootChance chance) {
+        return new ItemNode(NodeUtils.toFloat(chance.chance().value()), NumberExpr.constant(1), new ItemStack(item), TooltipNode.empty(), List.of(), List.of());
     }
 
     @NotNull

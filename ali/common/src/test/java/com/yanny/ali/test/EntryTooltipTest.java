@@ -86,7 +86,6 @@ public class EntryTooltipTest {
                 3,
                 LootChance.of(LootCount.of(chance)),
                 count,
-                null,
                 List.of(ApplyExplosionDecay.explosionDecay().build()),
                 List.of(ExplosionCondition.survivesExplosion().build())
         ).build(), List.of(
@@ -109,7 +108,6 @@ public class EntryTooltipTest {
                 3,
                 LootChance.of(LootCount.of(chance)),
                 count,
-                null,
                 List.of(ApplyExplosionDecay.explosionDecay().build()),
                 List.of(ExplosionCondition.survivesExplosion().build())
         ).build(), List.of(

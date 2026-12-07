@@ -78,7 +78,7 @@ public class Utils {
         if (item != null) {
             List<LootItemFunction> allFunctions = resolveFilteredFunctions(Stream.concat(mixinLootEntry.getPostModifications().stream(), functions.stream()).toList(), item);
 
-            count = NodeUtils.getCount(utils, NumberExpr.constant(itemStack.getCount()), allFunctions);
+            count = NodeUtils.getCount(utils, item, NumberExpr.constant(itemStack.getCount()), allFunctions);
         }
 
         return new LootModel.Leaf(guard, weight, 1, item, count, (chance) -> getEntry(utils, entry, chance, functions, conditions, null));

@@ -123,19 +123,21 @@ final class NumericRun {
                 return new Shape(value, null, value.bounds());
             }
 
-            return new Shape(value, value.distribution(), value.bounds());
+            NumberDistribution distribution = value.distribution();
+
+            return new Shape(value, distribution != null ? distribution.clamp(0, Double.POSITIVE_INFINITY) : null, value.bounds());
         }
 
         double mean(boolean high) {
             if (value instanceof NumberExpr.Const c) {
-                return c.value();
+                return Math.max(0, c.value());
             } else if (distribution != null) {
                 return distribution.mean();
             } else if (!bounds.isBounded()) {
                 return Double.NaN;
             }
 
-            return high ? bounds.hi() : bounds.lo();
+            return Math.max(0, high ? bounds.hi() : bounds.lo());
         }
 
         double generating(double x, boolean high) {
@@ -145,7 +147,7 @@ final class NumericRun {
                 double result = 0;
 
                 for (Map.Entry<Double, Double> atom : distribution.atoms().entrySet()) {
-                    result += atom.getValue() * Math.pow(x, Math.max(0, atom.getKey()));
+                    result += atom.getValue() * Math.pow(x, atom.getKey());
                 }
 
                 return result;
@@ -160,7 +162,7 @@ final class NumericRun {
     @NotNull
     private NumberExpr decide(NumberExpr.Cond cond, List<TooltipNode> conditions) {
         for (NumberExpr.Branch branch : cond.branches()) {
-            if (branch.condition() >= 0 && scenario.contains(analysis.atoms().indexOf(conditions.get(branch.condition())))) {
+            if (branch.condition() >= 0 && branch.condition() < conditions.size() && scenario.contains(analysis.atoms().indexOf(conditions.get(branch.condition())))) {
                 return branch.value();
             }
         }

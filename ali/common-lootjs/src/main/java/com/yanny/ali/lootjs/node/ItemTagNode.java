@@ -61,10 +61,10 @@ public class ItemTagNode implements IDataNode, IItemNode {
         if (preservedCount != null) {
             lootCount = LootCount.of(preservedCount);
         } else {
-            lootCount = NodeUtils.getCount(utils, this.functions);
+            lootCount = NodeUtils.getCount(utils, getItem(), this.functions);
         }
 
-        tooltip = getItemTooltip(utils, lootCount, getItem(), chance, this.functions, conditions);
+        tooltip = getItemTooltip(utils, lootCount, chance, this.functions, conditions);
         count = lootCount.value();
     }
 
@@ -152,7 +152,7 @@ public class ItemTagNode implements IDataNode, IItemNode {
     }
 
     @NotNull
-    private static TooltipNode getItemTooltip(IServerUtils utils, LootCount count, Either<ItemStack, TagKey<? extends ItemLike>> item, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, NodeUtils.getCountLimit(item), functions, conditions).build();
+    private static TooltipNode getItemTooltip(IServerUtils utils, LootCount count, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, functions, conditions).build();
     }
 }

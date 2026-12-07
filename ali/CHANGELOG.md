@@ -31,6 +31,7 @@
 - Fixed drop chances of entries in groups next to entries with a random chance
 - Fixed drop chances of entries whose conditions mix a random chance with other conditions
 - Fixed drop chances of entries behind an inverted or any-of random chance
+- Fixed counts above the max stack cut off where the game gives the full amount
 - Fixed drop chances in pools with a tag that drops one of its items
 - Fixed loot of a referenced loot table shown under conditions that contradict the reference
 - Fixed witch potion drops not naming the potion the witch holds

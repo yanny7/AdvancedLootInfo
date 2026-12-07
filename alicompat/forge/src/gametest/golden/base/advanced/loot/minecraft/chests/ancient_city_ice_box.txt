@@ -24,7 +24,7 @@ ali:loot_table
     ali:item minecraft:suspicious_stew x1
       | Chance: 54.93%
       | Chance per roll: 11.11%
-      | Count: max(0; U[2; 6])
+      | Count: min(max(0; U[2; 6]); 1)
       | Average: 0.78
       | ----- Modifiers -----
       | Set Stew Effect:

@@ -3,6 +3,7 @@ package com.yanny.ali.plugin.common;
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.api.NumberFunctions;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.number.NumberEvaluator;
@@ -131,11 +132,11 @@ public class NodeUtils {
         List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
 
         Either<ItemStack, TagKey<? extends ItemLike>> either = itemGetter.apply(allFunctions);
-        LootCount count = getCount(utils, allFunctions);
+        LootCount count = getCount(utils, either, allFunctions);
         boolean empty = either.left().isPresent() && either.left().get().isEmpty();
 
         return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), multiplicity, either, empty ? null : count, (chance) -> {
-            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, count, getCountLimit(either), allFunctions, allConditions).build();
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, count, allFunctions, allConditions).build();
 
             if (empty) {
                 return new EmptyNode(toFloat(chance.chance().value()), tooltip);
@@ -236,7 +237,7 @@ public class NodeUtils {
                 }
 
                 try {
-                    return factory.create(node, chance.chance());
+                    return factory.create(node, chance);
                 } catch (Throwable e) {
                     logFailedModification(factory, e);
                     return node;
@@ -360,11 +361,21 @@ public class NodeUtils {
 
     @NotNull
     public static LootCount getCount(IServerUtils utils, List<LootItemFunction> functions) {
-        return getCount(utils, NumberExpr.constant(1), functions);
+        return getCount(utils, null, NumberExpr.constant(1), functions);
     }
 
     @NotNull
     public static LootCount getCount(IServerUtils utils, NumberExpr baseCount, List<LootItemFunction> functions) {
+        return getCount(utils, null, baseCount, functions);
+    }
+
+    @NotNull
+    public static LootCount getCount(IServerUtils utils, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, List<LootItemFunction> functions) {
+        return getCount(utils, item, NumberExpr.constant(1), functions);
+    }
+
+    @NotNull
+    public static LootCount getCount(IServerUtils utils, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, NumberExpr baseCount, List<LootItemFunction> functions) {
         List<TooltipNode> conditions = new ArrayList<>();
         NumberExpr count = baseCount;
 
@@ -372,7 +383,9 @@ public class NodeUtils {
             count = utils.applyCountModifier(utils, function, count, conditions);
         }
 
-        return new LootCount(count, conditions);
+        NumberInterval limit = item != null ? getCountLimit(item) : null;
+
+        return new LootCount(count.transform((e) -> isStackLimit(e) ? stackLimit(((NumberExpr.Fn) e).args().get(0), limit) : e), conditions);
     }
 
     @Nullable
@@ -385,6 +398,19 @@ public class NodeUtils {
         int maxStackSize = resolveItems(item).stream().mapToInt(ItemStack::getMaxStackSize).max().orElse(0);
 
         return maxStackSize > 0 ? NumberInterval.closed(0, maxStackSize) : null;
+    }
+
+    private static boolean isStackLimit(NumberExpr expr) {
+        return expr instanceof NumberExpr.Fn fn && fn.id().equals(NumberFunctions.MIN) && fn.args().size() == 2 && fn.args().get(1).equals(TooltipUtils.maxStack());
+    }
+
+    @NotNull
+    public static NumberExpr stackLimit(NumberExpr count, @Nullable NumberInterval limit) {
+        if (limit == null || count.bounds().hi() <= limit.hi()) {
+            return count;
+        }
+
+        return NumberExpr.min(count, NumberExpr.constant(limit.hi()));
     }
 
     @NotNull

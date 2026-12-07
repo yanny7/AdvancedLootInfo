@@ -11,8 +11,9 @@ ali:loot_table
     lootjs:add_loot
       | Selects all entries
       lootjs:item_stack minecraft:diamond x1
-        | Chance: 30%
+        | Chance: 48.9%
         | Count: 1
+        | Average: 0.6
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

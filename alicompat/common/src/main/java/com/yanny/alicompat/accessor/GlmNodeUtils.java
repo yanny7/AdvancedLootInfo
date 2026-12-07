@@ -32,7 +32,7 @@ public class GlmNodeUtils {
     public static Modification addItem(IServerUtils utils, List<LootItemCondition> conditions, ItemStack item, float chance, NumberExpr count) {
         LootCount itemCount = LootCount.of(count);
         LootModel.Leaf leaf = new LootModel.Leaf(Prob.constant(chance), NumberExpr.constant(1), 1, Either.left(item), itemCount, (itemChance) -> {
-            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, itemChance, itemCount, NodeUtils.getCountLimit(item), List.of(), conditions);
+            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, itemChance, itemCount, List.of(), conditions);
 
             return new ItemNode(NodeUtils.toFloat(itemChance.chance().value()), count, item, tooltip.build(), List.of(), conditions);
         });
@@ -67,15 +67,15 @@ public class GlmNodeUtils {
     }
 
     @NotNull
-    public static IDataNode replacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootCount chance, ItemStack item, NumberExpr count) {
+    public static IDataNode replacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootChance chance, ItemStack item, NumberExpr count) {
         if (!(original instanceof IItemNode node)) {
             return original;
         }
 
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, LootChance.of(chance), LootCount.of(count), NodeUtils.getCountLimit(item), node.getFunctions(), allConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, new LootChance(chance.chance(), chance.perRoll(), null, null), LootCount.of(count), node.getFunctions(), allConditions);
 
-        return new ItemNode(NodeUtils.toFloat(chance.value()), count, item, tooltip.build(), node.getFunctions(), allConditions);
+        return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count, item, tooltip.build(), node.getFunctions(), allConditions);
     }
 
     @NotNull
