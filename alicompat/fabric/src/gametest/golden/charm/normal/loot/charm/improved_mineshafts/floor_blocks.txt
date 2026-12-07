@@ -30,6 +30,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:gray_candle x1 {BlockStateTag:{candles:1,lit:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {BlockStateTag:{candles:1,lit:"true"}}
@@ -38,6 +39,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:gray_candle x1 {BlockStateTag:{candles:2,lit:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {BlockStateTag:{candles:2,lit:"true"}}
@@ -46,6 +48,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:gray_candle x1 {BlockStateTag:{candles:3,lit:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {BlockStateTag:{candles:3,lit:"true"}}

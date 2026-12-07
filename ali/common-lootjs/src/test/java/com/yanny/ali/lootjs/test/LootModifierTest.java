@@ -13,6 +13,7 @@ import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.ILootModifier;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.lootjs.LootModifier;
@@ -51,8 +52,8 @@ import static com.yanny.ali.lootjs.test.LootJsTestUtils.wrap;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 
 public class LootModifierTest {
-    private static final LootCount CERTAIN = LootCount.of(NumberExpr.constant(1));
-    private static final LootCount HALF = LootCount.of(NumberExpr.constant(0.5));
+    private static final LootChance CERTAIN = LootChance.of(LootCount.of(NumberExpr.constant(1)));
+    private static final LootChance HALF = LootChance.of(LootCount.of(NumberExpr.constant(0.5)));
 
     @Test
     public void testConditionHandlerAppliesToLaterActions() {

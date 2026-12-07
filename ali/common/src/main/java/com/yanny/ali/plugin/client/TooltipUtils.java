@@ -9,7 +9,6 @@ import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.manager.AliClientRegistry;
 import com.yanny.ali.manager.PluginManager;
-import com.yanny.ali.plugin.common.NodeUtils;
 import net.minecraft.world.item.ItemStack;
 import org.jetbrains.annotations.NotNull;
 
@@ -40,10 +39,7 @@ public class TooltipUtils {
 
     @NotNull
     public static NumberInterval getSlotCount(IItemNode node) {
-        NumberInterval bounds = NumberFormatter.slotBounds(node.getCount());
-        NumberInterval limit = NodeUtils.getCountLimit(node.getItem());
-
-        return limit != null ? bounds.clamp(limit.lo(), limit.hi()) : bounds;
+        return NumberFormatter.slotBounds(node.getCount());
     }
 
     @NotNull

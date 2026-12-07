@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:lantern x1 {BlockStateTag:{hanging:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {BlockStateTag:{hanging:"true"}}

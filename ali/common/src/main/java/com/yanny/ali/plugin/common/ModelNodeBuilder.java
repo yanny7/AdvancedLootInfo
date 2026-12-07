@@ -40,7 +40,7 @@ public final class ModelNodeBuilder {
     @Nullable
     private IDataNode buildEntry(LootModel entry) {
         if (entry instanceof LootModel.Leaf leaf) {
-            return leaf.factory().create(chances.total(leaf), chances.chance(leaf));
+            return leaf.factory().create(chances.chance(leaf));
         } else if (entry instanceof LootModel.SubTable subTable) {
             return subTable.factory().create(chances.chance(subTable), buildTable(subTable.table()));
         } else if (entry instanceof LootModel.Modified modified) {

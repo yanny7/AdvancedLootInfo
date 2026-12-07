@@ -5,11 +5,13 @@ ali:loot_table
     | Rolls: 5 to 9
     ali:item irons_spellbooks:fire_ale x1
       | Count: 1
+      | Average: 7
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:glass_bottle x5-9
       | Count: max(0; U[5; 9])
+      | Average: 7
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 9
@@ -19,6 +21,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:emerald x8-17
       | Count: max(0; U[8; 17])
+      | Average: 12.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 17

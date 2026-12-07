@@ -6,9 +6,13 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 
-public record LootCount(NumberExpr value, List<TooltipNode> conditions) {
+public record LootCount(NumberExpr value, List<TooltipNode> conditions, boolean tabulated) {
     public LootCount {
         conditions = List.copyOf(conditions);
+    }
+
+    public LootCount(NumberExpr value, List<TooltipNode> conditions) {
+        this(value, conditions, false);
     }
 
     @NotNull

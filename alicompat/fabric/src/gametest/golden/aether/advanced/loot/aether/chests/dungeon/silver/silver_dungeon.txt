@@ -29,6 +29,7 @@ ali:loot_table
           ali:item aether:golden_gummy_swet x1-3
             | Chance: 4.28%
             | Count: max(0; U[1; 3])
+            | Average: 0.086
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
@@ -49,82 +50,97 @@ ali:loot_table
           | Selects random entry
           | Rolls: 2 to 6
           ali:item aether:golden_dart x4-10
-            | Chance: 9.38%
+            | Chance: 30.07%
             | Count: max(0; U[4; 10])
+            | Average: 2.63
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 10
             |   -> Add: False
           ali:item aether:blue_moa_egg x1
-            | Chance: 7.04%
+            | Chance: 23.82%
             | Count: 1
+            | Average: 0.28
           ali:item aether:aechor_petal x1-2
-            | Chance: 7.04%
+            | Chance: 23.82%
             | Count: max(0; U[1; 2])
+            | Average: 0.42
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item aether:golden_amber x1-2
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: max(0; U[1; 2])
+            | Average: 0.28
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item aether:enchanted_dart x2-6
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: max(0; U[2; 6])
+            | Average: 0.75
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 6
             |   -> Add: False
           ali:item aether:poison_dart x2-5
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: max(0; U[2; 5])
+            | Average: 0.66
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 5
             |   -> Add: False
           ali:item aether:golden_pendant x1
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: 1
+            | Average: 0.19
           ali:item aether:iron_pendant x1
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: 1
+            | Average: 0.19
           ali:item aether:zanite_pendant x1 {Damage:0}
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: 1
+            | Average: 0.19
           ali:item aether:zanite_ring x1 {Damage:0}
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: 1
+            | Average: 0.19
           ali:item aether:healing_stone x1-3
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: max(0; U[1; 3])
+            | Average: 0.38
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:enchanted_berry x2-8
-            | Chance: 4.69%
+            | Chance: 16.78%
             | Count: max(0; U[2; 8])
+            | Average: 0.94
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 8
             |   -> Add: False
           ali:item aether:zanite_gemstone x1-2
-            | Chance: 2.35%
+            | Chance: 8.87%
             | Count: max(0; U[1; 2])
+            | Average: 0.14
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item aether:skyroot_remedy_bucket x1
-            | Chance: 2.35%
+            | Chance: 8.87%
             | Count: 1
+            | Average: 0.094
           ali:item aether:blue_gummy_swet x1-2
-            | Chance: 2.35%
+            | Chance: 8.87%
             | Count: max(0; U[1; 2])
+            | Average: 0.14
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -133,58 +149,69 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1 to 3
           ali:item aether:ambrosium_shard x1-4
-            | Chance: 16.78%
+            | Chance: 28.7%
             | Count: max(0; U[1; 4])
+            | Average: 0.84
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item aether:ambrosium_torch x2-10
-            | Chance: 13.99%
+            | Chance: 24.56%
             | Count: max(0; U[2; 10])
+            | Average: 1.68
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 10
             |   -> Add: False
           ali:item minecraft:flint x1
-            | Chance: 8.39%
+            | Chance: 15.53%
             | Count: 1
+            | Average: 0.17
           ali:item minecraft:feather x1
-            | Chance: 5.59%
+            | Chance: 10.63%
             | Count: 1
+            | Average: 0.11
           ali:item minecraft:string x1
-            | Chance: 5.59%
+            | Chance: 10.63%
             | Count: 1
+            | Average: 0.11
           ali:item minecraft:arrow x2-10
-            | Chance: 5.59%
+            | Chance: 10.63%
             | Count: max(0; U[2; 10])
+            | Average: 0.67
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 10
             |   -> Add: False
           ali:item aether:golden_ring x1
-            | Chance: 5.59%
+            | Chance: 10.63%
             | Count: 1
+            | Average: 0.11
           ali:item aether:pillar x1-3
-            | Chance: 2.8%
+            | Chance: 5.45%
             | Count: max(0; U[1; 3])
+            | Average: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:pillar_top x1-3
-            | Chance: 2.8%
+            | Chance: 5.45%
             | Count: max(0; U[1; 3])
+            | Average: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:angelic_stone x1
-            | Chance: 2.8%
+            | Chance: 5.45%
             | Count: 1
+            | Average: 0.056
           ali:item aether:light_angelic_stone x1
-            | Chance: 2.8%
+            | Chance: 5.45%
             | Count: 1
+            | Average: 0.056
     ali:reference
       | Selects all entries
       | Chance: 18.18%
@@ -203,53 +230,61 @@ ali:loot_table
           | Selects random entry
           | Rolls: 3 to 10
           ali:item aether:ambrosium_shard x3-8
-            | Chance: 3.83%
+            | Chance: 13.67%
             | Count: max(0; U[3; 8])
+            | Average: 1.37
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 8
             |   -> Add: False
           ali:item aether:ambrosium_torch x2-16
-            | Chance: 3.83%
+            | Chance: 13.67%
             | Count: max(0; U[2; 16])
+            | Average: 2.24
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 16
             |   -> Add: False
           ali:item minecraft:flint x1-3
-            | Chance: 2.87%
+            | Chance: 11.76%
             | Count: max(0; U[1; 3])
+            | Average: 0.37
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:golden_amber x1-2
-            | Chance: 1.91%
+            | Chance: 9.07%
             | Count: max(0; U[1; 2])
+            | Average: 0.19
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item aether:zanite_gemstone x1-2
-            | Chance: 1.91%
+            | Chance: 9.07%
             | Count: max(0; U[1; 2])
+            | Average: 0.19
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item aether:healing_stone x1-3
-            | Chance: 1.91%
+            | Chance: 9.07%
             | Count: max(0; U[1; 3])
+            | Average: 0.25
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:holystone_sword x1 {Damage:0}
-            | Chance: 0.96%
+            | Chance: 5.29%
             | Count: 1
+            | Average: 0.062
           ali:item minecraft:name_tag x1
-            | Chance: 0.96%
+            | Chance: 5.29%
             | Count: 1
+            | Average: 0.062
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -259,54 +294,66 @@ ali:loot_table
           | Selects random entry
           | Rolls: 5 to 12
           ali:item aether:ambrosium_shard x1-3
-            | Chance: 2.1%
+            | Chance: 7.93%
             | Count: max(0; U[1; 3])
+            | Average: 0.36
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:ambrosium_torch x2-8
-            | Chance: 1.75%
+            | Chance: 7.43%
             | Count: max(0; U[2; 8])
+            | Average: 0.74
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 8
             |   -> Add: False
           ali:item minecraft:flint x1
-            | Chance: 1.05%
+            | Chance: 5.76%
             | Count: 1
+            | Average: 0.089
           ali:item minecraft:feather x1
-            | Chance: 0.7%
+            | Chance: 4.41%
             | Count: 1
+            | Average: 0.059
           ali:item minecraft:string x1
-            | Chance: 0.7%
+            | Chance: 4.41%
             | Count: 1
+            | Average: 0.059
           ali:item aether:zanite_gemstone x1
-            | Chance: 0.7%
+            | Chance: 4.41%
             | Count: 1
+            | Average: 0.059
           ali:item aether:pillar x1-3
-            | Chance: 0.35%
+            | Chance: 2.55%
             | Count: max(0; U[1; 3])
+            | Average: 0.059
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:pillar_top x1-3
-            | Chance: 0.35%
+            | Chance: 2.55%
             | Count: max(0; U[1; 3])
+            | Average: 0.059
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item aether:angelic_stone x1
-            | Chance: 0.35%
+            | Chance: 2.55%
             | Count: 1
+            | Average: 0.03
           ali:item aether:light_angelic_stone x1
-            | Chance: 0.35%
+            | Chance: 2.55%
             | Count: 1
+            | Average: 0.03
           ali:item aether:holystone_sword x1 {Damage:0}
-            | Chance: 0.35%
+            | Chance: 2.55%
             | Count: 1
+            | Average: 0.03
           ali:item minecraft:name_tag x1
-            | Chance: 0.35%
+            | Chance: 2.55%
             | Count: 1
+            | Average: 0.03

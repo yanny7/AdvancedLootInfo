@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:gunpowder x7-16
       | Count: max(0; U[7; 16])
+      | Average: 11.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 7 to 16
@@ -14,6 +15,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:charcoal x7-16
       | Count: max(0; U[7; 16])
+      | Average: 11.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 7 to 16

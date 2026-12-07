@@ -4,65 +4,85 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:bread x1-3
-      | Chance: 15%
+      | Chance: 33.17%
       | Count: 1 to 3
+      | Average: 0.75
     ali:item minecraft:apple x1-3
-      | Chance: 15%
+      | Chance: 33.17%
       | Count: 1 to 3
+      | Average: 0.75
     ali:item minecraft:ender_pearl x1
-      | Chance: 10%
+      | Chance: 23.05%
       | Count: 1
+      | Average: 0.25
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 10%
+      | Chance: 23.05%
       | Count: 1 to 5
+      | Average: 0.75
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1 to 3
+      | Average: 0.25
     ali:item minecraft:redstone x4-9
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 4 to 9
+      | Average: 0.81
     ali:item minecraft:iron_pickaxe x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:iron_sword x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:iron_chestplate x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:iron_helmet x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:iron_leggings x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:iron_boots x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 12.01%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:diamond x1-3
-      | Chance: 3%
+      | Chance: 7.32%
       | Count: 1 to 3
+      | Average: 0.15
     ali:item minecraft:golden_apple x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:saddle x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:music_disc_otherside x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:enchanted_book x1
-      | Chance: 1%
+      | Chance: 2.48%
       | Count: 1
+      | Average: 0.025
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
@@ -86,7 +106,19 @@ ali:loot_table
     |   -> Luck 4: 0 to 1  ~0 (80%)
     |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500]
     ali:item spell_engine:spell_scroll x1
+      | Chance: 20%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 20%
+      |   -> Luck 2: 20%
+      |   -> Luck 3: 20%
+      |   -> Luck 4: 20%
       | Count: 1
+      | Average: 0.2
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.2
+      |   -> Luck 2: 0.2
+      |   -> Luck 3: 0.2
+      |   -> Luck 4: 0.2
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: 2 to 3

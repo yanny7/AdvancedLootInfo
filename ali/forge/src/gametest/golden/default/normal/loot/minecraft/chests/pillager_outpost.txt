@@ -4,52 +4,66 @@ ali:loot_table
     | Selects random entry
     | Rolls: 0 to 1
     ali:item minecraft:crossbow x1 {Damage:0}
+      | Chance: 50%
       | Count: 1
+      | Average: 0.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:wheat x3-5
-      | Chance: 41.18%
+      | Chance: 72.52%
       | Count: 3 to 5
+      | Average: 4.12
     ali:item minecraft:potato x2-5
-      | Chance: 29.41%
+      | Chance: 57.5%
       | Count: 2 to 5
+      | Average: 2.57
     ali:item minecraft:carrot x3-5
-      | Chance: 29.41%
+      | Chance: 57.5%
       | Count: 3 to 5
+      | Average: 2.94
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:dark_oak_log x2-3
       | Count: 2 to 3
+      | Average: 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:experience_bottle x1
-      | Chance: 31.82%
+      | Chance: 60.91%
       | Count: 1
+      | Average: 0.8
     ali:item minecraft:string x1-6
-      | Chance: 18.18%
+      | Chance: 39.14%
       | Count: 1 to 6
+      | Average: 1.59
     ali:item minecraft:arrow x2-7
-      | Chance: 18.18%
+      | Chance: 39.14%
       | Count: 2 to 7
+      | Average: 2.05
     ali:item minecraft:tripwire_hook x1-3
-      | Chance: 13.64%
+      | Chance: 30.5%
       | Count: 1 to 3
+      | Average: 0.68
     ali:item minecraft:iron_ingot x1-3
-      | Chance: 13.64%
+      | Chance: 30.5%
       | Count: 1 to 3
+      | Average: 0.68
     ali:item minecraft:enchanted_book x1
-      | Chance: 4.55%
+      | Chance: 10.96%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant Randomly:
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 1
     ali:item minecraft:goat_horn x1
+      | Chance: 50%
       | Count: 1
+      | Average: 0.5
       | ----- Modifiers -----
       | Set Instrument:
       |   -> Options: minecraft:regular_goat_horns
@@ -62,3 +76,4 @@ ali:loot_table
     ali:item minecraft:sentry_armor_trim_smithing_template x2
       | Chance: 25%
       | Count: 2
+      | Average: 0.5

@@ -27,25 +27,32 @@ ali:loot_table
     | Selects random entry
     | Rolls: 12
     ali:item minecraft:wheat x1-4
-      | Chance: 83.33%
+      | Chance per roll: 83.33%
       | Count: max(0; U[1; 4])
+      | Average: 25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:hay_block x1
-      | Chance: 16.67%
+      | Chance: 88.78%
+      | Chance per roll: 16.67%
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:emerald x1-4
-      | Chance: 83.33%
+      | Chance: 99.54%
+      | Chance per roll: 83.33%
       | Count: max(0; U[1; 4])
+      | Average: 6.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:diamond x1
-      | Chance: 16.67%
+      | Chance: 42.13%
+      | Chance per roll: 16.67%
       | Count: 1
+      | Average: 0.5

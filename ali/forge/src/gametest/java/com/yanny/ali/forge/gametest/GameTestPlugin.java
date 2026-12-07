@@ -45,11 +45,11 @@ public class GameTestPlugin implements IGlobalLootModifierPlugin {
 
     @NotNull
     private static LootModel.Table addedTable(IServerUtils utils, List<LootItemCondition> conditions, ItemStack item, int count) {
-        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.left(item), (chance, each) -> {
-            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(NumberExpr.constant(count)),
-                    NodeUtils.getCountLimit(item), Collections.emptyList(), conditions);
+        LootCount itemCount = LootCount.of(NumberExpr.constant(count));
+        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.left(item), itemCount, (chance) -> {
+            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, itemCount, Collections.emptyList(), conditions);
 
-            return new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(count), item, tooltip.build(), Collections.emptyList(), conditions);
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), NumberExpr.constant(count), item, tooltip.build(), Collections.emptyList(), conditions);
         });
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(leaf), (children) -> children.get(0));
 

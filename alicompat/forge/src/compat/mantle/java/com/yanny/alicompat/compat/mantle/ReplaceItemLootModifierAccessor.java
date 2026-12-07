@@ -4,6 +4,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.common.NodeUtils;
@@ -56,9 +57,9 @@ public class ReplaceItemLootModifierAccessor extends BaseAccessor<ReplaceItemLoo
                 List<LootItemCondition> allConditions = Stream.concat(c.stream(), node.getConditions().stream()).toList();
                 LootCount functionCount = NodeUtils.getCount(utils, functionList);
                 LootCount count = new LootCount(NumberExpr.mul(functionCount.value(), NumberExpr.constant(replacement.getCount()), node.getCount()), functionCount.conditions());
-                TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, NodeUtils.getCountLimit(replacement.copy()), functionList, allConditions);
+                TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, new LootChance(chance.chance(), chance.perRoll(), null, null), count, functionList, allConditions);
 
-                return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), replacement.copy(), tooltip.build(), functionList, allConditions);
+                return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), replacement.copy(), tooltip.build(), functionList, allConditions);
             };
 
             return List.of(new Modification.Replace(NodeUtils.getProbability(utils, c), original, factory));

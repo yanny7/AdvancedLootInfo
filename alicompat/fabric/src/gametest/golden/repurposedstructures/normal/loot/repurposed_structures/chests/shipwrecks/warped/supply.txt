@@ -4,8 +4,9 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 11
     ali:item minecraft:suspicious_stew x1
-      | Chance: 10.81%
+      | Chance: 58.9%
       | Count: 1
+      | Average: 0.86
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -25,64 +26,79 @@ ali:loot_table
       |   -> Wither
       |     -> Duration: 10 to 20
     ali:item minecraft:paper x1-12
-      | Chance: 10.81%
+      | Chance: 58.9%
       | Count: 1 to 12
+      | Average: 5.62
     ali:item minecraft:warped_fungus x2-12
-      | Chance: 9.46%
+      | Chance: 53.94%
       | Count: 2 to 12
+      | Average: 5.3
     ali:item minecraft:warped_wart_block x1-10
-      | Chance: 9.46%
+      | Chance: 53.94%
       | Count: 1 to 10
+      | Average: 4.16
     ali:item minecraft:shroomlight x5-10
-      | Chance: 9.46%
+      | Chance: 53.94%
       | Count: 5 to 10
+      | Average: 5.68
     ali:item minecraft:ghast_tear x2-5
-      | Chance: 8.11%
+      | Chance: 48.43%
       | Count: 2 to 5
+      | Average: 2.27
     ali:item minecraft:firework_star x1-3 {Explosion:{Colors:[I;0],FadeColors:[I;2988471],Flicker:1b,Trail:1b,Type:4b}}
-      | Chance: 5.41%
+      | Chance: 35.49%
       | Count: 1 to 3
+      | Average: 0.86
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Explosion:{Colors:[I;0],FadeColors:[I;2988471],Flicker:1b,Trail:1b,Type:4b}}
     ali:item minecraft:firework_star x1-3 {Explosion:{Colors:[I;2988471],FadeColors:[I;0],Flicker:1b,Trail:1b,Type:4b}}
-      | Chance: 5.41%
+      | Chance: 35.49%
       | Count: 1 to 3
+      | Average: 0.86
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Explosion:{Colors:[I;2988471],FadeColors:[I;0],Flicker:1b,Trail:1b,Type:4b}}
     ali:item minecraft:warped_fungus_on_a_stick x1 {Damage:0}
-      | Chance: 5.41%
+      | Chance: 35.49%
       | Count: 1
+      | Average: 0.43
     ali:item minecraft:gunpowder x10-15
-      | Chance: 4.05%
+      | Chance: 27.94%
       | Count: 10 to 15
+      | Average: 4.05
     ali:item minecraft:iron_helmet x1 {Damage:0}
-      | Chance: 4.05%
+      | Chance: 27.94%
       | Count: 1
+      | Average: 0.32
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:iron_chestplate x1 {Damage:0}
-      | Chance: 4.05%
+      | Chance: 27.94%
       | Count: 1
+      | Average: 0.32
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:iron_leggings x1 {Damage:0}
-      | Chance: 4.05%
+      | Chance: 27.94%
       | Count: 1
+      | Average: 0.32
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:iron_boots x1 {Damage:0}
-      | Chance: 4.05%
+      | Chance: 27.94%
       | Count: 1
+      | Average: 0.32
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:lime_stained_glass_pane x1-3
-      | Chance: 2.7%
+      | Chance: 19.56%
       | Count: 1 to 3
+      | Average: 0.43
     ali:item minecraft:black_stained_glass_pane x1-3
-      | Chance: 2.7%
+      | Chance: 19.56%
       | Count: 1 to 3
+      | Average: 0.43
   ali:loot_pool
     | Selects random entry
     | Rolls: 0
@@ -91,9 +107,28 @@ ali:loot_table
     |   -> Luck 2: 2
     |   -> Luck 3: 3
     |   -> Luck 4: 4
+    ali:empty
+      | Drops nothing
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 25%
+      |   -> Luck 2: 43.75%
+      |   -> Luck 3: 57.81%
+      |   -> Luck 4: 68.36%
     ali:item minecraft:suspicious_stew x1
-      | Chance: 75%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 75%
+      |   -> Luck 2: 93.75%
+      |   -> Luck 3: 98.44%
+      |   -> Luck 4: 99.61%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.75
+      |   -> Luck 2: 1.5
+      |   -> Luck 3: 2.25
+      |   -> Luck 4: 3
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -112,9 +147,6 @@ ali:loot_table
       |     -> Duration: 30 to 50
       |   -> Wither
       |     -> Duration: 10 to 20
-    ali:empty
-      | Drops nothing
-      | Chance: 25%
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -124,3 +156,4 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33

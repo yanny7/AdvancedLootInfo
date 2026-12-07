@@ -1,5 +1,6 @@
 package com.yanny.ali.test;
 
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.api.NumberMode;
@@ -101,12 +102,10 @@ public class ValueCharacterizationTest {
     }
 
     @Test
-    public void testSetCountAboveMaxStackIsClampedByLimit() {
-        NumberExpr count = NodeUtils.getCount(UTILS, List.of(SetItemCountFunction.setCount(ConstantValue.exactly(100)).build())).value();
-        NumberInterval limit = NodeUtils.getCountLimit(new ItemStack(Items.STONE));
+    public void testSetCountAboveMaxStackIsClampedAtMaxStack() {
+        NumberExpr count = NodeUtils.getCount(UTILS, Either.left(new ItemStack(Items.STONE)), List.of(SetItemCountFunction.setCount(ConstantValue.exactly(100)).build())).value();
 
-        assertEquals("100.00..100.00", format(count, 1));
-        assertEquals(NumberInterval.point(64), count.bounds().clamp(limit.lo(), limit.hi()));
+        assertEquals("64.00..64.00", format(count, 1));
     }
 
     @Test

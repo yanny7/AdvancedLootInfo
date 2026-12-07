@@ -40,10 +40,11 @@ public class InlinePoolEntryAccessor extends BaseAccessor<InlinePoolEntry> imple
             TooltipNode tooltip = TooltipBuilder.array((b) -> {
                 b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
                 b.add(TooltipUtils.getQualityTooltip(parent.quality));
-                b.add(TooltipUtils.getChanceTooltip(chance));
+                b.add(TooltipUtils.getChanceTooltip(chance.chance()));
+                b.add(TooltipUtils.getPerRollTooltip(chance));
             }).build();
 
-            return new ReferenceNode(List.of(tableNode), NodeUtils.toFloat(chance.value()), tooltip);
+            return new ReferenceNode(List.of(tableNode), NodeUtils.toFloat(chance.chance().value()), tooltip);
         });
     }
 

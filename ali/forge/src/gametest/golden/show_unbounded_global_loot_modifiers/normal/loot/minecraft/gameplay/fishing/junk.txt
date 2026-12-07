@@ -208,6 +208,19 @@ ali:loot_table
       |           -> Biome: Bamboo Jungle
       |   -> otherwise 1%
       | Count: 10
+      | Average:
+      |   -> 0.091
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Jungle
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Sparse Jungle
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Bamboo Jungle
+      |   -> otherwise 0.1
   lootjs:add_loot
     | Selects all entries
     lootjs:item_stack minecraft:nautilus_shell x1

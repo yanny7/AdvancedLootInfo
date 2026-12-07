@@ -4,22 +4,28 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item twilightforest:knightmetal_sword x1 {Damage:0}
-      | Chance: 33.33%
+      | Chance: 80.25%
+      | Chance per roll: 33.33%
       | Count: 1
+      | Average: 1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
       |   -> Treasure: False
     ali:item twilightforest:knightmetal_pickaxe x1 {Damage:0}
-      | Chance: 33.33%
+      | Chance: 80.25%
+      | Chance per roll: 33.33%
       | Count: 1
+      | Average: 1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
       |   -> Treasure: False
     ali:item twilightforest:knightmetal_axe x1 {Damage:0}
-      | Chance: 33.33%
+      | Chance: 80.25%
+      | Chance per roll: 33.33%
       | Count: 1
+      | Average: 1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -28,15 +34,19 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:phantom_helmet x1 {Damage:0}
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
       |   -> Treasure: False
     ali:item twilightforest:phantom_chestplate x1 {Damage:0}
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20

@@ -4,50 +4,63 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:stick x1-12
-      | Chance: 16.67%
+      | Chance: 51.77%
       | Count: 1 to 12
+      | Average: 4.33
     ali:item minecraft:coal x1-12
-      | Chance: 16.67%
+      | Chance: 51.77%
       | Count: 1 to 12
+      | Average: 4.33
     ali:item minecraft:arrow x1-12
-      | Chance: 16.67%
+      | Chance: 51.77%
       | Count: 1 to 12
+      | Average: 4.33
     ali:item twilightforest:maze_wafer x1-9
-      | Chance: 16.67%
+      | Chance: 51.77%
       | Count: 1 to 9
+      | Average: 3.33
     ali:item minecraft:blue_wool x1
-      | Chance: 16.67%
+      | Chance: 51.77%
       | Count: 1
+      | Average: 0.67
     ali:item minecraft:iron_ingot x1-2
-      | Chance: 16.67%
+      | Chance: 51.77%
       | Count: 1 to 2
+      | Average: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:bucket x1
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
     ali:item minecraft:iron_ingot x1-6
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1 to 6
+      | Average: 1.17
     ali:item twilightforest:ironwood_ingot x1-6
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1 to 6
+      | Average: 1.17
     ali:item twilightforest:firefly x1-5
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1 to 5
+      | Average: 1
     ali:item twilightforest:charm_of_keeping_1 x1
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
     ali:item twilightforest:armor_shard x1-3
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1 to 3
+      | Average: 0.67
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:knightmetal_ingot x1-8
       | Chance: 13.04%
       | Count: 1 to 8
+      | Average: 0.59
     ali:item minecraft:bow x1 {Damage:0}
       | Chance: 13.04%
       | Count: 1

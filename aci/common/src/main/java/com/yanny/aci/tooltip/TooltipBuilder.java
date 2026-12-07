@@ -215,6 +215,14 @@ public class TooltipBuilder {
         return this;
     }
 
+    public TooltipBuilder tabulated() {
+        if (number != null) {
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), true);
+        }
+
+        return this;
+    }
+
     public TooltipBuilder add(TooltipBuilder builder) {
         TooltipNode node = builder.build();
 

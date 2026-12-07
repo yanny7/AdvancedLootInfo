@@ -5,6 +5,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.lootjs.Utils;
 import com.yanny.ali.lootjs.mixin.MixinLootEntry;
@@ -158,7 +159,7 @@ public class LootJsUtilsTest {
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(5), true).build()),
                 List.of(LootItemRandomChanceCondition.randomChance(0.5F).build())
         );
-        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, entry, LootCount.of(NumberExpr.constant(0.125)),
+        ItemStackNode node = (ItemStackNode) Utils.getEntry(UTILS, entry, LootChance.of(LootCount.of(NumberExpr.constant(0.125))),
                 List.of(SetItemCountFunction.setCount(ConstantValue.exactly(2)).build()),
                 List.of(LootItemRandomChanceCondition.randomChance(0.25F).build()),
                 null
@@ -184,7 +185,7 @@ public class LootJsUtilsTest {
     }
 
     private static IDataNode getEntry(LootEntry.Generator generator, double chance, NumberExpr preservedCount) {
-        return Utils.getEntry(UTILS, entry(generator, List.of(), List.of()), LootCount.of(NumberExpr.constant(chance)), List.of(), List.of(), preservedCount);
+        return Utils.getEntry(UTILS, entry(generator, List.of(), List.of()), LootChance.of(LootCount.of(NumberExpr.constant(chance))), List.of(), List.of(), preservedCount);
     }
 
     private static LootEntry entry(LootEntry.Generator generator, List<LootItemFunction> postModifications, List<LootItemCondition> conditions) {

@@ -4,94 +4,120 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 4
+      | Average: 1.36
     ali:item minecraft:gunpowder x1-4
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 4
+      | Average: 1.36
     ali:item twilightforest:ironwood_ingot x1-4
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 4
+      | Average: 1.36
     ali:item twilightforest:firefly x1-5
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 5
+      | Average: 1.64
     ali:item twilightforest:experiment_115 x1-12
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 12
+      | Average: 3.55
     ali:item minecraft:glowstone_dust x1-12
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 12
+      | Average: 3.55
     ali:item minecraft:redstone x1-6
-      | Chance: 13.64%
+      | Chance: 44.37%
       | Count: 1 to 6
+      | Average: 1.91
     ali:reference
       | Selects all entries
-      | Chance: 4.55%
+      | Chance: 16.98%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:poppy x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 4
+            | Average: 0.045
           ali:item minecraft:dandelion x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 4
+            | Average: 0.045
           ali:item minecraft:feather x1-3
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 3
+            | Average: 0.036
           ali:item minecraft:wheat_seeds x1-2
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 2
+            | Average: 0.027
           ali:item minecraft:flint x1-2
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 2
+            | Average: 0.027
           ali:item minecraft:cactus x1-2
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 2
+            | Average: 0.027
           ali:item minecraft:sugar_cane x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 4
+            | Average: 0.045
           ali:item minecraft:sand x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1 to 4
+            | Average: 0.045
           ali:item minecraft:flower_pot x1
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1
+            | Average: 0.018
           ali:item minecraft:bone_meal x1
-            | Chance: 0.45%
+            | Chance: 1.81%
             | Count: 1
+            | Average: 0.018
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:steeleaf_ingot x1-6
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1 to 6
+      | Average: 0.78
     ali:item twilightforest:charm_of_keeping_1 x1
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:steeleaf_helmet x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:steeleaf_chestplate x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:steeleaf_leggings x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:steeleaf_boots x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:steeleaf_pickaxe x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:ironwood_chestplate x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
     ali:item twilightforest:ironwood_sword x1 {Damage:0}
-      | Chance: 11.11%
+      | Chance: 20.99%
       | Count: 1
+      | Average: 0.22
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
