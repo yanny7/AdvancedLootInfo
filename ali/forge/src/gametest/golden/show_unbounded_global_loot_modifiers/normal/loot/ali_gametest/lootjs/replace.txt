@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x2
       | Chance: 41.67%
       | Count: 2
+      | Average: 0.83
     ali:item minecraft:apple x1
       | Chance: 41.67%
       | Count: 1

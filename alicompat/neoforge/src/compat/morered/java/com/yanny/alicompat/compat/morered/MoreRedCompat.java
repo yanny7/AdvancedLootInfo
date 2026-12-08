@@ -59,11 +59,12 @@ public class MoreRedCompat implements IModCompat {
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(entry, functions);
         Either<ItemStack, TagKey<? extends ItemLike>> item = Either.right(MoreRed.Tags.Items.GEARS);
 
-        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.conditions), NodeUtils.getWeight(entry), 1, item, (chance, each) -> {
-            LootCount count = NodeUtils.getCount(utils, GEAR_COUNT, allFunctions);
-            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, count, NodeUtils.getCountLimit(item), allFunctions, allConditions).build();
+        LootCount count = NodeUtils.getCount(utils, item, GEAR_COUNT, allFunctions);
 
-            return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), item, tooltip, allFunctions, allConditions);
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.conditions), NodeUtils.getWeight(entry), 1, item, count, (chance) -> {
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, count, allFunctions, allConditions).build();
+
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), item, tooltip, allFunctions, allConditions);
         });
     }
 

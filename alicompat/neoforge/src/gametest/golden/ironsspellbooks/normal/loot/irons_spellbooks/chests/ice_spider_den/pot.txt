@@ -12,12 +12,15 @@ ali:loot_table
     ali:item minecraft:emerald x1-5
       | Chance: 16%
       | Count: 1 to 5
+      | Average: 0.48
     ali:item minecraft:cobweb x1-3
       | Chance: 16%
       | Count: 1 to 3
+      | Average: 0.32
     ali:item irons_spellbooks:arcane_essence x2-7
       | Chance: 12%
       | Count: 2 to 7
+      | Average: 0.54
     ali:item minecraft:iron_ingot x1
       | Chance: 4%
       | Count: 1

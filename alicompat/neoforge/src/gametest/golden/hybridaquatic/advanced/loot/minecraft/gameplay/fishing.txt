@@ -262,14 +262,12 @@ ali:loot_table
               |         -> Entity Sub Predicate:
               |           -> Fishing Hook:
               |             -> Is In Open Water: True
-              |     -> luck: [25.54%; 25.5%; 25.45%; 25.41%; 25.36%; 25.31%][min(luck + 1; 5)]
               |     -> Bad Luck: 25.54%
               |     -> Luck 1: 25.45%
               |     -> Luck 2: 25.41%
               |     -> Luck 3: 25.36%
               |     -> Luck 4: 25.31%
               |   -> otherwise 26.84%
-              |     -> luck: [26.33%; 26.84%; 27.39%; 27.98%; 28.6%; 29.28%][min(luck + 1; 5)]
               |     -> Bad Luck: 26.33%
               |     -> Luck 1: 27.39%
               |     -> Luck 2: 27.98%
@@ -506,14 +504,12 @@ ali:loot_table
               |         -> Entity Sub Predicate:
               |           -> Fishing Hook:
               |             -> Is In Open Water: True
-              |     -> luck: [10.64%; 10.63%; 10.61%; 10.59%; 10.57%; 10.55%][min(luck + 1; 5)]
               |     -> Bad Luck: 10.64%
               |     -> Luck 1: 10.61%
               |     -> Luck 2: 10.59%
               |     -> Luck 3: 10.57%
               |     -> Luck 4: 10.55%
               |   -> otherwise 11.18%
-              |     -> luck: [10.97%; 11.18%; 11.41%; 11.66%; 11.92%; 12.2%][min(luck + 1; 5)]
               |     -> Bad Luck: 10.97%
               |     -> Luck 1: 11.41%
               |     -> Luck 2: 11.66%
@@ -750,14 +746,12 @@ ali:loot_table
               |         -> Entity Sub Predicate:
               |           -> Fishing Hook:
               |             -> Is In Open Water: True
-              |     -> luck: [0.85%; 0.85%; 0.85%; 0.85%; 0.85%; 0.84%][min(luck + 1; 5)]
               |     -> Bad Luck: 0.85%
               |     -> Luck 1: 0.85%
               |     -> Luck 2: 0.85%
               |     -> Luck 3: 0.85%
               |     -> Luck 4: 0.84%
               |   -> otherwise 0.89%
-              |     -> luck: [0.88%; 0.89%; 0.91%; 0.93%; 0.95%; 0.98%][min(luck + 1; 5)]
               |     -> Bad Luck: 0.88%
               |     -> Luck 1: 0.91%
               |     -> Luck 2: 0.93%
@@ -994,14 +988,12 @@ ali:loot_table
               |         -> Entity Sub Predicate:
               |           -> Fishing Hook:
               |             -> Is In Open Water: True
-              |     -> luck: [5.53%; 5.53%; 5.52%; 5.51%; 5.49%; 5.48%][min(luck + 1; 5)]
               |     -> Bad Luck: 5.53%
               |     -> Luck 1: 5.52%
               |     -> Luck 2: 5.51%
               |     -> Luck 3: 5.49%
               |     -> Luck 4: 5.48%
               |   -> otherwise 5.82%
-              |     -> luck: [5.7%; 5.82%; 5.93%; 6.06%; 6.2%; 6.34%][min(luck + 1; 5)]
               |     -> Bad Luck: 5.7%
               |     -> Luck 1: 5.93%
               |     -> Luck 2: 6.06%
@@ -2432,6 +2424,60 @@ ali:loot_table
             |     -> Luck 3: 0.047%
             |     -> Luck 4: 0.024%
             | Count: 10
+            | Average:
+            |   -> 0.0091
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biomes:
+            |             -> Jungle
+            |             -> Sparse Jungle
+            |             -> Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Fishing Hook:
+            |               -> Is In Open Water: True
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |     -> Bad Luck: 0.011
+            |     -> Luck 1: 0.0073
+            |     -> Luck 2: 0.0056
+            |     -> Luck 3: 0.0037
+            |     -> Luck 4: 0.0019
+            |   -> otherwise 0.0096
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Biomes:
+            |           -> Jungle
+            |           -> Sparse Jungle
+            |           -> Bamboo Jungle
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |     -> Bad Luck: 0.011
+            |     -> Luck 1: 0.0079
+            |     -> Luck 2: 0.0061
+            |     -> Luck 3: 0.0042
+            |     -> Luck 4: 0.0022
+            |   -> otherwise 0.01
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Fishing Hook:
+            |             -> Is In Open Water: True
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |     -> Bad Luck: 0.012
+            |     -> Luck 1: 0.0081
+            |     -> Luck 2: 0.0061
+            |     -> Luck 3: 0.0041
+            |     -> Luck 4: 0.0021
+            |   -> otherwise 0.011
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |     -> Bad Luck: 0.012
+            |     -> Luck 1: 0.0087
+            |     -> Luck 2: 0.0067
+            |     -> Luck 3: 0.0047
+            |     -> Luck 4: 0.0024
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 10
@@ -2655,7 +2701,6 @@ ali:loot_table
                       |         -> Is In Open Water: True
             ali:item minecraft:name_tag x1
               | Chance: 0.21%
-              |   -> luck: [0.12%; 0.21%; 0.29%; 0.38%; 0.47%; 0.56%][min(luck + 1; 5)]
               |   -> Bad Luck: 0.12%
               |   -> Luck 1: 0.29%
               |   -> Luck 2: 0.38%
@@ -2873,7 +2918,6 @@ ali:loot_table
                       |         -> Is In Open Water: True
             ali:item minecraft:saddle x1
               | Chance: 0.21%
-              |   -> luck: [0.12%; 0.21%; 0.29%; 0.38%; 0.47%; 0.56%][min(luck + 1; 5)]
               |   -> Bad Luck: 0.12%
               |   -> Luck 1: 0.29%
               |   -> Luck 2: 0.38%
@@ -3091,7 +3135,6 @@ ali:loot_table
                       |         -> Is In Open Water: True
             ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
               | Chance: 0.21%
-              |   -> luck: [0.12%; 0.21%; 0.29%; 0.38%; 0.47%; 0.56%][min(luck + 1; 5)]
               |   -> Bad Luck: 0.12%
               |   -> Luck 1: 0.29%
               |   -> Luck 2: 0.38%
@@ -3317,7 +3360,6 @@ ali:loot_table
                       |         -> Is In Open Water: True
             ali:item minecraft:fishing_rod x1 {"minecraft:enchantment_glint_override":1b}
               | Chance: 0.21%
-              |   -> luck: [0.12%; 0.21%; 0.29%; 0.38%; 0.47%; 0.56%][min(luck + 1; 5)]
               |   -> Bad Luck: 0.12%
               |   -> Luck 1: 0.29%
               |   -> Luck 2: 0.38%
@@ -3543,7 +3585,6 @@ ali:loot_table
                       |         -> Is In Open Water: True
             ali:item minecraft:enchanted_book x1
               | Chance: 0.21%
-              |   -> luck: [0.12%; 0.21%; 0.29%; 0.38%; 0.47%; 0.56%][min(luck + 1; 5)]
               |   -> Bad Luck: 0.12%
               |   -> Luck 1: 0.29%
               |   -> Luck 2: 0.38%
@@ -3766,7 +3807,6 @@ ali:loot_table
                       |         -> Is In Open Water: True
             ali:item minecraft:nautilus_shell x1
               | Chance: 0.21%
-              |   -> luck: [0.12%; 0.21%; 0.29%; 0.38%; 0.47%; 0.56%][min(luck + 1; 5)]
               |   -> Bad Luck: 0.12%
               |   -> Luck 1: 0.29%
               |   -> Luck 2: 0.38%

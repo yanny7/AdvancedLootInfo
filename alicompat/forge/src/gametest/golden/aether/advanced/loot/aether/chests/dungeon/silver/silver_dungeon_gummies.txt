@@ -6,6 +6,7 @@ ali:loot_table
     ali:item aether:golden_gummy_swet x1-4
       | Chance: 75%
       | Count: max(0; U[1; 4])
+      | Average: 1.88
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -13,6 +14,7 @@ ali:loot_table
     ali:item aether:blue_gummy_swet x1-4
       | Chance: 25%
       | Count: max(0; U[1; 4])
+      | Average: 0.63
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

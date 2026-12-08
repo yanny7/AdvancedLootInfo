@@ -7,6 +7,7 @@ ali:loot_table
       | Chance: 46.15%
       | Chance per item: 7.69%
       | Count: 2 to 3
+      | Average: 1.15
     ali:reference
       | Selects all entries
       | Chance: 30.77%
@@ -25,9 +26,12 @@ ali:loot_table
     ali:item minecraft:cocoa_beans x2-3
       | Chance: 7.69%
       | Count: 2 to 3
+      | Average: 0.19
     ali:item minecraft:pumpkin_seeds x2-3
       | Chance: 7.69%
       | Count: 2 to 3
+      | Average: 0.19
     ali:item minecraft:melon_seeds x2-3
       | Chance: 7.69%
       | Count: 2 to 3
+      | Average: 0.19

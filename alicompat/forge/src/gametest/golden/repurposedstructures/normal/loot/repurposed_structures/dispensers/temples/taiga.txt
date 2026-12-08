@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:tipped_arrow x2-7 {Potion:"minecraft:poison"}
       | Count: 2 to 7
+      | Average: 6.75
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:poison"}
@@ -18,3 +19,4 @@ ali:loot_table
         | Rolls: 1 to 2
         ali:item minecraft:arrow x2-7
           | Count: 2 to 7
+          | Average: 6.75

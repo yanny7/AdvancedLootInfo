@@ -6,8 +6,10 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.42%
+        | Chance: 6.69%
+        | Chance per roll: 3.42%
         | Count: 1
+        | Average: 0.068
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -20,7 +22,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
       ali:item minecraft:iron_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.84%
+        | Chance: 3.64%
+        | Chance per roll: 1.84%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -38,8 +41,10 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_axe x1
-        | Chance: 6.84%
+        | Chance: 13.07%
+        | Chance per roll: 6.84%
         | Count: 1
+        | Average: 0.14
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -48,7 +53,8 @@ ali:loot_table
         |   -> Damage: U[15%; 80%)
         |   -> Add: False
       ali:item minecraft:stone_axe x1
-        | Chance: 3.68%
+        | Chance: 7.19%
+        | Chance per roll: 3.68%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -62,8 +68,10 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_pickaxe x1
-        | Chance: 6.84%
+        | Chance: 13.07%
+        | Chance per roll: 6.84%
         | Count: 1
+        | Average: 0.14
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -72,7 +80,8 @@ ali:loot_table
         |   -> Damage: U[15%; 80%)
         |   -> Add: False
       ali:item minecraft:stone_pickaxe x1
-        | Chance: 3.68%
+        | Chance: 7.19%
+        | Chance per roll: 3.68%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -84,50 +93,64 @@ ali:loot_table
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:item minecraft:tuff x8-20
-      | Chance: 15.79%
+      | Chance: 28.39%
+      | Chance per roll: 15.79%
       | Count: max(0; U[8; 20])
+      | Average: 4.42
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 20
       |   -> Add: False
     ali:item minecraft:ender_pearl x1-2
-      | Chance: 10.53%
+      | Chance: 19.61%
+      | Chance per roll: 10.53%
       | Count: max(0; U[1; 2])
+      | Average: 0.32
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:bamboo_hanging_sign x1-4
-      | Chance: 10.53%
+      | Chance: 19.61%
+      | Chance per roll: 10.53%
       | Count: max(0; U[1; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:bamboo_planks x3-6
-      | Chance: 10.53%
+      | Chance: 19.61%
+      | Chance per roll: 10.53%
       | Count: max(0; U[3; 6])
+      | Average: 0.95
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:scaffolding x2-10
-      | Chance: 10.53%
+      | Chance: 19.61%
+      | Chance per roll: 10.53%
       | Count: max(0; U[2; 10])
+      | Average: 1.26
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 10
       |   -> Add: False
     ali:item minecraft:torch x3-6
-      | Chance: 10.53%
+      | Chance: 19.61%
+      | Chance per roll: 10.53%
       | Count: max(0; U[3; 6])
+      | Average: 0.95
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:honeycomb x2-8
-      | Chance: 5.26%
+      | Chance: 10.16%
+      | Chance per roll: 5.26%
       | Count: max(0; U[2; 8])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8

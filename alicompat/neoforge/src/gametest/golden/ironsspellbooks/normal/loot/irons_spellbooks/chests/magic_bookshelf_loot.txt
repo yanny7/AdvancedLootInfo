@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x2-9
       | Count: 2 to 9
+      | Average: 5.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -63,25 +64,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:paper x2-6
-      | Chance: 72.73%
+      | Chance: 95.27%
       | Count: 2 to 6
+      | Average: 7.27
     ali:item minecraft:book x1-2
-      | Chance: 27.27%
+      | Chance: 54.32%
       | Count: 1 to 2
+      | Average: 1.02
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:enchanted_book x1
-      | Chance: 66.67%
+      | Chance: 74.69%
       | Count: 1
+      | Average: 1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item irons_spellbooks:scroll x1
-      | Chance: 13.33%
+      | Chance: 23.83%
       | Count: 1
+      | Average: 0.27
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.1 to 0.75
@@ -98,20 +103,25 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 54%
+            | Chance: 83.31%
             | Count: 1
+            | Average: 1.62
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 40%
+            | Chance: 72.33%
             | Count: 1
+            | Average: 1.2
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 4%
+            | Chance: 11.38%
             | Count: 1
+            | Average: 0.12
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 2%
+            | Chance: 5.84%
             | Count: 1
+            | Average: 0.06
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:ancient_knowledge_fragment x1-2
       | Chance: 5%
       | Count: 1 to 2
+      | Average: 0.075

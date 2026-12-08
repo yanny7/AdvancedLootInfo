@@ -5,6 +5,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.api.Prob;
@@ -61,7 +62,7 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
     }
 
     @NotNull
-    private static IDataNode getNode(IServerUtils utils, float chance, List<LootItemCondition> conditions, IDataNode src, LootCount itemChance) {
+    private static IDataNode getNode(IServerUtils utils, float chance, List<LootItemCondition> conditions, IDataNode src, LootChance itemChance) {
         if (!(src instanceof IItemNode node)) {
             return src;
         }
@@ -69,7 +70,7 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
         List<LootItemCondition> shownConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(shownConditions.stream(), Stream.of(LootItemRandomChanceCondition.randomChance(chance).build())).toList();
         NumberExpr count = node.getCount();
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, itemChance, LootCount.of(count), NodeUtils.getCountLimit(node.getItem()), node.getFunctions(), shownConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, new LootChance(itemChance.chance(), itemChance.perRoll(), null, null), LootCount.of(count), node.getFunctions(), shownConditions);
         RarityClamp rarities = AdventureConfig.AFFIX_CONVERT_RARITIES.get(utils.getServerLevel().dimension().location());
 
         tooltip.add(TooltipBuilder.array((b) -> {
@@ -81,6 +82,6 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
             }
         }, ApotheosisLang.GlobalLootModifier.AFFIX_CONVERSION));
 
-        return new ItemNode(NodeUtils.toFloat(itemChance.value()), count, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
+        return new ItemNode(NodeUtils.toFloat(itemChance.chance().value()), count, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
     }
 }

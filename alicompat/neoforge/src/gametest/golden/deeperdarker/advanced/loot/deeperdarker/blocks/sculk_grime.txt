@@ -15,6 +15,7 @@ ali:loot_table
         |       -> Level: ≥ 1
       ali:item deeperdarker:grime_ball x2-4
         | Count: max(0; U[2; 4])
+        | Average: 3
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 2 to 4

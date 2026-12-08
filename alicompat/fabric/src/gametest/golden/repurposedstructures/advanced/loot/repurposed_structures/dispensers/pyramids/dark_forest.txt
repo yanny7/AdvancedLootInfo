@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:tipped_arrow x2-4 {"minecraft:potion_contents":{potion:"minecraft:strong_harming"}}
-      | Chance: 50%
+      | Chance: 81.25%
+      | Chance per roll: 50%
       | Count: max(0; U[2; 4])
+      | Average: 3.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -13,8 +15,10 @@ ali:loot_table
       | Set Potion:
       |   -> Potion: Potion of Harming
     ali:item minecraft:tipped_arrow x2-4 {"minecraft:potion_contents":{potion:"minecraft:strong_poison"}}
-      | Chance: 50%
+      | Chance: 81.25%
+      | Chance per roll: 50%
       | Count: max(0; U[2; 4])
+      | Average: 3.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4

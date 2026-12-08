@@ -4,23 +4,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 15
     ali:item minecraft:emerald x1
-      | Chance: 25.81%
+      | Chance: 98.86%
       | Count: 1
+      | Average: 3.87
     ali:item minecraft:arrow x0-4
-      | Chance: 19.35%
+      | Chance: 96.03%
       | Count: 0 to 4
+      | Average: 5.81
     ali:item irons_spellbooks:arcane_essence x1-3
-      | Chance: 16.13%
+      | Chance: 92.85%
       | Count: 1 to 3
+      | Average: 4.84
     ali:item minecraft:raw_iron x0-4
-      | Chance: 16.13%
+      | Chance: 92.85%
       | Count: 0 to 4
+      | Average: 4.84
     ali:item minecraft:experience_bottle x1
-      | Chance: 16.13%
+      | Chance: 92.85%
       | Count: 1
+      | Average: 2.42
     ali:item minecraft:diamond x1
-      | Chance: 6.45%
+      | Chance: 63.23%
       | Count: 1
+      | Average: 0.97
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -35,6 +41,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item irons_spellbooks:scroll x1
       | Count: 1
+      | Average: 1.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.1 to 0.75
@@ -46,20 +53,24 @@ ali:loot_table
     | Rolls: 0 to 5
     ali:reference
       | Selects all entries
+      | Chance: 83.33%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 78%
+            | Chance: 78.63%
             | Count: 1
+            | Average: 1.95
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 20%
+            | Chance: 38.51%
             | Count: 1
+            | Average: 0.5
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 2%
+            | Chance: 4.87%
             | Count: 1
+            | Average: 0.05
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

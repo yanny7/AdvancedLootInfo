@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 3
     ali:item irons_spellbooks:scroll x1
       | Count: 1
+      | Average: 3
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0; 1)

@@ -2,11 +2,13 @@ package com.yanny.ali.lootjs;
 
 import com.almostreliable.lootjs.core.LootType;
 import com.almostreliable.lootjs.core.entry.LootEntry;
+import com.mojang.datafixers.util.Either;
 import com.mojang.logging.LogUtils;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
@@ -19,7 +21,9 @@ import com.yanny.ali.plugin.common.nodes.MissingNode;
 import com.yanny.ali.plugin.server.MissingTooltipUtils;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.resources.Identifier;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer;
@@ -82,7 +86,7 @@ public class Utils {
     }
 
     @NotNull
-    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+    public static IDataNode getEntry(IServerUtils utils, LootEntry entry, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         LootPoolEntryContainer vanillaEntry = entry.getVanillaEntry();
 
         switch (vanillaEntry) {
@@ -105,7 +109,7 @@ public class Utils {
             }
             default -> {
                 if (utils.expandEntry(utils, vanillaEntry, functions, conditions) instanceof LootModel.Leaf leaf) {
-                    return leaf.factory().create(chance, chance);
+                    return leaf.factory().create(chance);
                 }
 
                 LOGGER.warn("Unsupported replacement loot entry {}", vanillaEntry.getClass().getCanonicalName());
@@ -116,10 +120,26 @@ public class Utils {
 
     @NotNull
     public static LootCount getEntryChance(IServerUtils utils, LootEntry entry) {
-        LootModel.Leaf leaf = new LootModel.Leaf(NodeUtils.getProbability(utils, entry.getVanillaEntry().conditions), NumberExpr.constant(1), 1, null, (chance, each) -> null);
+        LootModel.Leaf leaf = new LootModel.Leaf(NodeUtils.getProbability(utils, entry.getVanillaEntry().conditions), NumberExpr.constant(1), 1, null, null, (chance) -> null);
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(leaf), List::getFirst);
 
-        return ChanceEvaluator.evaluate(new LootModel.Table(List.of(pool), List::getFirst)).chance(leaf);
+        return ChanceEvaluator.evaluate(new LootModel.Table(List.of(pool), List::getFirst)).chance(leaf).chance();
+    }
+
+    @Nullable
+    public static Either<ItemStack, TagKey<? extends ItemLike>> getEntryItem(LootEntry entry) {
+        return switch (entry.getVanillaEntry()) {
+            case LootItem lootItem -> Either.left(lootItem.item.value().getDefaultInstance());
+            case TagEntry tagEntry -> Either.right(tagEntry.tag);
+            default -> null;
+        };
+    }
+
+    @NotNull
+    public static LootChance scaled(LootChance chance, LootCount factor) {
+        LootCount perRoll = chance.perRoll() != null ? scaled(chance.perRoll(), factor) : null;
+
+        return new LootChance(scaled(chance.chance(), factor), perRoll, null, null);
     }
 
     @NotNull
@@ -143,7 +163,7 @@ public class Utils {
     }
 
     @NotNull
-    private static IDataNode getEmptyNode(IServerUtils utils, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return new EmptyNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
+    private static IDataNode getEmptyNode(IServerUtils utils, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return new EmptyNode(NodeUtils.toFloat(chance.chance().value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
     }
 }

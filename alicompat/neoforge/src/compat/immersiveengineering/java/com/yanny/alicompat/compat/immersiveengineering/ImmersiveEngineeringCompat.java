@@ -100,8 +100,8 @@ public class ImmersiveEngineeringCompat implements IGlmModCompat {
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(entry, functions);
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(entry, conditions);
 
-        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.conditions), NodeUtils.getWeight(entry), 1, null,
-                (chance, each) -> new DynamicNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.conditions), NodeUtils.getWeight(entry), 1, null, null,
+                (chance) -> new DynamicNode(NodeUtils.toFloat(chance.chance().value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
     @NotNull

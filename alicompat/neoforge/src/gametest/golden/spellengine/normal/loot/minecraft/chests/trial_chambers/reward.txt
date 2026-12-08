@@ -14,6 +14,7 @@ ali:loot_table
           ali:item minecraft:emerald x2-4
             | Chance: 10.43%
             | Count: 2 to 4
+            | Average: 0.31
           ali:item minecraft:shield x1
             | Chance: 10.43%
             | Count: 1
@@ -56,6 +57,7 @@ ali:loot_table
           ali:item minecraft:golden_carrot x1-2
             | Chance: 6.96%
             | Count: 1 to 2
+            | Average: 0.1
           ali:item minecraft:enchanted_book x1
             | Chance: 6.96%
             | Count: 1
@@ -107,8 +109,19 @@ ali:loot_table
           |   -> Luck 4: 0 to 1  ~0 (75%)
           |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333]
           ali:item spell_engine:spell_scroll x1
-            | Chance: 80%
+            | Chance: 20%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 20%
+            |   -> Luck 2: 20%
+            |   -> Luck 3: 20%
+            |   -> Luck 4: 20%
             | Count: 1
+            | Average: 0.2
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.2
+            |   -> Luck 2: 0.2
+            |   -> Luck 3: 0.2
+            |   -> Luck 4: 0.2
             | ----- Modifiers -----
             | Spell Bind Randomly:
             |   -> Tier: 3 to 4
@@ -125,24 +138,30 @@ ali:loot_table
           ali:item minecraft:arrow x2-8
             | Chance: 3.2%
             | Count: 2 to 8
+            | Average: 0.16
           ali:item minecraft:tipped_arrow x2-8 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
             | Chance: 3.2%
             | Count: 2 to 8
+            | Average: 0.16
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Poison
           ali:item minecraft:emerald x2-4
             | Chance: 3.2%
             | Count: 2 to 4
+            | Average: 0.096
           ali:item minecraft:wind_charge x1-3
             | Chance: 2.4%
             | Count: 1 to 3
+            | Average: 0.048
           ali:item minecraft:iron_ingot x1-4
             | Chance: 2.4%
             | Count: 1 to 4
+            | Average: 0.06
           ali:item minecraft:honey_bottle x1-2
             | Chance: 2.4%
             | Count: 1 to 2
+            | Average: 0.036
           ali:item minecraft:ominous_bottle x1
             | Chance: 1.6%
             | Count: 1
@@ -152,9 +171,11 @@ ali:loot_table
           ali:item minecraft:wind_charge x4-12
             | Chance: 0.8%
             | Count: 4 to 12
+            | Average: 0.064
           ali:item minecraft:diamond x1-2
             | Chance: 0.8%
             | Count: 1 to 2
+            | Average: 0.012
         ali:loot_pool
           | Selects random entry
           | Rolls: 0 to 1  ~0 (75%)
@@ -165,8 +186,19 @@ ali:loot_table
           |   -> Luck 4: 0 to 1  ~0 (75%)
           |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333]
           ali:item spell_engine:spell_scroll x1
-            | Chance: 20%
+            | Chance: 5%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 5%
+            |   -> Luck 2: 5%
+            |   -> Luck 3: 5%
+            |   -> Luck 4: 5%
             | Count: 1
+            | Average: 0.05
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.05
+            |   -> Luck 2: 0.05
+            |   -> Luck 3: 0.05
+            |   -> Luck 4: 0.05
             | ----- Modifiers -----
             | Spell Bind Randomly:
             |   -> Tier: 2 to 3
@@ -183,38 +215,47 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:arrow x2-8
-            | Chance: 16%
+            | Chance: 28.72%
             | Count: 2 to 8
+            | Average: 1.6
           ali:item minecraft:tipped_arrow x2-8 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
-            | Chance: 16%
+            | Chance: 28.72%
             | Count: 2 to 8
+            | Average: 1.6
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Poison
           ali:item minecraft:emerald x2-4
-            | Chance: 16%
+            | Chance: 28.72%
             | Count: 2 to 4
+            | Average: 0.96
           ali:item minecraft:wind_charge x1-3
-            | Chance: 12%
+            | Chance: 22.14%
             | Count: 1 to 3
+            | Average: 0.48
           ali:item minecraft:iron_ingot x1-4
-            | Chance: 12%
+            | Chance: 22.14%
             | Count: 1 to 4
+            | Average: 0.6
           ali:item minecraft:honey_bottle x1-2
-            | Chance: 12%
+            | Chance: 22.14%
             | Count: 1 to 2
+            | Average: 0.36
           ali:item minecraft:ominous_bottle x1
-            | Chance: 8%
+            | Chance: 15.16%
             | Count: 1
+            | Average: 0.16
             | ----- Modifiers -----
             | Set Ominous Bottle Amplifier:
             |   -> Amplifier: 0 to 1
           ali:item minecraft:wind_charge x4-12
-            | Chance: 4%
+            | Chance: 7.79%
             | Count: 4 to 12
+            | Average: 0.64
           ali:item minecraft:diamond x1-2
-            | Chance: 4%
+            | Chance: 7.79%
             | Count: 1 to 2
+            | Average: 0.12
         ali:loot_pool
           | Selects random entry
           | Rolls: 0 to 1  ~0 (75%)
@@ -225,7 +266,19 @@ ali:loot_table
           |   -> Luck 4: 0 to 1  ~0 (75%)
           |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333]
           ali:item spell_engine:spell_scroll x1
+            | Chance: 42.19%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 42.19%
+            |   -> Luck 2: 42.19%
+            |   -> Luck 3: 42.19%
+            |   -> Luck 4: 42.19%
             | Count: 1
+            | Average: 0.5
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.5
+            |   -> Luck 2: 0.5
+            |   -> Luck 3: 0.5
+            |   -> Luck 4: 0.5
             | ----- Modifiers -----
             | Spell Bind Randomly:
             |   -> Tier: 2 to 3

@@ -19,23 +19,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:paper x1-10
-      | Chance: 52.63%
+      | Chance: 89.37%
       | Count: 1 to 10
+      | Average: 8.68
     ali:item minecraft:feather x1-5
-      | Chance: 26.32%
+      | Chance: 59.99%
       | Count: 1 to 5
+      | Average: 2.37
     ali:item minecraft:book x1-5
-      | Chance: 13.16%
+      | Chance: 34.51%
       | Count: 1 to 5
+      | Average: 1.18
     ali:item minecraft:compass x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:map x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:clock x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -45,6 +51,7 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33
   ali:reference
     | Selects all entries
     | ----- Predicates -----
@@ -87,6 +94,7 @@ ali:loot_table
         ali:item irons_spellbooks:arcane_essence x1-3
           | Chance: 35%
           | Count: 1 to 3
+          | Average: 0.7
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -125,6 +133,7 @@ ali:loot_table
         ali:item irons_spellbooks:arcane_essence x3-10
           | Chance: 15%
           | Count: 3 to 10
+          | Average: 0.98
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -162,7 +171,7 @@ ali:loot_table
         | Rolls: 2
         ali:empty
           | Drops nothing
-          | Chance: 56.25%
+          | Chance: 70.31%
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -196,8 +205,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/abandoned_mineshaft
         ali:item irons_spellbooks:scroll x1
-          | Chance: 18.75%
+          | Chance: 32.81%
           | Count: 1
+          | Average: 0.38
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -793,8 +803,9 @@ ali:loot_table
               | Selects random entry
               | Rolls: 1
               ali:item irons_spellbooks:common_ink x1
-                | Chance: 7.8%
+                | Chance: 9.52%
                 | Count: 1
+                | Average: 0.16
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -828,8 +839,9 @@ ali:loot_table
                 |   -> Loot Table Id:
                 |     -> minecraft:chests/abandoned_mineshaft
               ali:item irons_spellbooks:uncommon_ink x1
-                | Chance: 2%
+                | Chance: 3.6%
                 | Count: 1
+                | Average: 0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -863,8 +875,9 @@ ali:loot_table
                 |   -> Loot Table Id:
                 |     -> minecraft:chests/abandoned_mineshaft
               ali:item irons_spellbooks:rare_ink x1
-                | Chance: 0.2%
+                | Chance: 0.4%
                 | Count: 1
+                | Average: 0.004
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:

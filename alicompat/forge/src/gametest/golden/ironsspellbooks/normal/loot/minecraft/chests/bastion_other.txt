@@ -9,9 +9,11 @@ ali:loot_table
     ali:item minecraft:golden_carrot x6-17
       | Chance: 13.48%
       | Count: 6 to 17
+      | Average: 1.55
     ali:item minecraft:spectral_arrow x10-22
       | Chance: 11.24%
       | Count: 10 to 22
+      | Average: 1.8
     ali:item minecraft:enchanted_book x1
       | Chance: 11.24%
       | Count: 1
@@ -50,90 +52,114 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:iron_sword x1 {Damage:0}
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 10% to 90%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:iron_block x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:gold_block x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:gold_ingot x1-6
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1 to 6
+      | Average: 0.7
     ali:item minecraft:iron_ingot x1-6
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1 to 6
+      | Average: 0.7
     ali:item minecraft:crying_obsidian x1-5
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1 to 5
+      | Average: 0.6
     ali:item minecraft:golden_boots x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Soul Speed
     ali:item minecraft:golden_axe x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:crossbow x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
     ali:item minecraft:golden_sword x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
     ali:item minecraft:golden_chestplate x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
     ali:item minecraft:golden_helmet x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
     ali:item minecraft:golden_leggings x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
     ali:item minecraft:golden_boots x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 9.75%
       | Count: 1
+      | Average: 0.1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 4
     ali:item minecraft:gilded_blackstone x1-5
-      | Chance: 15.38%
+      | Chance: 44.08%
       | Count: 1 to 5
+      | Average: 1.62
     ali:item minecraft:magma_cream x2-6
-      | Chance: 15.38%
+      | Chance: 44.08%
       | Count: 2 to 6
+      | Average: 2.15
     ali:item minecraft:arrow x5-17
-      | Chance: 15.38%
+      | Chance: 44.08%
       | Count: 5 to 17
+      | Average: 5.92
     ali:item minecraft:chain x2-10
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 2 to 10
+      | Average: 1.62
     ali:item minecraft:bone_block x3-6
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 3 to 6
+      | Average: 1.21
     ali:item minecraft:iron_nugget x2-8
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 2 to 8
+      | Average: 1.35
     ali:item minecraft:obsidian x4-6
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 4 to 6
+      | Average: 1.35
     ali:item minecraft:gold_nugget x2-8
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 2 to 8
+      | Average: 1.35
     ali:item minecraft:string x4-6
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 4 to 6
+      | Average: 1.35
     ali:item minecraft:cooked_porkchop x1
-      | Chance: 7.69%
+      | Chance: 24.37%
       | Count: 1
+      | Average: 0.27
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -172,6 +198,7 @@ ali:loot_table
         ali:item irons_spellbooks:arcane_essence x1-7
           | Chance: 75%
           | Count: 1 to 7
+          | Average: 3
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

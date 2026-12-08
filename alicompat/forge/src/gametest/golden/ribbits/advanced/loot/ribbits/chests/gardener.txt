@@ -4,29 +4,37 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 6
     ali:item minecraft:red_mushroom x1-5
-      | Chance: 27.78%
+      | Chance: 79.65%
+      | Chance per roll: 27.78%
       | Count: max(0; U[1; 5])
+      | Average: 4.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:brown_mushroom x1-5
-      | Chance: 27.78%
+      | Chance: 79.65%
+      | Chance per roll: 27.78%
       | Count: max(0; U[1; 5])
+      | Average: 4.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item ribbits:giant_lilypad x1-2
-      | Chance: 27.78%
+      | Chance: 79.65%
+      | Chance per roll: 27.78%
       | Count: max(0; U[1; 2])
+      | Average: 2.08
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:amethyst_shard x1-2
-      | Chance: 16.67%
+      | Chance: 59.37%
+      | Chance per roll: 16.67%
       | Count: max(0; U[1; 2])
+      | Average: 1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

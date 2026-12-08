@@ -9,6 +9,7 @@ ali:loot_table
     ali:item rats:cheese x1-4
       | Chance: 16.67%
       | Count: 1 to 4
+      | Average: 0.42
     ali:item minecraft:gold_ingot x1
       | Chance: 8.33%
       | Count: 1

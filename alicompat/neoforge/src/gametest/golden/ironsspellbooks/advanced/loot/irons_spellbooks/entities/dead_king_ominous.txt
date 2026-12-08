@@ -53,6 +53,11 @@ ali:entity_loot_table
       |   -> Looting II: 30 to 51  ~34 to 47 (6%)
       |   -> Looting III: 31 to 54  ~37 to 48 (6%)
       |   [chart 0..17 28-45 base=true modes=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 1..20 29-48 base=false modes=[false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false] heights=0.0000,0.2500,0.7500,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.7500,0.2500,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 2..23 30-51 base=false modes=[false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false, false] heights=0.0000,0.0000,0.1250,0.3750,0.6250,0.8750,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.8750,0.6250,0.3750,0.1250,0.0000,0.0000,0.0000 | 3..26 31-54 base=false modes=[false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false] heights=0.0000,0.0000,0.0000,0.0833,0.2500,0.4167,0.5833,0.7500,0.9167,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9167,0.7500,0.5833,0.4167,0.2500,0.0833]
+      | Average: 73
+      |   -> Looting LVL: 2 × (36.5 + LVL × 2)
+      |   -> Looting I: 77
+      |   -> Looting II: 81
+      |   -> Looting III: 85
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 28 to 45
@@ -65,3 +70,4 @@ ali:entity_loot_table
     | Rolls: 1 to 2
     ali:item irons_spellbooks:blank_rune x1
       | Count: 1
+      | Average: 1.5

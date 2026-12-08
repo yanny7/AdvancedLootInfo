@@ -5,3 +5,4 @@ ali:loot_table
     | Rolls: 5
     ali:item minecraft:red_mushroom x1
       | Count: 1
+      | Average: 5

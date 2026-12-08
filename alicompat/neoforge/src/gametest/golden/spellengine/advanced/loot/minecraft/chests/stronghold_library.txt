@@ -4,33 +4,43 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 10
     ali:item minecraft:book x1-3
-      | Chance: 38.46%
+      | Chance: 89.2%
+      | Chance per roll: 38.46%
       | Count: max(0; U[1; 3])
+      | Average: 4.62
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:paper x2-7
-      | Chance: 38.46%
+      | Chance: 89.2%
+      | Chance per roll: 38.46%
       | Count: max(0; U[2; 7])
+      | Average: 10.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
       |   -> Add: False
     ali:item minecraft:enchanted_book x1
-      | Chance: 19.23%
+      | Chance: 67.82%
+      | Chance per roll: 19.23%
       | Count: 1
+      | Average: 1.15
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:map x1
-      | Chance: 1.92%
+      | Chance: 10.89%
+      | Chance per roll: 1.92%
       | Count: 1
+      | Average: 0.12
     ali:item minecraft:compass x1
-      | Chance: 1.92%
+      | Chance: 10.89%
+      | Chance per roll: 1.92%
       | Count: 1
+      | Average: 0.12
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -46,7 +56,20 @@ ali:loot_table
     |   -> Luck 3: 0 to 1
     |   -> Luck 4: 0 to 1
     ali:item spell_engine:spell_scroll x1
+      | Chance: 50%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 50%
+      |   -> Luck 2: 50%
+      |   -> Luck 3: 50%
+      |   -> Luck 4: 50%
+      | Chance per roll: 100%
       | Count: 1
+      | Average: 0.5
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.5
+      |   -> Luck 2: 0.5
+      |   -> Luck 3: 0.5
+      |   -> Luck 4: 0.5
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: U[3; 4)

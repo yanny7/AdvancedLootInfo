@@ -15,5 +15,6 @@ ali:loot_table
         |       -> Level: ≥ 1
       ali:item minecraft:stick x3-5
         | Count: 3 to 5
+        | Average: 4
         | ----- Modifiers -----
         | Explosion Decay

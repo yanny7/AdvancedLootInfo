@@ -208,6 +208,19 @@ ali:loot_table
       |           -> Biome: Bamboo Jungle
       |   -> otherwise 1%
       | Count: 10
+      | Average:
+      |   -> 0.091
+      |     -> Any Of:
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Jungle
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Sparse Jungle
+      |       -> Location Check:
+      |         -> Location:
+      |           -> Biome: Bamboo Jungle
+      |   -> otherwise 0.1
   ali:item supplementaries:antique_ink x1
     | Chance: 20%
     | Count: 1

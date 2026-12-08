@@ -6,12 +6,15 @@ ali:loot_table
     ali:item minecraft:emerald x1-3
       | Chance: 35.61%
       | Count: 1 to 3
+      | Average: 0.71
     ali:item minecraft:arrow x2-8
       | Chance: 28.49%
       | Count: 2 to 8
+      | Average: 1.42
     ali:item minecraft:iron_ingot x1-2
       | Chance: 28.49%
       | Count: 1 to 2
+      | Average: 0.43
     ali:item minecraft:trial_key x1
       | Chance: 2.85%
       | Count: 1
@@ -21,6 +24,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-2
       | Chance: 1.42%
       | Count: 1 to 2
+      | Average: 0.021
     ali:item minecraft:emerald_block x1
       | Chance: 1.42%
       | Count: 1

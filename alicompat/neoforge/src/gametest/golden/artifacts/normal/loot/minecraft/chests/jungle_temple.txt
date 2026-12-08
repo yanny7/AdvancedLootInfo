@@ -4,44 +4,57 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 6
     ali:item minecraft:bone x4-6
-      | Chance: 22.47%
+      | Chance: 61.49%
       | Count: 4 to 6
+      | Average: 4.49
     ali:item minecraft:rotten_flesh x3-7
-      | Chance: 17.98%
+      | Chance: 52.94%
       | Count: 3 to 7
+      | Average: 3.6
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 16.85%
+      | Chance: 50.56%
       | Count: 2 to 7
+      | Average: 3.03
     ali:item minecraft:bamboo x1-3
-      | Chance: 16.85%
+      | Chance: 50.56%
       | Count: 1 to 3
+      | Average: 1.35
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 11.24%
+      | Chance: 37.04%
       | Count: 1 to 5
+      | Average: 1.35
     ali:item minecraft:diamond x1-3
-      | Chance: 3.37%
+      | Chance: 12.71%
       | Count: 1 to 3
+      | Average: 0.27
     ali:item minecraft:saddle x1
-      | Chance: 3.37%
+      | Chance: 12.71%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:emerald x1-3
-      | Chance: 2.25%
+      | Chance: 8.64%
       | Count: 1 to 3
+      | Average: 0.18
     ali:item minecraft:copper_horse_armor x1
-      | Chance: 1.12%
+      | Chance: 4.41%
       | Count: 1
+      | Average: 0.045
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1.12%
+      | Chance: 4.41%
       | Count: 1
+      | Average: 0.045
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.12%
+      | Chance: 4.41%
       | Count: 1
+      | Average: 0.045
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.12%
+      | Chance: 4.41%
       | Count: 1
+      | Average: 0.045
     ali:item minecraft:enchanted_book x1
-      | Chance: 1.12%
+      | Chance: 4.41%
       | Count: 1
+      | Average: 0.045
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
@@ -56,6 +69,7 @@ ali:loot_table
     ali:item minecraft:wild_armor_trim_smithing_template x2
       | Chance: 33.33%
       | Count: 2
+      | Average: 0.67
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -4,20 +4,26 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 10
     ali:item minecraft:enchanted_book x1
-      | Chance: 8.57%
+      | Chance: 48.34%
+      | Chance per roll: 8.57%
       | Count: 1
+      | Average: 0.64
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:gold_ingot x6-15
-      | Chance: 8%
+      | Chance: 45.95%
+      | Chance per roll: 8%
       | Count: max(0; U[6; 15])
+      | Average: 6.3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 15
       |   -> Add: False
     ali:item minecraft:potion x1 {Potion:"minecraft:strong_regeneration"}
-      | Chance: 5.71%
-      | Count: max(0; U[1; 3])
+      | Chance: 35.36%
+      | Chance per roll: 5.71%
+      | Count: min(max(0; U[1; 3]); 1)
+      | Average: 0.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -25,36 +31,46 @@ ali:loot_table
       | Set Potion:
       |   -> Potion: Potion of Regeneration
     ali:item minecraft:book x3-10
-      | Chance: 5.71%
+      | Chance: 35.36%
+      | Chance per roll: 5.71%
       | Count: max(0; U[3; 10])
+      | Average: 2.79
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 10
       |   -> Add: False
     ali:item minecraft:bone x1-15
-      | Chance: 5.71%
+      | Chance: 35.36%
+      | Chance per roll: 5.71%
       | Count: max(0; U[1; 15])
+      | Average: 3.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 15
       |   -> Add: False
     ali:item minecraft:glowstone x1-3
-      | Chance: 5.71%
+      | Chance: 35.36%
+      | Chance per roll: 5.71%
       | Count: max(0; U[1; 3])
+      | Average: 0.86
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:blaze_powder x1-3
-      | Chance: 4.57%
+      | Chance: 29.37%
+      | Chance per roll: 4.57%
       | Count: max(0; U[1; 3])
+      | Average: 0.69
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:enchanted_book x1
-      | Chance: 4%
+      | Chance: 26.19%
+      | Chance per roll: 4%
       | Count: 1
+      | Average: 0.3
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Fire Aspect
@@ -64,74 +80,96 @@ ali:loot_table
       |   -> Unbreaking
       |   -> Curse of Vanishing
     ali:item minecraft:black_candle x1-4
-      | Chance: 3.43%
+      | Chance: 22.89%
+      | Chance per roll: 3.43%
       | Count: max(0; U[1; 4])
+      | Average: 0.64
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:red_candle x1-4
-      | Chance: 3.43%
+      | Chance: 22.89%
+      | Chance per roll: 3.43%
       | Count: max(0; U[1; 4])
+      | Average: 0.64
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:ghast_tear x1-15
-      | Chance: 3.43%
+      | Chance: 22.89%
+      | Chance per roll: 3.43%
       | Count: max(0; U[1; 15])
+      | Average: 2.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 15
       |   -> Add: False
     ali:item minecraft:experience_bottle x1-3
-      | Chance: 3.43%
+      | Chance: 22.89%
+      | Chance per roll: 3.43%
       | Count: max(0; U[1; 3])
+      | Average: 0.51
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:quartz x1-15
-      | Chance: 3.43%
+      | Chance: 22.89%
+      | Chance per roll: 3.43%
       | Count: max(0; U[1; 15])
+      | Average: 2.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 15
       |   -> Add: False
     ali:item minecraft:iron_leggings x1 {Damage:0}
-      | Chance: 3.43%
+      | Chance: 22.89%
+      | Chance per roll: 3.43%
       | Count: 1
+      | Average: 0.26
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:disc_fragment_5 x1-3
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: max(0; U[1; 3])
+      | Average: 0.34
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:compass x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:coal_block x2-4
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: max(0; U[2; 4])
+      | Average: 0.51
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:name_tag x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:netherite_hoe x1 {Damage:0}
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -143,64 +181,86 @@ ali:loot_table
       |   -> Levels: 30 to 50
       |   -> Treasure: True
     ali:item minecraft:lead x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:saddle x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:music_disc_blocks x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:music_disc_pigstep x1
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_leggings x1 {Damage:0}
-      | Chance: 2.29%
+      | Chance: 15.86%
+      | Chance per roll: 2.29%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 40 to 60
       |   -> Treasure: True
     ali:item minecraft:potion x1 {Potion:"minecraft:fire_resistance"}
-      | Chance: 1.71%
+      | Chance: 12.12%
+      | Chance per roll: 1.71%
       | Count: 1
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:fire_resistance"}
     ali:item minecraft:potion x1 {Potion:"minecraft:strong_leaping"}
-      | Chance: 1.71%
+      | Chance: 12.12%
+      | Chance per roll: 1.71%
       | Count: 1
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:strong_leaping"}
     ali:item minecraft:enchanted_golden_apple x1-2
-      | Chance: 1.14%
+      | Chance: 8.24%
+      | Chance per roll: 1.14%
       | Count: max(0; U[1; 2])
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:music_disc_otherside x1
-      | Chance: 1.14%
+      | Chance: 8.24%
+      | Chance per roll: 1.14%
       | Count: 1
+      | Average: 0.086
     ali:item minecraft:ancient_debris x1
-      | Chance: 0.57%
+      | Chance: 4.2%
+      | Chance per roll: 0.57%
       | Count: 1
+      | Average: 0.043
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -231,229 +291,652 @@ ali:loot_table
           |   -> Luck 4: 4
           ali:empty
             | Drops nothing
-            | Chance: 81.74%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 81.74%
+            |   -> Luck 2: 96.67%
+            |   -> Luck 3: 99.39%
+            |   -> Luck 4: 99.89%
           ali:item minecraft:experience_bottle x1
-            | Chance: 8.17%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 8.17%
+            |   -> Luck 2: 15.68%
+            |   -> Luck 3: 22.57%
+            |   -> Luck 4: 28.9%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.082
+            |   -> Luck 2: 0.16
+            |   -> Luck 3: 0.25
+            |   -> Luck 4: 0.33
           ali:item minecraft:black_banner x1 {BlockEntityTag:{Patterns:[{Color:5,Pattern:"ts"},{Color:15,Pattern:"mr"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"dls"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bts"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:5,Pattern:"ts"},{Color:15,Pattern:"mr"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"dls"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bts"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"}]}}
           ali:item minecraft:orange_banner x1 {BlockEntityTag:{Patterns:[{Color:1,Pattern:"hh"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"rs"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"hhb"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"ts"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:1,Pattern:"hh"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"rs"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"hhb"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"ts"}]}}
           ali:item minecraft:red_banner x1 {BlockEntityTag:{Patterns:[{Color:14,Pattern:"hhb"},{Color:14,Pattern:"hh"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:14,Pattern:"hhb"},{Color:14,Pattern:"hh"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:10,Pattern:"bs"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:10,Pattern:"bl"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"ts"},{Color:10,Pattern:"pig"},{Color:10,Pattern:"ts"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"bl"},{Color:10,Pattern:"bl"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:10,Pattern:"bs"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:10,Pattern:"bl"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"ts"},{Color:10,Pattern:"pig"},{Color:10,Pattern:"ts"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"bl"},{Color:10,Pattern:"bl"}]}}
           ali:item minecraft:black_banner x1 {BlockEntityTag:{Patterns:[{Color:15,Pattern:"hhb"},{Color:15,Pattern:"hh"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"rs"},{Color:14,Pattern:"rs"},{Color:15,Pattern:"gra"},{Color:14,Pattern:"drs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"hhb"},{Color:15,Pattern:"hh"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"rs"},{Color:14,Pattern:"rs"},{Color:15,Pattern:"gra"},{Color:14,Pattern:"drs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"}]}}
           ali:item minecraft:lime_banner x1 {BlockEntityTag:{Patterns:[{Color:4,Pattern:"rs"},{Color:4,Pattern:"br"},{Color:4,Pattern:"br"},{Color:4,Pattern:"br"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tl"},{Color:14,Pattern:"tl"},{Color:0,Pattern:"mc"},{Color:0,Pattern:"mc"},{Color:11,Pattern:"mc"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"rs"},{Color:4,Pattern:"br"},{Color:4,Pattern:"br"},{Color:4,Pattern:"br"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tl"},{Color:14,Pattern:"tl"},{Color:0,Pattern:"mc"},{Color:0,Pattern:"mc"},{Color:11,Pattern:"mc"}]}}
           ali:item minecraft:green_banner x1 {BlockEntityTag:{Patterns:[{Color:5,Pattern:"bt"},{Color:15,Pattern:"bri"},{Color:5,Pattern:"gru"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"cre"},{Color:13,Pattern:"rud"},{Color:13,Pattern:"ld"},{Color:13,Pattern:"rud"},{Color:13,Pattern:"ld"},{Color:5,Pattern:"tt"},{Color:1,Pattern:"gra"},{Color:13,Pattern:"gra"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:5,Pattern:"bt"},{Color:15,Pattern:"bri"},{Color:5,Pattern:"gru"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"cre"},{Color:13,Pattern:"rud"},{Color:13,Pattern:"ld"},{Color:13,Pattern:"rud"},{Color:13,Pattern:"ld"},{Color:5,Pattern:"tt"},{Color:1,Pattern:"gra"},{Color:13,Pattern:"gra"}]}}
           ali:item minecraft:yellow_banner x1 {BlockEntityTag:{Patterns:[{Color:15,Pattern:"flo"},{Color:4,Pattern:"mc"},{Color:15,Pattern:"ss"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"flo"},{Color:15,Pattern:"gru"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"cbo"},{Color:5,Pattern:"gru"},{Color:15,Pattern:"bt"},{Color:15,Pattern:"bt"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"flo"},{Color:4,Pattern:"mc"},{Color:15,Pattern:"ss"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"flo"},{Color:15,Pattern:"gru"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"cbo"},{Color:5,Pattern:"gru"},{Color:15,Pattern:"bt"},{Color:15,Pattern:"bt"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:14,Pattern:"tl"},{Color:14,Pattern:"tl"},{Color:5,Pattern:"tr"},{Color:5,Pattern:"tr"},{Color:3,Pattern:"bl"},{Color:4,Pattern:"br"},{Color:3,Pattern:"bl"},{Color:0,Pattern:"sc"},{Color:0,Pattern:"sc"},{Color:0,Pattern:"sc"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:14,Pattern:"tl"},{Color:14,Pattern:"tl"},{Color:5,Pattern:"tr"},{Color:5,Pattern:"tr"},{Color:3,Pattern:"bl"},{Color:4,Pattern:"br"},{Color:3,Pattern:"bl"},{Color:0,Pattern:"sc"},{Color:0,Pattern:"sc"},{Color:0,Pattern:"sc"}]}}
           ali:item minecraft:black_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"vhr"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:15,Pattern:"bl"},{Color:0,Pattern:"br"},{Color:0,Pattern:"tr"},{Color:15,Pattern:"tl"},{Color:15,Pattern:"tl"},{Color:0,Pattern:"tr"},{Color:0,Pattern:"br"},{Color:15,Pattern:"bl"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"vhr"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:15,Pattern:"bl"},{Color:0,Pattern:"br"},{Color:0,Pattern:"tr"},{Color:15,Pattern:"tl"},{Color:15,Pattern:"tl"},{Color:0,Pattern:"tr"},{Color:0,Pattern:"br"},{Color:15,Pattern:"bl"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"}]}}
           ali:item minecraft:blue_banner x1 {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hh"},{Color:4,Pattern:"hhb"},{Color:11,Pattern:"ms"},{Color:11,Pattern:"ts"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"ts"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"ms"},{Color:11,Pattern:"ms"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hh"},{Color:4,Pattern:"hhb"},{Color:11,Pattern:"ms"},{Color:11,Pattern:"ts"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"ts"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"ms"},{Color:11,Pattern:"ms"}]}}
           ali:item minecraft:blue_banner x1 {BlockEntityTag:{Patterns:[{Color:11,Pattern:"hhb"},{Color:11,Pattern:"hh"},{Color:4,Pattern:"flo"},{Color:4,Pattern:"flo"},{Color:4,Pattern:"flo"},{Color:11,Pattern:"ss"},{Color:11,Pattern:"ss"},{Color:11,Pattern:"pig"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"bo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:11,Pattern:"hhb"},{Color:11,Pattern:"hh"},{Color:4,Pattern:"flo"},{Color:4,Pattern:"flo"},{Color:4,Pattern:"flo"},{Color:11,Pattern:"ss"},{Color:11,Pattern:"ss"},{Color:11,Pattern:"pig"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"bo"}]}}
           ali:item minecraft:light_blue_banner x1 {BlockEntityTag:{Patterns:[{Color:3,Pattern:"hhb"},{Color:3,Pattern:"hh"},{Color:0,Pattern:"bts"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"bts"},{Color:0,Pattern:"cbo"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"ts"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:3,Pattern:"hhb"},{Color:3,Pattern:"hh"},{Color:0,Pattern:"bts"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"bts"},{Color:0,Pattern:"cbo"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"ts"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"bs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"bs"}]}}
           ali:item minecraft:black_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"bri"},{Color:0,Pattern:"bri"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"bri"},{Color:0,Pattern:"bri"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"}]}}
           ali:item minecraft:black_banner x1 {BlockEntityTag:{Patterns:[{Color:15,Pattern:"cs"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:15,Pattern:"cs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"cs"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:15,Pattern:"cs"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:15,Pattern:"hhb"},{Color:0,Pattern:"hh"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:2,Pattern:"ts"},{Color:2,Pattern:"ts"},{Color:2,Pattern:"ts"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"hhb"},{Color:0,Pattern:"hh"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:2,Pattern:"ts"},{Color:2,Pattern:"ts"},{Color:2,Pattern:"ts"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:7,Pattern:"hhb"},{Color:7,Pattern:"hhb"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"hh"},{Color:13,Pattern:"ts"},{Color:13,Pattern:"ts"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:13,Pattern:"ts"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:7,Pattern:"hhb"},{Color:7,Pattern:"hhb"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"hh"},{Color:13,Pattern:"ts"},{Color:13,Pattern:"ts"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:13,Pattern:"ts"}]}}
           ali:item minecraft:purple_banner x1 {BlockEntityTag:{Patterns:[{Color:10,Pattern:"cs"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:10,Pattern:"cs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:10,Pattern:"cs"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:10,Pattern:"cs"}]}}
           ali:item minecraft:yellow_banner x1 {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hh"},{Color:14,Pattern:"gra"},{Color:14,Pattern:"gru"},{Color:4,Pattern:"gra"},{Color:4,Pattern:"gra"},{Color:2,Pattern:"gru"},{Color:10,Pattern:"gru"},{Color:4,Pattern:"gra"},{Color:14,Pattern:"gra"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hh"},{Color:14,Pattern:"gra"},{Color:14,Pattern:"gru"},{Color:4,Pattern:"gra"},{Color:4,Pattern:"gra"},{Color:2,Pattern:"gru"},{Color:10,Pattern:"gru"},{Color:4,Pattern:"gra"},{Color:14,Pattern:"gra"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"}]}}
           ali:item minecraft:yellow_banner x1 {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hhb"},{Color:4,Pattern:"hh"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hhb"},{Color:4,Pattern:"hh"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:4,Pattern:"ts"},{Color:4,Pattern:"ts"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:4,Pattern:"ts"},{Color:4,Pattern:"ts"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"}]}}
           ali:item minecraft:light_gray_banner x1 {BlockEntityTag:{Patterns:[{Color:8,Pattern:"hh"},{Color:15,Pattern:"ts"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:10,Pattern:"bs"},{Color:10,Pattern:"bs"},{Color:10,Pattern:"bs"},{Color:15,Pattern:"ts"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:8,Pattern:"hh"},{Color:15,Pattern:"ts"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:10,Pattern:"bs"},{Color:10,Pattern:"bs"},{Color:10,Pattern:"bs"},{Color:15,Pattern:"ts"}]}}
           ali:item minecraft:red_banner x1 {BlockEntityTag:{Patterns:[{Color:13,Pattern:"hhb"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:10,Pattern:"bts"},{Color:4,Pattern:"hh"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"ts"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:10,Pattern:"bts"},{Color:10,Pattern:"bts"},{Color:14,Pattern:"tts"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:13,Pattern:"hhb"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:10,Pattern:"bts"},{Color:4,Pattern:"hh"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"ts"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:10,Pattern:"bts"},{Color:10,Pattern:"bts"},{Color:14,Pattern:"tts"}]}}
           ali:item minecraft:yellow_banner x1 {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hhb"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hhb"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"}]}}
           ali:item minecraft:pink_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"bo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"bo"}]}}
           ali:item minecraft:green_banner x1 {BlockEntityTag:{Patterns:[{Color:9,Pattern:"flo"},{Color:9,Pattern:"mr"},{Color:3,Pattern:"mc"},{Color:15,Pattern:"glb"},{Color:13,Pattern:"glb"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"bs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:9,Pattern:"flo"},{Color:9,Pattern:"mr"},{Color:3,Pattern:"mc"},{Color:15,Pattern:"glb"},{Color:13,Pattern:"glb"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"bs"}]}}
           ali:item minecraft:red_banner x1 {BlockEntityTag:{Patterns:[{Color:14,Pattern:"gru"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"ls"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:14,Pattern:"gru"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"ls"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:7,Pattern:"gru"},{Color:0,Pattern:"gra"},{Color:15,Pattern:"cr"},{Color:15,Pattern:"cr"},{Color:5,Pattern:"cr"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:7,Pattern:"gru"},{Color:0,Pattern:"gra"},{Color:15,Pattern:"cr"},{Color:15,Pattern:"cr"},{Color:5,Pattern:"cr"}]}}
           ali:item minecraft:red_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"mc"},{Color:14,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"bo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"mc"},{Color:14,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"bo"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"gru"},{Color:0,Pattern:"gra"},{Color:15,Pattern:"mc"},{Color:15,Pattern:"mc"},{Color:9,Pattern:"mc"},{Color:0,Pattern:"mc"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bs"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bs"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"gru"},{Color:0,Pattern:"gra"},{Color:15,Pattern:"mc"},{Color:15,Pattern:"mc"},{Color:9,Pattern:"mc"},{Color:0,Pattern:"mc"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bs"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bs"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:13,Pattern:"cs"},{Color:1,Pattern:"hh"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:1,Pattern:"ts"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"cbo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:13,Pattern:"cs"},{Color:1,Pattern:"hh"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:1,Pattern:"ts"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"cbo"}]}}
           ali:item minecraft:white_banner x1 {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hh"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"ts"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"mr"},{Color:3,Pattern:"cr"},{Color:0,Pattern:"bt"},{Color:3,Pattern:"cbo"},{Color:3,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"cbo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hh"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"ts"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"mr"},{Color:3,Pattern:"cr"},{Color:0,Pattern:"bt"},{Color:3,Pattern:"cbo"},{Color:3,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"cbo"}]}}
           ali:item minecraft:yellow_banner x1 {BlockEntityTag:{Patterns:[{Color:4,Pattern:"rd"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"ts"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"bo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"rd"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"ts"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"bo"}]}}
           ali:item minecraft:lime_banner x1 {BlockEntityTag:{Patterns:[{Color:5,Pattern:"hhb"},{Color:5,Pattern:"hh"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"bs"},{Color:5,Pattern:"mr"},{Color:0,Pattern:"cr"},{Color:5,Pattern:"bo"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"bo"},{Color:5,Pattern:"cbo"}]}}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:5,Pattern:"hhb"},{Color:5,Pattern:"hh"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"bs"},{Color:5,Pattern:"mr"},{Color:0,Pattern:"cr"},{Color:5,Pattern:"bo"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"bo"},{Color:5,Pattern:"cbo"}]}}
@@ -468,16 +951,48 @@ ali:loot_table
     |   -> Luck 4: 4
     ali:empty
       | Drops nothing
-      | Chance: 79.75%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 79.75%
+      |   -> Luck 2: 95.9%
+      |   -> Luck 3: 99.17%
+      |   -> Luck 4: 99.83%
+      | Chance per roll: 79.75%
     ali:item minecraft:red_banner x1 {BlockEntityTag:{Patterns:[{Color:15,Pattern:"bri"},{Color:14,Pattern:"ss"},{Color:15,Pattern:"gru"},{Color:14,Pattern:"gru"},{Color:15,Pattern:"mr"},{Color:14,Pattern:"br"},{Color:15,Pattern:"br"},{Color:14,Pattern:"bl"},{Color:15,Pattern:"bl"},{Color:14,Pattern:"bts"},{Color:14,Pattern:"bts"},{Color:15,Pattern:"bts"}]}}
-      | Chance: 18.4%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 18.4%
+      |   -> Luck 2: 33.42%
+      |   -> Luck 3: 45.68%
+      |   -> Luck 4: 55.67%
+      | Chance per roll: 18.4%
       | Count: 1
+      | Average: 0
+      |   -> luck: max(0; floor(luck)) × 0.18
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.18
+      |   -> Luck 2: 0.37
+      |   -> Luck 3: 0.55
+      |   -> Luck 4: 0.74
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"bri"},{Color:14,Pattern:"ss"},{Color:15,Pattern:"gru"},{Color:14,Pattern:"gru"},{Color:15,Pattern:"mr"},{Color:14,Pattern:"br"},{Color:15,Pattern:"br"},{Color:14,Pattern:"bl"},{Color:15,Pattern:"bl"},{Color:14,Pattern:"bts"},{Color:14,Pattern:"bts"},{Color:15,Pattern:"bts"}]}}
     ali:item minecraft:gunpowder x1
-      | Chance: 1.84%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 1.84%
+      |   -> Luck 2: 3.65%
+      |   -> Luck 3: 5.42%
+      |   -> Luck 4: 7.16%
+      | Chance per roll: 1.84%
       | Count: 1
+      | Average: 0
+      |   -> luck: max(0; floor(luck)) × 0.018
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.018
+      |   -> Luck 2: 0.037
+      |   -> Luck 3: 0.055
+      |   -> Luck 4: 0.074
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -487,15 +1002,17 @@ ali:loot_table
         | Selects random entry
         | Rolls: 5 to 10
         ali:item minecraft:coal x6-15
-          | Chance: 8.14%
+          | Chance: 46.54%
           | Count: max(0; U[6; 15])
+          | Average: 6.41
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 6 to 15
           |   -> Add: False
         ali:item minecraft:potion x1 {Potion:"minecraft:strong_regeneration"}
-          | Chance: 5.81%
-          | Count: max(0; U[1; 3])
+          | Chance: 35.85%
+          | Count: min(max(0; U[1; 3]); 1)
+          | Average: 0.44
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
@@ -503,120 +1020,138 @@ ali:loot_table
           | Set Potion:
           |   -> Potion: Potion of Regeneration
         ali:item minecraft:enchanted_book x1
-          | Chance: 5.81%
+          | Chance: 35.85%
           | Count: 1
+          | Average: 0.44
           | ----- Modifiers -----
           | Enchant Randomly:
         ali:item minecraft:book x3-10
-          | Chance: 5.81%
+          | Chance: 35.85%
           | Count: max(0; U[3; 10])
+          | Average: 2.83
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 3 to 10
           |   -> Add: False
         ali:item minecraft:bone x1-15
-          | Chance: 5.81%
+          | Chance: 35.85%
           | Count: max(0; U[1; 15])
+          | Average: 3.49
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 15
           |   -> Add: False
         ali:item minecraft:soul_torch x1-15
-          | Chance: 5.81%
+          | Chance: 35.85%
           | Count: max(0; U[1; 15])
+          | Average: 3.49
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 15
           |   -> Add: False
         ali:item minecraft:echo_shard x1-3
-          | Chance: 4.65%
+          | Chance: 29.81%
           | Count: max(0; U[1; 3])
+          | Average: 0.7
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:disc_fragment_5 x1-3
-          | Chance: 4.65%
+          | Chance: 29.81%
           | Count: max(0; U[1; 3])
+          | Average: 0.7
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:enchanted_book x1
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: 1
+          | Average: 0.26
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Swift Sneak
         ali:item minecraft:sculk x4-10
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: max(0; U[4; 10])
+          | Average: 1.83
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 4 to 10
           |   -> Add: False
         ali:item minecraft:sculk_sensor x1-3
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: max(0; U[1; 3])
+          | Average: 0.52
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:candle x1-4
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: max(0; U[1; 4])
+          | Average: 0.65
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 4
           |   -> Add: False
         ali:item minecraft:amethyst_shard x1-15
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: max(0; U[1; 15])
+          | Average: 2.09
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 15
           |   -> Add: False
         ali:item minecraft:experience_bottle x1-3
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: max(0; U[1; 3])
+          | Average: 0.52
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:glow_berries x1-15
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: max(0; U[1; 15])
+          | Average: 2.09
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 15
           |   -> Add: False
         ali:item minecraft:iron_leggings x1 {Damage:0}
-          | Chance: 3.49%
+          | Chance: 23.24%
           | Count: 1
+          | Average: 0.26
           | ----- Modifiers -----
           | Enchant With Levels:
           |   -> Levels: 20 to 39
           |   -> Treasure: True
         ali:item minecraft:compass x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
           |   -> Add: False
         ali:item minecraft:sculk_catalyst x1-2
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: max(0; U[1; 2])
+          | Average: 0.26
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 2
           |   -> Add: False
         ali:item minecraft:name_tag x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
         ali:item minecraft:diamond_hoe x1 {Damage:0}
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
@@ -628,49 +1163,57 @@ ali:loot_table
           |   -> Levels: 30 to 50
           |   -> Treasure: True
         ali:item minecraft:lead x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
           |   -> Add: False
         ali:item minecraft:diamond_horse_armor x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
           |   -> Add: False
         ali:item minecraft:saddle x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
           |   -> Add: False
         ali:item minecraft:music_disc_13 x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
         ali:item minecraft:music_disc_cat x1
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
         ali:item minecraft:diamond_leggings x1 {Damage:0}
-          | Chance: 2.33%
+          | Chance: 16.11%
           | Count: 1
+          | Average: 0.17
           | ----- Modifiers -----
           | Enchant With Levels:
           |   -> Levels: 30 to 50
           |   -> Treasure: True
         ali:item minecraft:enchanted_golden_apple x1-2
-          | Chance: 1.16%
+          | Chance: 8.38%
           | Count: max(0; U[1; 2])
+          | Average: 0.13
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 2
           |   -> Add: False
         ali:item minecraft:music_disc_otherside x1
-          | Chance: 1.16%
+          | Chance: 8.38%
           | Count: 1
+          | Average: 0.087
       ali:loot_pool
         | Selects random entry
         | Rolls: 1

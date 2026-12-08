@@ -4,32 +4,40 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 6
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 60%
+      | Chance: 97.4%
       | Count: 1 to 5
+      | Average: 8.1
     ali:item minecraft:emerald x1-5
-      | Chance: 26.67%
+      | Chance: 73.72%
       | Count: 1 to 5
+      | Average: 3.6
     ali:item minecraft:gold_ingot x1-5
-      | Chance: 6.67%
+      | Chance: 26.47%
       | Count: 1 to 5
+      | Average: 0.9
     ali:item minecraft:diamond x1
-      | Chance: 3.33%
+      | Chance: 14.09%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:experience_bottle x1
-      | Chance: 3.33%
+      | Chance: 14.09%
       | Count: 1
+      | Average: 0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 5
     ali:item minecraft:iron_nugget x1-10
-      | Chance: 62.5%
+      | Chance: 94.49%
       | Count: 1 to 10
+      | Average: 12.03
     ali:item minecraft:lapis_lazuli x1-10
-      | Chance: 25%
+      | Chance: 61.55%
       | Count: 1 to 10
+      | Average: 4.81
     ali:item minecraft:gold_nugget x1-10
-      | Chance: 12.5%
+      | Chance: 36.63%
       | Count: 1 to 10
+      | Average: 2.41
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -39,6 +47,7 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -56,4 +65,15 @@ ali:loot_table
           |   -> Luck 4: 1 to 8
           ali:item supplementaries:globe x1
             | Chance: 25%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 25%
+            |   -> Luck 2: 25%
+            |   -> Luck 3: 25%
+            |   -> Luck 4: 25%
             | Count: 1
+            | Average: 0.25
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.38
+            |   -> Luck 2: 0.63
+            |   -> Luck 3: 0.88
+            |   -> Luck 4: 1.13

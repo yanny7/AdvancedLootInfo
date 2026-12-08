@@ -31,8 +31,11 @@ import net.minecraft.world.level.storage.loot.IntRange;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.*;
+import net.minecraft.world.level.storage.loot.functions.EnchantedCountIncreaseFunction;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.*;
 import net.minecraft.world.level.storage.loot.providers.number.BinomialDistributionGenerator;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
@@ -50,6 +53,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 public class ChanceModelTest {
     static final Identifier INNER_CLASH = Identifier.fromNamespaceAndPath("ali_test", "inner_clash");
     static final Identifier INNER_PLAIN = Identifier.fromNamespaceAndPath("ali_test", "inner_plain");
+    static final Identifier INNER_ROLLS = Identifier.fromNamespaceAndPath("ali_test", "inner_rolls");
     static final List<Item> DYES = List.of(Items.WHITE_DYE, Items.ORANGE_DYE, Items.MAGENTA_DYE, Items.LIGHT_BLUE_DYE, Items.YELLOW_DYE,
             Items.LIME_DYE, Items.PINK_DYE, Items.GRAY_DYE, Items.LIGHT_GRAY_DYE, Items.CYAN_DYE);
 
@@ -363,6 +367,25 @@ public class ChanceModelTest {
     }
 
     @Test
+    public void rollsConstant() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(3))
+                .add(item(Items.BONE, 55).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2))))
+                .add(item(Items.STONE, 45)));
+
+        assertSummary(table, Items.BONE, false,
+                "Chance: 90.89%",
+                "Count: 1 to 2",
+                "Average: 2.48"
+        );
+        assertSummary(table, Items.BONE, true,
+                "Chance: 90.89%",
+                "Chance per roll: 55%",
+                "Count: 1 to 2",
+                "Average: 2.48"
+        );
+    }
+
+    @Test
     public void inlineTable() {
         LootTable table = inlineTableTable();
 
@@ -371,6 +394,220 @@ public class ChanceModelTest {
         assertChance(table, Items.EMERALD, "Chance: 12.5%");
         assertChance(table, Items.STONE, "Chance: 25%");
         assertChance(table, Items.DIRT, "Chance: 50%");
+    }
+
+    @Test
+    public void rollsUniform() {
+        LootTable table = table(LootPool.lootPool().setRolls(UniformGenerator.between(1, 3))
+                .add(item(Items.BONE, 55).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2))))
+                .add(item(Items.STONE, 45)));
+
+        assertSummary(table, Items.BONE, false,
+                "Chance: 75.21%",
+                "Count: 1 to 2",
+                "Average: 1.65"
+        );
+    }
+
+    @Test
+    public void rollsBinomial() {
+        LootTable table = table(LootPool.lootPool().setRolls(BinomialDistributionGenerator.binomial(4, 0.5f))
+                .add(item(Items.BONE, 3))
+                .add(item(Items.STONE, 7)));
+
+        assertSummary(table, Items.BONE, true,
+                "Chance: 47.8%",
+                "Chance per roll: 30%",
+                "Count: 1",
+                "Average: 0.6"
+        );
+    }
+
+    @Test
+    public void rollsEventBranches() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(3))
+                .add(item(Items.BONE, 3))
+                .add(item(Items.STONE, 2))
+                .add(item(Items.DIRT, 1).when(LootItemKilledByPlayerCondition.killedByPlayer())));
+
+        assertSummary(table, Items.BONE, true,
+                "Chance:",
+                "  -> 87.5%",
+                "    -> Killed by player",
+                "  -> otherwise 93.6%",
+                "Chance per roll:",
+                "  -> 50%",
+                "    -> Killed by player",
+                "  -> otherwise 60%",
+                "Count: 1",
+                "Average:",
+                "  -> 1.5",
+                "    -> Killed by player",
+                "  -> otherwise 1.8"
+        );
+    }
+
+    @Test
+    public void rollsBonusLuck() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(1)).setBonusRolls(ConstantValue.exactly(1))
+                .add(item(Items.BONE, 55))
+                .add(item(Items.STONE, 45)));
+
+        assertSummary(table, Items.BONE, true,
+                "Chance: 55%",
+                "  -> Bad Luck: 0%",
+                "  -> Luck 1: 79.75%",
+                "  -> Luck 2: 90.89%",
+                "  -> Luck 3: 95.9%",
+                "  -> Luck 4: 98.15%",
+                "Chance per roll: 55%",
+                "Count: 1",
+                "Average: 0.55",
+                "  -> Bad Luck: 0",
+                "  -> Luck 1: 1.1",
+                "  -> Luck 2: 1.65",
+                "  -> Luck 3: 2.2",
+                "  -> Luck 4: 2.75"
+        );
+    }
+
+    @Test
+    public void rollsRandomPoolGuard() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(3)).when(LootItemRandomChanceCondition.randomChance(0.5f))
+                .add(item(Items.BONE, 1))
+                .add(item(Items.STONE, 2)));
+
+        assertSummary(table, Items.BONE, true,
+                "Chance: 35.19%",
+                "Chance per roll: 16.67%",
+                "Count: 1",
+                "Average: 0.5"
+        );
+    }
+
+    @Test
+    public void rollsNestedTable() {
+        registerReferences();
+
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(2))
+                .add(NestedLootTable.lootTableReference(ResourceKey.create(Registries.LOOT_TABLE, INNER_ROLLS)).setWeight(1))
+                .add(item(Items.STONE, 3)));
+
+        assertSummary(table, Items.DIAMOND, true,
+                "Chance: 13.09%",
+                "Chance per roll: 6.78%",
+                "Count: 1",
+                "Average: 0.15"
+        );
+    }
+
+    @Test
+    public void rollsOnlyInNestedTable() {
+        registerReferences();
+
+        LootTable table = table(LootPool.lootPool()
+                .add(NestedLootTable.lootTableReference(ResourceKey.create(Registries.LOOT_TABLE, INNER_ROLLS)).setWeight(1))
+                .add(item(Items.STONE, 3)));
+
+        assertSummary(table, Items.DIAMOND, true,
+                "Chance: 6.78%",
+                "Count: 1",
+                "Average: 0.075"
+        );
+    }
+
+    @Test
+    public void rollsExpandedTag() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(2))
+                .add(TagEntry.expandTag(ItemTags.COALS).setWeight(1))
+                .add(item(Items.STONE, 2)));
+
+        assertSummary(table, ItemTags.COALS, true,
+                "Chance: 75%",
+                "Chance per item: 43.75%",
+                "Chance per roll: 50%",
+                "Count: 1",
+                "Average: 1"
+        );
+    }
+
+    @Test
+    public void averageOfConditionalCount() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(2))
+                .add(item(Items.GOLD_INGOT, 1).apply(SetItemCountFunction.setCount(ConstantValue.exactly(4)).when(LootItemKilledByPlayerCondition.killedByPlayer())))
+                .add(item(Items.STONE, 3)));
+
+        assertSummary(table, Items.GOLD_INGOT, false,
+                "Chance: 43.75%",
+                "Count:",
+                "  -> 4",
+                "    -> Killed by player",
+                "  -> otherwise 1",
+                "Average:",
+                "  -> 2",
+                "    -> Killed by player",
+                "  -> otherwise 0.5"
+        );
+    }
+
+    @Test
+    public void averageOfCountGuardedBySameEvent() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(2))
+                .add(item(Items.REDSTONE, 1).when(LootItemKilledByPlayerCondition.killedByPlayer())
+                        .apply(SetItemCountFunction.setCount(ConstantValue.exactly(3)).when(LootItemKilledByPlayerCondition.killedByPlayer())))
+                .add(item(Items.STONE, 3)));
+
+        assertSummary(table, Items.REDSTONE, false,
+                "Chance: 43.75%",
+                "Count:",
+                "  -> 3",
+                "    -> Killed by player",
+                "  -> otherwise 1",
+                "Average: 1.5"
+        );
+    }
+
+    @Test
+    public void averageOfLootingCount() {
+        LootTable table = table(LootPool.lootPool()
+                .add(item(Items.EMERALD, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3)))
+                        .apply(EnchantedCountIncreaseFunction.lootingMultiplier(LOOKUP, UniformGenerator.between(0, 1))))
+                .add(item(Items.STONE, 1)));
+
+        assertSummary(table, Items.EMERALD, false,
+                "Chance: 50%",
+                "Count: 1 to 3",
+                "  -> Looting I: 1 to 4  ~2 to 3 (33%)",
+                "  -> Looting II: 1 to 5  ~3 (33%)",
+                "  -> Looting III: 1 to 6  ~3 to 4 (28%)",
+                "Average: 1",
+                "  -> Looting I: 1.25",
+                "  -> Looting II: 1.5",
+                "  -> Looting III: 1.75"
+        );
+    }
+
+    @Test
+    public void averageOfUnstackableItemIsNotCapped() {
+        LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(2))
+                .add(item(Items.WATER_BUCKET, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3))))
+                .add(item(Items.STONE, 1)));
+
+        assertSummary(table, Items.WATER_BUCKET, false,
+                "Chance: 75%",
+                "Count: 1 to 3",
+                "Average: 2"
+        );
+    }
+
+    @Test
+    public void singleRollShowsNoAverage() {
+        LootTable table = table(LootPool.lootPool().add(item(Items.BONE, 1)).add(item(Items.STONE, 3)));
+
+        assertSummary(table, Items.BONE, true,
+                "Chance: 25%",
+                "Count: 1"
+        );
     }
 
     static LootTable plainWeightsTable() {
@@ -560,7 +797,8 @@ public class ChanceModelTest {
                 INNER_CLASH, table(LootPool.lootPool()
                         .add(item(Items.DIAMOND, 1).when(InvertedLootItemCondition.invert(LootItemKilledByPlayerCondition.killedByPlayer())))
                         .add(item(Items.EMERALD, 1).when(LootItemKilledByPlayerCondition.killedByPlayer()))),
-                INNER_PLAIN, table(LootPool.lootPool().add(item(Items.APPLE, 1)).add(item(Items.BREAD, 1)))
+                INNER_PLAIN, table(LootPool.lootPool().add(item(Items.APPLE, 1)).add(item(Items.BREAD, 1))),
+                INNER_ROLLS, table(LootPool.lootPool().setRolls(ConstantValue.exactly(3)).add(item(Items.DIAMOND, 1)).add(item(Items.GRAVEL, 9)))
         );
     }
 
@@ -606,6 +844,27 @@ public class ChanceModelTest {
         collect(node, target, found);
         assertEquals(1, found.size(), String.format("Nodes for %s", name));
         assertEquals(List.of(expected), chanceLines(found.getFirst()), String.format("Chance of %s", name));
+    }
+
+    private static void assertSummary(LootTable table, Item item, boolean advanced, String... expected) {
+        assertSummary(table, Either.left(item), item.toString(), advanced, expected);
+    }
+
+    private static void assertSummary(LootTable table, TagKey<Item> tag, boolean advanced, String... expected) {
+        assertSummary(table, Either.right(tag), tag.location().toString(), advanced, expected);
+    }
+
+    private static void assertSummary(LootTable table, Either<Item, TagKey<Item>> target, String name, boolean advanced, String... expected) {
+        IDataNode node = NodeUtils.getLootTableNode(UTILS, table, List.of(), List.of());
+        List<IDataNode> found = new ArrayList<>();
+
+        collect(node, (n) -> n instanceof IItemNode itemNode && matches(itemNode.getItem(), target), found);
+        assertEquals(1, found.size(), String.format("Nodes for %s", name));
+
+        List<String> lines = TestUtils.toComponents(CoreTooltipUtils.toLines(found.getFirst().getTooltip(), 0, advanced, TooltipStyle.DEFAULT, NumberOptions.DEFAULT))
+                .stream().map(TestUtils::componentToPlainString).takeWhile((l) -> !l.startsWith("-----")).toList();
+
+        assertEquals(List.of(expected), lines, String.format("Summary of %s", name));
     }
 
     private static void collect(IDataNode node, Predicate<IDataNode> target, List<IDataNode> found) {
