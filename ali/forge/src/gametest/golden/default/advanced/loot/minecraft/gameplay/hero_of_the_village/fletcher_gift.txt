@@ -9,6 +9,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:swiftness"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -18,6 +19,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -27,6 +29,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -36,6 +39,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -45,6 +49,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:harming"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -54,6 +59,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:leaping"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -63,6 +69,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -72,6 +79,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:fire_resistance"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -81,6 +89,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:water_breathing"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -90,6 +99,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:invisibility"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -99,6 +109,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:night_vision"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -108,6 +119,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
@@ -117,6 +129,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x0-1 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 2.56%
       | Count: max(0; U[0; 1])
+      | Average: 0.013
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1

@@ -16,6 +16,10 @@ ali:loot_table
         |   -> Fortune I: 1 to 3
         |   -> Fortune II: 1 to 5
         |   -> Fortune III: 1 to 7
+        | Average: 0.13
+        |   -> Fortune I: 0.25
+        |   -> Fortune II: 0.38
+        |   -> Fortune III: 0.5
         | ----- Modifiers -----
         | Explosion Decay
   ali:item minecraft:diamond x1

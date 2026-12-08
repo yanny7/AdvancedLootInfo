@@ -6,25 +6,30 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_spear x1
-        | Chance: 3.94%
+        | Chance: 17.94%
         | Count: 1
+        | Average: 0.2
       ali:item minecraft:stone_spear x1
-        | Chance: 2.12%
+        | Chance: 10.08%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:item minecraft:coal x1-4
-      | Chance: 30.3%
+      | Chance: 78.93%
       | Count: 1 to 4
+      | Average: 3.79
     ali:item minecraft:gold_nugget x1-3
-      | Chance: 30.3%
+      | Chance: 78.93%
       | Count: 1 to 3
+      | Average: 3.03
     ali:item minecraft:wheat x2-3
-      | Chance: 30.3%
+      | Chance: 78.93%
       | Count: 2 to 3
+      | Average: 3.79
     ali:item minecraft:emerald x1
-      | Chance: 3.03%
+      | Chance: 14.1%
       | Count: 1
+      | Average: 0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

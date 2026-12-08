@@ -7,6 +7,7 @@ ali:loot_table
       | Chance: 46.15%
       | Chance per item: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 1.15
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -29,6 +30,7 @@ ali:loot_table
     ali:item minecraft:cocoa_beans x2-3
       | Chance: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 0.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -36,6 +38,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x2-3
       | Chance: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 0.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -43,6 +46,7 @@ ali:loot_table
     ali:item minecraft:melon_seeds x2-3
       | Chance: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 0.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3

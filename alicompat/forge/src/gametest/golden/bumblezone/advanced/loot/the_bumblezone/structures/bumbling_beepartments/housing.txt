@@ -4,44 +4,55 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:honey_bottle x1-2
-      | Chance: 38.46%
+      | Chance: 59.1%
+      | Chance per roll: 38.46%
       | Count: max(0; U[1; 2])
+      | Average: 1.15
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item the_bumblezone:honey_crystal x1-6
-      | Chance: 23.08%
+      | Chance: 39.46%
+      | Chance per roll: 23.08%
       | Count: max(0; U[1; 6])
+      | Average: 1.62
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 15.38%
+      | Chance: 27.73%
+      | Chance per roll: 15.38%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item #minecraft:flowers x1
-            | Chance: 15.38%
-            | Chance per item: 0.64%
+            | Chance: 27.73%
+            | Chance per item: 1.28%
+            | Chance per roll: 15.38%
             | Count: 1
+            | Average: 0.31
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
     ali:item the_bumblezone:bee_stinger x1-2
-      | Chance: 15.38%
+      | Chance: 27.73%
+      | Chance per roll: 15.38%
       | Count: max(0; U[1; 2])
+      | Average: 0.46
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 7.69%
+      | Chance: 14.61%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -54,6 +65,12 @@ ali:loot_table
     ali:empty
       | Drops nothing
       | Chance: 73.17%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 91.84%
+      |   -> Luck 2: 97.24%
+      |   -> Luck 3: 98.98%
+      |   -> Luck 4: 99.59%
+      | Chance per roll: 73.17%
       |   -> luck: 30 ÷ (40 + max(0; 1 + floor(luck)))
       |   -> Bad Luck: 75%
       |   -> Luck 1: 71.43%
@@ -62,6 +79,12 @@ ali:loot_table
       |   -> Luck 4: 66.67%
     ali:item the_bumblezone:honey_compass x1
       | Chance: 24.39%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 41.95%
+      |   -> Luck 2: 54.8%
+      |   -> Luck 3: 64.35%
+      |   -> Luck 4: 71.54%
+      | Chance per roll: 24.39%
       |   -> luck: 10 ÷ (40 + max(0; 1 + floor(luck)))
       |   -> Bad Luck: 25%
       |   -> Luck 1: 23.81%
@@ -69,9 +92,22 @@ ali:loot_table
       |   -> Luck 3: 22.73%
       |   -> Luck 4: 22.22%
       | Count: 1
+      | Average: 0.24
+      |   -> luck: max(0; 1 + floor(luck)) × 10 ÷ (40 + max(0; 1 + floor(luck)))
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.48
+      |   -> Luck 2: 0.7
+      |   -> Luck 3: 0.91
+      |   -> Luck 4: 1.11
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure",Locked:1b}
       | Quality: 1
       | Chance: 2.44%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 9.3%
+      |   -> Luck 2: 19.5%
+      |   -> Luck 3: 31.7%
+      |   -> Luck 4: 44.51%
+      | Chance per roll: 2.44%
       |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 40)
       |   -> Bad Luck: 0%
       |   -> Luck 1: 4.76%
@@ -79,6 +115,13 @@ ali:loot_table
       |   -> Luck 3: 9.09%
       |   -> Luck 4: 11.11%
       | Count: 1
+      | Average: 0.024
+      |   -> luck: max(0; 1 + floor(luck)) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 40)
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.095
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.36
+      |   -> Luck 4: 0.56
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure"}

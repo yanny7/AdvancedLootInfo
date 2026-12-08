@@ -6,6 +6,7 @@ ali:loot_table
     ali:item twilightforest:chicken_jerky x2-4
       | Chance: 17.78%
       | Count: max(0; U[2; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -13,6 +14,7 @@ ali:loot_table
     ali:item twilightforest:mutton_jerky x2-4
       | Chance: 17.78%
       | Count: max(0; U[2; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -20,6 +22,7 @@ ali:loot_table
     ali:item twilightforest:pork_jerky x2-4
       | Chance: 17.78%
       | Count: max(0; U[2; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -27,6 +30,7 @@ ali:loot_table
     ali:item twilightforest:venison_jerky x2-4
       | Chance: 17.78%
       | Count: max(0; U[2; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -34,6 +38,7 @@ ali:loot_table
     ali:item twilightforest:beef_jerky x2-3
       | Chance: 8.89%
       | Count: max(0; U[2; 3])
+      | Average: 0.22
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -41,6 +46,7 @@ ali:loot_table
     ali:item twilightforest:tanned_leather x2-3
       | Chance: 8.89%
       | Count: max(0; U[2; 3])
+      | Average: 0.22
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -48,6 +54,7 @@ ali:loot_table
     ali:item twilightforest:rabbit_jerky x2-3
       | Chance: 8.89%
       | Count: max(0; U[2; 3])
+      | Average: 0.22
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -55,6 +62,7 @@ ali:loot_table
     ali:item twilightforest:gelatinous_slime_drop x1-2
       | Chance: 2.22%
       | Count: max(0; U[1; 2])
+      | Average: 0.033
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

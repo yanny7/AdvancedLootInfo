@@ -30,8 +30,8 @@ public class TestEntryAccessor extends BaseAccessor<TestEntry> implements IEntry
     public LootModel expand(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         ItemStack stack = new ItemStack(item);
 
-        return new LootModel.Leaf(Prob.constant(0.5), NumberExpr.constant(1), 1, Either.left(stack),
-                (chance, each) -> new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(1), stack, TooltipNode.empty(), functions, conditions));
+        return new LootModel.Leaf(Prob.constant(0.5), NumberExpr.constant(1), 1, Either.left(stack), null,
+                (chance) -> new ItemNode(NodeUtils.toFloat(chance.chance().value()), NumberExpr.constant(1), stack, TooltipNode.empty(), functions, conditions));
     }
 
     public static class Broken extends BaseAccessor<TestEntry> implements IEntryExpander {

@@ -4,43 +4,55 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item the_bumblezone:bee_bread x2-6
-      | Chance: 28.57%
+      | Chance: 53.77%
+      | Chance per roll: 28.57%
       | Count: max(0; U[2; 6])
+      | Average: 2.86
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:honeycomb x2-6
-      | Chance: 28.57%
+      | Chance: 53.77%
+      | Chance per roll: 28.57%
       | Count: max(0; U[2; 6])
+      | Average: 2.86
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item the_bumblezone:bee_stinger x3-7
-      | Chance: 21.43%
+      | Chance: 43.27%
+      | Chance per roll: 21.43%
       | Count: max(0; U[3; 7])
+      | Average: 2.68
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
       |   -> Add: False
     ali:item the_bumblezone:pollen_puff x3-6
-      | Chance: 10.71%
+      | Chance: 24.07%
+      | Chance per roll: 10.71%
       | Count: max(0; U[3; 6])
+      | Average: 1.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:raw_gold x3-5
-      | Chance: 7.14%
+      | Chance: 16.63%
+      | Chance per roll: 7.14%
       | Count: max(0; U[3; 5])
+      | Average: 0.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
       |   -> Add: False
     ali:item minecraft:raw_gold_block x1-2
-      | Chance: 3.57%
+      | Chance: 8.62%
+      | Chance per roll: 3.57%
       | Count: max(0; U[1; 2])
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -49,18 +61,24 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:honey_block x1-3
-      | Chance: 23.08%
+      | Chance: 39.46%
+      | Chance per roll: 23.08%
       | Count: max(0; U[1; 3])
+      | Average: 0.92
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:stone_sword x1
-      | Chance: 10.26%
+      | Chance: 19.15%
+      | Chance per roll: 10.26%
       | Count: 1
+      | Average: 0.21
     ali:item minecraft:leather_boots x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 10.26%
+      | Chance: 19.15%
+      | Chance per roll: 10.26%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -68,8 +86,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_leggings x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 10.26%
+      | Chance: 19.15%
+      | Chance per roll: 10.26%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -77,8 +97,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_chestplate x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 10.26%
+      | Chance: 19.15%
+      | Chance per roll: 10.26%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -86,8 +108,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_helmet x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 10.26%
+      | Chance: 19.15%
+      | Chance per roll: 10.26%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -95,22 +119,30 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item #the_bumblezone:banner_patterns x1
-      | Chance: 10.26%
-      | Chance per item: 1.28%
+      | Chance: 19.15%
+      | Chance per item: 2.54%
+      | Chance per roll: 10.26%
       | Count: 1
+      | Average: 0.21
     ali:item minecraft:iron_sword x1
-      | Chance: 7.69%
+      | Chance: 14.61%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.15
     ali:item the_bumblezone:bee_soup x1-2
-      | Chance: 5.13%
+      | Chance: 9.91%
+      | Chance per roll: 5.13%
       | Count: max(0; U[1; 2])
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item the_bumblezone:honey_compass x1
-      | Chance: 2.56%
+      | Chance: 5.04%
+      | Chance per roll: 2.56%
       | Count: 1
+      | Average: 0.051
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

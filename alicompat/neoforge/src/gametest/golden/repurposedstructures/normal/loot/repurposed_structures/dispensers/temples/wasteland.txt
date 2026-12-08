@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:tipped_arrow x5-14 {"minecraft:potion_contents":{potion:"minecraft:strong_harming"}}
       | Count: 5 to 14
+      | Average: 14.25
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Harming
@@ -18,3 +19,4 @@ ali:loot_table
         | Rolls: 1 to 2
         ali:item minecraft:arrow x2-7
           | Count: 2 to 7
+          | Average: 6.75

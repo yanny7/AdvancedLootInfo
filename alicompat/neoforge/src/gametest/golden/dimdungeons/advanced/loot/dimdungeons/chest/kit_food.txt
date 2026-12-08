@@ -4,92 +4,118 @@ ali:loot_table
     | Selects random entry
     | Rolls: 27
     ali:item minecraft:cooked_beef x1
-      | Chance: 20.41%
+      | Chance: 99.79%
+      | Chance per roll: 20.41%
       | Count: 1
+      | Average: 5.51
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:apple x1
-      | Chance: 10.2%
+      | Chance: 94.53%
+      | Chance per roll: 10.2%
       | Count: 1
+      | Average: 2.76
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:carrot x1
-      | Chance: 8.16%
+      | Chance: 89.97%
+      | Chance per roll: 8.16%
       | Count: 1
+      | Average: 2.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:sweet_berries x1
-      | Chance: 8.16%
+      | Chance: 89.97%
+      | Chance per roll: 8.16%
       | Count: 1
+      | Average: 2.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:cooked_cod x1
-      | Chance: 8.16%
+      | Chance: 89.97%
+      | Chance per roll: 8.16%
       | Count: 1
+      | Average: 2.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:cooked_mutton x1
-      | Chance: 8.16%
+      | Chance: 89.97%
+      | Chance per roll: 8.16%
       | Count: 1
+      | Average: 2.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:bread x1
-      | Chance: 6.12%
+      | Chance: 81.84%
+      | Chance per roll: 6.12%
       | Count: 1
+      | Average: 1.65
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:glow_berries x1
-      | Chance: 6.12%
+      | Chance: 81.84%
+      | Chance per roll: 6.12%
       | Count: 1
+      | Average: 1.65
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:honey_bottle x1
-      | Chance: 6.12%
+      | Chance: 81.84%
+      | Chance per roll: 6.12%
       | Count: 1
+      | Average: 1.65
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:baked_potato x1
-      | Chance: 6.12%
+      | Chance: 81.84%
+      | Chance per roll: 6.12%
       | Count: 1
+      | Average: 1.65
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:cookie x1
-      | Chance: 4.08%
+      | Chance: 67.54%
+      | Chance per roll: 4.08%
       | Count: 1
+      | Average: 1.1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:pumpkin_pie x1
-      | Chance: 4.08%
+      | Chance: 67.54%
+      | Chance per roll: 4.08%
       | Count: 1
+      | Average: 1.1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:rabbit_stew x1
-      | Chance: 4.08%
+      | Chance: 67.54%
+      | Chance per roll: 4.08%
       | Count: 1
+      | Average: 1.1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

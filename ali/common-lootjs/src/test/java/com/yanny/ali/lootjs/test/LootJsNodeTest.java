@@ -3,6 +3,7 @@ package com.yanny.ali.lootjs.test;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IItemNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.lootjs.node.ItemStackNode;
 import com.yanny.ali.lootjs.node.ItemTagNode;
@@ -138,8 +139,8 @@ public class LootJsNodeTest {
         ));
     }
 
-    private static LootCount given(double chance) {
-        return LootCount.of(NumberExpr.constant(chance));
+    private static LootChance given(double chance) {
+        return LootChance.of(LootCount.of(NumberExpr.constant(chance)));
     }
 
     private static LootItemCondition chance(float value) {

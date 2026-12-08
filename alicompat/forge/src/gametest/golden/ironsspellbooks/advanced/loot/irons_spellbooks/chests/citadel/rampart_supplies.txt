@@ -18,6 +18,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:crossbow x1 {Damage:0}
       | Count: 1
+      | Average: 1.5
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: U[15%; 35%)
@@ -27,6 +28,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:arrow x0-32
       | Count: max(0; U[0; 32])
+      | Average: 16
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 32
@@ -36,6 +38,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:lantern x0-8
       | Count: max(0; U[0; 8])
+      | Average: 4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 8
@@ -44,29 +47,37 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:soul_sand x4-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[4; 8])
+      | Average: 4.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:bone x4-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[4; 8])
+      | Average: 4.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:flint x4-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[4; 8])
+      | Average: 4.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item irons_spellbooks:arcane_essence x2-5
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[2; 5])
+      | Average: 2.63
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5

@@ -4,26 +4,34 @@ ali:loot_table
     | Selects random entry
     | Rolls: 0 to 2
     ali:item enderio:stone_gear x1-2
-      | Chance: 19.88%
+      | Chance: 18.57%
       | Count: 1 to 2
+      | Average: 0.3
     ali:item enderio:redstone_alloy_ingot x1-3
-      | Chance: 17%
+      | Chance: 16.03%
       | Count: 1 to 3
+      | Average: 0.34
     ali:item enderio:pulsating_alloy_ingot x1
-      | Chance: 14.25%
+      | Chance: 13.57%
       | Count: 1
+      | Average: 0.14
     ali:item enderio:iron_gear x1
-      | Chance: 11.63%
+      | Chance: 11.18%
       | Count: 1
+      | Average: 0.12
     ali:item enderio:copper_alloy_ingot x1-2
-      | Chance: 9.12%
+      | Chance: 8.84%
       | Count: 1 to 2
+      | Average: 0.14
     ali:item enderio:vibrant_alloy_ingot x1
-      | Chance: 9.12%
+      | Chance: 8.84%
       | Count: 1
+      | Average: 0.091
     ali:item enderio:energized_gear x1
-      | Chance: 5.54%
+      | Chance: 5.44%
       | Count: 1
+      | Average: 0.055
     ali:item enderio:vibrant_gear x1
-      | Chance: 2.71%
+      | Chance: 2.68%
       | Count: 1
+      | Average: 0.027

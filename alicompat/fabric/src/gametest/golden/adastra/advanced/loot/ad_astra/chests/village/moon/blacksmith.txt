@@ -4,64 +4,90 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 9
     ali:item ad_astra:desh_ingot x2-6
-      | Chance: 28.57%
+      | Chance: 83.51%
+      | Chance per roll: 28.57%
       | Count: max(0; U[2; 6])
+      | Average: 6.86
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:coal x3-6
-      | Chance: 28.57%
+      | Chance: 83.51%
+      | Chance per roll: 28.57%
       | Count: max(0; U[3; 6])
+      | Average: 7.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:emerald x2-4
-      | Chance: 14.29%
+      | Chance: 58.43%
+      | Chance per roll: 14.29%
       | Count: max(0; U[2; 4])
+      | Average: 2.57
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:redstone x2-5
-      | Chance: 14.29%
+      | Chance: 58.43%
+      | Chance per roll: 14.29%
       | Count: max(0; U[2; 5])
+      | Average: 3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item minecraft:diamond x1-2
-      | Chance: 8.57%
+      | Chance: 40.65%
+      | Chance per roll: 8.57%
       | Count: max(0; U[1; 2])
+      | Average: 0.77
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item ad_astra:launch_pad x1
-      | Chance: 5.71%
+      | Chance: 29.26%
+      | Chance per roll: 5.71%
       | Count: 1
+      | Average: 0.34
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:bucket x1
-      | Chance: 25%
+      | Chance: 34.38%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 0.38
     ali:item ad_astra:fuel_bucket x1
-      | Chance: 12.5%
+      | Chance: 17.97%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.19
     ali:item ad_astra:gas_tank x1
-      | Chance: 12.5%
+      | Chance: 17.97%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.19
     ali:item ad_astra:space_helmet x1
-      | Chance: 12.5%
+      | Chance: 17.97%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.19
     ali:item ad_astra:space_suit x1
-      | Chance: 12.5%
+      | Chance: 17.97%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.19
     ali:item ad_astra:space_pants x1
-      | Chance: 12.5%
+      | Chance: 17.97%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.19
     ali:item ad_astra:space_boots x1
-      | Chance: 12.5%
+      | Chance: 17.97%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.19

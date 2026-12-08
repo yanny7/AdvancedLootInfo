@@ -9,9 +9,11 @@ ali:loot_table
     ali:item minecraft:bread x1-3
       | Chance: 30%
       | Count: 1 to 3
+      | Average: 0.6
     ali:item minecraft:baked_potato x1-3
       | Chance: 20%
       | Count: 1 to 3
+      | Average: 0.4
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
       | Chance: 10%
       | Count: 1

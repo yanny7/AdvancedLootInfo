@@ -4,44 +4,57 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:honeycomb x1-3
-      | Chance: 17.39%
+      | Chance: 42.94%
       | Count: 1 to 3
+      | Average: 1.04
     ali:item minecraft:glow_berries x1-3
-      | Chance: 17.39%
+      | Chance: 42.94%
       | Count: 1 to 3
+      | Average: 1.04
     ali:item minecraft:rabbit_foot x1-3
-      | Chance: 13.04%
+      | Chance: 33.82%
       | Count: 1 to 3
+      | Average: 0.78
     ali:item the_bumblezone:luminescent_wax_node x2-4
-      | Chance: 8.7%
+      | Chance: 23.67%
       | Count: 2 to 4
+      | Average: 0.78
     ali:item the_bumblezone:luminescent_wax_channel x2-4
-      | Chance: 8.7%
+      | Chance: 23.67%
       | Count: 2 to 4
+      | Average: 0.78
     ali:item minecraft:gunpowder x2-4
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:paper x2-4
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:raw_gold x2-4
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:echo_shard x2-4
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:amethyst_shard x2-4
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:emerald x1-3
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 1 to 3
+      | Average: 0.26
     ali:item minecraft:diamond x1-2
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 1 to 2
+      | Average: 0.2
     ali:item minecraft:ender_pearl x2-3
-      | Chance: 4.35%
+      | Chance: 12.43%
       | Count: 2 to 3
+      | Average: 0.33
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -75,12 +88,14 @@ ali:loot_table
     ali:item minecraft:firework_star x1-3 {Explosion:{Colors:[I;16028160],FadeColors:[I;9664512],Flicker:1b,Trail:1b,Type:4b}}
       | Chance: 7.55%
       | Count: 1 to 3
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Explosion:{Colors:[I;16028160],FadeColors:[I;9664512],Flicker:1b,Trail:1b,Type:4b}}
     ali:item minecraft:firework_star x1-3 {Explosion:{Colors:[I;9664512],FadeColors:[I;16028160],Flicker:1b,Trail:1b,Type:4b}}
       | Chance: 7.55%
       | Count: 1 to 3
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Explosion:{Colors:[I;9664512],FadeColors:[I;16028160],Flicker:1b,Trail:1b,Type:4b}}

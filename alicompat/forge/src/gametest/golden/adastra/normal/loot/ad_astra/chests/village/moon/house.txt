@@ -4,32 +4,42 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item ad_astra:moon_sand x6-12
-      | Chance: 33.33%
+      | Chance: 86.49%
       | Count: 6 to 12
+      | Average: 16.5
     ali:item ad_astra:cheese x2-4
-      | Chance: 12.5%
+      | Chance: 50.76%
       | Count: 2 to 4
+      | Average: 2.06
     ali:item minecraft:iron_nugget x1-3
-      | Chance: 8.33%
+      | Chance: 37.35%
       | Count: 1 to 3
+      | Average: 0.92
     ali:item minecraft:iron_ingot x3-12
-      | Chance: 8.33%
+      | Chance: 37.35%
       | Count: 3 to 12
+      | Average: 3.44
     ali:item minecraft:bread x2-4
-      | Chance: 8.33%
+      | Chance: 37.35%
       | Count: 2 to 4
+      | Average: 1.38
     ali:item minecraft:soul_torch x3-9
-      | Chance: 8.33%
+      | Chance: 37.35%
       | Count: 3 to 9
+      | Average: 2.75
     ali:item minecraft:coal x2-4
-      | Chance: 8.33%
+      | Chance: 37.35%
       | Count: 2 to 4
+      | Average: 1.38
     ali:item ad_astra:desh_ingot x1-3
-      | Chance: 4.17%
+      | Chance: 20.66%
       | Count: 1 to 3
+      | Average: 0.46
     ali:item ad_astra:desh_nugget x3-12
-      | Chance: 4.17%
+      | Chance: 20.66%
       | Count: 3 to 12
+      | Average: 1.72
     ali:item minecraft:emerald x1-2
-      | Chance: 4.17%
+      | Chance: 20.66%
       | Count: 1 to 2
+      | Average: 0.34

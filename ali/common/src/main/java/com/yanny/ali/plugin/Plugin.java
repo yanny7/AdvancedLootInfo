@@ -582,6 +582,7 @@ public class Plugin implements IPlugin {
         registry.registerCountModifier(SetItemCountFunction.class, TooltipUtils::applySetCount);
         registry.registerCountModifier(ApplyBonusCount.class, TooltipUtils::applyBonus);
         registry.registerCountModifier(LimitCount.class, TooltipUtils::applyLimitCount);
+        registry.registerCountModifier(DiscardItem.class, TooltipUtils::applyDiscardItem);
         registry.registerCountModifier(EnchantedCountIncreaseFunction.class, TooltipUtils::applyLootingEnchant);
 
         registry.registerItemStackModifier(EnchantRandomlyFunction.class, TooltipUtils::applyEnchantRandomlyItemStackModifier);

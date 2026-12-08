@@ -5,31 +5,37 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:stone x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:gravel x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:cobblestone x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:dirt x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:coarse_dirt x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:rooted_dirt x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

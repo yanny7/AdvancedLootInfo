@@ -5,3 +5,4 @@ ali:loot_table
     | Rolls: 1 to 3
     ali:item minecraft:orange_wool x1
       | Count: 1
+      | Average: 2

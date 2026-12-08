@@ -17,6 +17,11 @@ ali:loot_table
         |   -> Fortune I: 1 to 3
         |   -> Fortune II: 1 to 5
         |   -> Fortune III: 1 to 7
+        | Average: 0.13
+        |   -> Fortune LVL: 0.13 × (1 + 2 × LVL × 0.5)
+        |   -> Fortune I: 0.25
+        |   -> Fortune II: 0.38
+        |   -> Fortune III: 0.5
         | ----- Predicates -----
         | Random Chance:
         |   -> Chance: 0.13
@@ -40,6 +45,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.095
+          |   -> Fortune LVL: 0.095 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.19
+          |   -> Fortune II: 0.28
+          |   -> Fortune III: 0.38
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.13
@@ -59,6 +69,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.095
+          |   -> Fortune LVL: 0.095 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.19
+          |   -> Fortune II: 0.28
+          |   -> Fortune III: 0.38
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.13
@@ -78,6 +93,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.095
+          |   -> Fortune LVL: 0.095 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.19
+          |   -> Fortune II: 0.28
+          |   -> Fortune III: 0.38
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.13
@@ -97,6 +117,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.095
+          |   -> Fortune LVL: 0.095 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.19
+          |   -> Fortune II: 0.28
+          |   -> Fortune III: 0.38
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.13
@@ -116,6 +141,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.095
+          |   -> Fortune LVL: 0.095 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.19
+          |   -> Fortune II: 0.28
+          |   -> Fortune III: 0.38
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.13
@@ -135,6 +165,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.014
+          |   -> Fortune LVL: 0.014 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.029
+          |   -> Fortune II: 0.043
+          |   -> Fortune III: 0.058
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.02
@@ -154,6 +189,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.014
+          |   -> Fortune LVL: 0.014 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.029
+          |   -> Fortune II: 0.043
+          |   -> Fortune III: 0.058
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.02
@@ -173,6 +213,11 @@ ali:loot_table
           |   -> Fortune I: 1 to 3
           |   -> Fortune II: 1 to 5
           |   -> Fortune III: 1 to 7
+          | Average: 0.014
+          |   -> Fortune LVL: 0.014 × (1 + 2 × LVL × 0.5)
+          |   -> Fortune I: 0.029
+          |   -> Fortune II: 0.043
+          |   -> Fortune III: 0.058
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.02

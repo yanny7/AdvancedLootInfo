@@ -4,38 +4,50 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item undergarden:depthrock_pebble x2-9
-      | Chance: 14.18%
+      | Chance: 25.78%
       | Count: 2 to 9
+      | Average: 1.56
     ali:item undergarden:raw_dweller_meat x1-4
-      | Chance: 10.64%
+      | Chance: 19.81%
       | Count: 1 to 4
+      | Average: 0.53
     ali:item undergarden:raw_gloomper_leg x1-4
-      | Chance: 10.64%
+      | Chance: 19.81%
       | Count: 1 to 4
+      | Average: 0.53
     ali:item undergarden:raw_gwibling x1-4
-      | Chance: 10.64%
+      | Chance: 19.81%
       | Count: 1 to 4
+      | Average: 0.53
     ali:item undergarden:droopvine_item x1-8
-      | Chance: 10.64%
+      | Chance: 19.81%
       | Count: 1 to 8
+      | Average: 0.96
     ali:item undergarden:underbeans x1-8
-      | Chance: 10.64%
+      | Chance: 19.81%
       | Count: 1 to 8
+      | Average: 0.96
     ali:item undergarden:gloomgourd_seeds x1-8
-      | Chance: 10.64%
+      | Chance: 19.81%
       | Count: 1 to 8
+      | Average: 0.96
     ali:item undergarden:cloggrum_nugget x1-9
-      | Chance: 7.09%
+      | Chance: 13.53%
       | Count: 1 to 9
+      | Average: 0.71
     ali:item undergarden:froststeel_nugget x1-9
-      | Chance: 7.09%
+      | Chance: 13.53%
       | Count: 1 to 9
+      | Average: 0.71
     ali:item undergarden:regalium_crystal x1-3
-      | Chance: 3.55%
+      | Chance: 6.93%
       | Count: 1 to 3
+      | Average: 0.14
     ali:item undergarden:utheric_shard x1-3
-      | Chance: 3.55%
+      | Chance: 6.93%
       | Count: 1 to 3
+      | Average: 0.14
     ali:item minecraft:diamond x1
-      | Chance: 0.71%
+      | Chance: 1.41%
       | Count: 1
+      | Average: 0.014

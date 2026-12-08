@@ -28,6 +28,11 @@ ali:loot_table
       |   -> Fortune II: 1 to 3  ~2 (49%)
       |   -> Fortune III: 1 to 4  ~3 (42%)
       |   [chart 0..1 1-2 base=false modes=[false, true, false, false] heights=0.7500,1.0000,0.0000,0.0000 | 0..2 1-3 base=false modes=[false, true, false, false] heights=0.3214,0.8571,0.5714,0.0000 | 0..3 1-4 base=false modes=[false, false, true, false] heights=0.1378,0.5510,0.7347,0.3265]
+      | Average: 1
+      |   -> Fortune LVL: 1 + LVL × 0.57
+      |   -> Fortune I: 1.57
+      |   -> Fortune II: 2.14
+      |   -> Fortune III: 2.71
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Magebloom Seed

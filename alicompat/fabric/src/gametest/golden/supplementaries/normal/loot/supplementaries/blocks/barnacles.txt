@@ -29,6 +29,38 @@ ali:loot_table
       |     -> Block: Barnacles
       |     -> Properties:
       |       -> east: true
+      | Average:
+      |   -> 1
+      |     -> Block State Property:
+      |       -> Block: Barnacles
+      |       -> Properties:
+      |         -> down: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Barnacles
+      |       -> Properties:
+      |         -> up: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Barnacles
+      |       -> Properties:
+      |         -> north: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Barnacles
+      |       -> Properties:
+      |         -> south: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Barnacles
+      |       -> Properties:
+      |         -> west: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Barnacles
+      |       -> Properties:
+      |         -> east: true
+      |   -> otherwise 0
       | ----- Predicates -----
       | Match Tool:
       |   -> Item Predicates:

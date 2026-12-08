@@ -6,6 +6,7 @@ ali:loot_table
     ali:item supplementaries:ash x2-8
       | Chance: 48.39%
       | Count: max(0; U[2; 8])
+      | Average: 2.42
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -18,6 +19,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 60%
       | Count: max(0; U[2; 6])
+      | Average:
+      |   -> 0.97
+      |     -> Data Conditions
+      |   -> otherwise 2.4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -28,6 +33,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 40%
       | Count: max(0; U[4; 12])
+      | Average:
+      |   -> 1.29
+      |     -> Data Conditions
+      |   -> otherwise 3.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
@@ -35,6 +44,7 @@ ali:loot_table
     ali:item supplementaries:flax_seeds x1-2
       | Chance: 11.29%
       | Count: max(0; U[1; 2])
+      | Average: 0.17
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----

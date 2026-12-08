@@ -31,65 +31,85 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 6
     ali:item aether:golden_dart x4-10
-      | Chance: 13.04%
+      | Chance: 41.7%
       | Count: 4 to 10
+      | Average: 3.65
     ali:item aether:enchanted_dart x2-6
-      | Chance: 13.04%
+      | Chance: 41.7%
       | Count: 2 to 6
+      | Average: 2.09
     ali:item aether:poison_dart x2-5
-      | Chance: 13.04%
+      | Chance: 41.7%
       | Count: 2 to 5
+      | Average: 1.83
     ali:item aether:skyroot_pickaxe x1 {Damage:0}
-      | Chance: 8.7%
+      | Chance: 29.93%
       | Count: 1
+      | Average: 0.35
     ali:item aether:skyroot_poison_bucket x1
-      | Chance: 8.7%
+      | Chance: 29.93%
       | Count: 1
+      | Average: 0.35
     ali:item aether:iron_ring x1
-      | Chance: 8.7%
+      | Chance: 29.93%
       | Count: 1
+      | Average: 0.35
     ali:item aether:golden_amber x1
-      | Chance: 8.7%
+      | Chance: 29.93%
       | Count: 1
+      | Average: 0.35
     ali:item aether:zanite_gemstone x1
-      | Chance: 8.7%
+      | Chance: 29.93%
       | Count: 1
+      | Average: 0.35
     ali:item aether:holystone_pickaxe x1 {Damage:0}
-      | Chance: 4.35%
+      | Chance: 16.12%
       | Count: 1
+      | Average: 0.17
     ali:item aether:icestone x1-5
-      | Chance: 4.35%
+      | Chance: 16.12%
       | Count: 1 to 5
+      | Average: 0.52
     ali:item aether:ambrosium_shard x1-4
-      | Chance: 4.35%
+      | Chance: 16.12%
       | Count: 1 to 4
+      | Average: 0.43
     ali:item aether:ambrosium_torch x2-10
-      | Chance: 4.35%
+      | Chance: 16.12%
       | Count: 2 to 10
+      | Average: 1.04
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 4
     ali:item aether:ambrosium_shard x1-4
-      | Chance: 25%
+      | Chance: 48.73%
       | Count: 1 to 4
+      | Average: 1.56
     ali:item aether:ambrosium_torch x2-10
-      | Chance: 20.83%
+      | Chance: 42.32%
       | Count: 2 to 10
+      | Average: 3.13
     ali:item minecraft:flint x1
-      | Chance: 12.5%
+      | Chance: 27.58%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:feather x1
-      | Chance: 8.33%
+      | Chance: 19.17%
       | Count: 1
+      | Average: 0.21
     ali:item minecraft:string x1
-      | Chance: 8.33%
+      | Chance: 19.17%
       | Count: 1
+      | Average: 0.21
     ali:item minecraft:arrow x2-10
-      | Chance: 8.33%
+      | Chance: 19.17%
       | Count: 2 to 10
+      | Average: 1.25
     ali:item aether:golden_ring x1
-      | Chance: 8.33%
+      | Chance: 19.17%
       | Count: 1
+      | Average: 0.21
     ali:item aether:skyroot_planks x1-3
-      | Chance: 8.33%
+      | Chance: 19.17%
       | Count: 1 to 3
+      | Average: 0.42

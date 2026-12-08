@@ -4,50 +4,64 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:red_mushroom x1-4
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 4])
+      | Average: 1.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:brown_mushroom x1-4
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 4])
+      | Average: 1.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:wheat_seeds x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 6])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:carrot x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 6])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:potato x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 6])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:melon_seeds x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 6])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:bone_meal x1-12
-      | Chance: 14.29%
+      | Chance: 46.02%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 12])
+      | Average: 3.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -57,6 +71,7 @@ ali:loot_table
     | Rolls: 2
     ali:item twilightforest:uberous_soil x1-6
       | Count: max(0; U[1; 6])
+      | Average: 7
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6

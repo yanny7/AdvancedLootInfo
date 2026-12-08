@@ -72,7 +72,7 @@ public class DungeonLootEnhancerModifierAccessor extends BaseAccessor<DungeonLoo
     @NotNull
     private static Modification addMissing(IServerUtils utils, List<LootItemCondition> conditions, Supplier<ItemStack> supplier) {
         IDataNode node = new MissingNode(MissingTooltipUtils.getMissingValueTooltip(utils, supplier).build());
-        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, null, (chance, each) -> node);
+        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, null, null, (chance) -> node);
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(leaf), (children) -> children.get(0));
 
         return new Modification.Add(NodeUtils.getProbability(utils, conditions), new LootModel.Table(List.of(pool), (pools) -> pools.get(0)));

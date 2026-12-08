@@ -29,33 +29,42 @@ ali:loot_table
     ali:item minecraft:crying_obsidian x1-3
       | Chance: 8.53%
       | Count: 1 to 3
+      | Average: 0.17
     ali:item minecraft:fire_charge x1
       | Chance: 8.53%
       | Count: 1
     ali:item minecraft:leather x2-4
       | Chance: 8.53%
       | Count: 2 to 4
+      | Average: 0.26
     ali:item minecraft:soul_sand x2-8
       | Chance: 8.53%
       | Count: 2 to 8
+      | Average: 0.43
     ali:item minecraft:nether_brick x2-8
       | Chance: 8.53%
       | Count: 2 to 8
+      | Average: 0.43
     ali:item minecraft:spectral_arrow x6-12
       | Chance: 8.53%
       | Count: 6 to 12
+      | Average: 0.77
     ali:item minecraft:gravel x8-16
       | Chance: 8.53%
       | Count: 8 to 16
+      | Average: 1.02
     ali:item minecraft:blackstone x8-16
       | Chance: 8.53%
       | Count: 8 to 16
+      | Average: 1.02
     ali:item minecraft:string x3-9
       | Chance: 4.26%
       | Count: 3 to 9
+      | Average: 0.26
     ali:item minecraft:quartz x5-12
       | Chance: 4.26%
       | Count: 5 to 12
+      | Average: 0.36
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:water"}}
       | Chance: 2.13%
       | Count: 1
@@ -65,9 +74,11 @@ ali:loot_table
     ali:item minecraft:iron_nugget x10-36
       | Chance: 2.13%
       | Count: 10 to 36
+      | Average: 0.49
     ali:item minecraft:ender_pearl x2-4
       | Chance: 2.13%
       | Count: 2 to 4
+      | Average: 0.064
     ali:item minecraft:dried_ghast x1
       | Chance: 2.13%
       | Count: 1

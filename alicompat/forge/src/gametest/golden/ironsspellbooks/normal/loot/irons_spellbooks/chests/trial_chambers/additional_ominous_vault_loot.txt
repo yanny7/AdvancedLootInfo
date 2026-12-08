@@ -60,6 +60,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x10-20
       | Chance: 12.5%
       | Count: 10 to 20
+      | Average: 1.88
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

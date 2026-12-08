@@ -6,22 +6,26 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_helmet x1
-        | Chance: 8.13%
+        | Chance: 21.89%
         | Count: 1
+        | Average: 0.24
       ali:item minecraft:iron_helmet x1
-        | Chance: 4.37%
+        | Chance: 12.38%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:item minecraft:bread x1-4
-      | Chance: 50%
+      | Chance: 80.63%
       | Count: 1 to 4
+      | Average: 3.75
     ali:item minecraft:iron_ingot x1-3
-      | Chance: 25%
+      | Chance: 54.24%
       | Count: 1 to 3
+      | Average: 1.5
     ali:item minecraft:emerald x1
-      | Chance: 12.5%
+      | Chance: 31.81%
       | Count: 1
+      | Average: 0.38
   ali:empty
     | Chance: 35%
     | Count: 1

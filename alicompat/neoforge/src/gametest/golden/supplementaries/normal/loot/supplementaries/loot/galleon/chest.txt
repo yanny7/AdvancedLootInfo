@@ -9,6 +9,7 @@ ali:loot_table
     ali:item minecraft:fire_charge x1-2
       | Chance: 27.27%
       | Count: 1 to 2
+      | Average: 0.41
     ali:item minecraft:goat_horn x1
       | Chance: 18.18%
       | Count: 1
@@ -33,58 +34,85 @@ ali:loot_table
     ali:empty
       | Drops nothing
       | Chance:
-      |   -> 25.81%
+      |   -> 57.94%
       |     -> Data Conditions
-      |   -> otherwise 33.33%
+      |   -> otherwise 68.72%
     ali:item minecraft:slime_ball x1-2
       | Chance:
-      |   -> 9.68%
+      |   -> 26.06%
       |     -> Data Conditions
-      |   -> otherwise 12.5%
+      |   -> otherwise 32.61%
       | Count: 1 to 2
+      | Average:
+      |   -> 0.44
+      |     -> Data Conditions
+      |   -> otherwise 0.56
     ali:item minecraft:emerald x1-3
       | Chance:
-      |   -> 9.68%
+      |   -> 26.06%
       |     -> Data Conditions
-      |   -> otherwise 12.5%
+      |   -> otherwise 32.61%
       | Count: 1 to 3
+      | Average:
+      |   -> 0.58
+      |     -> Data Conditions
+      |   -> otherwise 0.75
     ali:item minecraft:gold_ingot x1-3
       | Chance:
-      |   -> 9.68%
+      |   -> 26.06%
       |     -> Data Conditions
-      |   -> otherwise 12.5%
+      |   -> otherwise 32.61%
       | Count: 1 to 3
+      | Average:
+      |   -> 0.58
+      |     -> Data Conditions
+      |   -> otherwise 0.75
     ali:item minecraft:golden_carrot x1-3
       | Chance:
-      |   -> 9.68%
+      |   -> 26.06%
       |     -> Data Conditions
-      |   -> otherwise 12.5%
+      |   -> otherwise 32.61%
       | Count: 1 to 3
+      | Average:
+      |   -> 0.58
+      |     -> Data Conditions
+      |   -> otherwise 0.75
     ali:item supplementaries:candy x2-4
-      | Chance: 9.68%
+      | Chance: 26.06%
       | Count: 2 to 4
+      | Average: 0.87
       | ----- Predicates -----
       | Data Conditions
     ali:item minecraft:bucket x1
       | Chance:
-      |   -> 6.45%
+      |   -> 18.01%
       |     -> Data Conditions
-      |   -> otherwise 8.33%
+      |   -> otherwise 22.78%
       | Count: 1
+      | Average:
+      |   -> 0.19
+      |     -> Data Conditions
+      |   -> otherwise 0.25
     ali:item minecraft:book x1
       | Chance:
-      |   -> 6.45%
+      |   -> 18.01%
       |     -> Data Conditions
-      |   -> otherwise 8.33%
+      |   -> otherwise 22.78%
       | Count: 1
+      | Average:
+      |   -> 0.19
+      |     -> Data Conditions
+      |   -> otherwise 0.25
     ali:item supplementaries:bomb x1-2
-      | Chance: 6.45%
+      | Chance: 18.01%
       | Count: 1 to 2
+      | Average: 0.29
       | ----- Predicates -----
       | Data Conditions
     ali:item supplementaries:cannonball x1-2
-      | Chance: 6.45%
+      | Chance: 18.01%
       | Count: 1 to 2
+      | Average: 0.29
       | ----- Predicates -----
       | Data Conditions
   ali:loot_pool
@@ -93,76 +121,118 @@ ali:loot_table
     ali:empty
       | Drops nothing
       | Chance:
-      |   -> 21.43%
+      |   -> 64.98%
       |     -> Data Conditions
-      |   -> otherwise 25.86%
+      |   -> otherwise 72.51%
     ali:item supplementaries:rope x2-5
-      | Chance: 14.29%
+      | Chance: 49.28%
       | Count: 2 to 5
+      | Average: 2.25
       | ----- Predicates -----
       | Data Conditions
     ali:item minecraft:gold_nugget x3-6
       | Chance:
-      |   -> 11.43%
+      |   -> 41.55%
       |     -> Data Conditions
-      |   -> otherwise 13.79%
+      |   -> otherwise 48.01%
       | Count: 3 to 6
+      | Average:
+      |   -> 2.31
+      |     -> Data Conditions
+      |   -> otherwise 2.79
     ali:item minecraft:arrow x2-4
       | Chance:
-      |   -> 8.57%
+      |   -> 32.85%
       |     -> Data Conditions
-      |   -> otherwise 10.34%
+      |   -> otherwise 38.37%
       | Count: 2 to 4
+      | Average:
+      |   -> 1.16
+      |     -> Data Conditions
+      |   -> otherwise 1.4
     ali:item minecraft:feather x3-6
       | Chance:
-      |   -> 8.57%
+      |   -> 32.85%
       |     -> Data Conditions
-      |   -> otherwise 10.34%
+      |   -> otherwise 38.37%
       | Count: 3 to 6
+      | Average:
+      |   -> 1.74
+      |     -> Data Conditions
+      |   -> otherwise 2.09
     ali:item minecraft:string x2-5
       | Chance:
-      |   -> 7.14%
+      |   -> 28.11%
       |     -> Data Conditions
-      |   -> otherwise 8.62%
+      |   -> otherwise 33.01%
       | Count: 2 to 5
+      | Average:
+      |   -> 1.13
+      |     -> Data Conditions
+      |   -> otherwise 1.36
     ali:item minecraft:paper x2-5
       | Chance:
-      |   -> 5.71%
+      |   -> 23.1%
       |     -> Data Conditions
-      |   -> otherwise 6.9%
+      |   -> otherwise 27.27%
       | Count: 2 to 5
+      | Average:
+      |   -> 0.9
+      |     -> Data Conditions
+      |   -> otherwise 1.09
     ali:item minecraft:gunpowder x1-3
       | Chance:
-      |   -> 5.71%
+      |   -> 23.1%
       |     -> Data Conditions
-      |   -> otherwise 6.9%
+      |   -> otherwise 27.27%
       | Count: 1 to 3
+      | Average:
+      |   -> 0.51
+      |     -> Data Conditions
+      |   -> otherwise 0.62
     ali:item minecraft:bread x1
       | Chance:
-      |   -> 4.29%
+      |   -> 17.79%
       |     -> Data Conditions
-      |   -> otherwise 5.17%
+      |   -> otherwise 21.12%
       | Count: 1
+      | Average:
+      |   -> 0.19
+      |     -> Data Conditions
+      |   -> otherwise 0.23
     ali:item minecraft:coal x2-5
       | Chance:
-      |   -> 4.29%
+      |   -> 17.79%
       |     -> Data Conditions
-      |   -> otherwise 5.17%
+      |   -> otherwise 21.12%
       | Count: 2 to 5
+      | Average:
+      |   -> 0.68
+      |     -> Data Conditions
+      |   -> otherwise 0.81
     ali:item minecraft:melon_seeds x1
       | Chance:
-      |   -> 2.86%
+      |   -> 12.18%
       |     -> Data Conditions
-      |   -> otherwise 3.45%
+      |   -> otherwise 14.54%
       | Count: 1
+      | Average:
+      |   -> 0.13
+      |     -> Data Conditions
+      |   -> otherwise 0.16
     ali:item minecraft:pumpkin_seeds x1
       | Chance:
-      |   -> 2.86%
+      |   -> 12.18%
       |     -> Data Conditions
-      |   -> otherwise 3.45%
+      |   -> otherwise 14.54%
       | Count: 1
+      | Average:
+      |   -> 0.13
+      |     -> Data Conditions
+      |   -> otherwise 0.16
     ali:item supplementaries:flax_seeds x1
-      | Chance: 2.86%
+      | Chance: 12.18%
       | Count: 1
+      | Average: 0.13
       | ----- Predicates -----
       | Data Conditions
