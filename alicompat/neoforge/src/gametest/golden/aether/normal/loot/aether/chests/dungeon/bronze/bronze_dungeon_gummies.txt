@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item aether:blue_gummy_swet x1
-      | Chance: 66.67%
+      | Chance: 94.65%
       | Count: 1
+      | Average: 2
     ali:item aether:golden_gummy_swet x1
-      | Chance: 33.33%
+      | Chance: 68.72%
       | Count: 1
+      | Average: 1

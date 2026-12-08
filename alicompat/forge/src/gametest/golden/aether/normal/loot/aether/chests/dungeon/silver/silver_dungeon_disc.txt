@@ -13,26 +13,34 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 10
     ali:item aether:ambrosium_shard x3-8
-      | Chance: 21.05%
+      | Chance: 75.19%
       | Count: 3 to 8
+      | Average: 7.53
     ali:item aether:ambrosium_torch x2-16
-      | Chance: 21.05%
+      | Chance: 75.19%
       | Count: 2 to 16
+      | Average: 12.32
     ali:item minecraft:flint x1-3
-      | Chance: 15.79%
+      | Chance: 64.68%
       | Count: 1 to 3
+      | Average: 2.05
     ali:item aether:golden_amber x1-2
-      | Chance: 10.53%
+      | Chance: 49.88%
       | Count: 1 to 2
+      | Average: 1.03
     ali:item aether:zanite_gemstone x1-2
-      | Chance: 10.53%
+      | Chance: 49.88%
       | Count: 1 to 2
+      | Average: 1.03
     ali:item aether:healing_stone x1-3
-      | Chance: 10.53%
+      | Chance: 49.88%
       | Count: 1 to 3
+      | Average: 1.37
     ali:item aether:holystone_sword x1 {Damage:0}
-      | Chance: 5.26%
+      | Chance: 29.09%
       | Count: 1
+      | Average: 0.34
     ali:item minecraft:name_tag x1
-      | Chance: 5.26%
+      | Chance: 29.09%
       | Count: 1
+      | Average: 0.34

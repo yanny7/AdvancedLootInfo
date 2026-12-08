@@ -4,58 +4,74 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:paper x24-56
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[24; 56])
+      | Average: 15
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 24 to 56
       |   -> Add: False
     ali:item minecraft:book x5-12
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[5; 12])
+      | Average: 3.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 12
       |   -> Add: False
     ali:item minecraft:ink_sac x2-6
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[2; 6])
+      | Average: 1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:enchanted_book x1
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.38
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 10
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:canopy_bookshelf x3-12
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[3; 12])
+      | Average: 2.81
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 12
       |   -> Add: False
     ali:item minecraft:bookshelf x3-12
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[3; 12])
+      | Average: 2.81
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 12
       |   -> Add: False
     ali:item minecraft:writable_book x1-2
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[1; 2])
+      | Average: 0.56
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:ladder x5-10
-      | Chance: 12.5%
+      | Chance: 33.01%
+      | Chance per roll: 12.5%
       | Count: max(0; U[5; 10])
+      | Average: 2.81
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -69,6 +85,7 @@ ali:loot_table
     ali:item twilightforest:brittle_potion_flask x1-2
       | Chance: 14.29%
       | Count: max(0; U[1; 2])
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -76,6 +93,7 @@ ali:loot_table
     ali:item minecraft:experience_bottle x4-6
       | Chance: 14.29%
       | Count: max(0; U[4; 6])
+      | Average: 0.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 6

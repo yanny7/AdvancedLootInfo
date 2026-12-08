@@ -28,6 +28,12 @@ ali:loot_table
       |   -> Luck 3: 9.55%
       |   -> Luck 4: 9.41%
       | Count: 1 to 4
+      | Average: 0.25
+      |   -> Bad Luck: 0.26
+      |   -> Luck 1: 0.25
+      |   -> Luck 2: 0.24
+      |   -> Luck 3: 0.24
+      |   -> Luck 4: 0.24
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -53,6 +59,12 @@ ali:loot_table
       |   -> Luck 3: 5.73%
       |   -> Luck 4: 5.88%
       | Count: 1 to 4
+      | Average: 0.13
+      |   -> Bad Luck: 0.12
+      |   -> Luck 1: 0.13
+      |   -> Luck 2: 0.14
+      |   -> Luck 3: 0.14
+      |   -> Luck 4: 0.15
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -68,6 +80,12 @@ ali:loot_table
       |   -> Luck 3: 5.73%
       |   -> Luck 4: 5.88%
       | Count: 1 to 4
+      | Average: 0.13
+      |   -> Bad Luck: 0.12
+      |   -> Luck 1: 0.13
+      |   -> Luck 2: 0.14
+      |   -> Luck 3: 0.14
+      |   -> Luck 4: 0.15
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -99,6 +117,12 @@ ali:loot_table
       |   -> Luck 3: 4.46%
       |   -> Luck 4: 4.71%
       | Count: 1 to 4
+      | Average: 0.085
+      |   -> Bad Luck: 0.071
+      |   -> Luck 1: 0.095
+      |   -> Luck 2: 0.1
+      |   -> Luck 3: 0.11
+      |   -> Luck 4: 0.12
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -114,6 +138,12 @@ ali:loot_table
       |   -> Luck 3: 4.46%
       |   -> Luck 4: 4.71%
       | Count: 1 to 4
+      | Average: 0.085
+      |   -> Bad Luck: 0.071
+      |   -> Luck 1: 0.095
+      |   -> Luck 2: 0.1
+      |   -> Luck 3: 0.11
+      |   -> Luck 4: 0.12
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -129,6 +159,12 @@ ali:loot_table
       |   -> Luck 3: 3.82%
       |   -> Luck 4: 4.12%
       | Count: 1 to 4
+      | Average: 0.064
+      |   -> Bad Luck: 0.048
+      |   -> Luck 1: 0.076
+      |   -> Luck 2: 0.087
+      |   -> Luck 3: 0.096
+      |   -> Luck 4: 0.1
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -144,6 +180,12 @@ ali:loot_table
       |   -> Luck 3: 3.18%
       |   -> Luck 4: 3.53%
       | Count: 1 to 4
+      | Average: 0.042
+      |   -> Bad Luck: 0.024
+      |   -> Luck 1: 0.057
+      |   -> Luck 2: 0.069
+      |   -> Luck 3: 0.08
+      |   -> Luck 4: 0.088
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -159,6 +201,12 @@ ali:loot_table
       |   -> Luck 3: 3.18%
       |   -> Luck 4: 3.53%
       | Count: 1 to 4
+      | Average: 0.042
+      |   -> Bad Luck: 0.024
+      |   -> Luck 1: 0.057
+      |   -> Luck 2: 0.069
+      |   -> Luck 3: 0.08
+      |   -> Luck 4: 0.088
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -174,6 +222,12 @@ ali:loot_table
       |   -> Luck 3: 3.18%
       |   -> Luck 4: 3.53%
       | Count: 1 to 4
+      | Average: 0.042
+      |   -> Bad Luck: 0.024
+      |   -> Luck 1: 0.057
+      |   -> Luck 2: 0.069
+      |   -> Luck 3: 0.08
+      |   -> Luck 4: 0.088
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -189,6 +243,12 @@ ali:loot_table
       |   -> Luck 3: 3.18%
       |   -> Luck 4: 3.53%
       | Count: 1 to 4
+      | Average: 0.042
+      |   -> Bad Luck: 0.024
+      |   -> Luck 1: 0.057
+      |   -> Luck 2: 0.069
+      |   -> Luck 3: 0.08
+      |   -> Luck 4: 0.088
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -204,6 +264,12 @@ ali:loot_table
       |   -> Luck 3: 3.18%
       |   -> Luck 4: 3.53%
       | Count: 1 to 4
+      | Average: 0.042
+      |   -> Bad Luck: 0.024
+      |   -> Luck 1: 0.057
+      |   -> Luck 2: 0.069
+      |   -> Luck 3: 0.08
+      |   -> Luck 4: 0.088
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -227,6 +293,12 @@ ali:loot_table
       |   -> Luck 3: 2.55%
       |   -> Luck 4: 2.94%
       | Count: 3 to 12
+      | Average: 0.064
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.11
+      |   -> Luck 2: 0.16
+      |   -> Luck 3: 0.19
+      |   -> Luck 4: 0.22
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -242,6 +314,12 @@ ali:loot_table
       |   -> Luck 3: 2.55%
       |   -> Luck 4: 2.94%
       | Count: 1 to 4
+      | Average: 0.021
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.038
+      |   -> Luck 2: 0.052
+      |   -> Luck 3: 0.064
+      |   -> Luck 4: 0.074
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -252,53 +330,69 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:bread x1-3
-      | Chance: 15.31%
+      | Chance: 38.69%
       | Count: 1 to 3
+      | Average: 0.92
     ali:item minecraft:glow_berries x3-6
-      | Chance: 15.31%
+      | Chance: 38.69%
       | Count: 3 to 6
+      | Average: 2.07
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 10.2%
+      | Chance: 27.31%
       | Count: 1 to 5
+      | Average: 0.92
     ali:item minecraft:coal x3-8
-      | Chance: 10.2%
+      | Chance: 27.31%
       | Count: 3 to 8
+      | Average: 1.68
     ali:item minecraft:melon_seeds x2-4
-      | Chance: 10.2%
+      | Chance: 27.31%
       | Count: 2 to 4
+      | Average: 0.92
     ali:item minecraft:pumpkin_seeds x2-4
-      | Chance: 10.2%
+      | Chance: 27.31%
       | Count: 2 to 4
+      | Average: 0.92
     ali:item minecraft:beetroot_seeds x2-4
-      | Chance: 10.2%
+      | Chance: 27.31%
       | Count: 2 to 4
+      | Average: 0.92
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 5.1%
+      | Chance: 14.46%
       | Count: 1 to 3
+      | Average: 0.31
     ali:item minecraft:redstone x4-9
-      | Chance: 5.1%
+      | Chance: 14.46%
       | Count: 4 to 9
+      | Average: 0.99
     ali:item minecraft:lapis_lazuli x4-9
-      | Chance: 5.1%
+      | Chance: 14.46%
       | Count: 4 to 9
+      | Average: 0.99
     ali:item minecraft:diamond x1-2
-      | Chance: 3.06%
+      | Chance: 8.88%
       | Count: 1 to 2
+      | Average: 0.14
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:rail x4-8
-      | Chance: 40%
+      | Chance: 78.4%
       | Count: 4 to 8
+      | Average: 7.2
     ali:item minecraft:torch x1-16
-      | Chance: 30%
+      | Chance: 65.7%
       | Count: 1 to 16
+      | Average: 7.65
     ali:item minecraft:powered_rail x1-4
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1 to 4
+      | Average: 0.75
     ali:item minecraft:detector_rail x1-4
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1 to 4
+      | Average: 0.75
     ali:item minecraft:activator_rail x1-4
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1 to 4
+      | Average: 0.75

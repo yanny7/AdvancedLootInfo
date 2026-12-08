@@ -6,6 +6,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x1-7
       | Chance: 78.95%
       | Count: 1 to 7
+      | Average: 3.16
     ali:item irons_spellbooks:scroll x1
       | Chance: 21.05%
       | Count: 1

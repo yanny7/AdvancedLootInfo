@@ -24,6 +24,7 @@ ali:loot_table
     | Rolls: 1
     ali:item gtceu:marble_dust x0-1
       | Count: clamp(max(0; U[0; 1]); 0; 2)
+      | Average: 0.5
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:

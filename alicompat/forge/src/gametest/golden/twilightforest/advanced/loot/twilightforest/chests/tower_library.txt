@@ -4,165 +4,214 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:potion x1 {Potion:"minecraft:water"}
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: 1
+      | Average: 0.55
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:water"}
     ali:item minecraft:glass_bottle x1-6
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: max(0; U[1; 6])
+      | Average: 1.91
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:ladder x1-6
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: max(0; U[1; 6])
+      | Average: 1.91
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:paper x1-6
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: max(0; U[1; 6])
+      | Average: 1.91
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:bone x1-6
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: max(0; U[1; 6])
+      | Average: 1.91
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:gold_nugget x1-6
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: max(0; U[1; 6])
+      | Average: 1.91
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:clay_ball x1-12
-      | Chance: 13.64%
+      | Chance: 44.37%
+      | Chance per roll: 13.64%
       | Count: max(0; U[1; 12])
+      | Average: 3.55
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
       |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 4.55%
+      | Chance: 16.98%
+      | Chance per roll: 4.55%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:poppy x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 4])
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:dandelion x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 4])
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:feather x1-3
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 3])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:wheat_seeds x1-2
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 2])
+            | Average: 0.027
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:flint x1-2
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 2])
+            | Average: 0.027
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:cactus x1-2
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 2])
+            | Average: 0.027
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:sugar_cane x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 4])
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:sand x1-4
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: max(0; U[1; 4])
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:flower_pot x1
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: 1
+            | Average: 0.018
           ali:item minecraft:bone_meal x1
-            | Chance: 0.45%
+            | Chance: 1.81%
+            | Chance per roll: 0.45%
             | Count: 1
+            | Average: 0.018
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:iron_leggings x1 {Damage:0}
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5
       |   -> Treasure: False
     ali:item minecraft:fire_charge x1-3
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 3])
+      | Average: 0.57
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:book x1-5
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 5])
+      | Average: 0.86
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:map x1
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:potion x1 {Potion:"minecraft:poison"}
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:poison"}
     ali:item minecraft:potion x1 {Potion:"minecraft:awkward"}
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:awkward"}
     ali:item minecraft:potion x1 {Potion:"minecraft:weakness"}
-      | Chance: 14.29%
+      | Chance: 26.53%
+      | Chance per roll: 14.29%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:weakness"}
@@ -238,6 +287,7 @@ ali:loot_table
     ali:item minecraft:bookshelf x1-5
       | Chance: 3.7%
       | Count: max(0; U[1; 5])
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -245,6 +295,7 @@ ali:loot_table
     ali:item minecraft:ender_pearl x1-2
       | Chance: 3.7%
       | Count: max(0; U[1; 2])
+      | Average: 0.056
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -252,6 +303,7 @@ ali:loot_table
     ali:item minecraft:experience_bottle x1-6
       | Chance: 3.7%
       | Count: max(0; U[1; 6])
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6

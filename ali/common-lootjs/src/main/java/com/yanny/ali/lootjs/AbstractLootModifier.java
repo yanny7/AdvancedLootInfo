@@ -31,6 +31,7 @@ import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
 
 import java.util.ArrayList;
@@ -38,7 +39,6 @@ import java.util.List;
 import java.util.stream.Stream;
 
 import static com.yanny.ali.plugin.common.NodeUtils.getCount;
-import static com.yanny.ali.plugin.common.NodeUtils.getCountLimit;
 
 public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
     protected static final Logger LOGGER = LogUtils.getLogger();
@@ -90,12 +90,13 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                     allFunctions.addAll(functions);
 
                     LootCount entryChance = Utils.getEntryChance(utils, entry);
+                    Either<ItemStack, TagKey<? extends ItemLike>> replacement = Utils.getEntryItem(entry);
                     Modification.Factory factory = (c, chance) -> {
                         if (!(c instanceof IItemNode node)) {
                             return c;
                         }
 
-                        NumberExpr preservedCount = replaceLootAction.preserveCount() ? getCount(utils, node.getCount(), functions).value() : null;
+                        NumberExpr preservedCount = replaceLootAction.preserveCount() ? preservedCount(utils, replacement, node.getCount(), functions) : null;
                         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
                         return Utils.getEntry(utils, entry, Utils.scaled(chance, entryChance), allFunctions, allConditions, preservedCount);
@@ -112,7 +113,7 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
                         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
                         List<LootItemFunction> allFunctions = new ArrayList<>(node.getFunctions());
                         Either<ItemStack, TagKey<? extends ItemLike>> either = node.getItem();
-                        NumberExpr count = getCount(utils, node.getCount(), functions).value();
+                        NumberExpr count = getCount(utils, either, node.getCount(), functions).value();
 
                         allFunctions.add(new ModifiedItemFunction());
                         allFunctions.addAll(functions);
@@ -145,14 +146,14 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
             allFunctions.addAll(functions);
 
             if (i.getFunctions().isEmpty()) {
-                count = getCount(utils, i.getCount(), functions);
+                count = getCount(utils, i.getItem(), i.getCount(), functions);
             } else {
-                count = getCount(utils, allFunctions);
+                count = getCount(utils, i.getItem(), allFunctions);
             }
 
-            TooltipNode tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, getCountLimit(i.getItem()), allFunctions, allConditions).build();
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, allFunctions, allConditions).build();
 
-            return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), i.getItem(), tooltip, allFunctions, allConditions);
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), i.getItem(), tooltip, allFunctions, allConditions);
         };
 
         modifications.add(new Modification.Replace(event, (s) -> true, factory));
@@ -192,11 +193,23 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
     @NotNull
     private static LootModel added(LootModel entry) {
         return switch (entry) {
-            case LootModel.Leaf leaf -> new LootModel.Leaf(leaf.guard(), NumberExpr.constant(1), 1, leaf.item(), (chance, each) -> leaf.factory().create(chance, chance));
+            case LootModel.Leaf leaf -> new LootModel.Leaf(leaf.guard(), NumberExpr.constant(1), 1, leaf.item(), leaf.count(), (chance) -> leaf.factory().create(eachAdded(leaf, chance)));
             case LootModel.SubTable subTable -> new LootModel.SubTable(subTable.guard(), NumberExpr.constant(1), subTable.table(), subTable.id(), subTable.factory());
             case LootModel.Composite composite -> new LootModel.SubTable(Prob.ALWAYS, NumberExpr.constant(1), addedTable(composite), null, (chance, node) -> node);
             case LootModel.Modified modified -> modified;
         };
+    }
+
+    @NotNull
+    private static LootChance eachAdded(LootModel.Leaf leaf, LootChance chance) {
+        return leaf.multiplicity() > 1 ? new LootChance(chance.chance(), chance.perRoll(), chance.average(), chance.chance()) : chance;
+    }
+
+    @NotNull
+    private static NumberExpr preservedCount(IServerUtils utils, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> replacement, NumberExpr count, List<LootItemFunction> functions) {
+        NumberExpr preserved = getCount(utils, count, functions).value();
+
+        return replacement != null ? NodeUtils.stackLimit(preserved, NodeUtils.getCountLimit(replacement)) : preserved;
     }
 
     @NotNull
@@ -214,7 +227,7 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
         };
     }
 
-    private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, LootCount chance, NumberExpr preservedCount,
+    private static IDataNode constructEither(IServerUtils utils, Either<ItemStack, TagKey<? extends ItemLike>> either, LootChance chance, NumberExpr preservedCount,
                                              List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return either.map(
                 (itemStack) -> new ItemStackNode(utils, itemStack, chance, true, functions, conditions, preservedCount),

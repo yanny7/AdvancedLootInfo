@@ -15,7 +15,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:empty
       | Drops nothing
-      | Chance: 27.03%
+      | Chance: 36.89%
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -23,8 +23,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:sand x1-6
-      | Chance: 14.86%
+      | Chance: 21.19%
       | Count: 1 to 6
+      | Average: 0.78
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -32,8 +33,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:string x3-9
-      | Chance: 13.51%
+      | Chance: 19.36%
       | Count: 3 to 9
+      | Average: 1.22
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -41,8 +43,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:rotten_flesh x5-8
-      | Chance: 12.16%
+      | Chance: 17.5%
       | Count: 5 to 8
+      | Average: 1.19
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -50,8 +53,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:gold_ingot x1-5
-      | Chance: 8.11%
+      | Chance: 11.83%
       | Count: 1 to 5
+      | Average: 0.36
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -59,8 +63,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:iron_ingot x2-8
-      | Chance: 6.76%
+      | Chance: 9.91%
       | Count: 2 to 8
+      | Average: 0.51
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -68,8 +73,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:golden_apple x1-2
-      | Chance: 5.41%
+      | Chance: 7.96%
       | Count: 1 to 2
+      | Average: 0.12
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -77,8 +83,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:emerald x1-3
-      | Chance: 4.05%
+      | Chance: 6%
       | Count: 1 to 3
+      | Average: 0.12
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -86,8 +93,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:diamond x1-2
-      | Chance: 2.7%
+      | Chance: 4.02%
       | Count: 1 to 2
+      | Average: 0.061
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -95,8 +103,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:enchanted_book x1
-      | Chance: 2.7%
+      | Chance: 4.02%
       | Count: 1
+      | Average: 0.041
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -106,8 +115,9 @@ ali:loot_table
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 1.35%
+      | Chance: 2.02%
       | Count: 1
+      | Average: 0.02
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -115,8 +125,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item deeperdarker:warden_carapace x1
-      | Chance: 1.35%
+      | Chance: 2.02%
       | Count: 1
+      | Average: 0.02
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -127,8 +138,9 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:cobweb x1-2
-      | Chance: 29.55%
+      | Chance: 50.36%
       | Count: 1 to 2
+      | Average: 0.89
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -136,8 +148,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:redstone x3-6
-      | Chance: 15.91%
+      | Chance: 29.29%
       | Count: 3 to 6
+      | Average: 1.43
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -145,8 +158,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:stick x1-2
-      | Chance: 15.91%
+      | Chance: 29.29%
       | Count: 1 to 2
+      | Average: 0.48
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -154,8 +168,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:rotten_flesh x1-4
-      | Chance: 11.36%
+      | Chance: 21.44%
       | Count: 1 to 4
+      | Average: 0.57
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -163,8 +178,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:string x1-4
-      | Chance: 11.36%
+      | Chance: 21.44%
       | Count: 1 to 4
+      | Average: 0.57
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -172,8 +188,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:lapis_lazuli x5-6
-      | Chance: 9.09%
+      | Chance: 17.36%
       | Count: 5 to 6
+      | Average: 1
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -181,8 +198,9 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
     ali:item minecraft:sand x1-2
-      | Chance: 6.82%
+      | Chance: 13.17%
       | Count: 1 to 2
+      | Average: 0.2
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:

@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item irons_spellbooks:arcane_essence x1-4
-      | Chance: 28%
+      | Chance: 33.6%
+      | Chance per roll: 28%
       | Count: max(0; U[1; 4])
+      | Average: 1.4
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.35
@@ -14,8 +16,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item irons_spellbooks:magic_cloth x1
-      | Chance: 7%
+      | Chance: 12.6%
+      | Chance per roll: 7%
       | Count: 1
+      | Average: 0.14
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.35
@@ -24,13 +28,16 @@ ali:loot_table
     | Rolls: 2
     ali:empty
       | Drops nothing
-      | Chance: 56.25%
+      | Chance: 70.31%
+      | Chance per roll: 56.25%
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.75
     ali:item irons_spellbooks:scroll x1
-      | Chance: 18.75%
+      | Chance: 32.81%
+      | Chance per roll: 18.75%
       | Count: 1
+      | Average: 0.38
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.75
@@ -146,57 +153,73 @@ ali:loot_table
     | Rolls: 2
     ali:reference
       | Selects all entries
-      | Chance: 10%
+      | Chance: 15%
+      | Chance per roll: 10%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:evasion_elixir x1
-            | Chance: 2%
+            | Chance: 3.8%
+            | Chance per roll: 2%
             | Count: 1
+            | Average: 0.04
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
           ali:item irons_spellbooks:oakskin_elixir x1
-            | Chance: 2%
+            | Chance: 3.8%
+            | Chance per roll: 2%
             | Count: 1
+            | Average: 0.04
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
           ali:item irons_spellbooks:invisibility_elixir x1
-            | Chance: 2%
+            | Chance: 3.8%
+            | Chance per roll: 2%
             | Count: 1
+            | Average: 0.04
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
           ali:item irons_spellbooks:greater_evasion_elixir x1
-            | Chance: 1%
+            | Chance: 1.95%
+            | Chance per roll: 1%
             | Count: 1
+            | Average: 0.02
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
           ali:item irons_spellbooks:greater_oakskin_elixir x1
-            | Chance: 1%
+            | Chance: 1.95%
+            | Chance per roll: 1%
             | Count: 1
+            | Average: 0.02
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
           ali:item irons_spellbooks:greater_invisibility_elixir x1
-            | Chance: 1%
+            | Chance: 1.95%
+            | Chance per roll: 1%
             | Count: 1
+            | Average: 0.02
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
           ali:item irons_spellbooks:greater_healing_potion x1
-            | Chance: 1%
+            | Chance: 1.95%
+            | Chance per roll: 1%
             | Count: 1
+            | Average: 0.02
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.2
     ali:empty
       | Drops nothing
-      | Chance: 10%
+      | Chance: 15%
+      | Chance per roll: 10%
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.2
@@ -212,26 +235,34 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 12.2%
+            | Chance: 18.89%
+            | Chance per roll: 12.2%
             | Count: 1
+            | Average: 0.3
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.25
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 7.32%
+            | Chance: 13.68%
+            | Chance per roll: 7.32%
             | Count: 1
+            | Average: 0.18
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.25
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 3.66%
+            | Chance: 7.9%
+            | Chance per roll: 3.66%
             | Count: 1
+            | Average: 0.091
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.25
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 1.83%
+            | Chance: 4.25%
+            | Chance per roll: 1.83%
             | Count: 1
+            | Average: 0.046
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.25

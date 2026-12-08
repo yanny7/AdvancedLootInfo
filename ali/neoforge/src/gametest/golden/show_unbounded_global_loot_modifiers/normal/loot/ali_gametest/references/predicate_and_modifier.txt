@@ -16,6 +16,7 @@ ali:loot_table
       | Count: 4 to 6
       |   -> 6 (50%)
       |   -> 4 (50%)
+      | Average: 1.25
       | ----- Predicates -----
       | Reference:
       |   -> Name: ali_gametest:array

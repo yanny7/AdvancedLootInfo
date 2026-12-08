@@ -4,126 +4,176 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 8
     ali:item minecraft:obsidian x1-2
-      | Chance: 10.05%
+      | Chance: 46.44%
+      | Chance per roll: 10.05%
       | Count: max(0; U[1; 2])
+      | Average: 0.9
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:flint x1-4
-      | Chance: 10.05%
+      | Chance: 46.44%
+      | Chance per roll: 10.05%
       | Count: max(0; U[1; 4])
+      | Average: 1.51
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:iron_nugget x9-18
-      | Chance: 10.05%
+      | Chance: 46.44%
+      | Chance per roll: 10.05%
       | Count: max(0; U[9; 18])
+      | Average: 8.14
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 9 to 18
       |   -> Add: False
     ali:item minecraft:flint_and_steel x1 {Damage:0}
-      | Chance: 10.05%
+      | Chance: 46.44%
+      | Chance per roll: 10.05%
       | Count: 1
+      | Average: 0.6
     ali:item minecraft:fire_charge x1
-      | Chance: 10.05%
+      | Chance: 46.44%
+      | Chance per roll: 10.05%
       | Count: 1
+      | Average: 0.6
     ali:item minecraft:golden_apple x1
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
     ali:item minecraft:gold_nugget x4-24
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: max(0; U[4; 24])
+      | Average: 3.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 24
       |   -> Add: False
     ali:item minecraft:golden_sword x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_axe x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_hoe x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_shovel x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_pickaxe x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_boots x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_chestplate x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_helmet x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_leggings x1 {Damage:0}
-      | Chance: 3.77%
+      | Chance: 20.47%
+      | Chance per roll: 3.77%
       | Count: 1
+      | Average: 0.23
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:glistering_melon_slice x4-12
-      | Chance: 1.26%
+      | Chance: 7.29%
+      | Chance per roll: 1.26%
       | Count: max(0; U[4; 12])
+      | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
       |   -> Add: False
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.26%
+      | Chance: 7.29%
+      | Chance per roll: 1.26%
       | Count: 1
+      | Average: 0.075
     ali:item minecraft:light_weighted_pressure_plate x1
-      | Chance: 1.26%
+      | Chance: 7.29%
+      | Chance per roll: 1.26%
       | Count: 1
+      | Average: 0.075
     ali:item minecraft:golden_carrot x4-12
-      | Chance: 1.26%
+      | Chance: 7.29%
+      | Chance per roll: 1.26%
       | Count: max(0; U[4; 12])
+      | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
       |   -> Add: False
     ali:item minecraft:clock x1
-      | Chance: 1.26%
+      | Chance: 7.29%
+      | Chance per roll: 1.26%
       | Count: 1
+      | Average: 0.075
     ali:item minecraft:gold_ingot x2-8
-      | Chance: 1.26%
+      | Chance: 7.29%
+      | Chance per roll: 1.26%
       | Count: max(0; U[2; 8])
+      | Average: 0.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
       |   -> Add: False
     ali:item minecraft:bell x1
-      | Chance: 0.25%
+      | Chance: 1.5%
+      | Chance per roll: 0.25%
       | Count: 1
+      | Average: 0.015
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 0.25%
+      | Chance: 1.5%
+      | Chance per roll: 0.25%
       | Count: 1
+      | Average: 0.015
     ali:item minecraft:gold_block x1-2
-      | Chance: 0.25%
+      | Chance: 1.5%
+      | Chance per roll: 0.25%
       | Count: max(0; U[1; 2])
+      | Average: 0.023
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -176,8 +226,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 3
         ali:item enderio:wood_gear x1
-          | Chance: 33.47%
+          | Chance: 53.25%
           | Count: 1
+          | Average: 0.67
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -221,8 +272,9 @@ ali:loot_table
           | Random Chance:
           |   -> Probability: 0.5
         ali:item minecraft:ender_pearl x1
-          | Chance: 17.97%
+          | Chance: 31.82%
           | Count: 1
+          | Average: 0.36
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -270,8 +322,9 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 14.62%
+          | Chance: 26.49%
           | Count: max(0; U[1; 3])
+          | Average: 0.58
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -319,8 +372,9 @@ ali:loot_table
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item enderio:loot_capacitor x1
-          | Chance: 8.39%
+          | Chance: 15.86%
           | Count: 1
+          | Average: 0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -367,8 +421,9 @@ ali:loot_table
           | Set Loot Capacitor:
           |   -> Range: U[1; 4)
         ali:item enderio:dark_steel_sword x1 {Damage:0}
-          | Chance: 5.48%
+          | Chance: 10.56%
           | Count: 1
+          | Average: 0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

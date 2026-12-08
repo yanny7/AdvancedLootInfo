@@ -4,86 +4,114 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:cooked_porkchop x1-3
-      | Chance: 9.32%
+      | Chance: 40.78%
       | Count: 1 to 3
+      | Average: 1.02
     ali:item minecraft:porkchop x1-3
-      | Chance: 9.32%
+      | Chance: 40.78%
       | Count: 1 to 3
+      | Average: 1.02
     ali:item minecraft:gold_nugget x4-12
-      | Chance: 7.45%
+      | Chance: 34.12%
       | Count: 4 to 12
+      | Average: 3.28
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 7.45%
+      | Chance: 34.12%
       | Count: 1 to 3
+      | Average: 0.82
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 6.21%
+      | Chance: 29.3%
       | Count: 1 to 5
+      | Average: 1.02
     ali:item minecraft:iron_pickaxe x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:iron_sword x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:iron_chestplate x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:iron_helmet x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:iron_leggings x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:iron_boots x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_pickaxe x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_sword x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_spear x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_chestplate x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_helmet x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_leggings x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:golden_boots x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:obsidian x3-7
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 3 to 7
+      | Average: 0.85
     ali:item minecraft:crying_obsidian x3-7
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 3 to 7
+      | Average: 0.85
     ali:item minecraft:warped_fungus x3-7
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 3 to 7
+      | Average: 0.85
     ali:item minecraft:saddle x1
-      | Chance: 3.11%
+      | Chance: 15.81%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:diamond x1-3
-      | Chance: 2.48%
+      | Chance: 12.84%
       | Count: 1 to 3
+      | Average: 0.27
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.86%
+      | Chance: 9.78%
       | Count: 1
+      | Average: 0.1
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1.24%
+      | Chance: 6.62%
       | Count: 1
+      | Average: 0.068
     ali:item minecraft:netherite_scrap x1
-      | Chance: 0.62%
+      | Chance: 3.36%
       | Count: 1
+      | Average: 0.034
     ali:item minecraft:netherite_ingot x1
-      | Chance: 0.62%
+      | Chance: 3.36%
       | Count: 1
+      | Average: 0.034
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 0.62%
+      | Chance: 3.36%
       | Count: 1
+      | Average: 0.034

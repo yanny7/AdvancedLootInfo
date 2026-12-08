@@ -4,8 +4,12 @@ ali:loot_table
     | Selects random entry
     | Rolls: 8 to 16
     ali:item minecraft:bone x1
-      | Chance: 75%
+      | Chance: 100%
+      | Chance per roll: 75%
       | Count: 1
+      | Average: 9
     ali:item minecraft:rotten_flesh x1
-      | Chance: 25%
+      | Chance: 95.88%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 3

@@ -4,6 +4,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.manager.PluginManager;
@@ -110,7 +111,7 @@ public class GlmNodeUtilsTest {
     public void replacementLeavesNonItemNodesAlone() {
         IDataNode empty = new EmptyNode(1, TooltipNode.empty());
 
-        assertSame(empty, GlmNodeUtils.replacedNode(UTILS, List.of(), empty, LootCount.of(NumberExpr.constant(1)), new ItemStack(Items.EMERALD), NumberExpr.constant(1)));
+        assertSame(empty, GlmNodeUtils.replacedNode(UTILS, List.of(), empty, LootChance.of(LootCount.of(NumberExpr.constant(1))), new ItemStack(Items.EMERALD), NumberExpr.constant(1)));
     }
 
     @Test

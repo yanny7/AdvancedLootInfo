@@ -4,85 +4,108 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:stick x1-12
-      | Chance: 15.79%
+      | Chance: 49.71%
       | Count: 1 to 12
+      | Average: 4.11
     ali:item minecraft:charcoal x1-12
-      | Chance: 15.79%
+      | Chance: 49.71%
       | Count: 1 to 12
+      | Average: 4.11
     ali:item minecraft:arrow x1-12
-      | Chance: 15.79%
+      | Chance: 49.71%
       | Count: 1 to 12
+      | Average: 4.11
     ali:item twilightforest:experiment_115 x1-9
-      | Chance: 15.79%
+      | Chance: 49.71%
       | Count: 1 to 9
+      | Average: 3.16
     ali:item minecraft:red_wool x1
-      | Chance: 15.79%
+      | Chance: 49.71%
       | Count: 1
+      | Average: 0.63
     ali:item minecraft:redstone x1-6
-      | Chance: 15.79%
+      | Chance: 49.71%
       | Count: 1 to 6
+      | Average: 2.21
     ali:reference
       | Selects all entries
-      | Chance: 5.26%
+      | Chance: 19.45%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:poppy x1-4
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 4
+            | Average: 0.053
           ali:item minecraft:dandelion x1-4
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 4
+            | Average: 0.053
           ali:item minecraft:feather x1-3
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 3
+            | Average: 0.042
           ali:item minecraft:wheat_seeds x1-2
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 2
+            | Average: 0.032
           ali:item minecraft:flint x1-2
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 2
+            | Average: 0.032
           ali:item minecraft:cactus x1-2
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 2
+            | Average: 0.032
           ali:item minecraft:sugar_cane x1-4
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 4
+            | Average: 0.053
           ali:item minecraft:sand x1-4
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1 to 4
+            | Average: 0.053
           ali:item minecraft:flower_pot x1
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:bone_meal x1
-            | Chance: 0.53%
+            | Chance: 2.09%
             | Count: 1
+            | Average: 0.021
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:redstone_lamp x1-4
-      | Chance: 20%
+      | Chance: 36%
       | Count: 1 to 4
+      | Average: 1
     ali:item minecraft:iron_ingot x1-6
-      | Chance: 20%
+      | Chance: 36%
       | Count: 1 to 6
+      | Average: 1.4
     ali:item twilightforest:ironwood_ingot x1-8
-      | Chance: 20%
+      | Chance: 36%
       | Count: 1 to 8
+      | Average: 1.8
     ali:item twilightforest:firefly x1-5
-      | Chance: 20%
+      | Chance: 36%
       | Count: 1 to 5
+      | Average: 1.2
     ali:item twilightforest:charm_of_keeping_1 x1
-      | Chance: 20%
+      | Chance: 36%
       | Count: 1
+      | Average: 0.4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:steeleaf_ingot x1-8
       | Chance: 50%
       | Count: 1 to 8
+      | Average: 2.25
     ali:item minecraft:diamond x1-2
       | Chance: 50%
       | Count: 1 to 2
+      | Average: 0.75

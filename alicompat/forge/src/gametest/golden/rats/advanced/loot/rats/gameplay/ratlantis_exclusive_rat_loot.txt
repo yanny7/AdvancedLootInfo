@@ -9,6 +9,7 @@ ali:loot_table
     ali:item rats:cheese x1-4
       | Chance: 16.67%
       | Count: max(0; U[1; 4])
+      | Average: 0.42
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

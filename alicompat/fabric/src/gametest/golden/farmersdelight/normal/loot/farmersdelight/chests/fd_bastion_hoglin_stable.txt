@@ -31,11 +31,13 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item farmersdelight:ham x2-5
-      | Chance: 50%
+      | Chance: 62.5%
       | Count: 2 to 5
+      | Average: 2.63
     ali:item farmersdelight:smoked_ham x2-5
-      | Chance: 25%
+      | Chance: 34.38%
       | Count: 2 to 5
+      | Average: 1.31
     ali:empty
       | Drops nothing
-      | Chance: 25%
+      | Chance: 34.38%

@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x3-13
       | Count: max(0; U[3; 13])
+      | Average: 8
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 13
@@ -14,6 +15,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item irons_spellbooks:scroll x1
       | Count: 1
+      | Average: 1.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0; 0.6)
@@ -40,8 +42,9 @@ ali:loot_table
           | Rolls: 1
           ali:item #irons_spellbooks:lootable_focus x1-2
             | Chance: 100%
-            | Chance per item: 14.29%
+            | Chance per item: 20.41%
             | Count: max(0; U[1; 2])
+            | Average: 2.25
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -150,47 +153,65 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 54%
+            | Chance: 79.66%
+            | Chance per roll: 54%
             | Count: 1
+            | Average: 1.35
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 40%
+            | Chance: 67.36%
+            | Chance per roll: 40%
             | Count: 1
+            | Average: 1
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 4%
+            | Chance: 9.61%
+            | Chance per roll: 4%
             | Count: 1
+            | Average: 0.1
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 2%
+            | Chance: 4.9%
+            | Chance per roll: 2%
             | Count: 1
+            | Average: 0.05
   ali:loot_pool
     | Selects random entry
     | Rolls: 6
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 41.38%
+      | Chance: 95.94%
+      | Chance per roll: 41.38%
       | Count: max(0; U[1; 4])
+      | Average: 6.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:copper_ingot x1
-      | Chance: 27.59%
+      | Chance: 85.58%
+      | Chance per roll: 27.59%
       | Count: 1
+      | Average: 1.66
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 17.24%
+      | Chance: 67.87%
+      | Chance per roll: 17.24%
       | Count: max(0; U[1; 3])
+      | Average: 2.07
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:emerald x1-3
-      | Chance: 10.34%
+      | Chance: 48.07%
+      | Chance per roll: 10.34%
       | Count: max(0; U[1; 3])
+      | Average: 1.24
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:diamond x1
-      | Chance: 3.45%
+      | Chance: 18.99%
+      | Chance per roll: 3.45%
       | Count: 1
+      | Average: 0.21
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -11,3 +11,4 @@ ali:loot_table
     ali:item minecraft:diamond x1
       | Chance: 30%
       | Count: 1
+      | Average: 0.6

@@ -30,6 +30,7 @@ ali:loot_table
     ali:item the_bumblezone:honey_crystal_shards x2-4
       | Chance: 4.72%
       | Count: max(0; U[2; 4])
+      | Average: 0.14
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4

@@ -5,11 +5,13 @@ ali:loot_table
     | Rolls: 4
     ali:item twilightforest:carminite x1-3
       | Count: 1 to 3
+      | Average: 8
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:fiery_tears x1-5
       | Count: 1 to 5
+      | Average: 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

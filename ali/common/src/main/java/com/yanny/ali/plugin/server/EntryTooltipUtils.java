@@ -2,7 +2,7 @@ package com.yanny.ali.plugin.server;
 
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IServerUtils;
-import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.language.Lang;
 import net.minecraft.world.item.slot.SlotSource;
 import net.minecraft.world.level.storage.loot.entries.*;
@@ -13,6 +13,7 @@ import org.jetbrains.annotations.NotNull;
 import java.util.List;
 
 import static com.yanny.ali.plugin.server.TooltipUtils.getChanceTooltip;
+import static com.yanny.ali.plugin.server.TooltipUtils.getPerRollTooltip;
 import static com.yanny.ali.plugin.server.TooltipUtils.getQualityTooltip;
 
 public class EntryTooltipUtils {
@@ -47,12 +48,13 @@ public class EntryTooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getSlotTooltip(IServerUtils utils, SlotSource slotSource, int quality, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public static TooltipBuilder getSlotTooltip(IServerUtils utils, SlotSource slotSource, int quality, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(TooltipBuilder.keyOnly(Lang.Group.SLOT));
             b.add(utils.getSlotSourceTooltip(utils, slotSource));
             b.add(getQualityTooltip(quality));
-            b.add(getChanceTooltip(chance));
+            b.add(getChanceTooltip(chance.chance()));
+            b.add(getPerRollTooltip(chance));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
         });

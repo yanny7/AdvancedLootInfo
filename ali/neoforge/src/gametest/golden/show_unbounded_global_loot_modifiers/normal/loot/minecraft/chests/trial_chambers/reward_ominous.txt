@@ -93,18 +93,22 @@ ali:loot_table
           ali:item minecraft:emerald x4-10
             | Chance: 6.67%
             | Count: 4 to 10
+            | Average: 0.47
           ali:item minecraft:wind_charge x8-12
             | Chance: 5.33%
             | Count: 8 to 12
+            | Average: 0.53
           ali:item minecraft:tipped_arrow x4-12 {"minecraft:potion_contents":{potion:"minecraft:strong_slowness"}}
             | Chance: 4%
             | Count: 4 to 12
+            | Average: 0.32
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Slowness
           ali:item minecraft:diamond x2-3
             | Chance: 2.67%
             | Count: 2 to 3
+            | Average: 0.067
           ali:item minecraft:ominous_bottle x1
             | Chance: 1.33%
             | Count: 1
@@ -122,23 +126,28 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:emerald x4-10
-            | Chance: 33.33%
+            | Chance: 53.09%
             | Count: 4 to 10
+            | Average: 4.67
           ali:item minecraft:wind_charge x8-12
-            | Chance: 26.67%
+            | Chance: 44.48%
             | Count: 8 to 12
+            | Average: 5.33
           ali:item minecraft:tipped_arrow x4-12 {"minecraft:potion_contents":{potion:"minecraft:strong_slowness"}}
-            | Chance: 20%
+            | Chance: 34.93%
             | Count: 4 to 12
+            | Average: 3.2
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Slowness
           ali:item minecraft:diamond x2-3
-            | Chance: 13.33%
+            | Chance: 24.38%
             | Count: 2 to 3
+            | Average: 0.67
           ali:item minecraft:ominous_bottle x1
-            | Chance: 6.67%
+            | Chance: 12.75%
             | Count: 1
+            | Average: 0.13
             | ----- Modifiers -----
             | Set Ominous Bottle Amplifier:
             |   -> Amplifier: 2 to 4

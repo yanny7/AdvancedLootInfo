@@ -172,34 +172,43 @@ ali:loot_table
     | Selects random entry
     | Rolls: 6 to 12
     ali:item minecraft:snowball x1-2
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 2])
+      | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:ice x2-4
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: max(0; U[2; 4])
+      | Average: 6.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:cobweb x2-4
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: max(0; U[2; 4])
+      | Average: 6.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item irons_spellbooks:frozen_bone x1
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 2.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x3-12
       | Count: max(0; U[3; 12])
+      | Average: 7.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 12
@@ -209,21 +218,28 @@ ali:loot_table
     | Rolls: 3
     ali:empty
       | Drops nothing
-      | Chance: 40%
+      | Chance: 78.4%
+      | Chance per roll: 40%
     ali:item minecraft:emerald x2-3
-      | Chance: 30%
+      | Chance: 65.7%
+      | Chance per roll: 30%
       | Count: max(0; U[2; 3])
+      | Average: 2.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:iron_ingot x1-2
-      | Chance: 20%
+      | Chance: 48.8%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 2])
+      | Average: 0.9
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:diamond x1
-      | Chance: 10%
+      | Chance: 27.1%
+      | Chance per roll: 10%
       | Count: 1
+      | Average: 0.3

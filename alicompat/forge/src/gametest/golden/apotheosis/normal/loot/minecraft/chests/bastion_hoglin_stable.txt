@@ -6,6 +6,14 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_shovel x1 {Damage:0}
+        | Chance: 9.75%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Damage:
+        |   -> Damage: 15% to 80%
+        |   -> Add: False
+        | Enchant Randomly:
+      ali:item minecraft:diamond_shovel x1 {Damage:0}
         | Chance: 5.25%
         | Count: 1
         | ----- Modifiers -----
@@ -13,18 +21,20 @@ ali:loot_table
         |   -> Damage: 15% to 80%
         |   -> Add: False
         | Enchant Randomly:
-        | Min Rarity: apotheosis:common
-        | Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_shovel x1 {Damage:0}
-        | Chance: 15%
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_pickaxe x1 {Damage:0}
+        | Chance: 7.8%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
-        |   -> Damage: 15% to 80%
+        |   -> Damage: 15% to 95%
         |   -> Add: False
         | Enchant Randomly:
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
         | Chance: 4.2%
         | Count: 1
@@ -33,19 +43,14 @@ ali:loot_table
         |   -> Damage: 15% to 95%
         |   -> Add: False
         | Enchant Randomly:
-        | Min Rarity: apotheosis:common
-        | Max Rarity: apotheosis:rare
-      ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 12%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Damage:
-        |   -> Damage: 15% to 95%
-        |   -> Add: False
-        | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:item minecraft:gold_block x2-4
       | Chance: 16%
       | Count: 2 to 4
+      | Average: 0.48
     ali:item minecraft:ancient_debris x1
       | Chance: 12%
       | Count: 1
@@ -55,6 +60,7 @@ ali:loot_table
     ali:item minecraft:golden_carrot x8-17
       | Chance: 10%
       | Count: 8 to 17
+      | Average: 1.25
     ali:item minecraft:golden_apple x1
       | Chance: 10%
       | Count: 1
@@ -64,62 +70,79 @@ ali:loot_table
     ali:item minecraft:ancient_debris x2
       | Chance: 5%
       | Count: 2
+      | Average: 0.1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 4
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_axe x1 {Damage:0}
-        | Chance: 2.5%
+        | Chance: 15.3%
         | Count: 1
+        | Average: 0.16
         | ----- Modifiers -----
         | Enchant Randomly:
-        | Min Rarity: apotheosis:common
-        | Max Rarity: apotheosis:rare
       ali:item minecraft:golden_axe x1 {Damage:0}
-        | Chance: 7.14%
+        | Chance: 8.47%
         | Count: 1
         | ----- Modifiers -----
         | Enchant Randomly:
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:item minecraft:crying_obsidian x1-5
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 1 to 5
+      | Average: 0.75
     ali:item minecraft:glowstone x3-6
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 3 to 6
+      | Average: 1.13
     ali:item minecraft:gilded_blackstone x2-5
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 5
+      | Average: 0.88
     ali:item minecraft:soul_sand x2-7
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 7
+      | Average: 1.13
     ali:item minecraft:crimson_nylium x2-7
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 7
+      | Average: 1.13
     ali:item minecraft:gold_nugget x2-8
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 8
+      | Average: 1.25
     ali:item minecraft:leather x1-3
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 1 to 3
+      | Average: 0.5
     ali:item minecraft:arrow x5-17
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 5 to 17
+      | Average: 2.75
     ali:item minecraft:string x3-8
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 3 to 8
+      | Average: 1.38
     ali:item minecraft:porkchop x2-5
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 5
+      | Average: 0.88
     ali:item minecraft:cooked_porkchop x2-5
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 5
+      | Average: 0.88
     ali:item minecraft:crimson_fungus x2-7
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 7
+      | Average: 1.13
     ali:item minecraft:crimson_roots x2-7
-      | Chance: 7.14%
+      | Chance: 22.79%
       | Count: 2 to 7
+      | Average: 1.13
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

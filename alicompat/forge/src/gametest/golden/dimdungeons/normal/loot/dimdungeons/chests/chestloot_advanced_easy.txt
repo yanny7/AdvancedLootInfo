@@ -232,77 +232,131 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:cooked_beef x1
-                        | Chance: 0.85%
-                        |   -> Bad Luck: 1.06%
-                        |   -> Luck 1: 0.71%
-                        |   -> Luck 2: 0.61%
-                        |   -> Luck 3: 0.53%
-                        |   -> Luck 4: 0.47%
+                        | Chance: 2.69%
+                        |   -> Bad Luck: 3.37%
+                        |   -> Luck 1: 2.24%
+                        |   -> Luck 2: 1.92%
+                        |   -> Luck 3: 1.68%
+                        |   -> Luck 4: 1.5%
                         | Count: 1
+                        | Average: 0.23
+                        |   -> Bad Luck: 0.29
+                        |   -> Luck 1: 0.19
+                        |   -> Luck 2: 0.16
+                        |   -> Luck 3: 0.14
+                        |   -> Luck 4: 0.13
                       ali:item minecraft:carrot x1
-                        | Chance: 0.28%
-                        |   -> Bad Luck: 0.35%
-                        |   -> Luck 1: 0.24%
-                        |   -> Luck 2: 0.2%
-                        |   -> Luck 3: 0.18%
-                        |   -> Luck 4: 0.16%
+                        | Chance: 2.56%
+                        |   -> Bad Luck: 3.2%
+                        |   -> Luck 1: 2.13%
+                        |   -> Luck 2: 1.83%
+                        |   -> Luck 3: 1.6%
+                        |   -> Luck 4: 1.42%
                         | Count: 1
+                        | Average: 0.077
+                        |   -> Bad Luck: 0.096
+                        |   -> Luck 1: 0.064
+                        |   -> Luck 2: 0.055
+                        |   -> Luck 3: 0.048
+                        |   -> Luck 4: 0.043
                       ali:item minecraft:sweet_berries x1
-                        | Chance: 0.28%
-                        |   -> Bad Luck: 0.35%
-                        |   -> Luck 1: 0.24%
-                        |   -> Luck 2: 0.2%
-                        |   -> Luck 3: 0.18%
-                        |   -> Luck 4: 0.16%
+                        | Chance: 2.56%
+                        |   -> Bad Luck: 3.2%
+                        |   -> Luck 1: 2.13%
+                        |   -> Luck 2: 1.83%
+                        |   -> Luck 3: 1.6%
+                        |   -> Luck 4: 1.42%
                         | Count: 1
+                        | Average: 0.077
+                        |   -> Bad Luck: 0.096
+                        |   -> Luck 1: 0.064
+                        |   -> Luck 2: 0.055
+                        |   -> Luck 3: 0.048
+                        |   -> Luck 4: 0.043
                       ali:item minecraft:cooked_cod x1
-                        | Chance: 0.28%
-                        |   -> Bad Luck: 0.35%
-                        |   -> Luck 1: 0.24%
-                        |   -> Luck 2: 0.2%
-                        |   -> Luck 3: 0.18%
-                        |   -> Luck 4: 0.16%
+                        | Chance: 2.56%
+                        |   -> Bad Luck: 3.2%
+                        |   -> Luck 1: 2.13%
+                        |   -> Luck 2: 1.83%
+                        |   -> Luck 3: 1.6%
+                        |   -> Luck 4: 1.42%
                         | Count: 1
+                        | Average: 0.077
+                        |   -> Bad Luck: 0.096
+                        |   -> Luck 1: 0.064
+                        |   -> Luck 2: 0.055
+                        |   -> Luck 3: 0.048
+                        |   -> Luck 4: 0.043
                       ali:item minecraft:bread x1
-                        | Chance: 0.21%
-                        |   -> Bad Luck: 0.27%
-                        |   -> Luck 1: 0.18%
-                        |   -> Luck 2: 0.15%
-                        |   -> Luck 3: 0.13%
-                        |   -> Luck 4: 0.12%
+                        | Chance: 2.4%
+                        |   -> Bad Luck: 3%
+                        |   -> Luck 1: 2%
+                        |   -> Luck 2: 1.72%
+                        |   -> Luck 3: 1.5%
+                        |   -> Luck 4: 1.33%
                         | Count: 1
+                        | Average: 0.057
+                        |   -> Bad Luck: 0.072
+                        |   -> Luck 1: 0.048
+                        |   -> Luck 2: 0.041
+                        |   -> Luck 3: 0.036
+                        |   -> Luck 4: 0.032
                       ali:item minecraft:glow_berries x1
-                        | Chance: 0.21%
-                        |   -> Bad Luck: 0.27%
-                        |   -> Luck 1: 0.18%
-                        |   -> Luck 2: 0.15%
-                        |   -> Luck 3: 0.13%
-                        |   -> Luck 4: 0.12%
+                        | Chance: 2.4%
+                        |   -> Bad Luck: 3%
+                        |   -> Luck 1: 2%
+                        |   -> Luck 2: 1.72%
+                        |   -> Luck 3: 1.5%
+                        |   -> Luck 4: 1.33%
                         | Count: 1
+                        | Average: 0.057
+                        |   -> Bad Luck: 0.072
+                        |   -> Luck 1: 0.048
+                        |   -> Luck 2: 0.041
+                        |   -> Luck 3: 0.036
+                        |   -> Luck 4: 0.032
                       ali:item minecraft:honey_bottle x1
-                        | Chance: 0.21%
-                        |   -> Bad Luck: 0.27%
-                        |   -> Luck 1: 0.18%
-                        |   -> Luck 2: 0.15%
-                        |   -> Luck 3: 0.13%
-                        |   -> Luck 4: 0.12%
+                        | Chance: 2.4%
+                        |   -> Bad Luck: 3%
+                        |   -> Luck 1: 2%
+                        |   -> Luck 2: 1.72%
+                        |   -> Luck 3: 1.5%
+                        |   -> Luck 4: 1.33%
                         | Count: 1
+                        | Average: 0.057
+                        |   -> Bad Luck: 0.072
+                        |   -> Luck 1: 0.048
+                        |   -> Luck 2: 0.041
+                        |   -> Luck 3: 0.036
+                        |   -> Luck 4: 0.032
                       ali:item minecraft:apple x1
-                        | Chance: 0.21%
-                        |   -> Bad Luck: 0.27%
-                        |   -> Luck 1: 0.18%
-                        |   -> Luck 2: 0.15%
-                        |   -> Luck 3: 0.13%
-                        |   -> Luck 4: 0.12%
+                        | Chance: 2.4%
+                        |   -> Bad Luck: 3%
+                        |   -> Luck 1: 2%
+                        |   -> Luck 2: 1.72%
+                        |   -> Luck 3: 1.5%
+                        |   -> Luck 4: 1.33%
                         | Count: 1
+                        | Average: 0.057
+                        |   -> Bad Luck: 0.072
+                        |   -> Luck 1: 0.048
+                        |   -> Luck 2: 0.041
+                        |   -> Luck 3: 0.036
+                        |   -> Luck 4: 0.032
                       ali:item minecraft:cookie x1
-                        | Chance: 0.14%
-                        |   -> Bad Luck: 0.18%
-                        |   -> Luck 1: 0.12%
-                        |   -> Luck 2: 0.1%
-                        |   -> Luck 3: 0.089%
-                        |   -> Luck 4: 0.079%
+                        | Chance: 2.07%
+                        |   -> Bad Luck: 2.58%
+                        |   -> Luck 1: 1.72%
+                        |   -> Luck 2: 1.48%
+                        |   -> Luck 3: 1.29%
+                        |   -> Luck 4: 1.15%
                         | Count: 1
+                        | Average: 0.038
+                        |   -> Bad Luck: 0.048
+                        |   -> Luck 1: 0.032
+                        |   -> Luck 2: 0.027
+                        |   -> Luck 3: 0.024
+                        |   -> Luck 4: 0.021
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
@@ -317,261 +371,453 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:white_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:orange_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:magenta_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:light_blue_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:yellow_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:lime_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:pink_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:gray_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:light_gray_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:cyan_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:purple_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:blue_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:brown_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:green_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:red_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:black_concrete x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:white_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:orange_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:magenta_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:light_blue_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:yellow_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:lime_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:pink_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:gray_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:light_gray_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:cyan_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:purple_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:blue_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:brown_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:green_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:red_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:black_terracotta x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
@@ -586,269 +832,467 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:tinted_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:white_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:orange_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:magenta_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:light_blue_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:yellow_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:lime_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:pink_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:gray_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:light_gray_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:cyan_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:purple_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:blue_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:brown_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:green_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:red_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:black_stained_glass x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:white_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:orange_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:magenta_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:light_blue_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:yellow_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:lime_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:pink_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:gray_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:light_gray_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:cyan_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:purple_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:blue_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:brown_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:green_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:red_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                       ali:item minecraft:black_stained_glass_pane x5-9
-                        | Chance: 0.082%
-                        |   -> Bad Luck: 0.1%
-                        |   -> Luck 1: 0.068%
-                        |   -> Luck 2: 0.058%
-                        |   -> Luck 3: 0.051%
-                        |   -> Luck 4: 0.045%
+                        | Chance: 1.52%
+                        |   -> Bad Luck: 1.9%
+                        |   -> Luck 1: 1.27%
+                        |   -> Luck 2: 1.09%
+                        |   -> Luck 3: 0.95%
+                        |   -> Luck 4: 0.84%
                         | Count: 5 to 9
+                        | Average: 0.15
+                        |   -> Bad Luck: 0.19
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.096
+                        |   -> Luck 4: 0.086
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
@@ -863,85 +1307,145 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:redstone x1
-                        | Chance: 1.58%
-                        |   -> Bad Luck: 1.98%
-                        |   -> Luck 1: 1.32%
-                        |   -> Luck 2: 1.13%
-                        |   -> Luck 3: 0.99%
-                        |   -> Luck 4: 0.88%
+                        | Chance: 2.69%
+                        |   -> Bad Luck: 3.37%
+                        |   -> Luck 1: 2.24%
+                        |   -> Luck 2: 1.92%
+                        |   -> Luck 3: 1.68%
+                        |   -> Luck 4: 1.5%
                         | Count: 1
+                        | Average: 0.43
+                        |   -> Bad Luck: 0.53
+                        |   -> Luck 1: 0.36
+                        |   -> Luck 2: 0.31
+                        |   -> Luck 3: 0.27
+                        |   -> Luck 4: 0.24
                       ali:item minecraft:hopper x1
-                        | Chance: 0.32%
-                        |   -> Bad Luck: 0.4%
-                        |   -> Luck 1: 0.26%
-                        |   -> Luck 2: 0.23%
-                        |   -> Luck 3: 0.2%
-                        |   -> Luck 4: 0.18%
+                        | Chance: 2.6%
+                        |   -> Bad Luck: 3.25%
+                        |   -> Luck 1: 2.17%
+                        |   -> Luck 2: 1.86%
+                        |   -> Luck 3: 1.63%
+                        |   -> Luck 4: 1.45%
                         | Count: 1
+                        | Average: 0.086
+                        |   -> Bad Luck: 0.11
+                        |   -> Luck 1: 0.071
+                        |   -> Luck 2: 0.061
+                        |   -> Luck 3: 0.053
+                        |   -> Luck 4: 0.048
                       ali:item minecraft:redstone_torch x1
-                        | Chance: 0.16%
-                        |   -> Bad Luck: 0.2%
-                        |   -> Luck 1: 0.13%
-                        |   -> Luck 2: 0.11%
-                        |   -> Luck 3: 0.099%
-                        |   -> Luck 4: 0.088%
+                        | Chance: 2.17%
+                        |   -> Bad Luck: 2.71%
+                        |   -> Luck 1: 1.81%
+                        |   -> Luck 2: 1.55%
+                        |   -> Luck 3: 1.36%
+                        |   -> Luck 4: 1.21%
                         | Count: 1
+                        | Average: 0.043
+                        |   -> Bad Luck: 0.053
+                        |   -> Luck 1: 0.036
+                        |   -> Luck 2: 0.031
+                        |   -> Luck 3: 0.027
+                        |   -> Luck 4: 0.024
                       ali:item minecraft:repeater x1
-                        | Chance: 0.16%
-                        |   -> Bad Luck: 0.2%
-                        |   -> Luck 1: 0.13%
-                        |   -> Luck 2: 0.11%
-                        |   -> Luck 3: 0.099%
-                        |   -> Luck 4: 0.088%
+                        | Chance: 2.17%
+                        |   -> Bad Luck: 2.71%
+                        |   -> Luck 1: 1.81%
+                        |   -> Luck 2: 1.55%
+                        |   -> Luck 3: 1.36%
+                        |   -> Luck 4: 1.21%
                         | Count: 1
+                        | Average: 0.043
+                        |   -> Bad Luck: 0.053
+                        |   -> Luck 1: 0.036
+                        |   -> Luck 2: 0.031
+                        |   -> Luck 3: 0.027
+                        |   -> Luck 4: 0.024
                       ali:item minecraft:piston x1
-                        | Chance: 0.079%
-                        |   -> Bad Luck: 0.099%
-                        |   -> Luck 1: 0.066%
-                        |   -> Luck 2: 0.057%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.044%
+                        | Chance: 1.49%
+                        |   -> Bad Luck: 1.86%
+                        |   -> Luck 1: 1.24%
+                        |   -> Luck 2: 1.06%
+                        |   -> Luck 3: 0.93%
+                        |   -> Luck 4: 0.83%
                         | Count: 1
+                        | Average: 0.021
+                        |   -> Bad Luck: 0.027
+                        |   -> Luck 1: 0.018
+                        |   -> Luck 2: 0.015
+                        |   -> Luck 3: 0.013
+                        |   -> Luck 4: 0.012
                       ali:item minecraft:sticky_piston x1
-                        | Chance: 0.079%
-                        |   -> Bad Luck: 0.099%
-                        |   -> Luck 1: 0.066%
-                        |   -> Luck 2: 0.057%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.044%
+                        | Chance: 1.49%
+                        |   -> Bad Luck: 1.86%
+                        |   -> Luck 1: 1.24%
+                        |   -> Luck 2: 1.06%
+                        |   -> Luck 3: 0.93%
+                        |   -> Luck 4: 0.83%
                         | Count: 1
+                        | Average: 0.021
+                        |   -> Bad Luck: 0.027
+                        |   -> Luck 1: 0.018
+                        |   -> Luck 2: 0.015
+                        |   -> Luck 3: 0.013
+                        |   -> Luck 4: 0.012
                       ali:item minecraft:comparator x1
-                        | Chance: 0.079%
-                        |   -> Bad Luck: 0.099%
-                        |   -> Luck 1: 0.066%
-                        |   -> Luck 2: 0.057%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.044%
+                        | Chance: 1.49%
+                        |   -> Bad Luck: 1.86%
+                        |   -> Luck 1: 1.24%
+                        |   -> Luck 2: 1.06%
+                        |   -> Luck 3: 0.93%
+                        |   -> Luck 4: 0.83%
                         | Count: 1
+                        | Average: 0.021
+                        |   -> Bad Luck: 0.027
+                        |   -> Luck 1: 0.018
+                        |   -> Luck 2: 0.015
+                        |   -> Luck 3: 0.013
+                        |   -> Luck 4: 0.012
                       ali:item minecraft:daylight_detector x1
-                        | Chance: 0.079%
-                        |   -> Bad Luck: 0.099%
-                        |   -> Luck 1: 0.066%
-                        |   -> Luck 2: 0.057%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.044%
+                        | Chance: 1.49%
+                        |   -> Bad Luck: 1.86%
+                        |   -> Luck 1: 1.24%
+                        |   -> Luck 2: 1.06%
+                        |   -> Luck 3: 0.93%
+                        |   -> Luck 4: 0.83%
                         | Count: 1
+                        | Average: 0.021
+                        |   -> Bad Luck: 0.027
+                        |   -> Luck 1: 0.018
+                        |   -> Luck 2: 0.015
+                        |   -> Luck 3: 0.013
+                        |   -> Luck 4: 0.012
                       ali:item minecraft:redstone_lamp x1
-                        | Chance: 0.079%
-                        |   -> Bad Luck: 0.099%
-                        |   -> Luck 1: 0.066%
-                        |   -> Luck 2: 0.057%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.044%
+                        | Chance: 1.49%
+                        |   -> Bad Luck: 1.86%
+                        |   -> Luck 1: 1.24%
+                        |   -> Luck 2: 1.06%
+                        |   -> Luck 3: 0.93%
+                        |   -> Luck 4: 0.83%
                         | Count: 1
+                        | Average: 0.021
+                        |   -> Bad Luck: 0.027
+                        |   -> Luck 1: 0.018
+                        |   -> Luck 2: 0.015
+                        |   -> Luck 3: 0.013
+                        |   -> Luck 4: 0.012
                       ali:item minecraft:observer x1
-                        | Chance: 0.079%
-                        |   -> Bad Luck: 0.099%
-                        |   -> Luck 1: 0.066%
-                        |   -> Luck 2: 0.057%
-                        |   -> Luck 3: 0.05%
-                        |   -> Luck 4: 0.044%
+                        | Chance: 1.49%
+                        |   -> Bad Luck: 1.86%
+                        |   -> Luck 1: 1.24%
+                        |   -> Luck 2: 1.06%
+                        |   -> Luck 3: 0.93%
+                        |   -> Luck 4: 0.83%
                         | Count: 1
+                        | Average: 0.021
+                        |   -> Bad Luck: 0.027
+                        |   -> Luck 1: 0.018
+                        |   -> Luck 2: 0.015
+                        |   -> Luck 3: 0.013
+                        |   -> Luck 4: 0.012
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
@@ -956,261 +1460,453 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:white_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:orange_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:magenta_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:light_blue_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:yellow_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:lime_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:pink_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:gray_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:light_gray_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:cyan_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:purple_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:blue_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:brown_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:green_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:red_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:black_wool x5-9
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 5 to 9
+                        | Average: 0.16
+                        |   -> Bad Luck: 0.2
+                        |   -> Luck 1: 0.13
+                        |   -> Luck 2: 0.11
+                        |   -> Luck 3: 0.099
+                        |   -> Luck 4: 0.088
                       ali:item minecraft:white_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:orange_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:magenta_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:light_blue_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:yellow_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:lime_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:pink_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:gray_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:light_gray_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:cyan_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:purple_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:blue_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:brown_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:green_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:red_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                       ali:item minecraft:black_banner x1
-                        | Chance: 0.084%
-                        |   -> Bad Luck: 0.11%
-                        |   -> Luck 1: 0.07%
-                        |   -> Luck 2: 0.06%
-                        |   -> Luck 3: 0.053%
-                        |   -> Luck 4: 0.047%
+                        | Chance: 1.55%
+                        |   -> Bad Luck: 1.94%
+                        |   -> Luck 1: 1.29%
+                        |   -> Luck 2: 1.11%
+                        |   -> Luck 3: 0.97%
+                        |   -> Luck 4: 0.86%
                         | Count: 1
+                        | Average: 0.023
+                        |   -> Bad Luck: 0.028
+                        |   -> Luck 1: 0.019
+                        |   -> Luck 2: 0.016
+                        |   -> Luck 3: 0.014
+                        |   -> Luck 4: 0.013
                 ali:reference
                   | Selects all entries
                   | Chance: 2.69%
@@ -1225,226 +1921,382 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:brick x5-9
-                        | Chance: 0.81%
-                        |   -> Bad Luck: 1.01%
-                        |   -> Luck 1: 0.67%
-                        |   -> Luck 2: 0.58%
-                        |   -> Luck 3: 0.51%
-                        |   -> Luck 4: 0.45%
+                        | Chance: 2.69%
+                        |   -> Bad Luck: 3.37%
+                        |   -> Luck 1: 2.24%
+                        |   -> Luck 2: 1.92%
+                        |   -> Luck 3: 1.68%
+                        |   -> Luck 4: 1.5%
                         | Count: 5 to 9
+                        | Average: 1.53
+                        |   -> Bad Luck: 1.91
+                        |   -> Luck 1: 1.27
+                        |   -> Luck 2: 1.09
+                        |   -> Luck 3: 0.95
+                        |   -> Luck 4: 0.85
                       ali:item minecraft:clay_ball x5-9
-                        | Chance: 0.54%
-                        |   -> Bad Luck: 0.67%
-                        |   -> Luck 1: 0.45%
-                        |   -> Luck 2: 0.38%
-                        |   -> Luck 3: 0.34%
-                        |   -> Luck 4: 0.3%
+                        | Chance: 2.69%
+                        |   -> Bad Luck: 3.36%
+                        |   -> Luck 1: 2.24%
+                        |   -> Luck 2: 1.92%
+                        |   -> Luck 3: 1.68%
+                        |   -> Luck 4: 1.49%
                         | Count: 5 to 9
+                        | Average: 1.02
+                        |   -> Bad Luck: 1.27
+                        |   -> Luck 1: 0.85
+                        |   -> Luck 2: 0.73
+                        |   -> Luck 3: 0.64
+                        |   -> Luck 4: 0.57
                       ali:item minecraft:clay x2-4
-                        | Chance: 0.27%
-                        |   -> Bad Luck: 0.34%
-                        |   -> Luck 1: 0.22%
-                        |   -> Luck 2: 0.19%
-                        |   -> Luck 3: 0.17%
-                        |   -> Luck 4: 0.15%
+                        | Chance: 2.54%
+                        |   -> Bad Luck: 3.17%
+                        |   -> Luck 1: 2.11%
+                        |   -> Luck 2: 1.81%
+                        |   -> Luck 3: 1.59%
+                        |   -> Luck 4: 1.41%
                         | Count: 2 to 4
+                        | Average: 0.22
+                        |   -> Bad Luck: 0.27
+                        |   -> Luck 1: 0.18
+                        |   -> Luck 2: 0.16
+                        |   -> Luck 3: 0.14
+                        |   -> Luck 4: 0.12
                       ali:item minecraft:flower_pot x5-9
-                        | Chance: 0.27%
-                        |   -> Bad Luck: 0.34%
-                        |   -> Luck 1: 0.22%
-                        |   -> Luck 2: 0.19%
-                        |   -> Luck 3: 0.17%
-                        |   -> Luck 4: 0.15%
+                        | Chance: 2.54%
+                        |   -> Bad Luck: 3.17%
+                        |   -> Luck 1: 2.11%
+                        |   -> Luck 2: 1.81%
+                        |   -> Luck 3: 1.59%
+                        |   -> Luck 4: 1.41%
                         | Count: 5 to 9
+                        | Average: 0.51
+                        |   -> Bad Luck: 0.64
+                        |   -> Luck 1: 0.42
+                        |   -> Luck 2: 0.36
+                        |   -> Luck 3: 0.32
+                        |   -> Luck 4: 0.28
                       ali:item minecraft:decorated_pot x1
-                        | Chance: 0.27%
-                        |   -> Bad Luck: 0.34%
-                        |   -> Luck 1: 0.22%
-                        |   -> Luck 2: 0.19%
-                        |   -> Luck 3: 0.17%
-                        |   -> Luck 4: 0.15%
+                        | Chance: 2.54%
+                        |   -> Bad Luck: 3.17%
+                        |   -> Luck 1: 2.11%
+                        |   -> Luck 2: 1.81%
+                        |   -> Luck 3: 1.59%
+                        |   -> Luck 4: 1.41%
                         | Count: 1
+                        | Average: 0.073
+                        |   -> Bad Luck: 0.091
+                        |   -> Luck 1: 0.061
+                        |   -> Luck 2: 0.052
+                        |   -> Luck 3: 0.045
+                        |   -> Luck 4: 0.04
                       ali:item minecraft:furnace x1
-                        | Chance: 0.27%
-                        |   -> Bad Luck: 0.34%
-                        |   -> Luck 1: 0.22%
-                        |   -> Luck 2: 0.19%
-                        |   -> Luck 3: 0.17%
-                        |   -> Luck 4: 0.15%
+                        | Chance: 2.54%
+                        |   -> Bad Luck: 3.17%
+                        |   -> Luck 1: 2.11%
+                        |   -> Luck 2: 1.81%
+                        |   -> Luck 3: 1.59%
+                        |   -> Luck 4: 1.41%
                         | Count: 1
+                        | Average: 0.073
+                        |   -> Bad Luck: 0.091
+                        |   -> Luck 1: 0.061
+                        |   -> Luck 2: 0.052
+                        |   -> Luck 3: 0.045
+                        |   -> Luck 4: 0.04
                       ali:reference
                         | Selects all entries
-                        | Chance: 0.27%
-                        |   -> Bad Luck: 0.34%
-                        |   -> Luck 1: 0.22%
-                        |   -> Luck 2: 0.19%
-                        |   -> Luck 3: 0.17%
-                        |   -> Luck 4: 0.15%
+                        | Chance: 2.54%
+                        |   -> Bad Luck: 3.17%
+                        |   -> Luck 1: 2.11%
+                        |   -> Luck 2: 1.81%
+                        |   -> Luck 3: 1.59%
+                        |   -> Luck 4: 1.41%
                         ali:loot_table
                           | Selects all entries
                           ali:loot_pool
                             | Selects random entry
                             | Rolls: 1
                             ali:item minecraft:angler_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:archer_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:arms_up_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:blade_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:brewer_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:burn_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:danger_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:explorer_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:friend_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:heart_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:heartbreak_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:howl_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:miner_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:mourner_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:plenty_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:prize_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:sheaf_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:shelter_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:skull_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
                             ali:item minecraft:snort_pottery_sherd x1
-                              | Chance: 0.013%
-                              |   -> Bad Luck: 0.017%
-                              |   -> Luck 1: 0.011%
-                              |   -> Luck 2: 0.0096%
-                              |   -> Luck 3: 0.0084%
-                              |   -> Luck 4: 0.0075%
+                              | Chance: 0.34%
+                              |   -> Bad Luck: 0.43%
+                              |   -> Luck 1: 0.28%
+                              |   -> Luck 2: 0.24%
+                              |   -> Luck 3: 0.21%
+                              |   -> Luck 4: 0.19%
                               | Count: 1
+                              | Average: 0.0036
+                              |   -> Bad Luck: 0.0045
+                              |   -> Luck 1: 0.003
+                              |   -> Luck 2: 0.0026
+                              |   -> Luck 3: 0.0023
+                              |   -> Luck 4: 0.002
           ali:item dimdungeons:item_portal_key x1
             | Chance: 3.23%
             |   -> Bad Luck: 4.04%
@@ -1461,6 +2313,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 12 to 24
+            | Average: 0.44
+            |   -> Bad Luck: 0.55
+            |   -> Luck 1: 0.36
+            |   -> Luck 2: 0.31
+            |   -> Luck 3: 0.27
+            |   -> Luck 4: 0.24
           ali:item minecraft:lapis_block x3-5
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1469,6 +2327,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 3 to 5
+            | Average: 0.097
+            |   -> Bad Luck: 0.12
+            |   -> Luck 1: 0.081
+            |   -> Luck 2: 0.069
+            |   -> Luck 3: 0.061
+            |   -> Luck 4: 0.054
           ali:item minecraft:honey_block x6-12
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1477,6 +2341,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 6 to 12
+            | Average: 0.22
+            |   -> Bad Luck: 0.27
+            |   -> Luck 1: 0.18
+            |   -> Luck 2: 0.16
+            |   -> Luck 3: 0.14
+            |   -> Luck 4: 0.12
           ali:item minecraft:tnt x10-20
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1485,6 +2355,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 10 to 20
+            | Average: 0.36
+            |   -> Bad Luck: 0.45
+            |   -> Luck 1: 0.3
+            |   -> Luck 2: 0.26
+            |   -> Luck 3: 0.23
+            |   -> Luck 4: 0.2
           ali:item minecraft:golden_apple x1-2
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1493,6 +2369,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 1 to 2
+            | Average: 0.036
+            |   -> Bad Luck: 0.045
+            |   -> Luck 1: 0.03
+            |   -> Luck 2: 0.026
+            |   -> Luck 3: 0.023
+            |   -> Luck 4: 0.02
           ali:item minecraft:turtle_egg x1-2
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1501,6 +2383,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 1 to 2
+            | Average: 0.036
+            |   -> Bad Luck: 0.045
+            |   -> Luck 1: 0.03
+            |   -> Luck 2: 0.026
+            |   -> Luck 3: 0.023
+            |   -> Luck 4: 0.02
           ali:item minecraft:potion x1 {Potion:"minecraft:luck"}
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1509,6 +2397,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 1
+            | Average: 0.024
+            |   -> Bad Luck: 0.03
+            |   -> Luck 1: 0.02
+            |   -> Luck 2: 0.017
+            |   -> Luck 3: 0.015
+            |   -> Luck 4: 0.013
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {Potion:"minecraft:luck"}
@@ -1531,6 +2425,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 1
+            | Average: 0.024
+            |   -> Bad Luck: 0.03
+            |   -> Luck 1: 0.02
+            |   -> Luck 2: 0.017
+            |   -> Luck 3: 0.015
+            |   -> Luck 4: 0.013
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {Potion:"minecraft:strong_leaping"}
@@ -1542,6 +2442,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 1
+            | Average: 0.024
+            |   -> Bad Luck: 0.03
+            |   -> Luck 1: 0.02
+            |   -> Luck 2: 0.017
+            |   -> Luck 3: 0.015
+            |   -> Luck 4: 0.013
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {Potion:"minecraft:regeneration"}
@@ -1553,6 +2459,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 1
+            | Average: 0.024
+            |   -> Bad Luck: 0.03
+            |   -> Luck 1: 0.02
+            |   -> Luck 2: 0.017
+            |   -> Luck 3: 0.015
+            |   -> Luck 4: 0.013
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {Potion:"minecraft:invisibility"}
@@ -1564,6 +2476,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 24 to 40
+            | Average: 0.78
+            |   -> Bad Luck: 0.97
+            |   -> Luck 1: 0.65
+            |   -> Luck 2: 0.55
+            |   -> Luck 3: 0.48
+            |   -> Luck 4: 0.43
           ali:item minecraft:dragon_breath x3-6
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1572,6 +2490,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 3 to 6
+            | Average: 0.11
+            |   -> Bad Luck: 0.14
+            |   -> Luck 1: 0.091
+            |   -> Luck 2: 0.078
+            |   -> Luck 3: 0.068
+            |   -> Luck 4: 0.061
           ali:item minecraft:ender_pearl x4-6
             | Chance: 2.42%
             |   -> Bad Luck: 3.03%
@@ -1580,6 +2504,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.35%
             | Count: 4 to 6
+            | Average: 0.12
+            |   -> Bad Luck: 0.15
+            |   -> Luck 1: 0.1
+            |   -> Luck 2: 0.087
+            |   -> Luck 3: 0.076
+            |   -> Luck 4: 0.067
           ali:reference
             | Selects all entries
             | Chance: 0.81%
@@ -2029,6 +2959,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.68%
             | Count: 1 to 3
+            | Average: 0.012
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.02
+            |   -> Luck 2: 0.026
+            |   -> Luck 3: 0.03
+            |   -> Luck 4: 0.034
           ali:item minecraft:totem_of_undying x1
             | Chance: 0.61%
             |   -> Bad Luck: 0%
@@ -2053,6 +2989,12 @@ ali:loot_table
             |   -> Luck 3: 1.52%
             |   -> Luck 4: 1.68%
             | Count: 3 to 6
+            | Average: 0.027
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.045
+            |   -> Luck 2: 0.058
+            |   -> Luck 3: 0.068
+            |   -> Luck 4: 0.076
           ali:item minecraft:trident x1 {Damage:0}
             | Chance: 0.61%
             |   -> Bad Luck: 0%

@@ -110,12 +110,13 @@ public class NeoForgePlugin implements IGlobalLootModifierPlugin {
                     List.of(), c, (chance, node) -> {
                         TooltipNode tooltip = TooltipBuilder.array((b) -> b
                                         .add(TooltipBuilder.keyOnly(Lang.Group.ALL))
-                                        .add(TooltipUtils.getChanceTooltip(chance))
+                                        .add(TooltipUtils.getChanceTooltip(chance.chance()))
+                                        .add(TooltipUtils.getPerRollTooltip(chance))
                                         .add(utils.getValueTooltip(utils, c))
                                 )
                                 .build();
 
-                        return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.value()), tooltip);
+                        return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.chance().value()), tooltip);
                     });
             LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(reference), (children) -> children.getFirst());
 

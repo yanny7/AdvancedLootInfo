@@ -12,6 +12,12 @@ ali:loot_table
     ali:item minecraft:raw_gold x1-11
       | Quality: 1
       | Chance: 27.78%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 27.52%
+      |   -> Luck 2: 27.27%
+      |   -> Luck 3: 27.03%
+      |   -> Luck 4: 26.8%
+      | Chance per roll: 27.78%
       |   -> luck: max(0; 100 + floor(luck)) ÷ (max(0; 100 + floor(luck)) + 80 + max(0; 60 + floor(luck)) + max(0; 60 + floor(2 × luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 28.05%
       |   -> Luck 1: 27.52%
@@ -24,6 +30,15 @@ ali:loot_table
       |   -> Fortune II: 1 to 9  ~5 (20%)
       |   -> Fortune III: 1 to 11  ~5 (20%)
       |   [chart 0..4 1-5 base=true modes=[false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..6 1-7 base=false modes=[false, false, true, true, true, false, false, false, false, false, false] heights=0.7650,0.9850,1.0000,1.0000,1.0000,0.2350,0.0150,0.0000,0.0000,0.0000,0.0000 | 0..8 1-9 base=false modes=[false, false, false, false, true, false, false, false, false, false, false] heights=0.5852,0.9218,0.9932,0.9998,1.0000,0.4148,0.0782,0.0068,0.0002,0.0000,0.0000 | 0..10 1-11 base=false modes=[false, false, false, false, true, false, false, false, false, false, false] heights=0.4477,0.8339,0.9714,0.9972,0.9998,0.5523,0.1661,0.0286,0.0028,0.0002,0.0000]
+      | Average: 0.83
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.83
+      |   -> Luck 2: 0.82
+      |   -> Luck 3: 0.81
+      |   -> Luck 4: 0.8
+      |   -> Fortune I: 0.9
+      |   -> Fortune II: 0.97
+      |   -> Fortune III: 1.04
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -48,6 +63,12 @@ ali:loot_table
       |     -> Probability: 0.1
     ali:item minecraft:raw_iron x3-11
       | Chance: 22.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 21.8%
+      |   -> Luck 2: 21.39%
+      |   -> Luck 3: 21%
+      |   -> Luck 4: 20.62%
+      | Chance per roll: 22.22%
       |   -> luck: 80 ÷ (80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(luck)) + max(0; 60 + floor(2 × luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 22.66%
       |   -> Luck 1: 21.8%
@@ -60,6 +81,15 @@ ali:loot_table
       |   -> Fortune II: 3 to 9  ~5 (33%)
       |   -> Fortune III: 3 to 11  ~5 (32%)
       |   [chart 0..2 3-5 base=true modes=[false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..4 3-7 base=false modes=[false, false, true, false, false, false, false, false, false] heights=0.7650,0.9850,1.0000,0.2350,0.0150,0.0000,0.0000,0.0000,0.0000 | 0..6 3-9 base=false modes=[false, false, true, false, false, false, false, false, false] heights=0.5852,0.9218,0.9932,0.4146,0.0782,0.0068,0.0002,0.0000,0.0000 | 0..8 3-11 base=false modes=[false, false, true, false, false, false, false, false, false] heights=0.4477,0.8339,0.9714,0.5495,0.1659,0.0286,0.0028,0.0002,0.0000]
+      | Average: 0.89
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.87
+      |   -> Luck 2: 0.86
+      |   -> Luck 3: 0.84
+      |   -> Luck 4: 0.82
+      |   -> Fortune I: 0.94
+      |   -> Fortune II: 1
+      |   -> Fortune III: 1.06
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -85,6 +115,12 @@ ali:loot_table
     ali:item minecraft:redstone x2-16
       | Quality: 1
       | Chance: 16.67%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 16.62%
+      |   -> Luck 2: 16.58%
+      |   -> Luck 3: 16.54%
+      |   -> Luck 4: 16.49%
+      | Chance per roll: 16.67%
       |   -> luck: max(0; 60 + floor(luck)) ÷ (max(0; 60 + floor(luck)) + 80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(2 × luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 16.71%
       |   -> Luck 1: 16.62%
@@ -97,6 +133,15 @@ ali:loot_table
       |   -> Fortune II: 2 to 14  ~6 to 10 (11%)
       |   -> Fortune III: 2 to 16  ~8 to 10 (11%)
       |   [chart 0..8 2-10 base=true modes=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..10 2-12 base=false modes=[false, false, true, true, true, true, true, true, true, false, false, false, false, false, false] heights=0.7200,0.9800,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.2800,0.0200,0.0000,0.0000,0.0000,0.0000 | 0..12 2-14 base=false modes=[false, false, false, false, true, true, true, true, true, false, false, false, false, false, false] heights=0.5184,0.8928,0.9892,0.9996,1.0000,1.0000,1.0000,1.0000,1.0000,0.4816,0.1072,0.0108,0.0004,0.0000,0.0000 | 0..14 2-16 base=false modes=[false, false, false, false, false, false, true, true, true, false, false, false, false, false, false] heights=0.3732,0.7776,0.9547,0.9948,0.9997,1.0000,1.0000,1.0000,1.0000,0.6268,0.2224,0.0453,0.0052,0.0003,0.0000]
+      | Average: 1
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 1
+      |   -> Luck 2: 0.99
+      |   -> Luck 3: 0.99
+      |   -> Luck 4: 0.99
+      |   -> Fortune I: 1.05
+      |   -> Fortune II: 1.1
+      |   -> Fortune III: 1.15
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -122,6 +167,12 @@ ali:loot_table
     ali:item minecraft:lapis_lazuli x5-21
       | Quality: 2
       | Chance: 16.67%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 16.89%
+      |   -> Luck 2: 17.11%
+      |   -> Luck 3: 17.32%
+      |   -> Luck 4: 17.53%
+      | Chance per roll: 16.67%
       |   -> luck: max(0; 60 + floor(2 × luck)) ÷ (max(0; 60 + floor(2 × luck)) + 80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 16.43%
       |   -> Luck 1: 16.89%
@@ -134,6 +185,15 @@ ali:loot_table
       |   -> Fortune II: 5 to 19  ~9 to 15 (9%)
       |   -> Fortune III: 5 to 21  ~11 to 15 (9%)
       |   [chart 0..10 5-15 base=true modes=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..12 5-17 base=false modes=[false, false, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false] heights=0.7200,0.9800,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.2800,0.0200,0.0000,0.0000,0.0000,0.0000 | 0..14 5-19 base=false modes=[false, false, false, false, true, true, true, true, true, true, true, false, false, false, false, false, false] heights=0.5184,0.8928,0.9892,0.9996,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.4816,0.1072,0.0108,0.0004,0.0000,0.0000 | 0..16 5-21 base=false modes=[false, false, false, false, false, false, true, true, true, true, true, false, false, false, false, false, false] heights=0.3732,0.7776,0.9547,0.9948,0.9997,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.6268,0.2224,0.0453,0.0052,0.0003,0.0000]
+      | Average: 1.67
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 1.69
+      |   -> Luck 2: 1.71
+      |   -> Luck 3: 1.73
+      |   -> Luck 4: 1.75
+      |   -> Fortune I: 1.72
+      |   -> Fortune II: 1.77
+      |   -> Fortune III: 1.82
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -159,6 +219,12 @@ ali:loot_table
     ali:item minecraft:diamond x1-6
       | Quality: 3
       | Chance: 16.67%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 17.17%
+      |   -> Luck 2: 17.65%
+      |   -> Luck 3: 18.11%
+      |   -> Luck 4: 18.56%
+      | Chance per roll: 16.67%
       |   -> luck: max(0; 60 + floor(3 × luck)) ÷ (max(0; 60 + floor(3 × luck)) + 80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(luck)) + max(0; 60 + floor(2 × luck)))
       |   -> Bad Luck: 16.15%
       |   -> Luck 1: 17.17%
@@ -171,6 +237,15 @@ ali:loot_table
       |   -> Fortune II: 1 to 5  ~3 (33%)
       |   -> Fortune III: 1 to 6  ~3 (33%)
       |   [chart 0..2 1-3 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false, false, false] heights=0.9000,1.0000,1.0000,0.1000,0.0000,0.0000 | 0..4 1-5 base=false modes=[false, false, true, false, false, false] heights=0.8100,0.9900,1.0000,0.1900,0.0100,0.0000 | 0..5 1-6 base=false modes=[false, false, true, false, false, false] heights=0.7290,0.9720,0.9990,0.2710,0.0280,0.0010]
+      | Average: 0.33
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.34
+      |   -> Luck 2: 0.35
+      |   -> Luck 3: 0.36
+      |   -> Luck 4: 0.37
+      |   -> Fortune I: 0.35
+      |   -> Fortune II: 0.37
+      |   -> Fortune III: 0.38
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -200,6 +275,12 @@ ali:loot_table
     ali:item minecraft:deepslate_gold_ore x1-3
       | Quality: 1
       | Chance: 27.78%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 27.52%
+      |   -> Luck 2: 27.27%
+      |   -> Luck 3: 27.03%
+      |   -> Luck 4: 26.8%
+      | Chance per roll: 27.78%
       |   -> luck: max(0; 100 + floor(luck)) ÷ (max(0; 100 + floor(luck)) + 80 + max(0; 60 + floor(luck)) + max(0; 60 + floor(2 × luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 28.05%
       |   -> Luck 1: 27.52%
@@ -207,6 +288,12 @@ ali:loot_table
       |   -> Luck 3: 27.03%
       |   -> Luck 4: 26.8%
       | Count: max(0; U[1; 3])
+      | Average: 0.56
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.55
+      |   -> Luck 2: 0.55
+      |   -> Luck 3: 0.54
+      |   -> Luck 4: 0.54
       | ----- Predicates -----
       | Match Tool:
       |   -> Components:
@@ -220,6 +307,12 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:deepslate_iron_ore x1-3
       | Chance: 22.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 21.8%
+      |   -> Luck 2: 21.39%
+      |   -> Luck 3: 21%
+      |   -> Luck 4: 20.62%
+      | Chance per roll: 22.22%
       |   -> luck: 80 ÷ (80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(luck)) + max(0; 60 + floor(2 × luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 22.66%
       |   -> Luck 1: 21.8%
@@ -227,6 +320,12 @@ ali:loot_table
       |   -> Luck 3: 21%
       |   -> Luck 4: 20.62%
       | Count: max(0; U[1; 3])
+      | Average: 0.44
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.44
+      |   -> Luck 2: 0.43
+      |   -> Luck 3: 0.42
+      |   -> Luck 4: 0.41
       | ----- Predicates -----
       | Match Tool:
       |   -> Components:
@@ -241,6 +340,12 @@ ali:loot_table
     ali:item minecraft:deepslate_redstone_ore x2-5
       | Quality: 1
       | Chance: 16.67%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 16.62%
+      |   -> Luck 2: 16.58%
+      |   -> Luck 3: 16.54%
+      |   -> Luck 4: 16.49%
+      | Chance per roll: 16.67%
       |   -> luck: max(0; 60 + floor(luck)) ÷ (max(0; 60 + floor(luck)) + 80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(2 × luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 16.71%
       |   -> Luck 1: 16.62%
@@ -248,6 +353,12 @@ ali:loot_table
       |   -> Luck 3: 16.54%
       |   -> Luck 4: 16.49%
       | Count: max(0; U[2; 5])
+      | Average: 0.58
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.58
+      |   -> Luck 2: 0.58
+      |   -> Luck 3: 0.58
+      |   -> Luck 4: 0.58
       | ----- Predicates -----
       | Match Tool:
       |   -> Components:
@@ -262,6 +373,12 @@ ali:loot_table
     ali:item minecraft:deepslate_lapis_ore x3-8
       | Quality: 2
       | Chance: 16.67%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 16.89%
+      |   -> Luck 2: 17.11%
+      |   -> Luck 3: 17.32%
+      |   -> Luck 4: 17.53%
+      | Chance per roll: 16.67%
       |   -> luck: max(0; 60 + floor(2 × luck)) ÷ (max(0; 60 + floor(2 × luck)) + 80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(luck)) + max(0; 60 + floor(3 × luck)))
       |   -> Bad Luck: 16.43%
       |   -> Luck 1: 16.89%
@@ -269,6 +386,12 @@ ali:loot_table
       |   -> Luck 3: 17.32%
       |   -> Luck 4: 17.53%
       | Count: max(0; U[3; 8])
+      | Average: 0.92
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.93
+      |   -> Luck 2: 0.94
+      |   -> Luck 3: 0.95
+      |   -> Luck 4: 0.96
       | ----- Predicates -----
       | Match Tool:
       |   -> Components:
@@ -283,6 +406,12 @@ ali:loot_table
     ali:item minecraft:deepslate_diamond_ore x1-2
       | Quality: 3
       | Chance: 16.67%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 17.17%
+      |   -> Luck 2: 17.65%
+      |   -> Luck 3: 18.11%
+      |   -> Luck 4: 18.56%
+      | Chance per roll: 16.67%
       |   -> luck: max(0; 60 + floor(3 × luck)) ÷ (max(0; 60 + floor(3 × luck)) + 80 + max(0; 100 + floor(luck)) + max(0; 60 + floor(luck)) + max(0; 60 + floor(2 × luck)))
       |   -> Bad Luck: 16.15%
       |   -> Luck 1: 17.17%
@@ -290,6 +419,12 @@ ali:loot_table
       |   -> Luck 3: 18.11%
       |   -> Luck 4: 18.56%
       | Count: max(0; U[1; 2])
+      | Average: 0.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.26
+      |   -> Luck 2: 0.26
+      |   -> Luck 3: 0.27
+      |   -> Luck 4: 0.28
       | ----- Predicates -----
       | Match Tool:
       |   -> Components:
@@ -328,6 +463,11 @@ ali:loot_table
       |   -> Fortune II: 2 to 12  ~4 to 10 (11%)
       |   -> Fortune III: 2 to 13  ~5 to 10 (11%)
       |   [chart 0..8 2-10 base=true modes=[false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..9 2-11 base=false modes=[false, true, true, true, true, true, true, true, true, false, false, false] heights=0.9000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.1000,0.0000,0.0000 | 0..10 2-12 base=false modes=[false, false, true, true, true, true, true, true, true, false, false, false] heights=0.8100,0.9900,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.1900,0.0100,0.0000 | 0..11 2-13 base=false modes=[false, false, false, true, true, true, true, true, true, false, false, false] heights=0.7290,0.9720,0.9990,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.2710,0.0280,0.0010]
+      | Average: 0.9
+      |   -> Fortune LVL: 0.15 × (6 + LVL × 0.1)
+      |   -> Fortune I: 0.92
+      |   -> Fortune II: 0.93
+      |   -> Fortune III: 0.95
       | ----- Predicates -----
       | All Of:
       |   -> Location Check:
@@ -358,6 +498,11 @@ ali:loot_table
       |   -> Fortune II: 1 to 5  ~3 (33%)
       |   -> Fortune III: 1 to 6  ~3 (33%)
       |   [chart 0..2 1-3 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false, false, false] heights=0.9200,1.0000,1.0000,0.0800,0.0000,0.0000 | 0..4 1-5 base=false modes=[false, false, true, false, false, false] heights=0.8464,0.9936,1.0000,0.1536,0.0064,0.0000 | 0..5 1-6 base=false modes=[false, false, true, false, false, false] heights=0.7787,0.9818,0.9995,0.2213,0.0182,0.0005]
+      | Average: 0.3
+      |   -> Fortune LVL: 0.15 × (2 + LVL × 0.08)
+      |   -> Fortune I: 0.31
+      |   -> Fortune II: 0.32
+      |   -> Fortune III: 0.34
       | ----- Predicates -----
       | All Of:
       |   -> Location Check:
@@ -401,6 +546,7 @@ ali:loot_table
     ali:item minecraft:deepslate_redstone_ore x2-4
       | Chance: 15%
       | Count: max(0; U[2; 4])
+      | Average: 0.45
       | ----- Predicates -----
       | All Of:
       |   -> Location Check:
@@ -420,6 +566,7 @@ ali:loot_table
     ali:item minecraft:deepslate_diamond_ore x1-2
       | Chance: 15%
       | Count: max(0; U[1; 2])
+      | Average: 0.23
       | ----- Predicates -----
       | All Of:
       |   -> Location Check:
