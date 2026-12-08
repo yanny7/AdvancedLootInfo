@@ -4,17 +4,21 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 8
     ali:item minecraft:coal x1-4
-      | Chance: 32.26%
+      | Chance: 81.01%
       | Count: 1 to 4
+      | Average: 4.03
     ali:item minecraft:gold_nugget x1-3
-      | Chance: 32.26%
+      | Chance: 81.01%
       | Count: 1 to 3
+      | Average: 3.23
     ali:item minecraft:wheat x2-3
-      | Chance: 32.26%
+      | Chance: 81.01%
       | Count: 2 to 3
+      | Average: 4.03
     ali:item minecraft:emerald x1
-      | Chance: 3.23%
+      | Chance: 14.94%
       | Count: 1
+      | Average: 0.16
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -66,7 +70,19 @@ ali:loot_table
     |   -> Luck 4: 0 to 1  ~0 (80%)
     |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500]
     ali:item spell_engine:spell_scroll x1
+      | Chance: 20%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 20%
+      |   -> Luck 2: 20%
+      |   -> Luck 3: 20%
+      |   -> Luck 4: 20%
       | Count: 1
+      | Average: 0.2
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.2
+      |   -> Luck 2: 0.2
+      |   -> Luck 3: 0.2
+      |   -> Luck 4: 0.2
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: 2 to 3

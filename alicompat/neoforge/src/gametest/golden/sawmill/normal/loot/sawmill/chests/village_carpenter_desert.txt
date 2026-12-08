@@ -4,31 +4,41 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 5
     ali:item minecraft:torch x4-12
-      | Chance: 31.25%
+      | Chance: 62.76%
       | Count: 4 to 12
+      | Average: 7.5
     ali:item minecraft:emerald x1
-      | Chance: 31.25%
+      | Chance: 62.76%
       | Count: 1
+      | Average: 0.94
     ali:item minecraft:cactus x3-6
-      | Chance: 6.25%
+      | Chance: 17.26%
       | Count: 3 to 6
+      | Average: 0.84
     ali:item minecraft:stripped_jungle_wood x4-6
-      | Chance: 6.25%
+      | Chance: 17.26%
       | Count: 4 to 6
+      | Average: 0.94
     ali:item minecraft:jungle_planks x2-4
-      | Chance: 6.25%
+      | Chance: 17.26%
       | Count: 2 to 4
+      | Average: 0.56
     ali:item minecraft:stick x2-9
-      | Chance: 6.25%
+      | Chance: 17.26%
       | Count: 2 to 9
+      | Average: 1.03
     ali:item minecraft:jungle_chest_boat x1
-      | Chance: 6.25%
+      | Chance: 17.26%
       | Count: 1
+      | Average: 0.19
     ali:item minecraft:dead_bush x1-3
-      | Chance: 6.25%
+      | Chance: 17.26%
       | Count: 1 to 3
+      | Average: 0.38
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 1
     ali:item minecraft:iron_axe x1
+      | Chance: 50%
       | Count: 1
+      | Average: 0.5

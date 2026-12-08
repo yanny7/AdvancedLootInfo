@@ -6,9 +6,11 @@ ali:loot_table
     ali:item minecraft:emerald x2-8
       | Chance: 13.89%
       | Count: 2 to 8
+      | Average: 0.69
     ali:item minecraft:amethyst_shard x4-16
       | Chance: 11.11%
       | Count: 4 to 16
+      | Average: 1.11
     ali:item minecraft:iron_helmet x1 {Damage:0}
       | Chance: 9.26%
       | Count: 1
@@ -36,21 +38,27 @@ ali:loot_table
     ali:item minecraft:raw_iron x3-8
       | Chance: 9.26%
       | Count: 3 to 8
+      | Average: 0.51
     ali:item minecraft:raw_copper x3-8
       | Chance: 9.26%
       | Count: 3 to 8
+      | Average: 0.51
     ali:item minecraft:raw_gold x3-8
       | Chance: 9.26%
       | Count: 3 to 8
+      | Average: 0.51
     ali:item minecraft:lapis_lazuli x4-12
       | Chance: 9.26%
       | Count: 4 to 12
+      | Average: 0.74
     ali:item supplementaries:bomb x2-5
       | Chance: 6.48%
       | Count: 2 to 5
+      | Average: 0.23
     ali:item minecraft:diamond x1-4
       | Chance: 4.63%
       | Count: 1 to 4
+      | Average: 0.12
     ali:item minecraft:bundle x1
       | Chance: 4.63%
       | Count: 1

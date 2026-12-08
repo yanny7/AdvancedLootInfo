@@ -4,14 +4,17 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 10
     ali:item minecraft:snowball x2-6
-      | Chance: 44.44%
+      | Chance: 96.99%
       | Count: 2 to 6
+      | Average: 12.44
     ali:item minecraft:packed_ice x2-6
-      | Chance: 22.22%
+      | Chance: 80.53%
       | Count: 2 to 6
+      | Average: 6.22
     ali:item minecraft:suspicious_stew x2-6
-      | Chance: 11.11%
+      | Chance: 54.93%
       | Count: 2 to 6
+      | Average: 3.11
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Night Vision
@@ -19,11 +22,13 @@ ali:loot_table
       |   -> Blindness
       |     -> Duration: 5 to 7
     ali:item minecraft:golden_carrot x1-10
-      | Chance: 11.11%
+      | Chance: 54.93%
       | Count: 1 to 10
+      | Average: 4.28
     ali:item minecraft:baked_potato x1-10
-      | Chance: 11.11%
+      | Chance: 54.93%
       | Count: 1 to 10
+      | Average: 4.28
   ali:empty
     | Chance: 35%
     | Count: 1

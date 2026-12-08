@@ -16,6 +16,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item hybrid_aquatic:uni x0-3
       | Count: max(0; U[0; 3])
+      | Average: 1.5
       | ----- Modifiers -----
       | Looting Enchant:
       |   -> Value: U[0; 1)

@@ -4,31 +4,39 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:red_mushroom x1-4
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 4
+      | Average: 1.43
     ali:item minecraft:brown_mushroom x1-4
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 4
+      | Average: 1.43
     ali:item minecraft:wheat_seeds x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 6
+      | Average: 2
     ali:item minecraft:carrot x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 6
+      | Average: 2
     ali:item minecraft:potato x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 6
+      | Average: 2
     ali:item minecraft:melon_seeds x1-6
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 6
+      | Average: 2
     ali:item minecraft:bone_meal x1-12
-      | Chance: 14.29%
+      | Chance: 46.02%
       | Count: 1 to 12
+      | Average: 3.71
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:uberous_soil x1-6
       | Count: 1 to 6
+      | Average: 7
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

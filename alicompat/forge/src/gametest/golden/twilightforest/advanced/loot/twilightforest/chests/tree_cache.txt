@@ -4,157 +4,204 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:poisonous_potato x1-2
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: max(0; U[1; 2])
+      | Average: 0.72
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:wheat x1-6
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: max(0; U[1; 6])
+      | Average: 1.68
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:potato x1-6
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: max(0; U[1; 6])
+      | Average: 1.68
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:carrot x1-6
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: max(0; U[1; 6])
+      | Average: 1.68
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:melon_slice x1-6
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: max(0; U[1; 6])
+      | Average: 1.68
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:melon_seeds x1-5
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: max(0; U[1; 5])
+      | Average: 1.44
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:water_bucket x1
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: 1
+      | Average: 0.48
     ali:item minecraft:milk_bucket x1
-      | Chance: 12%
+      | Chance: 40.03%
+      | Chance per roll: 12%
       | Count: 1
+      | Average: 0.48
     ali:reference
       | Selects all entries
-      | Chance: 4%
+      | Chance: 15.07%
+      | Chance per roll: 4%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:poppy x1-4
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 4])
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:dandelion x1-4
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 4])
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:feather x1-3
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 3])
+            | Average: 0.032
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:wheat_seeds x1-2
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.024
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:flint x1-2
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.024
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:cactus x1-2
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.024
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:sugar_cane x1-4
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 4])
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:sand x1-4
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: max(0; U[1; 4])
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:flower_pot x1
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: 1
+            | Average: 0.016
           ali:item minecraft:bone_meal x1
-            | Chance: 0.4%
+            | Chance: 1.59%
+            | Chance per roll: 0.4%
             | Count: 1
+            | Average: 0.016
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:twilight_oak_sapling x1-4
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item twilightforest:canopy_sapling x1-4
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item twilightforest:mangrove_sapling x1-4
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item twilightforest:darkwood_sapling x1-4
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item twilightforest:firefly x1-12
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 12])
+      | Average: 2.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -165,6 +212,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_pie x1-12
       | Chance: 16.67%
       | Count: max(0; U[1; 12])
+      | Average: 1.08
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -172,6 +220,7 @@ ali:loot_table
     ali:item minecraft:apple x1-12
       | Chance: 16.67%
       | Count: max(0; U[1; 12])
+      | Average: 1.08
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12

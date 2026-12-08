@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:snowball x4-8
       | Chance: 20.69%
       | Count: max(0; U[4; 8])
+      | Average: 1.24
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -13,6 +14,7 @@ ali:loot_table
     ali:item minecraft:fire_charge x4-8
       | Chance: 20.69%
       | Count: max(0; U[4; 8])
+      | Average: 1.24
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -27,6 +29,7 @@ ali:loot_table
     ali:item minecraft:arrow x4-8
       | Chance: 13.79%
       | Count: max(0; U[4; 8])
+      | Average: 0.83
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -34,6 +37,7 @@ ali:loot_table
     ali:item minecraft:egg x4-8
       | Chance: 6.9%
       | Count: max(0; U[4; 8])
+      | Average: 0.41
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -41,6 +45,7 @@ ali:loot_table
     ali:item minecraft:splash_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Slowness
@@ -50,6 +55,7 @@ ali:loot_table
     ali:item minecraft:splash_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Poison
@@ -59,6 +65,7 @@ ali:loot_table
     ali:item minecraft:splash_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Weakness
@@ -68,6 +75,7 @@ ali:loot_table
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Slowness
@@ -77,6 +85,7 @@ ali:loot_table
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Poison
@@ -86,6 +95,7 @@ ali:loot_table
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Weakness
@@ -95,6 +105,7 @@ ali:loot_table
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
       | Chance: 3.45%
       | Count: max(0; U[2; 5])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing

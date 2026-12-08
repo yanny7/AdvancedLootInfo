@@ -4,31 +4,37 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:bone x4-16
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 4 to 16
+      | Average: 4.29
     ali:item minecraft:clay_ball x6-12
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 6 to 12
+      | Average: 3.86
     ali:item minecraft:string x3-8
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 3 to 8
+      | Average: 2.36
     ali:item minecraft:torch x9-24
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 9 to 24
+      | Average: 7.07
     ali:item minecraft:candle x2-5
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 2 to 5
+      | Average: 1.5
     ali:reference
       | Selects all entries
-      | Chance: 10.71%
+      | Chance: 36.45%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:suspicious_stew x1
-            | Chance: 10.71%
+            | Chance: 36.45%
             | Count: 1
+            | Average: 0.43
             | ----- Modifiers -----
             | Set Stew Effect:
             |   -> Jump Boost
@@ -44,108 +50,134 @@ ali:loot_table
             |   -> Wither
             |     -> Duration: 6 to 10
     ali:item minecraft:gold_nugget x3-9
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 3 to 9
+      | Average: 2.57
     ali:item minecraft:iron_nugget x6-20
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 6 to 20
+      | Average: 5.57
     ali:item minecraft:bread x2-6
-      | Chance: 10.71%
+      | Chance: 36.45%
       | Count: 2 to 6
+      | Average: 1.71
     ali:reference
       | Selects all entries
-      | Chance: 3.57%
+      | Chance: 13.54%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:poppy x1-4
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 4
+            | Average: 0.036
           ali:item minecraft:dandelion x1-4
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 4
+            | Average: 0.036
           ali:item minecraft:feather x1-3
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 3
+            | Average: 0.029
           ali:item minecraft:wheat_seeds x1-2
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 2
+            | Average: 0.021
           ali:item minecraft:flint x1-2
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 2
+            | Average: 0.021
           ali:item minecraft:cactus x1-2
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 2
+            | Average: 0.021
           ali:item minecraft:sugar_cane x1-4
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 4
+            | Average: 0.036
           ali:item minecraft:sand x1-4
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1 to 4
+            | Average: 0.036
           ali:item minecraft:flower_pot x1
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1
+            | Average: 0.014
           ali:item minecraft:bone_meal x1
-            | Chance: 0.36%
+            | Chance: 1.42%
             | Count: 1
+            | Average: 0.014
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:transformation_powder x1-3
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1 to 3
+      | Average: 0.31
     ali:item twilightforest:magic_map x1
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1
+      | Average: 0.15
     ali:item twilightforest:firefly x3-9
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 3 to 9
+      | Average: 0.92
     ali:item twilightforest:exanimate_essence x1-3
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1 to 3
+      | Average: 0.31
     ali:item twilightforest:brittle_potion_flask x3-5
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 3 to 5
+      | Average: 0.62
     ali:item minecraft:amethyst_shard x4-13
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 4 to 13
+      | Average: 1.31
     ali:item minecraft:ender_pearl x1-3
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1 to 3
+      | Average: 0.31
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Regeneration
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Strength
     ali:item minecraft:golden_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
       |     -> Tag: minecraft:on_random_loot
       |   -> Only Compatible: True
     ali:item minecraft:ender_pearl x1-3
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1 to 3
+      | Average: 0.31
     ali:item minecraft:enchanted_book x1
-      | Chance: 7.69%
+      | Chance: 14.79%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 30
@@ -160,6 +192,7 @@ ali:loot_table
     ali:item twilightforest:liveroot x3-5
       | Chance: 10%
       | Count: 3 to 5
+      | Average: 0.4
     ali:item minecraft:diamond x1
       | Chance: 10%
       | Count: 1
@@ -169,6 +202,7 @@ ali:loot_table
     ali:item minecraft:obsidian x1-4
       | Chance: 10%
       | Count: 1 to 4
+      | Average: 0.25
     ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 10%
       | Count: 1

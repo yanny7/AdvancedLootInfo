@@ -156,6 +156,15 @@ ali:loot_table
       |           -> Bamboo Jungle
       |   -> otherwise 1%
       | Count: 10
+      | Average:
+      |   -> 0.091
+      |     -> Location Check:
+      |       -> Location:
+      |         -> Biomes:
+      |           -> Jungle
+      |           -> Sparse Jungle
+      |           -> Bamboo Jungle
+      |   -> otherwise 0.1
   ali:item minecraft:nautilus_shell x1
     | Count: 1
   ali:item minecraft:diamond x1

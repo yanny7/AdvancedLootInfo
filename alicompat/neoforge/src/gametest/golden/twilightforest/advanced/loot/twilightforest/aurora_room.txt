@@ -4,36 +4,46 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item twilightforest:maze_wafer x1-12
-      | Chance: 20%
+      | Chance: 59.04%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 12])
+      | Average: 5.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
       |   -> Add: False
     ali:item twilightforest:ice_bomb x1-4
-      | Chance: 20%
+      | Chance: 59.04%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item twilightforest:firefly x1-5
-      | Chance: 20%
+      | Chance: 59.04%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 5])
+      | Average: 2.4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:ice x1-4
-      | Chance: 20%
+      | Chance: 59.04%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:packed_ice x1-4
-      | Chance: 20%
+      | Chance: 59.04%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -42,33 +52,49 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:arctic_fur x1-6
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: max(0; U[1; 6])
+      | Average: 0.88
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item twilightforest:arctic_helmet x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:arctic_chestplate x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:arctic_leggings x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:arctic_boots x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:knightmetal_chestplate x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:knightmetal_sword x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:charm_of_life_1 x1
-      | Chance: 12.5%
+      | Chance: 23.44%
+      | Chance per roll: 12.5%
       | Count: 1
+      | Average: 0.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

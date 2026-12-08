@@ -4,35 +4,45 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 6
     ali:item minecraft:honeycomb x1-3
-      | Chance: 33.33%
+      | Chance: 86.1%
       | Count: 1 to 3
+      | Average: 3.33
     ali:item the_bumblezone:carvable_wax x2-4
-      | Chance: 16.67%
+      | Chance: 59.37%
       | Count: 2 to 4
+      | Average: 2.5
     ali:item minecraft:rabbit_foot x2-4
-      | Chance: 11.11%
+      | Chance: 44.25%
       | Count: 2 to 4
+      | Average: 1.67
     ali:item minecraft:red_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:orange_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:yellow_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:lime_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:cyan_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:blue_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:purple_dye x1-4
-      | Chance: 5.56%
+      | Chance: 24.78%
       | Count: 1 to 4
+      | Average: 0.69
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

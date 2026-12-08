@@ -10,25 +10,31 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5
     ali:item minecraft:bone x3-5
-      | Chance: 33.33%
+      | Chance: 86.83%
       | Count: 3 to 5
+      | Average: 6.67
     ali:item minecraft:cobweb x1
-      | Chance: 33.33%
+      | Chance: 86.83%
       | Count: 1
+      | Average: 1.67
     ali:item minecraft:gold_ingot x2-5
-      | Chance: 20%
+      | Chance: 67.23%
       | Count: 2 to 5
+      | Average: 3.5
     ali:item minecraft:diamond x1
-      | Chance: 6.67%
+      | Chance: 29.18%
       | Count: 1
+      | Average: 0.33
     ali:item minecraft:emerald x1-3
-      | Chance: 6.67%
+      | Chance: 29.18%
       | Count: 1 to 3
+      | Average: 0.67
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 2
     ali:item irons_spellbooks:scroll x1
       | Count: 1
+      | Average: 1.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0 to 0.5
@@ -39,15 +45,17 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x5-16
       | Count: 5 to 16
+      | Average: 10.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:empty
       | Drops nothing
-      | Chance: 36.84%
+      | Chance: 60.11%
     ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 10.53%
+      | Chance: 19.94%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.2 to 0.75
@@ -58,8 +66,9 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.2 to 0.75
@@ -70,72 +79,81 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_sword x1
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.2 to 0.75
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 5.26%
+      | Chance: 10.25%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 20

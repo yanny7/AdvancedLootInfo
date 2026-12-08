@@ -6,18 +6,22 @@ ali:loot_table
     ali:item minecraft:emerald x4-10
       | Chance: 33.33%
       | Count: 4 to 10
+      | Average: 2.33
     ali:item minecraft:wind_charge x8-12
       | Chance: 26.67%
       | Count: 8 to 12
+      | Average: 2.67
     ali:item minecraft:tipped_arrow x4-12 {"minecraft:potion_contents":{potion:"minecraft:strong_slowness"}}
       | Chance: 20%
       | Count: 4 to 12
+      | Average: 1.6
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Slowness
     ali:item minecraft:diamond x2-3
       | Chance: 13.33%
       | Count: 2 to 3
+      | Average: 0.33
     ali:item minecraft:ominous_bottle x1
       | Chance: 6.67%
       | Count: 1

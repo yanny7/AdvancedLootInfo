@@ -4,35 +4,46 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 5
     ali:item deeperdarker:sculk_stone x1-6
-      | Chance: 15.24%
+      | Chance: 47.91%
       | Count: 1 to 6
+      | Average: 2.13
     ali:item minecraft:cobblestone x2-8
-      | Chance: 15.24%
+      | Chance: 47.91%
       | Count: 2 to 8
+      | Average: 3.05
     ali:item deeperdarker:echo_log x2-8
-      | Chance: 12.38%
+      | Chance: 40.72%
       | Count: 2 to 8
+      | Average: 2.48
     ali:item minecraft:amethyst_shard x3-6
-      | Chance: 10.48%
+      | Chance: 35.51%
       | Count: 3 to 6
+      | Average: 1.89
     ali:item minecraft:redstone x3-6
-      | Chance: 9.52%
+      | Chance: 32.77%
       | Count: 3 to 6
+      | Average: 1.71
     ali:item minecraft:lapis_lazuli x1-8
-      | Chance: 9.52%
+      | Chance: 32.77%
       | Count: 1 to 8
+      | Average: 1.71
     ali:item minecraft:raw_iron x1-10
-      | Chance: 7.62%
+      | Chance: 27.01%
       | Count: 1 to 10
+      | Average: 1.68
     ali:item minecraft:raw_copper x1-10
-      | Chance: 7.62%
+      | Chance: 27.01%
       | Count: 1 to 10
+      | Average: 1.68
     ali:item minecraft:raw_gold x1-10
-      | Chance: 6.67%
+      | Chance: 24%
       | Count: 1 to 10
+      | Average: 1.47
     ali:item minecraft:emerald x1-4
-      | Chance: 2.86%
+      | Chance: 10.92%
       | Count: 1 to 4
+      | Average: 0.29
     ali:item minecraft:diamond x1-4
-      | Chance: 2.86%
+      | Chance: 10.92%
       | Count: 1 to 4
+      | Average: 0.29

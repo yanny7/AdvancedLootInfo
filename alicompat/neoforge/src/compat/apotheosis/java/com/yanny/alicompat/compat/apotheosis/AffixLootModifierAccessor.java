@@ -5,6 +5,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Modification;
@@ -63,21 +64,21 @@ public class AffixLootModifierAccessor extends BaseAccessor<AffixLootModifier> i
             return Collections.emptyList();
         }
 
-        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.left(ApotheosisUtils.firstEntryStack(entry.entries())), (chance, each) -> getNode(utils, conditions, entry, chance));
+        LootModel.Leaf leaf = new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(1), 1, Either.left(ApotheosisUtils.firstEntryStack(entry.entries())), LootCount.of(NumberExpr.constant(1)), (chance) -> getNode(utils, conditions, entry, chance));
         LootModel.Table table = new LootModel.Table(List.of(new LootModel.Pool(Prob.ALWAYS, List.of(leaf), List::getFirst)), List::getFirst);
 
         return Collections.singletonList(new Modification.Add(Prob.and(List.of(NodeUtils.getProbability(utils, conditions), Prob.constant(entry.chance()))), table));
     }
 
     @NotNull
-    private static IDataNode getNode(IServerUtils utils, List<LootItemCondition> conditions, AffixLootModifier.AffixTableEntry entry, LootCount chance) {
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(NumberExpr.constant(1)), NodeUtils.getCountLimit(ApotheosisUtils.firstEntryStack(entry.entries())), Collections.emptyList(), conditions);
+    private static IDataNode getNode(IServerUtils utils, List<LootItemCondition> conditions, AffixLootModifier.AffixTableEntry entry, LootChance chance) {
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(NumberExpr.constant(1)), Collections.emptyList(), conditions);
 
         tooltip.add(TooltipBuilder.keyOnly(ApotheosisLang.Conditions.REQUIRES_PLAYER));
         tooltip.add(utils.getValueTooltip(utils, entry.rarities()).build(ApotheosisLang.Branch.RARITY));
         tooltip.add(utils.getValueTooltip(utils, entry.entries()).build(Lang.Branch.ENTRIES));
 
-        return new ItemNode(NodeUtils.toFloat(chance.value()), NumberExpr.constant(1), ApotheosisUtils.firstEntryStack(entry.entries()), tooltip.build(), Collections.emptyList(), conditions);
+        return new ItemNode(NodeUtils.toFloat(chance.chance().value()), NumberExpr.constant(1), ApotheosisUtils.firstEntryStack(entry.entries()), tooltip.build(), Collections.emptyList(), conditions);
     }
 
     @Nullable

@@ -4,37 +4,45 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:cake x1-4
-      | Chance: 23.26%
+      | Chance: 39.72%
       | Count: 1 to 4
+      | Average: 1.16
     ali:item minecraft:amethyst_shard x8-20
-      | Chance: 23.26%
+      | Chance: 39.72%
       | Count: 8 to 20
+      | Average: 6.51
     ali:item minecraft:iron_block x1-2
-      | Chance: 23.26%
+      | Chance: 39.72%
       | Count: 1 to 2
+      | Average: 0.7
     ali:item minecraft:diamond x1-2
-      | Chance: 11.63%
+      | Chance: 21.51%
       | Count: 1 to 2
+      | Average: 0.35
     ali:item minecraft:emerald_block x1-3
-      | Chance: 5.81%
+      | Chance: 11.18%
       | Count: 1 to 3
+      | Average: 0.23
     ali:item minecraft:diamond_axe x1
-      | Chance: 5.81%
+      | Chance: 11.18%
       | Count: 1
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 10% to 50%
       |   -> Add: False
     ali:item minecraft:diamond_pickaxe x1
-      | Chance: 5.81%
+      | Chance: 11.18%
       | Count: 1
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 10% to 50%
       |   -> Add: False
     ali:item minecraft:diamond_block x1
-      | Chance: 1.16%
+      | Chance: 2.31%
       | Count: 1
+      | Average: 0.023
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

@@ -6,24 +6,30 @@ ali:loot_table
     ali:item minecraft:arrow x2-8
       | Chance: 16%
       | Count: 2 to 8
+      | Average: 0.8
     ali:item minecraft:tipped_arrow x2-8 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 16%
       | Count: 2 to 8
+      | Average: 0.8
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Poison
     ali:item minecraft:emerald x2-4
       | Chance: 16%
       | Count: 2 to 4
+      | Average: 0.48
     ali:item minecraft:wind_charge x1-3
       | Chance: 12%
       | Count: 1 to 3
+      | Average: 0.24
     ali:item minecraft:iron_ingot x1-4
       | Chance: 12%
       | Count: 1 to 4
+      | Average: 0.3
     ali:item minecraft:honey_bottle x1-2
       | Chance: 12%
       | Count: 1 to 2
+      | Average: 0.18
     ali:item minecraft:ominous_bottle x1
       | Chance: 8%
       | Count: 1
@@ -33,9 +39,11 @@ ali:loot_table
     ali:item minecraft:wind_charge x4-12
       | Chance: 4%
       | Count: 4 to 12
+      | Average: 0.32
     ali:item minecraft:diamond x1-2
       | Chance: 4%
       | Count: 1 to 2
+      | Average: 0.06
   ali:item deeperdarker:resonarium_upgrade_smithing_template x1
     | Chance: 28.28%
     | Count: 1

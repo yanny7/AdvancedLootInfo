@@ -6,25 +6,30 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:wooden_axe x1
-        | Chance: 18.06%
+        | Chance: 38.91%
         | Count: 1
+        | Average: 0.45
       ali:item minecraft:wooden_axe x1
-        | Chance: 9.72%
+        | Chance: 22.46%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:item minecraft:honeycomb x2-8
-      | Chance: 27.78%
+      | Chance: 55.08%
       | Count: 2 to 8
+      | Average: 3.47
     ali:item minecraft:arrow x5-10
-      | Chance: 27.78%
+      | Chance: 55.08%
       | Count: 5 to 10
+      | Average: 5.21
     ali:item minecraft:stick x2-5
-      | Chance: 13.89%
+      | Chance: 31%
       | Count: 2 to 5
+      | Average: 1.22
     ali:item minecraft:trial_key x1
-      | Chance: 2.78%
+      | Chance: 6.79%
       | Count: 1
+      | Average: 0.069
   ali:empty
     | Chance: 35%
     | Count: 1

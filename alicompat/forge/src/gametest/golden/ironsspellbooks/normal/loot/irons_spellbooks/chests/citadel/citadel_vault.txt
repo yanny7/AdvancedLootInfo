@@ -6,6 +6,7 @@ ali:loot_table
     ali:item irons_spellbooks:ancient_knowledge_fragment x0-4
       | Count: 0 to 4  ~1 (42%)
       |   [chart 0..4 0-4 base=true modes=[false, true, false, false, false] heights=0.7500,1.0000,0.5000,0.1111,0.0093]
+      | Average: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -22,23 +23,27 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x5-16
       | Count: 5 to 16
+      | Average: 10.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 4
     ali:item irons_spellbooks:blank_rune x1
-      | Chance: 33.33%
+      | Chance: 68.72%
       | Count: 1
+      | Average: 1
     ali:item irons_spellbooks:scroll x1
-      | Chance: 25%
+      | Chance: 56.64%
       | Count: 1
+      | Average: 0.75
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.5 to 1
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:scroll x1
-      | Chance: 25%
+      | Chance: 56.64%
       | Count: 1
+      | Average: 0.75
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.5 to 1
@@ -46,8 +51,9 @@ ali:loot_table
       |     -> School: Fire
       |     -> Force: False
     ali:item irons_spellbooks:scroll x1
-      | Chance: 16.67%
+      | Chance: 41.49%
       | Count: 1
+      | Average: 0.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0 to 0.5
@@ -120,35 +126,45 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 37.5%
+            | Chance: 84.74%
             | Count: 1
+            | Average: 1.5
           ali:item irons_spellbooks:legendary_ink x1
-            | Chance: 37.5%
+            | Chance: 84.74%
             | Count: 1
+            | Average: 1.5
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 25%
+            | Chance: 68.36%
             | Count: 1
+            | Average: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:gold_ingot x4-8
-      | Chance: 27.03%
+      | Chance: 71.64%
       | Count: 4 to 8
+      | Average: 6.49
     ali:item minecraft:emerald x2-4
-      | Chance: 21.62%
+      | Chance: 62.26%
       | Count: 2 to 4
+      | Average: 2.59
     ali:item minecraft:diamond x1-2
-      | Chance: 16.22%
+      | Chance: 50.72%
       | Count: 1 to 2
+      | Average: 0.97
     ali:item irons_spellbooks:mithril_scrap x1-2
-      | Chance: 13.51%
+      | Chance: 44.05%
       | Count: 1 to 2
+      | Average: 0.81
     ali:item minecraft:netherite_scrap x1-2
-      | Chance: 8.11%
+      | Chance: 28.7%
       | Count: 1 to 2
+      | Average: 0.49
     ali:item minecraft:ancient_debris x1-3
-      | Chance: 8.11%
+      | Chance: 28.7%
       | Count: 1 to 3
+      | Average: 0.65
     ali:item minecraft:netherite_ingot x1
-      | Chance: 5.41%
+      | Chance: 19.93%
       | Count: 1
+      | Average: 0.22

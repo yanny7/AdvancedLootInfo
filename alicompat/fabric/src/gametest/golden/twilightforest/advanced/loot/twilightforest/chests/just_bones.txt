@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:bone x15
       | Chance: 24.88%
       | Count: 15
+      | Average: 3.73
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 15
@@ -13,6 +14,7 @@ ali:loot_table
     ali:item minecraft:bone x16
       | Chance: 24.88%
       | Count: 16
+      | Average: 3.98
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 16
@@ -20,6 +22,7 @@ ali:loot_table
     ali:item minecraft:bone x12-13
       | Chance: 24.88%
       | Count: max(0; U[12; 13])
+      | Average: 3.11
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 12 to 13
@@ -27,6 +30,7 @@ ali:loot_table
     ali:item minecraft:bone x13
       | Chance: 24.88%
       | Count: 13
+      | Average: 3.23
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 13
@@ -42,6 +46,7 @@ ali:loot_table
           ali:item minecraft:bone x49-50
             | Chance: 0.5%
             | Count: max(0; U[49; 50])
+            | Average: 0.25
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 49 to 50
@@ -52,6 +57,7 @@ ali:loot_table
           ali:item minecraft:bone x39
             | Chance: 0.5%
             | Count: 39
+            | Average: 0.19
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 39

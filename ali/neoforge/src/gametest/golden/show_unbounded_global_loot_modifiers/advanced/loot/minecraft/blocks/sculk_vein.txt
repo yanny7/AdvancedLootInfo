@@ -29,6 +29,38 @@ ali:loot_table
       |     -> Block: Sculk Vein
       |     -> Properties:
       |       -> east: true
+      | Average:
+      |   -> 1
+      |     -> Block State Property:
+      |       -> Block: Sculk Vein
+      |       -> Properties:
+      |         -> down: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Sculk Vein
+      |       -> Properties:
+      |         -> up: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Sculk Vein
+      |       -> Properties:
+      |         -> north: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Sculk Vein
+      |       -> Properties:
+      |         -> south: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Sculk Vein
+      |       -> Properties:
+      |         -> west: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Sculk Vein
+      |       -> Properties:
+      |         -> east: true
+      |   -> otherwise 0
       | ----- Predicates -----
       | Match Tool:
       |   -> Item Predicates:

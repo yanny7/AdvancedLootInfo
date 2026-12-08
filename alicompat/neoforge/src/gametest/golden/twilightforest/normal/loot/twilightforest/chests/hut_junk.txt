@@ -4,41 +4,52 @@ ali:loot_table
     | Selects random entry
     | Rolls: 9
     ali:item minecraft:cobweb x1-4
-      | Chance: 13.04%
+      | Chance: 71.57%
       | Count: 1 to 4
+      | Average: 2.93
     ali:item minecraft:bowl x1-3
-      | Chance: 13.04%
+      | Chance: 71.57%
       | Count: 1 to 3
+      | Average: 2.35
     ali:item minecraft:glass_bottle x2-4
-      | Chance: 13.04%
+      | Chance: 71.57%
       | Count: 2 to 4
+      | Average: 3.52
     ali:item minecraft:sand x1-4
-      | Chance: 13.04%
+      | Chance: 71.57%
       | Count: 1 to 4
+      | Average: 2.93
     ali:item minecraft:flint x1-2
-      | Chance: 13.04%
+      | Chance: 71.57%
       | Count: 1 to 2
+      | Average: 1.76
     ali:item minecraft:stick x2-8
-      | Chance: 13.04%
+      | Chance: 71.57%
       | Count: 2 to 8
+      | Average: 5.87
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:water"}}
-      | Chance: 4.35%
+      | Chance: 32.97%
       | Count: 1
+      | Average: 0.39
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Water Bottle
     ali:item minecraft:coarse_dirt x2-5
-      | Chance: 4.35%
+      | Chance: 32.97%
       | Count: 2 to 5
+      | Average: 1.37
     ali:item minecraft:paper x3-9
-      | Chance: 4.35%
+      | Chance: 32.97%
       | Count: 3 to 9
+      | Average: 2.35
     ali:item minecraft:wheat_seeds x2-5
-      | Chance: 4.35%
+      | Chance: 32.97%
       | Count: 2 to 5
+      | Average: 1.37
     ali:item minecraft:bone_meal x1
-      | Chance: 4.35%
+      | Chance: 32.97%
       | Count: 1
+      | Average: 0.39
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -79,6 +90,8 @@ ali:loot_table
     ali:item minecraft:iron_nugget x2-5
       | Chance: 5.88%
       | Count: 2 to 5
+      | Average: 0.21
     ali:item minecraft:gold_nugget x1-3
       | Chance: 5.88%
       | Count: 1 to 3
+      | Average: 0.12

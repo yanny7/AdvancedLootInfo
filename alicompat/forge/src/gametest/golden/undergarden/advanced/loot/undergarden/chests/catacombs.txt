@@ -4,36 +4,46 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 5
     ali:item undergarden:cloggrum_nugget x1-8
-      | Chance: 25%
+      | Chance: 61.55%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 8])
+      | Average: 3.94
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item undergarden:froststeel_nugget x1-8
-      | Chance: 25%
+      | Chance: 61.55%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 8])
+      | Average: 3.94
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item undergarden:slop_bowl x1
-      | Chance: 25%
-      | Count: max(0; U[1; 8])
+      | Chance: 61.55%
+      | Chance per roll: 25%
+      | Count: min(max(0; U[1; 8]); 1)
+      | Average: 0.88
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item undergarden:utheric_shard x1-4
-      | Chance: 12.5%
+      | Chance: 36.63%
+      | Chance per roll: 12.5%
       | Count: max(0; U[1; 4])
+      | Average: 1.09
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item undergarden:regalium_crystal x1-4
-      | Chance: 12.5%
+      | Chance: 36.63%
+      | Chance per roll: 12.5%
       | Count: max(0; U[1; 4])
+      | Average: 1.09
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

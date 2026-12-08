@@ -6,57 +6,68 @@ ali:loot_table
     ali:item minecraft:snowball x4-8
       | Chance: 20.69%
       | Count: 4 to 8
+      | Average: 1.24
     ali:item minecraft:fire_charge x4-8
       | Chance: 20.69%
       | Count: 4 to 8
+      | Average: 1.24
     ali:item minecraft:water_bucket x1
       | Chance: 13.79%
       | Count: 1
     ali:item minecraft:arrow x4-8
       | Chance: 13.79%
       | Count: 4 to 8
+      | Average: 0.83
     ali:item minecraft:egg x4-8
       | Chance: 6.9%
       | Count: 4 to 8
+      | Average: 0.41
     ali:item minecraft:splash_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Slowness
     ali:item minecraft:splash_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Poison
     ali:item minecraft:splash_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Weakness
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Slowness
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Poison
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Weakness
     ali:item minecraft:lingering_potion x2-5 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
       | Chance: 3.45%
       | Count: 2 to 5
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
