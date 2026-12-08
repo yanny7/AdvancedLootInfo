@@ -5,6 +5,7 @@
 - Fixed a loot category naming only unknown blocks or entities matching every block or entity
 - Fixed category icons and catalysts from other mods missing on Fabric
 - Fixed loot functions applied in reverse order
+- Fixed item counts ignoring the discard loot function
 - Fixed the fisherman's boat trade shown as selling boats instead of buying them
 - Fixed the librarian's enchanted book trade missing the book it costs
 - Fixed the looting limit capping drops killed without looting

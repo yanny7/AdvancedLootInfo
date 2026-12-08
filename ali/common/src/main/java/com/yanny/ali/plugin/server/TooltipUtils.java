@@ -95,6 +95,11 @@ public class TooltipUtils {
     }
 
     @NotNull
+    public static NumberExpr applyDiscardItem(IServerUtils ignoredUtils, DiscardItem ignoredFunction, NumberExpr ignoredCount, List<TooltipNode> ignoredConditions) {
+        return NumberExpr.constant(0);
+    }
+
+    @NotNull
     public static NumberExpr applyLootingEnchant(IServerUtils utils, EnchantedCountIncreaseFunction function, NumberExpr count, List<TooltipNode> conditions) {
         NumberExpr level = level(function.enchantment);
         NumberExpr bonus = NumberExpr.fn(NumberFunctions.ROUND, NumberExpr.mul(level, utils.convertNumber(utils, function.value, conditions)));
