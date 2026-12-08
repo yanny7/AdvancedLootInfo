@@ -6,108 +6,129 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1
-        | Chance: 3.22%
+        | Chance: 7.84%
         | Count: 1
+        | Average: 0.08
       ali:item minecraft:iron_pickaxe x1
-        | Chance: 1.73%
+        | Chance: 4.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1
-        | Chance: 3.22%
+        | Chance: 7.84%
         | Count: 1
+        | Average: 0.08
       ali:item minecraft:iron_sword x1
-        | Chance: 1.73%
+        | Chance: 4.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1
-        | Chance: 3.22%
+        | Chance: 7.84%
         | Count: 1
+        | Average: 0.08
       ali:item minecraft:iron_chestplate x1
-        | Chance: 1.73%
+        | Chance: 4.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_helmet x1
-        | Chance: 3.22%
+        | Chance: 7.84%
         | Count: 1
+        | Average: 0.08
       ali:item minecraft:iron_helmet x1
-        | Chance: 1.73%
+        | Chance: 4.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_leggings x1
-        | Chance: 3.22%
+        | Chance: 7.84%
         | Count: 1
+        | Average: 0.08
       ali:item minecraft:iron_leggings x1
-        | Chance: 1.73%
+        | Chance: 4.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_boots x1
-        | Chance: 3.22%
+        | Chance: 7.84%
         | Count: 1
+        | Average: 0.08
       ali:item minecraft:iron_boots x1
-        | Chance: 1.73%
+        | Chance: 4.27%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:item minecraft:bread x1-3
-      | Chance: 14.85%
+      | Chance: 32.88%
       | Count: 1 to 3
+      | Average: 0.74
     ali:item minecraft:apple x1-3
-      | Chance: 14.85%
+      | Chance: 32.88%
       | Count: 1 to 3
+      | Average: 0.74
     ali:item minecraft:ender_pearl x1
-      | Chance: 9.9%
+      | Chance: 22.84%
       | Count: 1
+      | Average: 0.25
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 9.9%
+      | Chance: 22.84%
       | Count: 1 to 5
+      | Average: 0.74
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 4.95%
+      | Chance: 11.89%
       | Count: 1 to 3
+      | Average: 0.25
     ali:item minecraft:redstone x4-9
-      | Chance: 4.95%
+      | Chance: 11.89%
       | Count: 4 to 9
+      | Average: 0.8
     ali:item minecraft:diamond x1-3
-      | Chance: 2.97%
+      | Chance: 7.25%
       | Count: 1 to 3
+      | Average: 0.15
     ali:item minecraft:golden_apple x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:leather x1-5
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1 to 5
+      | Average: 0.074
     ali:item minecraft:copper_horse_armor x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:music_disc_otherside x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
     ali:item minecraft:enchanted_book x1
-      | Chance: 0.99%
+      | Chance: 2.46%
       | Count: 1
+      | Average: 0.025
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

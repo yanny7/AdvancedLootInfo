@@ -14,6 +14,7 @@ ali:loot_table
             | Rolls: 5
             ali:item minecraft:red_mushroom x1
               | Count: 1
+              | Average: 5
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
@@ -30,6 +31,7 @@ ali:loot_table
             | Rolls: 5
             ali:item minecraft:brown_mushroom x1
               | Count: 1
+              | Average: 5
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity

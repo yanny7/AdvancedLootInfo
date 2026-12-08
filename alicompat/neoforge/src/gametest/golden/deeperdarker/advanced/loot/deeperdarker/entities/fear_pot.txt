@@ -4,29 +4,47 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item deeperdarker:gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:brittle_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:dark_heart_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:listener_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:snapper_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:temple_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:transmission_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:ward_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17
     ali:item deeperdarker:wayfinder_gloomsherd x1
-      | Chance: 11.11%
+      | Chance: 16.05%
+      | Chance per roll: 11.11%
       | Count: 1
+      | Average: 0.17

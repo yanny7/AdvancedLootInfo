@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:charcoal x1-3
       | Count: max(0; U[1; 3])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3

@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:emerald x4-10
       | Chance: 33.33%
       | Count: max(0; U[4; 10])
+      | Average: 2.33
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 10
@@ -13,6 +14,7 @@ ali:loot_table
     ali:item minecraft:wind_charge x8-12
       | Chance: 26.67%
       | Count: max(0; U[8; 12])
+      | Average: 2.67
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 12
@@ -20,6 +22,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x4-12 {"minecraft:potion_contents":{potion:"minecraft:strong_slowness"}}
       | Chance: 20%
       | Count: max(0; U[4; 12])
+      | Average: 1.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
@@ -29,6 +32,7 @@ ali:loot_table
     ali:item minecraft:diamond x2-3
       | Chance: 13.33%
       | Count: max(0; U[2; 3])
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3

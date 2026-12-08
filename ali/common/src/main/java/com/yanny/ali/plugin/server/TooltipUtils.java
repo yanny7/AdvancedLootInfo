@@ -4,11 +4,11 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberFunctions;
-import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import net.minecraft.core.Holder;
@@ -49,6 +49,7 @@ public class TooltipUtils {
     public static final Identifier STORAGE = Utils.modLoc("storage");
     public static final Identifier ENVIRONMENT_ATTRIBUTE = Utils.modLoc("environment_attribute");
     public static final Identifier ENCHANTMENT_LEVEL = Utils.modLoc("enchantment_level");
+    public static final Identifier MAX_STACK = Utils.modLoc("max_stack");
 
     public static ItemStack getItemStack(IServerUtils utils, ItemStack itemStack, List<LootItemFunction> functions) {
         for (LootItemFunction function : functions) {
@@ -91,6 +92,11 @@ public class TooltipUtils {
     @NotNull
     public static NumberExpr applyLimitCount(IServerUtils utils, LimitCount function, NumberExpr count, List<TooltipNode> conditions) {
         return limit(utils, count, function.limit, conditions);
+    }
+
+    @NotNull
+    public static NumberExpr applyDiscardItem(IServerUtils ignoredUtils, DiscardItem ignoredFunction, NumberExpr ignoredCount, List<TooltipNode> ignoredConditions) {
+        return NumberExpr.constant(0);
     }
 
     @NotNull
@@ -180,7 +186,13 @@ public class TooltipUtils {
     }
 
     public static int addConditionTooltip(IServerUtils utils, List<LootItemCondition> predicates, List<TooltipNode> conditions) {
-        TooltipNode condition = TooltipBuilder.array((b) -> predicates.forEach((p) -> b.add(utils.getConditionTooltip(utils, p)))).build();
+        TooltipNode condition;
+
+        if (predicates.size() == 1) {
+            condition = utils.getConditionTooltip(utils, predicates.get(0)).build();
+        } else {
+            condition = TooltipBuilder.array((b) -> predicates.forEach((p) -> b.add(utils.getConditionTooltip(utils, p)))).build();
+        }
 
         if (condition == TooltipNode.empty()) {
             return -1;
@@ -225,6 +237,11 @@ public class TooltipUtils {
     @NotNull
     public static NumberExpr.Var luck() {
         return new NumberExpr.Var(LUCK, List.of(), -1, 4);
+    }
+
+    @NotNull
+    public static NumberExpr.Var maxStack() {
+        return new NumberExpr.Var(MAX_STACK, List.of(), 1, Double.POSITIVE_INFINITY);
     }
 
     @NotNull
@@ -376,11 +393,12 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getReferenceTooltip(NestedLootTable entry, LootCount chance) {
+    public static TooltipBuilder getReferenceTooltip(NestedLootTable entry, LootChance chance) {
         return TooltipBuilder.array((b) -> {
             b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
             b.add(getQualityTooltip(entry.quality));
-            b.add(getChanceTooltip(chance));
+            b.add(getChanceTooltip(chance.chance()));
+            b.add(getPerRollTooltip(chance));
         });
     }
 
@@ -398,11 +416,12 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getDynamicTooltip(IServerUtils utils, int quality, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public static TooltipBuilder getDynamicTooltip(IServerUtils utils, int quality, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(TooltipBuilder.keyOnly(Lang.Group.DYNAMIC));
             b.add(getQualityTooltip(quality));
-            b.add(getChanceTooltip(chance));
+            b.add(getChanceTooltip(chance.chance()));
+            b.add(getPerRollTooltip(chance));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
         });
@@ -419,36 +438,33 @@ public class TooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getEmptyTooltip(IServerUtils utils, int quality, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public static TooltipBuilder getEmptyTooltip(IServerUtils utils, int quality, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(TooltipBuilder.keyOnly(Lang.Group.EMPTY));
             b.add(getQualityTooltip(quality));
-            b.add(getChanceTooltip(chance));
+            b.add(getChanceTooltip(chance.chance()));
+            b.add(getPerRollTooltip(chance));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
         });
     }
 
     @NotNull
-    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootCount chance, LootCount count, @Nullable NumberInterval countLimit,
-                                            List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return getTooltip(utils, quality, chance, null, count, countLimit, functions, conditions);
-    }
-
-    @NotNull
-    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootCount chance, @Nullable LootCount chancePerItem, LootCount count,
-                                            @Nullable NumberInterval countLimit, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public static TooltipBuilder getTooltip(IServerUtils utils, int quality, LootChance chance, LootCount count, List<LootItemFunction> functions,
+                                            List<LootItemCondition> conditions) {
         return TooltipBuilder.array((b) -> {
             b.add(getQualityTooltip(quality));
 
-            if (chancePerItem != null) {
-                b.add(getPercentTooltip(chance, Lang.Description.CHANCE));
-                b.add(getPercentTooltip(chancePerItem, Lang.Description.CHANCE_PER_ITEM));
+            if (chance.each() != null) {
+                b.add(getPercentTooltip(chance.chance(), Lang.Description.CHANCE));
+                b.add(getPercentTooltip(chance.each(), Lang.Description.CHANCE_PER_ITEM));
             } else {
-                b.add(getChanceTooltip(chance));
+                b.add(getChanceTooltip(chance.chance()));
             }
 
-            b.add(getCountTooltip(count, countLimit));
+            b.add(getPerRollTooltip(chance));
+            b.add(getCountTooltip(count));
+            b.add(getAverageTooltip(chance));
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
         });
@@ -482,16 +498,36 @@ public class TooltipUtils {
     }
 
     @NotNull
+    public static TooltipBuilder getPerRollTooltip(LootChance chance) {
+        if (chance.perRoll() == null) {
+            return TooltipBuilder.empty();
+        }
+
+        return getPercentTooltip(chance.perRoll(), Lang.Description.CHANCE_PER_ROLL).isAdvancedTooltip();
+    }
+
+    @NotNull
+    public static TooltipBuilder getAverageTooltip(LootChance chance) {
+        if (chance.average() == null) {
+            return TooltipBuilder.empty();
+        }
+
+        TooltipBuilder builder = TooltipBuilder.number(chance.average().value(), chance.average().conditions());
+
+        return (chance.average().tabulated() ? builder.tabulated() : builder).key(Lang.Description.AVERAGE);
+    }
+
+    @NotNull
     private static TooltipBuilder getPercentTooltip(LootCount chance, Lang.Description key) {
         TooltipBuilder builder = TooltipBuilder.percent(chance.value());
 
         chance.conditions().forEach(builder::add);
-        return builder.key(key);
+        return (chance.tabulated() ? builder.tabulated() : builder).key(key);
     }
 
     @NotNull
-    public static TooltipBuilder getCountTooltip(LootCount count, @Nullable NumberInterval limit) {
-        TooltipBuilder builder = TooltipBuilder.number(count.value(), false, limit);
+    public static TooltipBuilder getCountTooltip(LootCount count) {
+        TooltipBuilder builder = TooltipBuilder.number(count.value());
 
         count.conditions().forEach(builder::add);
         return builder.key(Lang.Description.COUNT);

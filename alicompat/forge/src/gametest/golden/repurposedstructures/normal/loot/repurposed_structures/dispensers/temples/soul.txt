@@ -4,14 +4,16 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:tipped_arrow x5-9 {Potion:"minecraft:long_slowness"}
-      | Chance: 60%
+      | Chance: 88.8%
       | Count: 5 to 9
+      | Average: 10.5
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:long_slowness"}
     ali:item minecraft:fire_charge x1-3
-      | Chance: 40%
+      | Chance: 71.2%
       | Count: 1 to 3
+      | Average: 2
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -22,3 +24,4 @@ ali:loot_table
         | Rolls: 1 to 2
         ali:item minecraft:arrow x2-7
           | Count: 2 to 7
+          | Average: 6.75

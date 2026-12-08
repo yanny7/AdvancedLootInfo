@@ -34,8 +34,8 @@ public class SnowRealMagicCompat implements IModCompat {
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(utils, entry, functions);
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(utils, entry, conditions);
 
-        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.condition), NodeUtils.getWeight(entry), 1, null,
-                (chance, each) -> new DynamicNode(NodeUtils.toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.condition), NodeUtils.getWeight(entry), 1, null, null,
+                (chance) -> new DynamicNode(NodeUtils.toFloat(chance.chance().value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
     @NotNull

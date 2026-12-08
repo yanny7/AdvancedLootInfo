@@ -6,9 +6,12 @@ ali:loot_table
     ali:item minecraft:nether_quartz_ore x1-8
       | Chance: 37.5%
       | Count: 1 to 8
+      | Average: 1.69
     ali:item minecraft:nether_gold_ore x1-8
       | Chance: 37.5%
       | Count: 1 to 8
+      | Average: 1.69
     ali:item minecraft:glowstone x1-4
       | Chance: 25%
       | Count: 1 to 4
+      | Average: 0.63

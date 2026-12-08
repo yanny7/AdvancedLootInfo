@@ -6,6 +6,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Modification;
@@ -75,12 +76,12 @@ public class AffixLootModifierAccessor extends BaseAccessor<AffixLootModifier> i
 
     @NotNull
     private static LootModel getEntryModel(IServerUtils utils, List<LootItemCondition> conditions, AffixLootEntry entry) {
-        return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(entry.getWeight()), 1, Either.left(entry.getStack()), (chance, each) -> getEntryNode(utils, conditions, entry, chance));
+        return new LootModel.Leaf(Prob.ALWAYS, NumberExpr.constant(entry.getWeight()), 1, Either.left(entry.getStack()), LootCount.of(NumberExpr.constant(1)), (chance) -> getEntryNode(utils, conditions, entry, chance));
     }
 
     @NotNull
-    private static IDataNode getEntryNode(IServerUtils utils, List<LootItemCondition> conditions, AffixLootEntry entry, LootCount chanceExpr) {
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chanceExpr, LootCount.of(NumberExpr.constant(1)), NodeUtils.getCountLimit(entry.getStack()), Collections.emptyList(), conditions);
+    private static IDataNode getEntryNode(IServerUtils utils, List<LootItemCondition> conditions, AffixLootEntry entry, LootChance chanceExpr) {
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chanceExpr, LootCount.of(NumberExpr.constant(1)), Collections.emptyList(), conditions);
 
         tooltip.add(utils.getValueTooltip(utils, entry.getWeight()).build(Lang.Value.WEIGHT));
         tooltip.add(utils.getValueTooltip(utils, entry.getQuality()).build(Lang.Description.QUALITY));
@@ -89,6 +90,6 @@ public class AffixLootModifierAccessor extends BaseAccessor<AffixLootModifier> i
         tooltip.add(utils.getValueTooltip(utils, entry.getDimensions()).build(Lang.Branch.DIMENSIONS));
         tooltip.add(utils.getValueTooltip(utils, entry.getStages()).build(ApotheosisLang.Branch.STAGES));
 
-        return new ItemNode(NodeUtils.toFloat(chanceExpr.value()), NumberExpr.constant(1), entry.getStack(), tooltip.build(), Collections.emptyList(), conditions);
+        return new ItemNode(NodeUtils.toFloat(chanceExpr.chance().value()), NumberExpr.constant(1), entry.getStack(), tooltip.build(), Collections.emptyList(), conditions);
     }
 }

@@ -4,104 +4,170 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:bone x4-6
-      | Chance: 9.47%
-      |   -> Bad Luck: 9.77%
-      |   -> Luck 1: 9.19%
-      |   -> Luck 2: 8.93%
-      |   -> Luck 3: 8.68%
-      |   -> Luck 4: 8.45%
+      | Chance: 25.56%
+      |   -> Bad Luck: 26.27%
+      |   -> Luck 1: 24.88%
+      |   -> Luck 2: 24.24%
+      |   -> Luck 3: 23.64%
+      |   -> Luck 4: 23.06%
       | Count: 4 to 6
+      | Average: 1.42
+      |   -> Bad Luck: 1.46
+      |   -> Luck 1: 1.38
+      |   -> Luck 2: 1.34
+      |   -> Luck 3: 1.3
+      |   -> Luck 4: 1.27
     ali:item minecraft:spider_eye x1-3
-      | Chance: 9.47%
-      |   -> Bad Luck: 9.77%
-      |   -> Luck 1: 9.19%
-      |   -> Luck 2: 8.93%
-      |   -> Luck 3: 8.68%
-      |   -> Luck 4: 8.45%
+      | Chance: 25.56%
+      |   -> Bad Luck: 26.27%
+      |   -> Luck 1: 24.88%
+      |   -> Luck 2: 24.24%
+      |   -> Luck 3: 23.64%
+      |   -> Luck 4: 23.06%
       | Count: 1 to 3
+      | Average: 0.57
+      |   -> Bad Luck: 0.59
+      |   -> Luck 1: 0.55
+      |   -> Luck 2: 0.54
+      |   -> Luck 3: 0.52
+      |   -> Luck 4: 0.51
     ali:item minecraft:rotten_flesh x3-7
-      | Chance: 9.47%
-      |   -> Bad Luck: 9.77%
-      |   -> Luck 1: 9.19%
-      |   -> Luck 2: 8.93%
-      |   -> Luck 3: 8.68%
-      |   -> Luck 4: 8.45%
+      | Chance: 25.56%
+      |   -> Bad Luck: 26.27%
+      |   -> Luck 1: 24.88%
+      |   -> Luck 2: 24.24%
+      |   -> Luck 3: 23.64%
+      |   -> Luck 4: 23.06%
       | Count: 3 to 7
+      | Average: 1.42
+      |   -> Bad Luck: 1.46
+      |   -> Luck 1: 1.38
+      |   -> Luck 2: 1.34
+      |   -> Luck 3: 1.3
+      |   -> Luck 4: 1.27
     ali:item minecraft:saddle x1
-      | Chance: 7.58%
-      |   -> Bad Luck: 7.81%
-      |   -> Luck 1: 7.35%
-      |   -> Luck 2: 7.14%
-      |   -> Luck 3: 6.94%
-      |   -> Luck 4: 6.76%
+      | Chance: 20.89%
+      |   -> Bad Luck: 21.48%
+      |   -> Luck 1: 20.32%
+      |   -> Luck 2: 19.79%
+      |   -> Luck 3: 19.28%
+      |   -> Luck 4: 18.8%
       | Count: 1
+      | Average: 0.23
+      |   -> Bad Luck: 0.23
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.21
+      |   -> Luck 4: 0.2
     ali:item minecraft:enchanted_book x1
-      | Chance: 7.58%
-      |   -> Bad Luck: 7.81%
-      |   -> Luck 1: 7.35%
-      |   -> Luck 2: 7.14%
-      |   -> Luck 3: 6.94%
-      |   -> Luck 4: 6.76%
+      | Chance: 20.89%
+      |   -> Bad Luck: 21.48%
+      |   -> Luck 1: 20.32%
+      |   -> Luck 2: 19.79%
+      |   -> Luck 3: 19.28%
+      |   -> Luck 4: 18.8%
       | Count: 1
+      | Average: 0.23
+      |   -> Bad Luck: 0.23
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.21
+      |   -> Luck 4: 0.2
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_apple x1
-      | Chance: 7.58%
-      |   -> Bad Luck: 7.81%
-      |   -> Luck 1: 7.35%
-      |   -> Luck 2: 7.14%
-      |   -> Luck 3: 6.94%
-      |   -> Luck 4: 6.76%
+      | Chance: 20.89%
+      |   -> Bad Luck: 21.48%
+      |   -> Luck 1: 20.32%
+      |   -> Luck 2: 19.79%
+      |   -> Luck 3: 19.28%
+      |   -> Luck 4: 18.8%
       | Count: 1
+      | Average: 0.23
+      |   -> Bad Luck: 0.23
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.21
+      |   -> Luck 4: 0.2
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 5.68%
-      |   -> Bad Luck: 5.86%
-      |   -> Luck 1: 5.51%
-      |   -> Luck 2: 5.36%
-      |   -> Luck 3: 5.21%
-      |   -> Luck 4: 5.07%
+      | Chance: 16%
+      |   -> Bad Luck: 16.47%
+      |   -> Luck 1: 15.56%
+      |   -> Luck 2: 15.14%
+      |   -> Luck 3: 14.74%
+      |   -> Luck 4: 14.37%
       | Count: 1 to 5
+      | Average: 0.51
+      |   -> Bad Luck: 0.53
+      |   -> Luck 1: 0.5
+      |   -> Luck 2: 0.48
+      |   -> Luck 3: 0.47
+      |   -> Luck 4: 0.46
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 5.68%
-      |   -> Bad Luck: 5.86%
-      |   -> Luck 1: 5.51%
-      |   -> Luck 2: 5.36%
-      |   -> Luck 3: 5.21%
-      |   -> Luck 4: 5.07%
+      | Chance: 16%
+      |   -> Bad Luck: 16.47%
+      |   -> Luck 1: 15.56%
+      |   -> Luck 2: 15.14%
+      |   -> Luck 3: 14.74%
+      |   -> Luck 4: 14.37%
       | Count: 2 to 7
+      | Average: 0.77
+      |   -> Bad Luck: 0.79
+      |   -> Luck 1: 0.74
+      |   -> Luck 2: 0.72
+      |   -> Luck 3: 0.7
+      |   -> Luck 4: 0.68
     ali:item minecraft:emerald x1-3
-      | Chance: 5.68%
-      |   -> Bad Luck: 5.86%
-      |   -> Luck 1: 5.51%
-      |   -> Luck 2: 5.36%
-      |   -> Luck 3: 5.21%
-      |   -> Luck 4: 5.07%
+      | Chance: 16%
+      |   -> Bad Luck: 16.47%
+      |   -> Luck 1: 15.56%
+      |   -> Luck 2: 15.14%
+      |   -> Luck 3: 14.74%
+      |   -> Luck 4: 14.37%
       | Count: 1 to 3
+      | Average: 0.34
+      |   -> Bad Luck: 0.35
+      |   -> Luck 1: 0.33
+      |   -> Luck 2: 0.32
+      |   -> Luck 3: 0.31
+      |   -> Luck 4: 0.3
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 5.68%
-      |   -> Bad Luck: 5.86%
-      |   -> Luck 1: 5.51%
-      |   -> Luck 2: 5.36%
-      |   -> Luck 3: 5.21%
-      |   -> Luck 4: 5.07%
+      | Chance: 16%
+      |   -> Bad Luck: 16.47%
+      |   -> Luck 1: 15.56%
+      |   -> Luck 2: 15.14%
+      |   -> Luck 3: 14.74%
+      |   -> Luck 4: 14.37%
       | Count: 1
+      | Average: 0.17
+      |   -> Bad Luck: 0.18
+      |   -> Luck 1: 0.17
+      |   -> Luck 2: 0.16
+      |   -> Luck 3: 0.16
+      |   -> Luck 4: 0.15
     ali:empty
       | Drops nothing
-      | Chance: 5.68%
-      |   -> Bad Luck: 5.86%
-      |   -> Luck 1: 5.51%
-      |   -> Luck 2: 5.36%
-      |   -> Luck 3: 5.21%
-      |   -> Luck 4: 5.07%
+      | Chance: 16%
+      |   -> Bad Luck: 16.47%
+      |   -> Luck 1: 15.56%
+      |   -> Luck 2: 15.14%
+      |   -> Luck 3: 14.74%
+      |   -> Luck 4: 14.37%
     ali:item gtceu:silver_ingot x4-16
       | Quality: 1
-      | Chance: 4.55%
-      |   -> Bad Luck: 4.3%
-      |   -> Luck 1: 4.78%
-      |   -> Luck 2: 5%
-      |   -> Luck 3: 5.21%
-      |   -> Luck 4: 5.41%
+      | Chance: 12.96%
+      |   -> Bad Luck: 12.29%
+      |   -> Luck 1: 13.59%
+      |   -> Luck 2: 14.19%
+      |   -> Luck 3: 14.74%
+      |   -> Luck 4: 15.27%
       | Count: 4 to 16
+      | Average: 1.36
+      |   -> Bad Luck: 1.29
+      |   -> Luck 1: 1.43
+      |   -> Luck 2: 1.5
+      |   -> Luck 3: 1.56
+      |   -> Luck 4: 1.62
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -109,38 +175,62 @@ ali:loot_table
       |     -> Count: 1
       |   -> Count: 4 to 16
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 3.79%
-      |   -> Bad Luck: 3.91%
-      |   -> Luck 1: 3.68%
-      |   -> Luck 2: 3.57%
-      |   -> Luck 3: 3.47%
-      |   -> Luck 4: 3.38%
+      | Chance: 10.89%
+      |   -> Bad Luck: 11.22%
+      |   -> Luck 1: 10.59%
+      |   -> Luck 2: 10.3%
+      |   -> Luck 3: 10.02%
+      |   -> Luck 4: 9.76%
       | Count: 1
+      | Average: 0.11
+      |   -> Bad Luck: 0.12
+      |   -> Luck 1: 0.11
+      |   -> Luck 2: 0.11
+      |   -> Luck 3: 0.1
+      |   -> Luck 4: 0.1
     ali:item minecraft:diamond x1-3
-      | Chance: 1.89%
-      |   -> Bad Luck: 1.95%
-      |   -> Luck 1: 1.84%
-      |   -> Luck 2: 1.79%
-      |   -> Luck 3: 1.74%
-      |   -> Luck 4: 1.69%
+      | Chance: 5.56%
+      |   -> Bad Luck: 5.73%
+      |   -> Luck 1: 5.4%
+      |   -> Luck 2: 5.25%
+      |   -> Luck 3: 5.11%
+      |   -> Luck 4: 4.97%
       | Count: 1 to 3
+      | Average: 0.11
+      |   -> Bad Luck: 0.12
+      |   -> Luck 1: 0.11
+      |   -> Luck 2: 0.11
+      |   -> Luck 3: 0.1
+      |   -> Luck 4: 0.1
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.89%
-      |   -> Bad Luck: 1.95%
-      |   -> Luck 1: 1.84%
-      |   -> Luck 2: 1.79%
-      |   -> Luck 3: 1.74%
-      |   -> Luck 4: 1.69%
+      | Chance: 5.56%
+      |   -> Bad Luck: 5.73%
+      |   -> Luck 1: 5.4%
+      |   -> Luck 2: 5.25%
+      |   -> Luck 3: 5.11%
+      |   -> Luck 4: 4.97%
       | Count: 1
+      | Average: 0.057
+      |   -> Bad Luck: 0.059
+      |   -> Luck 1: 0.055
+      |   -> Luck 2: 0.054
+      |   -> Luck 3: 0.052
+      |   -> Luck 4: 0.051
     ali:item gtceu:platinum_ingot x2-8
       | Quality: 1
-      | Chance: 1.52%
-      |   -> Bad Luck: 1.17%
-      |   -> Luck 1: 1.84%
-      |   -> Luck 2: 2.14%
-      |   -> Luck 3: 2.43%
-      |   -> Luck 4: 2.7%
+      | Chance: 4.47%
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 5.4%
+      |   -> Luck 2: 6.28%
+      |   -> Luck 3: 7.1%
+      |   -> Luck 4: 7.87%
       | Count: 2 to 8
+      | Average: 0.23
+      |   -> Bad Luck: 0.18
+      |   -> Luck 1: 0.28
+      |   -> Luck 2: 0.32
+      |   -> Luck 3: 0.36
+      |   -> Luck 4: 0.41
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -149,13 +239,19 @@ ali:loot_table
       |   -> Count: 2 to 8
     ali:item gtceu:red_garnet_gem x2-8
       | Quality: 1
-      | Chance: 1.52%
-      |   -> Bad Luck: 1.17%
-      |   -> Luck 1: 1.84%
-      |   -> Luck 2: 2.14%
-      |   -> Luck 3: 2.43%
-      |   -> Luck 4: 2.7%
+      | Chance: 4.47%
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 5.4%
+      |   -> Luck 2: 6.28%
+      |   -> Luck 3: 7.1%
+      |   -> Luck 4: 7.87%
       | Count: 2 to 8
+      | Average: 0.23
+      |   -> Bad Luck: 0.18
+      |   -> Luck 1: 0.28
+      |   -> Luck 2: 0.32
+      |   -> Luck 3: 0.36
+      |   -> Luck 4: 0.41
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -164,13 +260,19 @@ ali:loot_table
       |   -> Count: 2 to 8
     ali:item gtceu:yellow_garnet_gem x2-8
       | Quality: 1
-      | Chance: 1.52%
-      |   -> Bad Luck: 1.17%
-      |   -> Luck 1: 1.84%
-      |   -> Luck 2: 2.14%
-      |   -> Luck 3: 2.43%
-      |   -> Luck 4: 2.7%
+      | Chance: 4.47%
+      |   -> Bad Luck: 3.47%
+      |   -> Luck 1: 5.4%
+      |   -> Luck 2: 6.28%
+      |   -> Luck 3: 7.1%
+      |   -> Luck 4: 7.87%
       | Count: 2 to 8
+      | Average: 0.23
+      |   -> Bad Luck: 0.18
+      |   -> Luck 1: 0.28
+      |   -> Luck 2: 0.32
+      |   -> Luck 3: 0.36
+      |   -> Luck 4: 0.41
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -178,22 +280,34 @@ ali:loot_table
       |     -> Count: 1
       |   -> Count: 2 to 8
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 0.76%
-      |   -> Bad Luck: 0.78%
-      |   -> Luck 1: 0.74%
-      |   -> Luck 2: 0.71%
-      |   -> Luck 3: 0.69%
-      |   -> Luck 4: 0.68%
+      | Chance: 2.25%
+      |   -> Bad Luck: 2.32%
+      |   -> Luck 1: 2.19%
+      |   -> Luck 2: 2.13%
+      |   -> Luck 3: 2.07%
+      |   -> Luck 4: 2.01%
       | Count: 1
+      | Average: 0.023
+      |   -> Bad Luck: 0.023
+      |   -> Luck 1: 0.022
+      |   -> Luck 2: 0.021
+      |   -> Luck 3: 0.021
+      |   -> Luck 4: 0.02
     ali:item gtceu:ruby_gem x2-8
       | Quality: 1
-      | Chance: 0.76%
-      |   -> Bad Luck: 0.39%
-      |   -> Luck 1: 1.1%
-      |   -> Luck 2: 1.43%
-      |   -> Luck 3: 1.74%
-      |   -> Luck 4: 2.03%
+      | Chance: 2.25%
+      |   -> Bad Luck: 1.17%
+      |   -> Luck 1: 3.27%
+      |   -> Luck 2: 4.22%
+      |   -> Luck 3: 5.11%
+      |   -> Luck 4: 5.95%
       | Count: 2 to 8
+      | Average: 0.11
+      |   -> Bad Luck: 0.059
+      |   -> Luck 1: 0.17
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.3
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -202,13 +316,19 @@ ali:loot_table
       |   -> Count: 2 to 8
     ali:item gtceu:sapphire_gem x2-8
       | Quality: 1
-      | Chance: 0.76%
-      |   -> Bad Luck: 0.39%
-      |   -> Luck 1: 1.1%
-      |   -> Luck 2: 1.43%
-      |   -> Luck 3: 1.74%
-      |   -> Luck 4: 2.03%
+      | Chance: 2.25%
+      |   -> Bad Luck: 1.17%
+      |   -> Luck 1: 3.27%
+      |   -> Luck 2: 4.22%
+      |   -> Luck 3: 5.11%
+      |   -> Luck 4: 5.95%
       | Count: 2 to 8
+      | Average: 0.11
+      |   -> Bad Luck: 0.059
+      |   -> Luck 1: 0.17
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.3
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -217,13 +337,19 @@ ali:loot_table
       |   -> Count: 2 to 8
     ali:item gtceu:green_sapphire_gem x2-8
       | Quality: 1
-      | Chance: 0.76%
-      |   -> Bad Luck: 0.39%
-      |   -> Luck 1: 1.1%
-      |   -> Luck 2: 1.43%
-      |   -> Luck 3: 1.74%
-      |   -> Luck 4: 2.03%
+      | Chance: 2.25%
+      |   -> Bad Luck: 1.17%
+      |   -> Luck 1: 3.27%
+      |   -> Luck 2: 4.22%
+      |   -> Luck 3: 5.11%
+      |   -> Luck 4: 5.95%
       | Count: 2 to 8
+      | Average: 0.11
+      |   -> Bad Luck: 0.059
+      |   -> Luck 1: 0.17
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.3
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -232,13 +358,19 @@ ali:loot_table
       |   -> Count: 2 to 8
     ali:item gtceu:olivine_gem x2-8
       | Quality: 1
-      | Chance: 0.76%
-      |   -> Bad Luck: 0.39%
-      |   -> Luck 1: 1.1%
-      |   -> Luck 2: 1.43%
-      |   -> Luck 3: 1.74%
-      |   -> Luck 4: 2.03%
+      | Chance: 2.25%
+      |   -> Bad Luck: 1.17%
+      |   -> Luck 1: 3.27%
+      |   -> Luck 2: 4.22%
+      |   -> Luck 3: 5.11%
+      |   -> Luck 4: 5.95%
       | Count: 2 to 8
+      | Average: 0.11
+      |   -> Bad Luck: 0.059
+      |   -> Luck 1: 0.17
+      |   -> Luck 2: 0.21
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.3
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -249,20 +381,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:bone x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:gunpowder x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:rotten_flesh x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:string x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:sand x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -272,3 +409,4 @@ ali:loot_table
     ali:item minecraft:dune_armor_trim_smithing_template x2
       | Chance: 14.29%
       | Count: 2
+      | Average: 0.29

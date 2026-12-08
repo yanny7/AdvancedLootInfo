@@ -4,26 +4,34 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 5
     ali:item minecraft:white_wool x1-8
-      | Chance: 26.09%
+      | Chance: 55.83%
       | Count: 1 to 8
+      | Average: 3.52
     ali:item minecraft:wheat x1-6
-      | Chance: 26.09%
+      | Chance: 55.83%
       | Count: 1 to 6
+      | Average: 2.74
     ali:item minecraft:black_wool x1-3
-      | Chance: 13.04%
+      | Chance: 32.96%
       | Count: 1 to 3
+      | Average: 0.78
     ali:item minecraft:gray_wool x1-3
-      | Chance: 8.7%
+      | Chance: 23.25%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:brown_wool x1-3
-      | Chance: 8.7%
+      | Chance: 23.25%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:light_gray_wool x1-3
-      | Chance: 8.7%
+      | Chance: 23.25%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:emerald x1
-      | Chance: 4.35%
+      | Chance: 12.31%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:shears x1
-      | Chance: 4.35%
+      | Chance: 12.31%
       | Count: 1
+      | Average: 0.13

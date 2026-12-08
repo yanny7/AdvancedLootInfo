@@ -9,6 +9,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 14.85%
       | Count: max(0; U[2; 8])
+      | Average:
+      |   -> 0.69
+      |     -> Data Conditions
+      |   -> otherwise 0.74
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
@@ -19,6 +23,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 11.88%
       | Count: max(0; U[4; 16])
+      | Average:
+      |   -> 1.11
+      |     -> Data Conditions
+      |   -> otherwise 1.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 16
@@ -65,6 +73,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 9.9%
       | Count: max(0; U[3; 8])
+      | Average:
+      |   -> 0.51
+      |     -> Data Conditions
+      |   -> otherwise 0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
@@ -75,6 +87,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 9.9%
       | Count: max(0; U[3; 8])
+      | Average:
+      |   -> 0.51
+      |     -> Data Conditions
+      |   -> otherwise 0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
@@ -85,6 +101,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 9.9%
       | Count: max(0; U[3; 8])
+      | Average:
+      |   -> 0.51
+      |     -> Data Conditions
+      |   -> otherwise 0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
@@ -95,6 +115,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 9.9%
       | Count: max(0; U[4; 12])
+      | Average:
+      |   -> 0.74
+      |     -> Data Conditions
+      |   -> otherwise 0.79
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
@@ -102,6 +126,7 @@ ali:loot_table
     ali:item supplementaries:bomb x2-5
       | Chance: 6.48%
       | Count: max(0; U[2; 5])
+      | Average: 0.23
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -114,6 +139,10 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 4.95%
       | Count: max(0; U[1; 4])
+      | Average:
+      |   -> 0.12
+      |     -> Data Conditions
+      |   -> otherwise 0.12
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

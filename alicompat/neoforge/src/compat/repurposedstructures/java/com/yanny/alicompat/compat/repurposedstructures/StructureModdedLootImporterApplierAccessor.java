@@ -70,11 +70,12 @@ public class StructureModdedLootImporterApplierAccessor extends BaseAccessor<Str
             TooltipNode tooltip = TooltipBuilder.array((b) -> {
                 b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
                 b.add(TooltipBuilder.keyOnly(RepurposedStructuresLang.Value.MODDED_ITEMS_ONLY));
-                b.add(TooltipUtils.getChanceTooltip(chance));
+                b.add(TooltipUtils.getChanceTooltip(chance.chance()));
+                b.add(TooltipUtils.getPerRollTooltip(chance));
                 b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             }).build();
 
-            return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.value()), tooltip);
+            return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.chance().value()), tooltip);
         });
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(reference), (children) -> children.get(0));
 

@@ -5,3 +5,4 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:arrow x2-4
       | Count: 2 to 4
+      | Average: 3

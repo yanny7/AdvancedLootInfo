@@ -7,83 +7,106 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_horse_armor x1
         | Chance:
-        |   -> 6.47%
+        |   -> 18.05%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 4.85%
+        |   -> otherwise 13.78%
         | Count: 1
+        | Average:
+        |   -> 0.19
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.15
       ali:item aether:iron_gloves x1
-        | Chance: 1.62%
+        | Chance: 4.76%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/ruined_portal
     ali:item minecraft:bone x4-6
-      | Chance: 10.78%
+      | Chance: 28.66%
       | Count: 4 to 6
+      | Average: 1.62
     ali:item minecraft:spider_eye x1-3
-      | Chance: 10.78%
+      | Chance: 28.66%
       | Count: 1 to 3
+      | Average: 0.65
     ali:item minecraft:rotten_flesh x3-7
-      | Chance: 10.78%
+      | Chance: 28.66%
       | Count: 3 to 7
+      | Average: 1.62
     ali:item minecraft:saddle x1
-      | Chance: 8.62%
+      | Chance: 23.49%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:enchanted_book x1
-      | Chance: 8.62%
+      | Chance: 23.49%
       | Count: 1
+      | Average: 0.26
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
       |     -> Tag: minecraft:on_random_loot
       |   -> Only Compatible: True
     ali:item minecraft:golden_apple x1
-      | Chance: 8.62%
+      | Chance: 23.49%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 6.47%
+      | Chance: 18.05%
       | Count: 1 to 5
+      | Average: 0.58
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 6.47%
+      | Chance: 18.05%
       | Count: 2 to 7
+      | Average: 0.87
     ali:item minecraft:emerald x1-3
-      | Chance: 6.47%
+      | Chance: 18.05%
       | Count: 1 to 3
+      | Average: 0.39
     ali:empty
       | Drops nothing
-      | Chance: 6.47%
+      | Chance: 18.05%
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 4.31%
+      | Chance: 12.32%
       | Count: 1
+      | Average: 0.13
     ali:item minecraft:diamond x1-3
-      | Chance: 2.16%
+      | Chance: 6.31%
       | Count: 1 to 3
+      | Average: 0.13
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 2.16%
+      | Chance: 6.31%
       | Count: 1
+      | Average: 0.065
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 0.86%
+      | Chance: 2.56%
       | Count: 1
+      | Average: 0.026
   ali:loot_pool
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:bone x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:gunpowder x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:rotten_flesh x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:string x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
     ali:item minecraft:sand x1-8
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 8
+      | Average: 3.6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -93,3 +116,4 @@ ali:loot_table
     ali:item minecraft:dune_armor_trim_smithing_template x2
       | Chance: 14.29%
       | Count: 2
+      | Average: 0.29

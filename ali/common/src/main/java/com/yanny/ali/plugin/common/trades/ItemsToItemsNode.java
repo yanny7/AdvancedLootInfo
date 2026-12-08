@@ -66,7 +66,7 @@ public class ItemsToItemsNode extends ListNode implements ITradeNode {
                             LootCount maxUses,
                             LootCount xp,
                             TooltipNode tooltip) {
-        this(getChildren(input1, input1Count, input1Condition),
+        this(getChildren(input1, new LootCount(NodeUtils.stackLimit(input1Count.value(), NodeUtils.getCountLimit(input1)), input1Count.conditions(), input1Count.tabulated()), input1Condition),
                 getChildren(input2, input2Count, input2Condition),
                 getChildren(output, LootCount.of(outputCount), outputModifier),
                 TooltipBuilder.array((b) -> b
@@ -179,7 +179,7 @@ public class ItemsToItemsNode extends ListNode implements ITradeNode {
 
         if (!count.conditions().isEmpty()) {
             tooltip = TooltipBuilder.array((b) -> b
-                    .add(TooltipUtils.getCountTooltip(count, NodeUtils.getCountLimit(item)).build())
+                    .add(TooltipUtils.getCountTooltip(count).build())
                     .add(condition)
             ).build();
         }

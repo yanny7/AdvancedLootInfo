@@ -4,86 +4,112 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 6
     ali:item minecraft:arrow x4
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 4
+      | Average: 1.25
     ali:item minecraft:map x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:bone x2-4
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 2 to 4
+      | Average: 0.94
     ali:item minecraft:cobweb x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:compass x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:map x1-2
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1 to 2
+      | Average: 0.47
     ali:item minecraft:gunpowder x2-4
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 2 to 4
+      | Average: 0.94
     ali:item minecraft:fishing_rod x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:flint_and_steel x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:glass_bottle x1-4
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1 to 4
+      | Average: 0.78
     ali:item minecraft:lead x1-3
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1 to 3
+      | Average: 0.63
     ali:item minecraft:leather x1-4
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1 to 4
+      | Average: 0.78
     ali:item minecraft:bundle x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:rabbit_hide x1-4
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1 to 4
+      | Average: 0.78
     ali:item minecraft:saddle x1
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:white_candle x1-3
-      | Chance: 6.25%
+      | Chance: 27.48%
       | Count: 1 to 3
+      | Average: 0.63
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:bow x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:bucket x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:copper_axe x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:copper_boots x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:copper_chestplate x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:copper_leggings x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:copper_spear x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:copper_sword x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:spyglass x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:shears x1
-      | Chance: 10%
+      | Chance: 19%
       | Count: 1
+      | Average: 0.2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:emerald x2-4
       | Chance: 13.04%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:shield x1
       | Chance: 13.04%
       | Count: 1
@@ -48,6 +49,7 @@ ali:loot_table
     ali:item minecraft:golden_carrot x1-2
       | Chance: 8.7%
       | Count: 1 to 2
+      | Average: 0.13
     ali:item minecraft:enchanted_book x1
       | Chance: 8.7%
       | Count: 1

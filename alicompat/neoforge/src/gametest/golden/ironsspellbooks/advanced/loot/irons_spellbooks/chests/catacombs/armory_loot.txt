@@ -4,40 +4,59 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 4
     ali:item minecraft:stone_sword x1
-      | Chance: 50%
+      | Chance: 90.63%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 1.75
     ali:item minecraft:iron_sword x1
-      | Chance: 16.67%
+      | Chance: 46.95%
+      | Chance per roll: 16.67%
       | Count: 1
+      | Average: 0.58
     ali:item minecraft:bow x1
-      | Chance: 16.67%
+      | Chance: 46.95%
+      | Chance per roll: 16.67%
       | Count: 1
+      | Average: 0.58
     ali:item minecraft:crossbow x1
-      | Chance: 16.67%
+      | Chance: 46.95%
+      | Chance per roll: 16.67%
       | Count: 1
+      | Average: 0.58
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:chainmail_chestplate x1
-      | Chance: 20%
+      | Chance: 28%
+      | Chance per roll: 20%
       | Count: 1
+      | Average: 0.3
     ali:item minecraft:leather_helmet x1
-      | Chance: 20%
+      | Chance: 28%
+      | Chance per roll: 20%
       | Count: 1
+      | Average: 0.3
     ali:item minecraft:leather_boots x1
-      | Chance: 20%
+      | Chance: 28%
+      | Chance per roll: 20%
       | Count: 1
+      | Average: 0.3
     ali:item minecraft:iron_helmet x1
-      | Chance: 20%
+      | Chance: 28%
+      | Chance per roll: 20%
       | Count: 1
+      | Average: 0.3
     ali:item minecraft:leather_chestplate x1
-      | Chance: 20%
+      | Chance: 28%
+      | Chance per roll: 20%
       | Count: 1
+      | Average: 0.3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:arrow x0-32
       | Count: max(0; U[0; 32])
+      | Average: 16
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 32

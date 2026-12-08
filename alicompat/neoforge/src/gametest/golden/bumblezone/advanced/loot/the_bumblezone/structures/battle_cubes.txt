@@ -4,40 +4,58 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:honeycomb x1-3
-      | Chance: 31.37%
+      | Chance: 57.44%
+      | Chance per roll: 31.37%
       | Count: max(0; U[1; 3])
+      | Average: 1.57
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:gold_nugget x2-6
-      | Chance: 19.61%
+      | Chance: 40.31%
+      | Chance per roll: 19.61%
       | Count: max(0; U[2; 6])
+      | Average: 1.96
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:name_tag x1
-      | Chance: 15.69%
+      | Chance: 33.53%
+      | Chance per roll: 15.69%
       | Count: 1
+      | Average: 0.39
     ali:item the_bumblezone:crystal_cannon x1
-      | Chance: 5.88%
+      | Chance: 13.87%
+      | Chance per roll: 5.88%
       | Count: 1
+      | Average: 0.15
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 5.88%
+      | Chance: 13.87%
+      | Chance per roll: 5.88%
       | Count: 1
+      | Average: 0.15
     ali:item the_bumblezone:stinger_spear x1
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
     ali:item minecraft:music_disc_strad x1
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
     ali:item minecraft:music_disc_mellohi x1
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
     ali:item minecraft:leather_boots x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -45,8 +63,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_boots x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b},"minecraft:enchantment_glint_override":1b}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True
@@ -56,8 +76,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_leggings x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -65,8 +87,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_leggings x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b},"minecraft:enchantment_glint_override":1b}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True
@@ -76,8 +100,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_chestplate x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -85,8 +111,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_chestplate x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b},"minecraft:enchantment_glint_override":1b}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True
@@ -96,8 +124,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_helmet x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -105,8 +135,10 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_helmet x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b},"minecraft:enchantment_glint_override":1b}
-      | Chance: 1.96%
+      | Chance: 4.81%
+      | Chance per roll: 1.96%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True
@@ -119,49 +151,63 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:emerald x1-3
-      | Chance: 50%
+      | Chance: 62.5%
+      | Chance per roll: 50%
       | Count: max(0; U[1; 3])
+      | Average: 1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:diamond x1
-      | Chance: 50%
+      | Chance: 62.5%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 0.75
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:spider_eye x1-4
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:string x2-5
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[2; 5])
+      | Average: 1.4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item the_bumblezone:bee_stinger x2-6
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[2; 6])
+      | Average: 1.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:cobweb x1-4
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 4])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:fermented_spider_eye x1-2
-      | Chance: 20%
+      | Chance: 36%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 2])
+      | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

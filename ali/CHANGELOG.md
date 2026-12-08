@@ -5,6 +5,7 @@
 - Fixed a loot category naming only unknown blocks or entities matching every block or entity
 - Fixed category icons and catalysts from other mods missing on Fabric
 - Fixed loot functions applied in reverse order
+- Fixed item counts ignoring the discard loot function
 - Fixed the looting limit capping drops killed without looting
 - Fixed mobs on loot pages keeping the previous world in memory on Fabric
 - Fixed auto-detected tooltips losing the names of nested values
@@ -23,6 +24,7 @@
 - Fixed drop chances of entries in groups next to entries with a random chance
 - Fixed drop chances of entries whose conditions mix a random chance with other conditions
 - Fixed drop chances of entries behind an inverted or any-of random chance
+- Fixed counts above the max stack cut off where the game gives the full amount
 - Fixed drop chances in pools with a tag that drops one of its items
 - Fixed loot of a referenced loot table shown under conditions that contradict the reference
 - Fixed witch potion drops not naming the potion the witch holds
@@ -31,6 +33,9 @@
 - Loot table references show their drop chance
 - Tags that drop one of their items show the chance of each item
 - Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
+- Drop chances include every roll of the loot pool and of referenced loot tables
+- Added the average number of items a drop gives per loot
+- Added the chance per roll to advanced tooltips
 
 ## [2.6.0]
 

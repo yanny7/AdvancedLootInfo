@@ -4,23 +4,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 5
     ali:item minecraft:feather x1-3
-      | Chance: 26.09%
+      | Chance: 55.83%
       | Count: 1 to 3
+      | Average: 1.57
     ali:item minecraft:flint x1-3
-      | Chance: 26.09%
+      | Chance: 55.83%
       | Count: 1 to 3
+      | Average: 1.57
     ali:item minecraft:stick x1-3
-      | Chance: 26.09%
+      | Chance: 55.83%
       | Count: 1 to 3
+      | Average: 1.57
     ali:item minecraft:arrow x1-3
-      | Chance: 8.7%
+      | Chance: 23.25%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:egg x1-3
-      | Chance: 8.7%
+      | Chance: 23.25%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:emerald x1
-      | Chance: 4.35%
+      | Chance: 12.31%
       | Count: 1
+      | Average: 0.13
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

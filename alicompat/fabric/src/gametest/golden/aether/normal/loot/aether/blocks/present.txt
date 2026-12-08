@@ -30,6 +30,7 @@ ali:loot_table
     ali:item aether:gingerbread_man x5-6
       | Chance: 22.22%
       | Count: 5 to 6
+      | Average: 1.22
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:

@@ -7,13 +7,18 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1
         | Chance:
-        |   -> 5.32%
+        |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 3.99%
+        |   -> otherwise 19.87%
         | Count: 1
+        | Average:
+        |   -> 0.29
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.22
       ali:item aether:iron_gloves x1
-        | Chance: 1.33%
+        | Chance: 7.07%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -23,13 +28,18 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_helmet x1
         | Chance:
-        |   -> 5.32%
+        |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 3.99%
+        |   -> otherwise 19.87%
         | Count: 1
+        | Average:
+        |   -> 0.29
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.22
       ali:item aether:iron_gloves x1
-        | Chance: 1.33%
+        | Chance: 7.07%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -39,13 +49,18 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_leggings x1
         | Chance:
-        |   -> 5.32%
+        |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 3.99%
+        |   -> otherwise 19.87%
         | Count: 1
+        | Average:
+        |   -> 0.29
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.22
       ali:item aether:iron_gloves x1
-        | Chance: 1.33%
+        | Chance: 7.07%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -55,13 +70,18 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_boots x1
         | Chance:
-        |   -> 5.32%
+        |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 3.99%
+        |   -> otherwise 19.87%
         | Count: 1
+        | Average:
+        |   -> 0.29
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.22
       ali:item aether:iron_gloves x1
-        | Chance: 1.33%
+        | Chance: 7.07%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -71,51 +91,68 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_horse_armor x1
         | Chance:
-        |   -> 1.06%
+        |   -> 5.7%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 0.8%
+        |   -> otherwise 4.3%
         | Count: 1
+        | Average:
+        |   -> 0.059
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.044
       ali:item aether:iron_gloves x1
-        | Chance: 0.27%
+        | Chance: 1.45%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/ruined_portal
     ali:item minecraft:bread x1-3
-      | Chance: 15.96%
+      | Chance: 59.85%
       | Count: 1 to 3
+      | Average: 1.76
     ali:item minecraft:apple x1-3
-      | Chance: 15.96%
+      | Chance: 59.85%
       | Count: 1 to 3
+      | Average: 1.76
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 10.64%
+      | Chance: 45.13%
       | Count: 1 to 5
+      | Average: 1.76
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 5.32%
+      | Chance: 25.64%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:iron_pickaxe x1
-      | Chance: 5.32%
+      | Chance: 25.64%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:iron_sword x1
-      | Chance: 5.32%
+      | Chance: 25.64%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:obsidian x3-7
-      | Chance: 5.32%
+      | Chance: 25.64%
       | Count: 3 to 7
+      | Average: 1.46
     ali:item minecraft:oak_sapling x3-7
-      | Chance: 5.32%
+      | Chance: 25.64%
       | Count: 3 to 7
+      | Average: 1.46
     ali:item minecraft:diamond x1-3
-      | Chance: 3.19%
+      | Chance: 16.21%
       | Count: 1 to 3
+      | Average: 0.35
     ali:item minecraft:saddle x1
-      | Chance: 3.19%
+      | Chance: 16.21%
       | Count: 1
+      | Average: 0.18
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.06%
+      | Chance: 5.7%
       | Count: 1
+      | Average: 0.059
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.06%
+      | Chance: 5.7%
       | Count: 1
+      | Average: 0.059

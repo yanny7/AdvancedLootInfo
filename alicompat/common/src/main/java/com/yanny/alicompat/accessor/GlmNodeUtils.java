@@ -6,6 +6,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Modification;
@@ -29,10 +30,11 @@ import java.util.stream.Stream;
 public class GlmNodeUtils {
     @NotNull
     public static Modification addItem(IServerUtils utils, List<LootItemCondition> conditions, ItemStack item, float chance, NumberExpr count) {
-        LootModel.Leaf leaf = new LootModel.Leaf(Prob.constant(chance), NumberExpr.constant(1), 1, Either.left(item), (itemChance, each) -> {
-            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, UniformContainerBase.DEFAULT_QUALITY, itemChance, LootCount.of(count), NodeUtils.getCountLimit(item), List.of(), conditions);
+        LootCount itemCount = LootCount.of(count);
+        LootModel.Leaf leaf = new LootModel.Leaf(Prob.constant(chance), NumberExpr.constant(1), 1, Either.left(item), itemCount, (itemChance) -> {
+            TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, UniformContainerBase.DEFAULT_QUALITY, itemChance, itemCount, List.of(), conditions);
 
-            return new ItemNode(NodeUtils.toFloat(itemChance.value()), count, item, tooltip.build(), List.of(), conditions);
+            return new ItemNode(NodeUtils.toFloat(itemChance.chance().value()), count, item, tooltip.build(), List.of(), conditions);
         });
 
         return new Modification.Add(NodeUtils.getProbability(utils, conditions), table(leaf));
@@ -43,11 +45,12 @@ public class GlmNodeUtils {
         LootModel reference = NodeUtils.getReferenceModel(utils, lootTable, Prob.ALWAYS, NumberExpr.constant(1), List.of(), conditions, (chance, node) -> {
             TooltipBuilder tooltip = TooltipBuilder.array((b) -> {
                 b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
-                b.add(TooltipUtils.getChanceTooltip(chance));
+                b.add(TooltipUtils.getChanceTooltip(chance.chance()));
+                b.add(TooltipUtils.getPerRollTooltip(chance));
                 b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             });
 
-            return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.value()), tooltip.build());
+            return new ReferenceNode(List.of(node), NodeUtils.toFloat(chance.chance().value()), tooltip.build());
         });
 
         return new Modification.Add(NodeUtils.getProbability(utils, conditions), table(reference));
@@ -64,15 +67,15 @@ public class GlmNodeUtils {
     }
 
     @NotNull
-    public static IDataNode replacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootCount chance, ItemStack item, NumberExpr count) {
+    public static IDataNode replacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootChance chance, ItemStack item, NumberExpr count) {
         if (!(original instanceof IItemNode node)) {
             return original;
         }
 
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, UniformContainerBase.DEFAULT_QUALITY, chance, LootCount.of(count), NodeUtils.getCountLimit(item), node.getFunctions(), allConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, UniformContainerBase.DEFAULT_QUALITY, new LootChance(chance.chance(), chance.perRoll(), null, null), LootCount.of(count), node.getFunctions(), allConditions);
 
-        return new ItemNode(NodeUtils.toFloat(chance.value()), count, item, tooltip.build(), node.getFunctions(), allConditions);
+        return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count, item, tooltip.build(), node.getFunctions(), allConditions);
     }
 
     @NotNull

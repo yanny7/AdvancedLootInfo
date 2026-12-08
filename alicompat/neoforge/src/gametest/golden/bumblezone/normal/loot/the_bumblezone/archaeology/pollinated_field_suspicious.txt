@@ -30,6 +30,7 @@ ali:loot_table
     ali:item the_bumblezone:honey_crystal_shards x2-4
       | Chance: 4.72%
       | Count: 2 to 4
+      | Average: 0.14
     ali:item minecraft:compass x1
       | Chance: 3.37%
       | Count: 1

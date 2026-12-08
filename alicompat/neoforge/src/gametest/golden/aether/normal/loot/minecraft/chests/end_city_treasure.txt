@@ -7,13 +7,18 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_horse_armor x1
         | Chance:
-        |   -> 1.18%
+        |   -> 4.61%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 0.88%
+        |   -> otherwise 3.48%
         | Count: 1
+        | Average:
+        |   -> 0.047
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.035
       ali:item aether:iron_gloves x1
-        | Chance: 0.29%
+        | Chance: 1.17%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -23,18 +28,23 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
         | Chance:
-        |   -> 3.53%
+        |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 2.65%
+        |   -> otherwise 10.11%
         | Count: 1
+        | Average:
+        |   -> 0.14
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.11
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
       ali:item aether:iron_gloves x1
-        | Chance: 0.88%
+        | Chance: 3.48%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -49,18 +59,23 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance:
-        |   -> 3.53%
+        |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 2.65%
+        |   -> otherwise 10.11%
         | Count: 1
+        | Average:
+        |   -> 0.14
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.11
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
       ali:item aether:iron_gloves x1
-        | Chance: 0.88%
+        | Chance: 3.48%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -75,18 +90,23 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
         | Chance:
-        |   -> 3.53%
+        |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 2.65%
+        |   -> otherwise 10.11%
         | Count: 1
+        | Average:
+        |   -> 0.14
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.11
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
       ali:item aether:iron_gloves x1
-        | Chance: 0.88%
+        | Chance: 3.48%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -101,18 +121,23 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Chance:
-        |   -> 3.53%
+        |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 2.65%
+        |   -> otherwise 10.11%
         | Count: 1
+        | Average:
+        |   -> 0.14
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.11
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
       ali:item aether:iron_gloves x1
-        | Chance: 0.88%
+        | Chance: 3.48%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -124,109 +149,127 @@ ali:loot_table
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 17.65%
+      | Chance: 52.25%
       | Count: 2 to 7
+      | Average: 3.18
     ali:item minecraft:iron_ingot x4-8
-      | Chance: 11.76%
+      | Chance: 38.43%
       | Count: 4 to 8
+      | Average: 2.82
     ali:item minecraft:diamond x2-7
-      | Chance: 5.88%
+      | Chance: 21.24%
       | Count: 2 to 7
+      | Average: 1.06
     ali:item minecraft:beetroot_seeds x1-10
-      | Chance: 5.88%
+      | Chance: 21.24%
       | Count: 1 to 10
+      | Average: 1.29
     ali:item minecraft:saddle x1
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
     ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_shovel x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_shovel x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:emerald x2-6
-      | Chance: 2.35%
+      | Chance: 9.03%
       | Count: 2 to 6
+      | Average: 0.38
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
       | Count: 1
+      | Average: 0.047
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

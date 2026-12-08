@@ -57,7 +57,7 @@ public class UnwrapperTest {
     public void testFunctionSequenceCount() {
         LootItemFunction sequence = SequenceFunction.of(List.of(Holder.direct(SetItemCountFunction.setCount(ContextIntProviders.exactly(10)).build())));
 
-        assertTooltip(getCountTooltip(getCount(UTILS, List.of(sequence)), null).build(), List.of("Count: 10"));
+        assertTooltip(getCountTooltip(getCount(UTILS, List.of(sequence))).build(), List.of("Count: 10"));
     }
 
     @Test

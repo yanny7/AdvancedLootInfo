@@ -142,21 +142,26 @@ ali:loot_table
           ali:item minecraft:emerald x8-16
             | Chance: 3%
             | Count: 8 to 16
+            | Average: 0.36
           ali:item minecraft:diamond x2-6
             | Chance: 3%
             | Count: 2 to 6
+            | Average: 0.12
           ali:item minecraft:sea_lantern x8-12
             | Chance: 3%
             | Count: 8 to 12
+            | Average: 0.3
           ali:item minecraft:ender_chest x1
             | Chance: 3%
             | Count: 1
           ali:item minecraft:ghast_tear x2-4
             | Chance: 3%
             | Count: 2 to 4
+            | Average: 0.09
           ali:item minecraft:sculk_catalyst x1-3
             | Chance: 3%
             | Count: 1 to 3
+            | Average: 0.06
           ali:item minecraft:diamond_chestplate x1 {Damage:0}
             | Chance: 3%
             | Count: 1

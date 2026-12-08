@@ -8,6 +8,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 2
       |   -> Fortune II: 1 to 3
       |   -> Fortune III: 1 to 4
+      | Average: 1
+      |   -> Fortune I: 1.5
+      |   -> Fortune II: 2
+      |   -> Fortune III: 2.5
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Ditchbulb Plant
