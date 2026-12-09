@@ -1,20 +1,20 @@
 ## []
 
-- Fixed item count ranges on slots drawn with uneven strokes at odd GUI scales
-- Fixed shortening of too wide page titles failing for short titles and measuring the wrong text
-- Fixed a loot category naming only unknown blocks or entities matching every block or entity
+- Item count ranges on slots stay sharp at every GUI scale
+- Fixed too wide page titles not cut to fit the page
+- Fixed a loot category listing only unknown blocks or entities taking in every block or entity
 - Fixed an unknown category catalyst resetting the whole configuration to defaults
 - Fixed category icons and catalysts from other mods missing on Fabric
 - Fixed loot functions applied in reverse order
 - Fixed the fisherman's boat trade shown as selling boats instead of buying them
 - Fixed the librarian's enchanted book trade missing the book it costs
-- Fixed the looting limit capping drops killed without looting
+- Fixed the looting limit capping drops of mobs killed without looting
 - Fixed mobs on loot pages keeping the previous world in memory on Fabric
 - Fixed auto-detected tooltips losing the names of nested values
 - Fixed auto-detected global loot modifiers listing conditions the page already fulfils
 - Fletcher's tipped arrow trade says its potion is random
 - Fixed the minimum recipe viewer version not being checked
-- Fixed value checks on a random number missing from the drop chance
+- Fixed conditions that check a random number missing from the drop chance
 - Fixed LootJS loot functions missing from counts and from loot the modifier leaves unchanged
 - Fixed LootJS replaced loot taking over the loot functions of the item it replaces
 - Fixed LootJS loot functions ignoring the conditions between them and the loot they change
@@ -24,14 +24,14 @@
 - Fixed LootJS `addLoot` with several entries splitting the drop chance between them
 - Fixed LootJS `addAlternativesLoot` and `addSequenceLoot` ignoring whether earlier entries drop
 - Fixed LootJS loot replaced or modified behind a random chance keeping its full drop chance
-- Fixed LootJS loot removed behind a condition disappearing whatever the condition
+- Fixed LootJS loot removed behind a condition disappearing regardless of the condition
 - Fixed drop chances in loot pools where some entries have conditions of their own
 - Fixed drop chances of items that drop only when an earlier item misses its random chance
-- Fixed drop chances in sequences, which stop at the first entry that fails
+- Fixed drop chances of sequence entries ignoring that an earlier entry can fail
 - Fixed drop chances of entries in groups next to entries with a random chance
 - Fixed drop chances of entries whose conditions mix a random chance with other conditions
 - Fixed drop chances of entries behind an inverted or any-of random chance
-- Fixed counts above the max stack cut off where the game gives the full amount
+- Fixed counts larger than a stack cut off at the stack size
 - Fixed drop chances in pools with a tag that drops one of its items
 - Fixed loot of a referenced loot table shown under conditions that contradict the reference
 - Fixed witch potion drops not naming the potion the witch holds
@@ -40,7 +40,7 @@
 - Tags that drop one of their items show the chance of each item
 - Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
 - Drop chances include every roll of the loot pool and of referenced loot tables
-- Added the average number of items a drop gives per loot
+- Added the average number of items dropped
 - Added the chance per roll to advanced tooltips
 
 ## [2.6.0]

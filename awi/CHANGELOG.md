@@ -1,10 +1,10 @@
 ## []
 
 - Added a block generation page for every block
-- Fixed block count ranges on slots drawn with uneven strokes at odd GUI scales
-- Fixed attempts per chunk of features with several count modifiers
+- Block count ranges on slots stay sharp at every GUI scale
+- Fixed wrong attempts per chunk of features with several count modifiers
 - Fixed feature height shown from the first height modifier instead of the last
-- Fixed blocks modded features place through vanilla code missing on Fabric
+- Fixed blocks placed by modded features missing on Fabric
 - Fixed the minimum recipe viewer version not being checked
 
 ## [1.3.3]
