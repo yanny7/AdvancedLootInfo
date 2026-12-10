@@ -1243,6 +1243,90 @@ ali:loot_table
             |     -> Luck 3: 0.047%
             |     -> Luck 4: 0.024%
             | Count: 10
+            | Average:
+            |   -> 0
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.0091
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |     -> Bad Luck: 0.011
+            |     -> Luck 1: 0.0073
+            |     -> Luck 2: 0.0056
+            |     -> Luck 3: 0.0037
+            |     -> Luck 4: 0.0019
+            |   -> otherwise 0
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.0096
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |     -> Bad Luck: 0.011
+            |     -> Luck 1: 0.0079
+            |     -> Luck 2: 0.0061
+            |     -> Luck 3: 0.0042
+            |     -> Luck 4: 0.0022
+            |   -> otherwise 0.01
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |     -> Bad Luck: 0.012
+            |     -> Luck 1: 0.0081
+            |     -> Luck 2: 0.0061
+            |     -> Luck 3: 0.0041
+            |     -> Luck 4: 0.0021
+            |   -> otherwise 0.011
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |     -> Bad Luck: 0.012
+            |     -> Luck 1: 0.0087
+            |     -> Luck 2: 0.0067
+            |     -> Luck 3: 0.0047
+            |     -> Luck 4: 0.0024
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 10

@@ -9,22 +9,28 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 8
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 57.14%
+      | Chance: 99.39%
+      | Chance per roll: 57.14%
       | Count: max(0; U[1; 4])
+      | Average: 9.29
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:gold_ingot x1-4
-      | Chance: 28.57%
+      | Chance: 87.97%
+      | Chance per roll: 28.57%
       | Count: max(0; U[1; 4])
+      | Average: 4.64
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:tnt x1-2
-      | Chance: 14.29%
+      | Chance: 62.74%
+      | Chance per roll: 14.29%
       | Count: max(0; U[1; 2])
+      | Average: 1.39
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -33,22 +39,28 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:emerald x4-8
-      | Chance: 33.33%
+      | Chance: 53.09%
+      | Chance per roll: 33.33%
       | Count: max(0; U[4; 8])
+      | Average: 4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:diamond x1-2
-      | Chance: 33.33%
+      | Chance: 53.09%
+      | Chance per roll: 33.33%
       | Count: max(0; U[1; 2])
+      | Average: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:prismarine_crystals x1-5
-      | Chance: 33.33%
+      | Chance: 53.09%
+      | Chance per roll: 33.33%
       | Count: max(0; U[1; 5])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -59,10 +71,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:leather_chestplate x1 {Damage:0}
-        | Chance: 32.5%
+        | Chance: 16.25%
+        | Chance per roll: 32.5%
         | Count: 1
+        | Average: 0.16
       ali:item minecraft:leather_chestplate x1 {Damage:0}
-        | Chance: 17.5%
+        | Chance: 8.75%
+        | Chance per roll: 17.5%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
@@ -71,10 +86,13 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 32.5%
+        | Chance: 16.25%
+        | Chance per roll: 32.5%
         | Count: 1
+        | Average: 0.16
       ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 17.5%
+        | Chance: 8.75%
+        | Chance per roll: 17.5%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
@@ -84,15 +102,19 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:cooked_cod x2-4
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: max(0; U[2; 4])
+      | Average: 3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:cooked_salmon x2-4
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: max(0; U[2; 4])
+      | Average: 3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -101,7 +123,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 0 to 2
     ali:item minecraft:potion x1 {Potion:"minecraft:water_breathing"}
+      | Chance: 66.67%
+      | Chance per roll: 100%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Water Breathing

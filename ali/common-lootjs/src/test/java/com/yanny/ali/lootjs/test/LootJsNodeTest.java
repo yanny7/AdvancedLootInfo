@@ -9,6 +9,7 @@ import com.google.common.collect.ImmutableList;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.ali.api.IDataNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.IItemNode;
@@ -60,10 +61,10 @@ public class LootJsNodeTest {
     }
 
     @Test
-    public void testItemStackNodePreservedCountClampedToMaxStackSize() {
+    public void testItemStackNodePreservedCountIsNotClampedToMaxStackSize() {
         ItemStackNode node = new ItemStackNode(UTILS, new ItemStack(Items.DIAMOND_SWORD), given(1.0), List.of(), List.of(), NumberExpr.range(3, 8));
 
-        Assertions.assertEquals("1", slot(node));
+        Assertions.assertEquals("3-8", slot(node));
     }
 
     @Test
@@ -228,8 +229,8 @@ public class LootJsNodeTest {
                 "Rolls: 2",
                 "Allow Duplicate Loot: true"
         ));
-        Assertions.assertEquals(0.25F, child(node, 0).getChance());
-        Assertions.assertEquals(0.75F, child(node, 1).getChance());
+        Assertions.assertEquals(0.4375F, child(node, 0).getChance());
+        Assertions.assertEquals(0.9375F, child(node, 1).getChance());
     }
 
     @Test
@@ -259,8 +260,8 @@ public class LootJsNodeTest {
         return (T) ModelNodeBuilder.build(table);
     }
 
-    private static LootCount given(double chance) {
-        return LootCount.of(NumberExpr.constant(chance));
+    private static LootChance given(double chance) {
+        return LootChance.of(LootCount.of(NumberExpr.constant(chance)));
     }
 
     private static IDataNode child(ListNode node, int index) {

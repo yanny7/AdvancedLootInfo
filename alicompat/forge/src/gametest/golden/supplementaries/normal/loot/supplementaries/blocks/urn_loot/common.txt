@@ -6,12 +6,16 @@ ali:loot_table
     ali:item supplementaries:ash x2-8
       | Chance: 48.39%
       | Count: 2 to 8
+      | Average: 2.42
     ali:item minecraft:bone x2-6
       | Chance: 24.19%
       | Count: 2 to 6
+      | Average: 0.97
     ali:item minecraft:torch x4-12
       | Chance: 16.13%
       | Count: 4 to 12
+      | Average: 1.29
     ali:item supplementaries:flax_seeds x1-2
       | Chance: 11.29%
       | Count: 1 to 2
+      | Average: 0.17

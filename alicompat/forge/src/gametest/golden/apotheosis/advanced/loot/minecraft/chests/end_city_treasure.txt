@@ -6,14 +6,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_sword x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -26,14 +29,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -46,14 +52,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -66,14 +75,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -86,14 +98,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -106,14 +121,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -126,14 +144,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_shovel x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:diamond_shovel x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -146,14 +167,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_sword x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -166,14 +190,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_boots x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_boots x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -186,14 +213,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_chestplate x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -206,14 +236,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_leggings x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -226,14 +259,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_helmet x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_helmet x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -246,14 +282,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -266,14 +305,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_shovel x1 {Damage:0}
-        | Chance: 2.29%
+        | Chance: 8.82%
+        | Chance per roll: 2.29%
         | Count: 1
+        | Average: 0.092
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item minecraft:iron_shovel x1 {Damage:0}
-        | Chance: 1.24%
+        | Chance: 4.84%
+        | Chance per roll: 1.24%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
@@ -284,52 +326,70 @@ ali:loot_table
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 17.65%
+      | Chance: 52.25%
+      | Chance per roll: 17.65%
       | Count: max(0; U[2; 7])
+      | Average: 3.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
       |   -> Add: False
     ali:item minecraft:iron_ingot x4-8
-      | Chance: 11.76%
+      | Chance: 38.43%
+      | Chance per roll: 11.76%
       | Count: max(0; U[4; 8])
+      | Average: 2.82
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:diamond x2-7
-      | Chance: 5.88%
+      | Chance: 21.24%
+      | Chance per roll: 5.88%
       | Count: max(0; U[2; 7])
+      | Average: 1.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
       |   -> Add: False
     ali:item minecraft:beetroot_seeds x1-10
-      | Chance: 5.88%
+      | Chance: 21.24%
+      | Chance per roll: 5.88%
       | Count: max(0; U[1; 10])
+      | Average: 1.29
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
       |   -> Add: False
     ali:item minecraft:saddle x1
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
     ali:item minecraft:emerald x2-6
-      | Chance: 2.35%
+      | Chance: 9.03%
+      | Chance per roll: 2.35%
       | Count: max(0; U[2; 6])
+      | Average: 0.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
+      | Chance per roll: 1.18%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
+      | Chance per roll: 1.18%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
+      | Chance per roll: 1.18%
       | Count: 1
+      | Average: 0.047
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

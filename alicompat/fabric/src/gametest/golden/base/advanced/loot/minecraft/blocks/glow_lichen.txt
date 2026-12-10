@@ -29,6 +29,38 @@ ali:loot_table
       |     -> Block: Glow Lichen
       |     -> Properties:
       |       -> east: true
+      | Average:
+      |   -> 1
+      |     -> Block State Property:
+      |       -> Block: Glow Lichen
+      |       -> Properties:
+      |         -> down: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Glow Lichen
+      |       -> Properties:
+      |         -> up: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Glow Lichen
+      |       -> Properties:
+      |         -> north: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Glow Lichen
+      |       -> Properties:
+      |         -> south: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Glow Lichen
+      |       -> Properties:
+      |         -> west: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Glow Lichen
+      |       -> Properties:
+      |         -> east: true
+      |   -> otherwise 0
       | ----- Predicates -----
       | Match Tool:
       |   -> Item: Shears

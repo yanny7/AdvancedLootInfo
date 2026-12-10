@@ -4,11 +4,14 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 6
     ali:item minecraft:honeycomb x1-3
-      | Chance: 57.14%
+      | Chance: 93.66%
       | Count: 1 to 3
+      | Average: 4.57
     ali:item minecraft:honey_bottle x1-2
-      | Chance: 28.57%
+      | Chance: 70.93%
       | Count: 1 to 2
+      | Average: 1.71
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 14.29%
+      | Chance: 44.73%
       | Count: 1
+      | Average: 0.57

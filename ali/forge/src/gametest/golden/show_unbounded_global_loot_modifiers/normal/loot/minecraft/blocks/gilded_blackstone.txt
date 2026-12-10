@@ -20,6 +20,10 @@ ali:loot_table
           |   -> Fortune II: 25%
           |   -> Fortune III: 100%
           | Count: 2 to 5
+          | Average: 0.35
+          |   -> Fortune I: 0.5
+          |   -> Fortune II: 0.88
+          |   -> Fortune III: 3.5
           | ----- Predicates -----
           | Survives Explosion
         ali:item minecraft:gilded_blackstone x1

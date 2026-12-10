@@ -4,54 +4,70 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 6
     ali:item minecraft:cobweb x1-6
-      | Chance: 14.93%
+      | Chance: 55.06%
       | Count: 1 to 6
+      | Average: 2.61
     ali:item minecraft:string x2-10
-      | Chance: 14.03%
+      | Chance: 52.67%
       | Count: 2 to 10
+      | Average: 4.21
     ali:item minecraft:cobblestone x3-8
-      | Chance: 12.67%
+      | Chance: 48.89%
       | Count: 3 to 8
+      | Average: 3.48
     ali:item minecraft:sculk x3-10
-      | Chance: 11.31%
+      | Chance: 44.87%
       | Count: 3 to 10
+      | Average: 3.68
     ali:item minecraft:gold_ingot x3-8
-      | Chance: 7.24%
+      | Chance: 31.19%
       | Count: 3 to 8
+      | Average: 1.99
     ali:item minecraft:iron_ingot x4-8
-      | Chance: 7.24%
+      | Chance: 31.19%
       | Count: 4 to 8
+      | Average: 2.17
     ali:item minecraft:redstone x4-9
-      | Chance: 6.33%
+      | Chance: 27.8%
       | Count: 4 to 9
+      | Average: 2.06
     ali:item minecraft:raw_copper x2-10
-      | Chance: 5.88%
+      | Chance: 26.06%
       | Count: 2 to 10
+      | Average: 1.76
     ali:item deeperdarker:soul_dust x2-5
-      | Chance: 4.52%
+      | Chance: 20.61%
       | Count: 2 to 5
+      | Average: 0.79
     ali:item minecraft:gold_nugget x5-17
-      | Chance: 4.07%
+      | Chance: 18.72%
       | Count: 5 to 17
+      | Average: 2.24
     ali:item minecraft:quartz x1-7
-      | Chance: 4.07%
+      | Chance: 18.72%
       | Count: 1 to 7
+      | Average: 0.81
     ali:item minecraft:diamond x3-6
-      | Chance: 3.62%
+      | Chance: 16.8%
       | Count: 3 to 6
+      | Average: 0.81
     ali:item minecraft:sculk_sensor x1-2
-      | Chance: 1.81%
+      | Chance: 8.72%
       | Count: 1 to 2
+      | Average: 0.14
     ali:item minecraft:sculk_catalyst x1-2
-      | Chance: 1.36%
+      | Chance: 6.6%
       | Count: 1 to 2
+      | Average: 0.1
     ali:item minecraft:diamond_sword x1 {Damage:0}
-      | Chance: 0.45%
+      | Chance: 2.24%
       | Count: 1
+      | Average: 0.023
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 50
       |   -> Treasure: False
     ali:item deeperdarker:soul_crystal x1-2
-      | Chance: 0.45%
+      | Chance: 2.24%
       | Count: 1 to 2
+      | Average: 0.034

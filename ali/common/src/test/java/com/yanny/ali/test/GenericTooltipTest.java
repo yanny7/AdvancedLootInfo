@@ -1,6 +1,7 @@
 package com.yanny.ali.test;
 
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.server.TooltipUtils;
@@ -60,9 +61,8 @@ public class GenericTooltipTest {
         assertTooltip(TooltipUtils.getTooltip(
                 UTILS,
                 0,
-                LootCount.of(NumberExpr.constant(0.025)),
+                LootChance.of(LootCount.of(NumberExpr.constant(0.025))),
                 LootCount.of(NumberExpr.range(2, 10)),
-                null,
                 List.of(),
                 List.of()
         ).build(), List.of(
@@ -72,9 +72,8 @@ public class GenericTooltipTest {
         assertTooltip(TooltipUtils.getTooltip(
                 UTILS,
                 5,
-                LootCount.of(chance),
+                LootChance.of(LootCount.of(chance)),
                 count,
-                null,
                 List.of(ApplyExplosionDecay.explosionDecay().when(ExplosionCondition.survivesExplosion()).build(), SmeltItemFunction.smelted().build()),
                 List.of(LootItemKilledByPlayerCondition.killedByPlayer().build())
         ).build(), List.of(

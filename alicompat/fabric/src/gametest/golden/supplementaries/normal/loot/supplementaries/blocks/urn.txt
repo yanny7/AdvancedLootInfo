@@ -42,6 +42,12 @@ ali:loot_table
                   |   -> Luck 3: 21.77%
                   |   -> Luck 4: 19.35%
                   | Count: 2 to 8
+                  | Average: 1.45
+                  |   -> Bad Luck: 1.51
+                  |   -> Luck 1: 1.33
+                  |   -> Luck 2: 1.21
+                  |   -> Luck 3: 1.09
+                  |   -> Luck 4: 0.97
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -55,6 +61,12 @@ ali:loot_table
                   |   -> Luck 3: 10.89%
                   |   -> Luck 4: 9.68%
                   | Count: 2 to 6
+                  | Average: 0.58
+                  |   -> Bad Luck: 0.6
+                  |   -> Luck 1: 0.53
+                  |   -> Luck 2: 0.48
+                  |   -> Luck 3: 0.44
+                  |   -> Luck 4: 0.39
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -68,6 +80,12 @@ ali:loot_table
                   |   -> Luck 3: 7.26%
                   |   -> Luck 4: 6.45%
                   | Count: 4 to 12
+                  | Average: 0.77
+                  |   -> Bad Luck: 0.81
+                  |   -> Luck 1: 0.71
+                  |   -> Luck 2: 0.65
+                  |   -> Luck 3: 0.58
+                  |   -> Luck 4: 0.52
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -81,6 +99,12 @@ ali:loot_table
                   |   -> Luck 3: 5.08%
                   |   -> Luck 4: 4.52%
                   | Count: 1 to 2
+                  | Average: 0.1
+                  |   -> Bad Luck: 0.11
+                  |   -> Luck 1: 0.093
+                  |   -> Luck 2: 0.085
+                  |   -> Luck 3: 0.076
+                  |   -> Luck 4: 0.068
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -108,6 +132,12 @@ ali:loot_table
                   |   -> Luck 3: 4.94%
                   |   -> Luck 4: 4.56%
                   | Count: 2 to 6
+                  | Average: 0.24
+                  |   -> Bad Luck: 0.25
+                  |   -> Luck 1: 0.23
+                  |   -> Luck 2: 0.21
+                  |   -> Luck 3: 0.2
+                  |   -> Luck 4: 0.18
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -121,6 +151,12 @@ ali:loot_table
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
                   | Count: 2 to 6
+                  | Average: 0.16
+                  |   -> Bad Luck: 0.17
+                  |   -> Luck 1: 0.15
+                  |   -> Luck 2: 0.14
+                  |   -> Luck 3: 0.13
+                  |   -> Luck 4: 0.12
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -134,6 +170,12 @@ ali:loot_table
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
                   | Count: 8 to 32
+                  | Average: 0.81
+                  |   -> Bad Luck: 0.83
+                  |   -> Luck 1: 0.76
+                  |   -> Luck 2: 0.71
+                  |   -> Luck 3: 0.66
+                  |   -> Luck 4: 0.61
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -147,6 +189,12 @@ ali:loot_table
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
                   | Count: 8 to 32
+                  | Average: 0.81
+                  |   -> Bad Luck: 0.83
+                  |   -> Luck 1: 0.76
+                  |   -> Luck 2: 0.71
+                  |   -> Luck 3: 0.66
+                  |   -> Luck 4: 0.61
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -160,6 +208,12 @@ ali:loot_table
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
                   | Count: 1 to 4
+                  | Average: 0.1
+                  |   -> Bad Luck: 0.1
+                  |   -> Luck 1: 0.095
+                  |   -> Luck 2: 0.089
+                  |   -> Luck 3: 0.082
+                  |   -> Luck 4: 0.076
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -173,6 +227,12 @@ ali:loot_table
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
                   | Count: 2 to 4
+                  | Average: 0.12
+                  |   -> Bad Luck: 0.12
+                  |   -> Luck 1: 0.11
+                  |   -> Luck 2: 0.11
+                  |   -> Luck 3: 0.099
+                  |   -> Luck 4: 0.091
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -186,6 +246,12 @@ ali:loot_table
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
                   | Count: 1 to 3
+                  | Average: 0.081
+                  |   -> Bad Luck: 0.083
+                  |   -> Luck 1: 0.076
+                  |   -> Luck 2: 0.071
+                  |   -> Luck 3: 0.066
+                  |   -> Luck 4: 0.061
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -239,6 +305,12 @@ ali:loot_table
                   |   -> Luck 3: 1.81%
                   |   -> Luck 4: 2.08%
                   | Count: 2 to 8
+                  | Average: 0.049
+                  |   -> Bad Luck: 0.033
+                  |   -> Luck 1: 0.063
+                  |   -> Luck 2: 0.076
+                  |   -> Luck 3: 0.09
+                  |   -> Luck 4: 0.1
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -252,6 +324,12 @@ ali:loot_table
                   |   -> Luck 3: 1.44%
                   |   -> Luck 4: 1.67%
                   | Count: 4 to 16
+                  | Average: 0.078
+                  |   -> Bad Luck: 0.053
+                  |   -> Luck 1: 0.1
+                  |   -> Luck 2: 0.12
+                  |   -> Luck 3: 0.14
+                  |   -> Luck 4: 0.17
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -309,6 +387,12 @@ ali:loot_table
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
                   | Count: 3 to 8
+                  | Average: 0.036
+                  |   -> Bad Luck: 0.024
+                  |   -> Luck 1: 0.046
+                  |   -> Luck 2: 0.056
+                  |   -> Luck 3: 0.066
+                  |   -> Luck 4: 0.076
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -322,6 +406,12 @@ ali:loot_table
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
                   | Count: 3 to 8
+                  | Average: 0.036
+                  |   -> Bad Luck: 0.024
+                  |   -> Luck 1: 0.046
+                  |   -> Luck 2: 0.056
+                  |   -> Luck 3: 0.066
+                  |   -> Luck 4: 0.076
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -335,6 +425,12 @@ ali:loot_table
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
                   | Count: 3 to 8
+                  | Average: 0.036
+                  |   -> Bad Luck: 0.024
+                  |   -> Luck 1: 0.046
+                  |   -> Luck 2: 0.056
+                  |   -> Luck 3: 0.066
+                  |   -> Luck 4: 0.076
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -348,6 +444,12 @@ ali:loot_table
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
                   | Count: 4 to 12
+                  | Average: 0.052
+                  |   -> Bad Luck: 0.036
+                  |   -> Luck 1: 0.067
+                  |   -> Luck 2: 0.081
+                  |   -> Luck 3: 0.096
+                  |   -> Luck 4: 0.11
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -361,6 +463,12 @@ ali:loot_table
                   |   -> Luck 3: 0.84%
                   |   -> Luck 4: 0.97%
                   | Count: 2 to 5
+                  | Average: 0.016
+                  |   -> Bad Luck: 0.011
+                  |   -> Luck 1: 0.02
+                  |   -> Luck 2: 0.025
+                  |   -> Luck 3: 0.029
+                  |   -> Luck 4: 0.034
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -374,6 +482,12 @@ ali:loot_table
                   |   -> Luck 3: 0.6%
                   |   -> Luck 4: 0.69%
                   | Count: 1 to 4
+                  | Average: 0.0081
+                  |   -> Bad Luck: 0.0056
+                  |   -> Luck 1: 0.01
+                  |   -> Luck 2: 0.013
+                  |   -> Luck 3: 0.015
+                  |   -> Luck 4: 0.017
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -440,6 +554,12 @@ ali:loot_table
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
                   | Count: 10 to 64
+                  | Average: 0.062
+                  |   -> Bad Luck: 0
+                  |   -> Luck 1: 0.37
+                  |   -> Luck 2: 0.68
+                  |   -> Luck 3: 0.99
+                  |   -> Luck 4: 1.29
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -453,6 +573,12 @@ ali:loot_table
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
                   | Count: 5 to 8
+                  | Average: 0.011
+                  |   -> Bad Luck: 0
+                  |   -> Luck 1: 0.065
+                  |   -> Luck 2: 0.12
+                  |   -> Luck 3: 0.17
+                  |   -> Luck 4: 0.23
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -479,6 +605,12 @@ ali:loot_table
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
                   | Count: 1 to 4
+                  | Average: 0.0042
+                  |   -> Bad Luck: 0
+                  |   -> Luck 1: 0.025
+                  |   -> Luck 2: 0.046
+                  |   -> Luck 3: 0.067
+                  |   -> Luck 4: 0.087
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn
@@ -492,6 +624,12 @@ ali:loot_table
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
                   | Count: 4 to 12
+                  | Average: 0.013
+                  |   -> Bad Luck: 0
+                  |   -> Luck 1: 0.08
+                  |   -> Luck 2: 0.15
+                  |   -> Luck 3: 0.21
+                  |   -> Luck 4: 0.28
                   | ----- Predicates -----
                   | Block State Property:
                   |   -> Block: Urn

@@ -16,9 +16,9 @@ public class ChanceTestUtils {
     @NotNull
     public static LootCount chance(IServerUtils utils, List<LootItemCondition> conditions, double rawChance) {
         Prob guard = Prob.and(List.of(NodeUtils.getProbability(utils, conditions), Prob.constant(rawChance)));
-        LootModel.Leaf leaf = new LootModel.Leaf(guard, NumberExpr.constant(1), 1, null, (c, e) -> null);
+        LootModel.Leaf leaf = new LootModel.Leaf(guard, NumberExpr.constant(1), 1, null, null, (c) -> null);
         LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, List.of(leaf), (c) -> null);
 
-        return ChanceEvaluator.evaluate(new LootModel.Table(List.of(pool), (c) -> null)).chance(leaf);
+        return ChanceEvaluator.evaluate(new LootModel.Table(List.of(pool), (c) -> null)).chance(leaf).chance();
     }
 }

@@ -4,6 +4,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.common.NodeUtils;
@@ -56,15 +57,15 @@ public class ReplaceRopeByConfigModifierAccessor extends BaseAccessor<ReplaceRop
     }
 
     @NotNull
-    private static IDataNode getReplacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode src, LootCount chance) {
+    private static IDataNode getReplacedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode src, LootChance chance) {
         if (!(src instanceof IItemNode node)) {
             return src;
         }
 
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
         ItemStack rope = ModRegistry.ROPE_ITEM.get().getDefaultInstance();
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(node.getCount()), NodeUtils.getCountLimit(rope), List.of(), allConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, new LootChance(chance.chance(), chance.perRoll(), null, null), LootCount.of(node.getCount()), List.of(), allConditions);
 
-        return new ItemNode(NodeUtils.toFloat(chance.value()), node.getCount(), rope, tooltip.build(), List.of(), allConditions);
+        return new ItemNode(NodeUtils.toFloat(chance.chance().value()), node.getCount(), rope, tooltip.build(), List.of(), allConditions);
     }
 }

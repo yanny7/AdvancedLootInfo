@@ -9,51 +9,67 @@ ali:loot_table
     ali:item rats:rat_tube_white x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_orange x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_magenta x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_light_blue x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_yellow x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_lime x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_pink x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_gray x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_light_gray x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_cyan x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_purple x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_blue x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_brown x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_green x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_red x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
     ali:item rats:rat_tube_black x1-16
       | Chance: 4.17%
       | Count: 1 to 16
+      | Average: 0.35
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

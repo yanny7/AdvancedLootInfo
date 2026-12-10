@@ -4,68 +4,85 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item the_bumblezone:bee_bread x1-2
-      | Chance: 9.52%
+      | Chance: 17.87%
       | Count: 1 to 2
+      | Average: 0.29
     ali:item minecraft:bread x1-2
-      | Chance: 9.52%
+      | Chance: 17.87%
       | Count: 1 to 2
+      | Average: 0.29
     ali:item minecraft:cookie x1-3
-      | Chance: 9.52%
+      | Chance: 17.87%
       | Count: 1 to 3
+      | Average: 0.38
     ali:item minecraft:honeycomb x1-3
-      | Chance: 9.52%
+      | Chance: 17.87%
       | Count: 1 to 3
+      | Average: 0.38
     ali:reference
       | Selects all entries
-      | Chance: 9.52%
+      | Chance: 17.87%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item #minecraft:flowers x1
-            | Chance: 9.52%
-            | Chance per item: 0.4%
+            | Chance: 17.87%
+            | Chance per item: 0.79%
             | Count: 1
+            | Average: 0.19
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
     ali:item the_bumblezone:bee_stinger x2-4
-      | Chance: 9.52%
+      | Chance: 17.87%
       | Count: 2 to 4
+      | Average: 0.57
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 4.76%
+      | Chance: 9.23%
       | Count: 1
+      | Average: 0.095
     ali:item the_bumblezone:sugar_water_bottle x1-3
-      | Chance: 4.76%
+      | Chance: 9.23%
       | Count: 1 to 3
+      | Average: 0.19
     ali:item minecraft:beetroot_soup x1
-      | Chance: 4.76%
+      | Chance: 9.23%
       | Count: 1
+      | Average: 0.095
     ali:item minecraft:pumpkin_pie x1-2
-      | Chance: 4.76%
+      | Chance: 9.23%
       | Count: 1 to 2
+      | Average: 0.14
     ali:item minecraft:baked_potato x1-2
-      | Chance: 4.76%
+      | Chance: 9.23%
       | Count: 1 to 2
+      | Average: 0.14
     ali:item minecraft:string x2-4
-      | Chance: 3.17%
+      | Chance: 6.22%
       | Count: 2 to 4
+      | Average: 0.19
     ali:item minecraft:arrow x2-4
-      | Chance: 3.17%
+      | Chance: 6.22%
       | Count: 2 to 4
+      | Average: 0.19
     ali:item minecraft:glass_bottle x1-2
-      | Chance: 3.17%
+      | Chance: 6.22%
       | Count: 1 to 2
+      | Average: 0.095
     ali:item minecraft:gold_nugget x2-4
-      | Chance: 3.17%
+      | Chance: 6.22%
       | Count: 2 to 4
+      | Average: 0.19
     ali:item minecraft:iron_nugget x2-4
-      | Chance: 3.17%
+      | Chance: 6.22%
       | Count: 2 to 4
+      | Average: 0.19
     ali:item minecraft:paper x2-4
-      | Chance: 3.17%
+      | Chance: 6.22%
       | Count: 2 to 4
+      | Average: 0.19
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -96,6 +113,7 @@ ali:loot_table
     ali:item minecraft:rabbit_foot x1-2
       | Chance: 5.71%
       | Count: 1 to 2
+      | Average: 0.086
     ali:item minecraft:shears x1 {Damage:0}
       | Chance: 5.71%
       | Count: 1
@@ -117,9 +135,11 @@ ali:loot_table
     ali:item minecraft:potato x1-2
       | Chance: 2.86%
       | Count: 1 to 2
+      | Average: 0.043
     ali:item minecraft:poisonous_potato x1-2
       | Chance: 2.86%
       | Count: 1 to 2
+      | Average: 0.043
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
       | Chance: 2.86%
       | Count: 1
@@ -204,6 +224,7 @@ ali:loot_table
     ali:item the_bumblezone:bee_stinger x1-5
       | Chance: 98.57%
       | Count: 1 to 5
+      | Average: 2.96
     ali:item the_bumblezone:buzzing_briefcase x1
       | Chance: 1.43%
       | Count: 1

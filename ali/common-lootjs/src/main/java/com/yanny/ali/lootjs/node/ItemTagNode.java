@@ -7,6 +7,7 @@ import com.yanny.ali.api.IClientUtils;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.lootjs.LootJsPlugin;
 import com.yanny.ali.lootjs.Utils;
@@ -42,24 +43,16 @@ public class ItemTagNode implements IDataNode, IItemNode {
     /** Only populated on the client - on the server it is derived from {@link #conditions} in {@link #encode}. */
     private final boolean hasPredicates;
 
-    public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, LootCount chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
-        this(utils, entry, chance, null, false, functions, conditions, preservedCount);
+    public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+        this(utils, entry, chance, false, functions, conditions, preservedCount);
     }
 
-    public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, LootCount chance, @Nullable LootCount chancePerItem, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
-        this(utils, entry, chance, chancePerItem, false, functions, conditions, preservedCount);
-    }
-
-    public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, LootCount chance, boolean modified, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
-        this(utils, entry, chance, null, modified, functions, conditions, preservedCount);
-    }
-
-    public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, LootCount chance, @Nullable LootCount chancePerItem, boolean modified, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
+    public ItemTagNode(IServerUtils utils, TagKey<? extends ItemLike> entry, LootChance chance, boolean modified, List<LootItemFunction> functions, List<LootItemCondition> conditions, @Nullable NumberExpr preservedCount) {
         this.conditions = conditions;
         this.functions = Utils.resolveFilteredFunctions(functions, Either.right(entry));
         this.tag = entry;
         this.items = NodeUtils.resolveItems(Either.right(entry));
-        this.chance = NodeUtils.toFloat(chance.value());
+        this.chance = NodeUtils.toFloat(chance.chance().value());
         this.modified = modified;
         this.hasPredicates = false;
 
@@ -68,10 +61,10 @@ public class ItemTagNode implements IDataNode, IItemNode {
         if (preservedCount != null) {
             lootCount = LootCount.of(preservedCount);
         } else {
-            lootCount = NodeUtils.getCount(utils, this.functions);
+            lootCount = NodeUtils.getCount(utils, getItem(), this.functions);
         }
 
-        tooltip = getItemTooltip(utils, lootCount, getItem(), chance, chancePerItem, this.functions, conditions);
+        tooltip = getItemTooltip(utils, lootCount, chance, this.functions, conditions);
         count = lootCount.value();
     }
 
@@ -159,8 +152,7 @@ public class ItemTagNode implements IDataNode, IItemNode {
     }
 
     @NotNull
-    private static TooltipNode getItemTooltip(IServerUtils utils, LootCount count, Either<ItemStack, TagKey<? extends ItemLike>> item, LootCount chance, @Nullable LootCount chancePerItem,
-                                              List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        return TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, chancePerItem, count, NodeUtils.getCountLimit(item), functions, conditions).build();
+    private static TooltipNode getItemTooltip(IServerUtils utils, LootCount count, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+        return TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, count, functions, conditions).build();
     }
 }

@@ -7,17 +7,22 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {Damage:0}
         | Chance:
-        |   -> 3.49%
+        |   -> 23.24%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 2.62%
+        |   -> otherwise 17.95%
         | Count: 1
+        | Average:
+        |   -> 0.26
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.2
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 0.87%
+        | Chance: 6.35%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -28,70 +33,89 @@ ali:loot_table
         |   -> Levels: 20 to 39
         |   -> Treasure: True
     ali:item minecraft:coal x6-15
-      | Chance: 8.14%
+      | Chance: 46.54%
       | Count: 6 to 15
+      | Average: 6.41
     ali:item minecraft:potion x1 {Potion:"minecraft:strong_regeneration"}
-      | Chance: 5.81%
+      | Chance: 35.85%
       | Count: 1
+      | Average: 0.44
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Regeneration
     ali:item minecraft:enchanted_book x1
-      | Chance: 5.81%
+      | Chance: 35.85%
       | Count: 1
+      | Average: 0.44
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:book x3-10
-      | Chance: 5.81%
+      | Chance: 35.85%
       | Count: 3 to 10
+      | Average: 2.83
     ali:item minecraft:bone x1-15
-      | Chance: 5.81%
+      | Chance: 35.85%
       | Count: 1 to 15
+      | Average: 3.49
     ali:item minecraft:soul_torch x1-15
-      | Chance: 5.81%
+      | Chance: 35.85%
       | Count: 1 to 15
+      | Average: 3.49
     ali:item minecraft:echo_shard x1-3
-      | Chance: 4.65%
+      | Chance: 29.81%
       | Count: 1 to 3
+      | Average: 0.7
     ali:item minecraft:disc_fragment_5 x1-3
-      | Chance: 4.65%
+      | Chance: 29.81%
       | Count: 1 to 3
+      | Average: 0.7
     ali:item minecraft:enchanted_book x1
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 1
+      | Average: 0.26
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Swift Sneak
     ali:item minecraft:sculk x4-10
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 4 to 10
+      | Average: 1.83
     ali:item minecraft:sculk_sensor x1-3
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:candle x1-4
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 1 to 4
+      | Average: 0.65
     ali:item minecraft:amethyst_shard x1-15
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 1 to 15
+      | Average: 2.09
     ali:item minecraft:experience_bottle x1-3
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item minecraft:glow_berries x1-15
-      | Chance: 3.49%
+      | Chance: 23.24%
       | Count: 1 to 15
+      | Average: 2.09
     ali:item minecraft:compass x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:sculk_catalyst x1-2
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1 to 2
+      | Average: 0.26
     ali:item minecraft:name_tag x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:diamond_hoe x1 {Damage:0}
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 80% to 100%
@@ -100,33 +124,41 @@ ali:loot_table
       |   -> Levels: 30 to 50
       |   -> Treasure: True
     ali:item minecraft:lead x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:saddle x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:music_disc_13 x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:music_disc_cat x1
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:diamond_leggings x1 {Damage:0}
-      | Chance: 2.33%
+      | Chance: 16.11%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 50
       |   -> Treasure: True
     ali:item minecraft:enchanted_golden_apple x1-2
-      | Chance: 1.16%
+      | Chance: 8.38%
       | Count: 1 to 2
+      | Average: 0.13
     ali:item minecraft:music_disc_otherside x1
-      | Chance: 1.16%
+      | Chance: 8.38%
       | Count: 1
+      | Average: 0.087
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

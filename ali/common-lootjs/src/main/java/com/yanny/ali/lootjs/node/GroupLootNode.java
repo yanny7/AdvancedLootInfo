@@ -65,8 +65,8 @@ public class GroupLootNode extends ListNode {
     public static LootModel.Table getModel(IServerUtils utils, GroupedLootAction lootPool, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         MixinGroupedLootAction action = (MixinGroupedLootAction) lootPool;
         List<TooltipNode> rollConditions = new ArrayList<>();
-        NumberExpr rolls = utils.convertIntNumber(utils, action.getNumberProvider(), rollConditions);
-        TooltipNode tooltip = TooltipUtils.getLootPoolTooltip(new LootCount(rolls, rollConditions)).build();
+        LootCount rolls = new LootCount(utils.convertIntNumber(utils, action.getNumberProvider(), rollConditions), rollConditions);
+        TooltipNode tooltip = TooltipUtils.getLootPoolTooltip(rolls).build();
         List<ILootHandler> handlers = List.copyOf(((MixinCompositeLootAction) lootPool).getHandlers());
         List<LootItemCondition> groupConditions = new ArrayList<>(conditions);
         List<LootItemFunction> groupFunctions = new ArrayList<>();
@@ -97,6 +97,9 @@ public class GroupLootNode extends ListNode {
             }
         }
 
-        return new LootModel.Table(pools, (children) -> new GroupLootNode(children, tooltip));
+        LootModel.Table group = new LootModel.Table(pools, (children) -> new GroupLootNode(children, tooltip));
+        LootModel.SubTable rolled = new LootModel.SubTable(Prob.ALWAYS, NumberExpr.constant(1), group, null, (chance, node) -> node);
+
+        return new LootModel.Table(List.of(new LootModel.Pool(Prob.ALWAYS, rolls, List.of(rolled), (children) -> children.get(0))), (children) -> children.get(0));
     }
 }

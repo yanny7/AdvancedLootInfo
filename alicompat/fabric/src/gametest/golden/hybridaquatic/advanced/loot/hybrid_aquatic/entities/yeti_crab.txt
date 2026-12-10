@@ -5,6 +5,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item hybrid_aquatic:yeti_crab_claw x1-2
       | Count: max(0; U[1; 2])
+      | Average: 1.5
       | ----- Modifiers -----
       | Furnace Smelt
       |   -> Predicates:

@@ -14,5 +14,6 @@ ali:loot_table
         |     -> Level: ≥ 1
       ali:item undergarden:goo_ball x1-4
         | Count: 1 to 4
+        | Average: 2.5
         | ----- Modifiers -----
         | Explosion Decay
