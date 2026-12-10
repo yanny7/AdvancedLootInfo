@@ -20,6 +20,17 @@ ali:loot_table
       |       -> Properties:
       |         -> age: 3
       |   -> otherwise 1
+      | Average:
+      |   -> 3
+      |     -> Block State Property:
+      |       -> Block: Nether Wart
+      |       -> Properties:
+      |         -> age: 3
+      |     -> Fortune LVL: 3 + LVL × 0.5
+      |     -> Fortune I: 3.5
+      |     -> Fortune II: 4
+      |     -> Fortune III: 4.5
+      |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4

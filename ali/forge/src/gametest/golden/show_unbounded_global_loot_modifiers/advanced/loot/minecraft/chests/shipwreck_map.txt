@@ -18,35 +18,47 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:paper x1-10
-      | Chance: 52.63%
+      | Chance: 89.37%
+      | Chance per roll: 52.63%
       | Count: max(0; U[1; 10])
+      | Average: 8.68
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
       |   -> Add: False
     ali:item minecraft:feather x1-5
-      | Chance: 26.32%
+      | Chance: 59.99%
+      | Chance per roll: 26.32%
       | Count: max(0; U[1; 5])
+      | Average: 2.37
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:book x1-5
-      | Chance: 13.16%
+      | Chance: 34.51%
+      | Chance per roll: 13.16%
       | Count: max(0; U[1; 5])
+      | Average: 1.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:compass x1
-      | Chance: 2.63%
+      | Chance: 7.69%
+      | Chance per roll: 2.63%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:map x1
-      | Chance: 2.63%
+      | Chance: 7.69%
+      | Chance per roll: 2.63%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:clock x1
-      | Chance: 2.63%
+      | Chance: 7.69%
+      | Chance per roll: 2.63%
       | Count: 1
+      | Average: 0.079
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

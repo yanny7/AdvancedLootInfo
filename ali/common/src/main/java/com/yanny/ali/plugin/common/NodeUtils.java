@@ -3,6 +3,7 @@ package com.yanny.ali.plugin.common;
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.aci.api.NumberFunctions;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.number.NumberEvaluator;
@@ -77,7 +78,7 @@ public class NodeUtils {
             } else {
                 Predicate<ItemStack> target = guarded(modification, modification.target());
 
-                pools.replaceAll((pool) -> new LootModel.Pool(pool.guard(), modifyEntries(utils, pool.entries(), modification, target), pool.factory()));
+                pools.replaceAll((pool) -> new LootModel.Pool(pool.guard(), pool.rolls(), modifyEntries(utils, pool.entries(), modification, target), pool.factory()));
             }
         }
 
@@ -98,13 +99,11 @@ public class NodeUtils {
         List<LootItemFunction> allFunctions = Stream.concat(Arrays.stream(pool.functions), functions.stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), Arrays.stream(pool.conditions)).toList();
         List<LootModel> entries = Arrays.stream(pool.entries).map((e) -> utils.expandEntry(utils, e, allFunctions, allConditions)).toList();
+        List<TooltipNode> rollConditions = new ArrayList<>();
+        LootCount rolls = new LootCount(TooltipUtils.rolls(utils, pool.rolls, pool.bonusRolls, rollConditions), rollConditions);
 
-        return new LootModel.Pool(getProbability(utils, Arrays.asList(pool.conditions)), entries, (children) -> {
-            List<TooltipNode> rollConditions = new ArrayList<>();
-            NumberExpr rolls = TooltipUtils.rolls(utils, pool.rolls, pool.bonusRolls, rollConditions);
-
-            return new LootPoolNode(children, TooltipUtils.getLootPoolTooltip(new LootCount(rolls, rollConditions)).build());
-        });
+        return new LootModel.Pool(getProbability(utils, Arrays.asList(pool.conditions)), rolls, entries,
+                (children) -> new LootPoolNode(children, TooltipUtils.getLootPoolTooltip(rolls).build()));
     }
 
     @NotNull
@@ -133,16 +132,17 @@ public class NodeUtils {
         List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
 
         Either<ItemStack, TagKey<? extends ItemLike>> either = itemGetter.apply(allFunctions);
+        LootCount count = getCount(utils, either, allFunctions);
+        boolean empty = either.left().isPresent() && either.left().get().isEmpty();
 
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), multiplicity, either, (chance, each) -> {
-            LootCount count = getCount(utils, allFunctions);
-            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, multiplicity > 1 ? each : null, count, getCountLimit(either), allFunctions, allConditions).build();
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), multiplicity, either, empty ? null : count, (chance) -> {
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, count, allFunctions, allConditions).build();
 
-            if (either.left().isPresent() && either.left().get().isEmpty()) {
-                return new EmptyNode(toFloat(chance.value()), tooltip);
+            if (empty) {
+                return new EmptyNode(toFloat(chance.chance().value()), tooltip);
             }
 
-            return new ItemNode(toFloat(chance.value()), count.value(), either, tooltip, allFunctions, allConditions);
+            return new ItemNode(toFloat(chance.chance().value()), count.value(), either, tooltip, allFunctions, allConditions);
         });
     }
 
@@ -151,8 +151,8 @@ public class NodeUtils {
         List<LootItemFunction> allFunctions = getAllFunctions(entry, functions);
         List<LootItemCondition> allConditions = getAllConditions(entry, conditions);
 
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1, null,
-                (chance, each) -> new DynamicNode(toFloat(chance.value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1, null, null,
+                (chance) -> new DynamicNode(toFloat(chance.chance().value()), TooltipUtils.getDynamicTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
     @NotNull
@@ -185,7 +185,7 @@ public class NodeUtils {
         }
 
         return getReferenceModel(utils, entry.name, getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), allFunctions, allConditions,
-                (chance, node) -> new ReferenceNode(List.of(node), toFloat(chance.value()), TooltipUtils.getReferenceTooltip(entry, chance).build()));
+                (chance, node) -> new ReferenceNode(List.of(node), toFloat(chance.chance().value()), TooltipUtils.getReferenceTooltip(entry, chance).build()));
     }
 
     @NotNull
@@ -193,7 +193,7 @@ public class NodeUtils {
                                               List<LootItemCondition> conditions, LootModel.SubTableFactory factory) {
         return getReferencedTable(utils, table, functions, conditions).map(
                 (model) -> new LootModel.SubTable(guard, weight, model, table, factory),
-                (missing) -> new LootModel.Leaf(guard, weight, 1, null, (chance, each) -> factory.create(chance, missing))
+                (missing) -> new LootModel.Leaf(guard, weight, 1, null, null, (chance) -> factory.create(chance, missing))
         );
     }
 
@@ -214,7 +214,7 @@ public class NodeUtils {
 
         LootModel.SubTable subTable = (LootModel.SubTable) entry;
         List<LootModel.Pool> pools = subTable.table().pools().stream()
-                .map((pool) -> new LootModel.Pool(pool.guard(), modifyEntries(utils, pool.entries(), modification, target), pool.factory()))
+                .map((pool) -> new LootModel.Pool(pool.guard(), pool.rolls(), modifyEntries(utils, pool.entries(), modification, target), pool.factory()))
                 .toList();
 
         return new LootModel.SubTable(subTable.guard(), subTable.weight(), new LootModel.Table(pools, subTable.table().factory()), subTable.id(), subTable.factory());
@@ -222,15 +222,15 @@ public class NodeUtils {
 
     @NotNull
     private static LootModel modifyLeaf(IServerUtils utils, LootModel.Leaf leaf, Modification modification) {
-        LootModel.Leaf original = new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.factory());
+        LootModel.Leaf original = new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.count(), leaf.factory());
         boolean always = modification.event().equals(Prob.ALWAYS);
         LootModel.Leaf effect;
 
         if (modification instanceof Modification.Replace replace) {
             Modification.Factory factory = replace.factory();
 
-            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, (chance, each) -> {
-                IDataNode node = leaf.factory().create(chance, each);
+            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, null, (chance) -> {
+                IDataNode node = leaf.factory().create(chance);
 
                 if (node == null) {
                     return null;
@@ -244,7 +244,7 @@ public class NodeUtils {
                 }
             });
         } else {
-            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, (chance, each) -> null);
+            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, null, (chance) -> null);
         }
 
         return new LootModel.Modified(leaf.guard(), effect, original, (modified, unchanged) -> {
@@ -285,13 +285,13 @@ public class NodeUtils {
 
         NumberExpr weight = entry instanceof LootPoolSingletonContainer singleton ? getWeight(singleton) : NumberExpr.constant(0);
 
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), weight, 1, null, (chance, each) -> new MissingNode(tooltip));
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), weight, 1, null, null, (chance) -> new MissingNode(tooltip));
     }
 
     @NotNull
     private static LootModel getEmptyLeaf(IServerUtils utils, LootPoolSingletonContainer entry, List<LootItemFunction> allFunctions, List<LootItemCondition> allConditions) {
-        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1, null,
-                (chance, each) -> new EmptyNode(toFloat(chance.value()), TooltipUtils.getEmptyTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
+        return new LootModel.Leaf(getProbability(utils, Arrays.asList(entry.conditions)), getWeight(entry), 1, null, null,
+                (chance) -> new EmptyNode(toFloat(chance.chance().value()), TooltipUtils.getEmptyTooltip(utils, entry.quality, chance, allFunctions, allConditions).build()));
     }
 
     @NotNull
@@ -361,11 +361,21 @@ public class NodeUtils {
 
     @NotNull
     public static LootCount getCount(IServerUtils utils, List<LootItemFunction> functions) {
-        return getCount(utils, NumberExpr.constant(1), functions);
+        return getCount(utils, null, NumberExpr.constant(1), functions);
     }
 
     @NotNull
     public static LootCount getCount(IServerUtils utils, NumberExpr baseCount, List<LootItemFunction> functions) {
+        return getCount(utils, null, baseCount, functions);
+    }
+
+    @NotNull
+    public static LootCount getCount(IServerUtils utils, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, List<LootItemFunction> functions) {
+        return getCount(utils, item, NumberExpr.constant(1), functions);
+    }
+
+    @NotNull
+    public static LootCount getCount(IServerUtils utils, @Nullable Either<ItemStack, TagKey<? extends ItemLike>> item, NumberExpr baseCount, List<LootItemFunction> functions) {
         List<TooltipNode> conditions = new ArrayList<>();
         NumberExpr count = baseCount;
 
@@ -373,7 +383,9 @@ public class NodeUtils {
             count = utils.applyCountModifier(utils, function, count, conditions);
         }
 
-        return new LootCount(count, conditions);
+        NumberInterval limit = item != null ? getCountLimit(item) : null;
+
+        return new LootCount(count.transform((e) -> isStackLimit(e) ? stackLimit(((NumberExpr.Fn) e).args().get(0), limit) : e), conditions);
     }
 
     @Nullable
@@ -386,6 +398,19 @@ public class NodeUtils {
         int maxStackSize = resolveItems(item).stream().mapToInt(ItemStack::getMaxStackSize).max().orElse(0);
 
         return maxStackSize > 0 ? NumberInterval.closed(0, maxStackSize) : null;
+    }
+
+    private static boolean isStackLimit(NumberExpr expr) {
+        return expr instanceof NumberExpr.Fn fn && fn.id().equals(NumberFunctions.MIN) && fn.args().size() == 2 && fn.args().get(1).equals(TooltipUtils.maxStack());
+    }
+
+    @NotNull
+    public static NumberExpr stackLimit(NumberExpr count, @Nullable NumberInterval limit) {
+        if (limit == null || count.bounds().hi() <= limit.hi()) {
+            return count;
+        }
+
+        return NumberExpr.min(count, NumberExpr.constant(limit.hi()));
     }
 
     @NotNull

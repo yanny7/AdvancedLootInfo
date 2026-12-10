@@ -18,11 +18,13 @@ ali:loot_table
     | Rolls: 1 to 3
     | Allow Duplicate Loot: true
     lootjs:item_stack minecraft:iron_ingot x1
-      | Chance: 70%
+      | Chance: 86.1%
       | Count: 1
+      | Average: 1.4
     lootjs:item_stack minecraft:gold_ingot x1
-      | Chance: 30%
+      | Chance: 48.9%
       | Count: 1
+      | Average: 0.6
   lootjs:add_loot
     | Selects only first successful entry
     lootjs:item_stack minecraft:apple x1

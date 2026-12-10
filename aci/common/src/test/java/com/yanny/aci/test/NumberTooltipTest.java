@@ -84,8 +84,8 @@ public class NumberTooltipTest {
 
     @Test
     public void testNumberNodeSurvivesRoundTrip() {
-        TooltipNumber number = new TooltipNumber(add(uniformInt(0, 2), LOOTING), true, NumberInterval.closed(0, 64));
-        TooltipNode node = TooltipBuilder.number(number.expr(), number.percent(), number.limit()).build(COUNT);
+        TooltipNumber number = new TooltipNumber(add(uniformInt(0, 2), LOOTING), true, NumberInterval.closed(0, 64), true);
+        TooltipNode node = TooltipBuilder.number(number.expr(), number.percent(), number.limit()).tabulated().build(COUNT);
         TestServerUtils server = new TestServerUtils(palette, List.of());
         TestClientUtils client = new TestClientUtils(List.of());
         FriendlyByteBuf buf = new FriendlyByteBuf(Unpooled.buffer());
@@ -131,6 +131,20 @@ public class NumberTooltipTest {
                 "  -> Fortune I: 1 to 5  ~3 (36%)",
                 "  -> Fortune II: 1 to 6  ~4 (34%)",
                 "  -> Fortune III: 1 to 7  ~4 (29%)"
+        ), lines(node, FORMULAS));
+    }
+
+    @Test
+    public void testTabulatedNumberHasNoFormulaRow() {
+        NumberExpr table = lookup(LOOTING, List.of(constant(1), constant(1.5), constant(2), constant(2.5)), null);
+        TooltipNode node = TooltipBuilder.number(table).tabulated().build(COUNT);
+
+        assertNotSame(TooltipBuilder.number(table).build(COUNT), node);
+        assertEquals(List.of(
+                "Count: 1",
+                "  -> Looting I: 1.5",
+                "  -> Looting II: 2",
+                "  -> Looting III: 2.5"
         ), lines(node, FORMULAS));
     }
 

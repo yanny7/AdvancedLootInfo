@@ -76,26 +76,25 @@ public class WeightedAddLootNode extends ListNode {
             if (own.equals(Prob.ALWAYS)) {
                 entries.add(leaf);
             } else {
-                LootModel.Leaf failed = new LootModel.Leaf(Prob.ALWAYS, weight, 1, null, (chance, each) -> null);
+                LootModel.Leaf failed = new LootModel.Leaf(Prob.ALWAYS, weight, 1, null, null, (chance) -> null);
 
                 entries.add(new LootModel.Composite(LootModel.Mode.FIRST, Prob.ALWAYS, List.of(leaf, failed), (children) -> children.get(0)));
             }
         }
 
-        TooltipNode tooltip = getTooltip(utils, action);
-        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, entries, (children) -> new WeightedAddLootNode(children, tooltip));
+        List<TooltipNode> rollConditions = new ArrayList<>();
+        LootCount rolls = new LootCount(utils.convertIntNumber(utils, action.getNumberProvider(), rollConditions), rollConditions);
+        TooltipNode tooltip = getTooltip(action, rolls);
+        LootModel.Pool pool = new LootModel.Pool(Prob.ALWAYS, rolls, entries, (children) -> new WeightedAddLootNode(children, tooltip));
 
         return new LootModel.Table(List.of(pool), (pools) -> pools.get(0));
     }
 
     @NotNull
-    public static TooltipNode getTooltip(IServerUtils utils, MixinWeightedAddLootAction action) {
-        List<TooltipNode> rollConditions = new ArrayList<>();
-        NumberExpr rolls = utils.convertIntNumber(utils, action.getNumberProvider(), rollConditions);
-
+    private static TooltipNode getTooltip(MixinWeightedAddLootAction action, LootCount rolls) {
         return TooltipBuilder.array((b) -> {
             b.add(TooltipBuilder.keyOnly(Lang.Group.RANDOM));
-            b.add(TooltipUtils.getRolls(new LootCount(rolls, rollConditions)));
+            b.add(TooltipUtils.getRolls(rolls));
             b.add(TooltipBuilder.value(action.getAllowDuplicateLoot()).build(Lang.Value.ALLOW_DUPLICATE_LOOT));
         }).build();
     }

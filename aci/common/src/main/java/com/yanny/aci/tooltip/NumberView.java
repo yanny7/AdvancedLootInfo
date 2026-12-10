@@ -243,7 +243,7 @@ final class NumberView {
                 }
             }
 
-            if (showFormulas) {
+            if (showFormulas && !number.tabulated()) {
                 rows.add(new Row(depth, rowName(var, 0), rowLabel(var, 0), NumberFormatter.format(single, true, number.percent()).value(), null, -1, NO_COLOR));
             }
 
