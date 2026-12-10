@@ -4,8 +4,9 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 11
     ali:item minecraft:suspicious_stew x1
-      | Chance: 12.05%
+      | Chance: 63%
       | Count: 1
+      | Average: 0.96
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -27,35 +28,44 @@ ali:loot_table
       |   -> Glowing
       |     -> Duration: 30 to 120
     ali:item minecraft:paper x1-12
-      | Chance: 9.64%
+      | Chance: 54.63%
       | Count: 1 to 12
+      | Average: 5.01
     ali:item minecraft:chorus_fruit x2-12
-      | Chance: 8.43%
+      | Chance: 49.81%
       | Count: 2 to 12
+      | Average: 4.72
     ali:item minecraft:beetroot_seeds x1-10
-      | Chance: 8.43%
+      | Chance: 49.81%
       | Count: 1 to 10
+      | Average: 3.71
     ali:item minecraft:magenta_banner x2-4
-      | Chance: 8.43%
+      | Chance: 49.81%
       | Count: 2 to 4
+      | Average: 2.02
       | ----- Modifiers -----
       | Set Banner Pattern:
       |   -> Append: True
     ali:item minecraft:popped_chorus_fruit x5-17
-      | Chance: 8.43%
+      | Chance: 49.81%
       | Count: 5 to 17
+      | Average: 7.42
     ali:item minecraft:phantom_membrane x1-3
-      | Chance: 7.23%
+      | Chance: 44.51%
       | Count: 1 to 3
+      | Average: 1.16
     ali:item minecraft:ender_pearl x1-3
-      | Chance: 6.02%
+      | Chance: 38.7%
       | Count: 1 to 3
+      | Average: 0.96
     ali:item minecraft:gunpowder x10-15
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 10 to 15
+      | Average: 3.61
     ali:item minecraft:firework_star x1-3 {"minecraft:firework_explosion":{fade_colors:[12801229],has_trail:1b,has_twinkle:1b,shape:"star"}}
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 1 to 3
+      | Average: 0.58
       | ----- Modifiers -----
       | Set Firework Explosion:
       |   -> Shape: Star
@@ -63,8 +73,9 @@ ali:loot_table
       |   -> Trail: True
       |   -> Twinkle: True
     ali:item minecraft:firework_star x1-3 {"minecraft:firework_explosion":{fade_colors:[8073150],has_trail:1b,has_twinkle:1b,shape:"star"}}
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 1 to 3
+      | Average: 0.58
       | ----- Modifiers -----
       | Set Firework Explosion:
       |   -> Shape: Star
@@ -72,8 +83,9 @@ ali:loot_table
       |   -> Trail: True
       |   -> Twinkle: True
     ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -81,8 +93,9 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -90,8 +103,9 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -99,8 +113,9 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.61%
+      | Chance: 25.31%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -108,14 +123,17 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:end_rod x1-3
-      | Chance: 2.41%
+      | Chance: 17.63%
       | Count: 1 to 3
+      | Average: 0.39
     ali:item minecraft:magenta_stained_glass_pane x1-3
-      | Chance: 2.41%
+      | Chance: 17.63%
       | Count: 1 to 3
+      | Average: 0.39
     ali:item minecraft:obsidian x1-6
-      | Chance: 1.2%
+      | Chance: 9.22%
       | Count: 1 to 6
+      | Average: 0.34
   ali:loot_pool
     | Selects random entry
     | Rolls: 0
@@ -124,9 +142,28 @@ ali:loot_table
     |   -> Luck 2: 2
     |   -> Luck 3: 3
     |   -> Luck 4: 4
+    ali:empty
+      | Drops nothing
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 25%
+      |   -> Luck 2: 43.75%
+      |   -> Luck 3: 57.81%
+      |   -> Luck 4: 68.36%
     ali:item minecraft:suspicious_stew x1
-      | Chance: 47%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 47%
+      |   -> Luck 2: 71.91%
+      |   -> Luck 3: 85.11%
+      |   -> Luck 4: 92.11%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.47
+      |   -> Luck 2: 0.94
+      |   -> Luck 3: 1.41
+      |   -> Luck 4: 1.88
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -147,12 +184,20 @@ ali:loot_table
       |     -> Duration: 30 to 120
       |   -> Glowing
       |     -> Duration: 30 to 120
-    ali:empty
-      | Drops nothing
-      | Chance: 25%
     ali:item minecraft:firework_star x3 {"minecraft:firework_explosion":{fade_colors:[12801229],has_trail:1b,has_twinkle:1b,shape:"star"}}
-      | Chance: 14%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 14%
+      |   -> Luck 2: 26.04%
+      |   -> Luck 3: 36.39%
+      |   -> Luck 4: 45.3%
       | Count: 3
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.42
+      |   -> Luck 2: 0.84
+      |   -> Luck 3: 1.26
+      |   -> Luck 4: 1.68
       | ----- Modifiers -----
       | Set Firework Explosion:
       |   -> Shape: Star
@@ -160,8 +205,19 @@ ali:loot_table
       |   -> Trail: True
       |   -> Twinkle: True
     ali:item minecraft:firework_star x3 {"minecraft:firework_explosion":{fade_colors:[8073150],has_trail:1b,has_twinkle:1b,shape:"star"}}
-      | Chance: 14%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 14%
+      |   -> Luck 2: 26.04%
+      |   -> Luck 3: 36.39%
+      |   -> Luck 4: 45.3%
       | Count: 3
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.42
+      |   -> Luck 2: 0.84
+      |   -> Luck 3: 1.26
+      |   -> Luck 4: 1.68
       | ----- Modifiers -----
       | Set Firework Explosion:
       |   -> Shape: Star
@@ -177,6 +233,7 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -186,8 +243,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 3 to 10
         ali:item minecraft:suspicious_stew x1
-          | Chance: 11.9%
+          | Chance: 54.25%
           | Count: 1
+          | Average: 0.77
           | ----- Modifiers -----
           | Set Stew Effect:
           |   -> Night Vision
@@ -203,35 +261,45 @@ ali:loot_table
           |   -> Saturation
           |     -> Duration: 7 to 10
         ali:item minecraft:paper x1-12
-          | Chance: 9.52%
+          | Chance: 46.44%
           | Count: 1 to 12
+          | Average: 4.02
         ali:item minecraft:potato x2-6
-          | Chance: 8.33%
+          | Chance: 42.06%
           | Count: 2 to 6
+          | Average: 2.17
         ali:item minecraft:moss_block x1-4
-          | Chance: 8.33%
+          | Chance: 42.06%
           | Count: 1 to 4
+          | Average: 1.35
         ali:item minecraft:poisonous_potato x2-6
-          | Chance: 8.33%
+          | Chance: 42.06%
           | Count: 2 to 6
+          | Average: 2.17
         ali:item minecraft:carrot x4-8
-          | Chance: 8.33%
+          | Chance: 42.06%
           | Count: 4 to 8
+          | Average: 3.25
         ali:item minecraft:wheat x8-21
-          | Chance: 8.33%
+          | Chance: 42.06%
           | Count: 8 to 21
+          | Average: 7.85
         ali:item minecraft:coal x2-8
-          | Chance: 7.14%
+          | Chance: 37.33%
           | Count: 2 to 8
+          | Average: 2.32
         ali:item minecraft:rotten_flesh x5-24
-          | Chance: 5.95%
+          | Chance: 32.23%
           | Count: 5 to 24
+          | Average: 5.61
         ali:item minecraft:gunpowder x1-5
-          | Chance: 3.57%
+          | Chance: 20.78%
           | Count: 1 to 5
+          | Average: 0.7
         ali:item minecraft:leather_helmet x1 {"minecraft:enchantment_glint_override":1b}
-          | Chance: 3.57%
+          | Chance: 20.78%
           | Count: 1
+          | Average: 0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -239,8 +307,9 @@ ali:loot_table
           |   -> Only Compatible: True
           |   -> Include Additional Cost Component: False
         ali:item minecraft:leather_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-          | Chance: 3.57%
+          | Chance: 20.78%
           | Count: 1
+          | Average: 0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -248,8 +317,9 @@ ali:loot_table
           |   -> Only Compatible: True
           |   -> Include Additional Cost Component: False
         ali:item minecraft:leather_leggings x1 {"minecraft:enchantment_glint_override":1b}
-          | Chance: 3.57%
+          | Chance: 20.78%
           | Count: 1
+          | Average: 0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -257,8 +327,9 @@ ali:loot_table
           |   -> Only Compatible: True
           |   -> Include Additional Cost Component: False
         ali:item minecraft:leather_boots x1 {"minecraft:enchantment_glint_override":1b}
-          | Chance: 3.57%
+          | Chance: 20.78%
           | Count: 1
+          | Average: 0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -266,14 +337,17 @@ ali:loot_table
           |   -> Only Compatible: True
           |   -> Include Additional Cost Component: False
         ali:item minecraft:pumpkin x1-3
-          | Chance: 2.38%
+          | Chance: 14.37%
           | Count: 1 to 3
+          | Average: 0.31
         ali:item minecraft:bamboo x1-3
-          | Chance: 2.38%
+          | Chance: 14.37%
           | Count: 1 to 3
+          | Average: 0.31
         ali:item minecraft:tnt x1-2
-          | Chance: 1.19%
+          | Chance: 7.45%
           | Count: 1 to 2
+          | Average: 0.12
       ali:loot_pool
         | Selects random entry
         | Rolls: 1
@@ -283,6 +357,7 @@ ali:loot_table
         ali:item minecraft:coast_armor_trim_smithing_template x2
           | Chance: 16.67%
           | Count: 2
+          | Average: 0.33
       ali:loot_pool
         | Selects random entry
         | Rolls: 1

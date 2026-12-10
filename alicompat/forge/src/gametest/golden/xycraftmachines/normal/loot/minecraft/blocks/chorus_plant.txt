@@ -13,6 +13,16 @@ ali:loot_table
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:chorus_fruit x0-1
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Nbt: {modules:[{id:"xycraft_machines:module_auto_smelt"}]}
+        |   -> otherwise 100%
         | Count: 0 to 1
+        | Average:
+        |   -> 0
+        |     -> Match Tool:
+        |       -> Nbt: {modules:[{id:"xycraft_machines:module_auto_smelt"}]}
+        |   -> otherwise 0.5
         | ----- Modifiers -----
         | Explosion Decay

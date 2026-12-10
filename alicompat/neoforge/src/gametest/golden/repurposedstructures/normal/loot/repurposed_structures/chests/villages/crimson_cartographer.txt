@@ -76,20 +76,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 5
     ali:item minecraft:paper x1-8
-      | Chance: 28.3%
+      | Chance: 66.59%
       | Count: 1 to 8
+      | Average: 4.46
     ali:item minecraft:nether_wart x1-4
-      | Chance: 28.3%
+      | Chance: 66.59%
       | Count: 1 to 4
+      | Average: 2.48
     ali:item minecraft:map x1-3
-      | Chance: 18.87%
+      | Chance: 50.57%
       | Count: 1 to 3
+      | Average: 1.32
     ali:item minecraft:compass x1
-      | Chance: 15.09%
+      | Chance: 42.65%
       | Count: 1
+      | Average: 0.53
     ali:item minecraft:redstone x2-6
-      | Chance: 9.43%
+      | Chance: 28.87%
       | Count: 2 to 6
+      | Average: 1.32
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -99,20 +104,25 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 5
         ali:item minecraft:paper x1-5
-          | Chance: 30%
+          | Chance: 61.18%
           | Count: 1 to 5
+          | Average: 2.7
         ali:item minecraft:bread x1-4
-          | Chance: 30%
+          | Chance: 61.18%
           | Count: 1 to 4
+          | Average: 2.25
         ali:item minecraft:map x1-3
-          | Chance: 20%
+          | Chance: 46.21%
           | Count: 1 to 3
+          | Average: 1.2
         ali:item minecraft:compass x1
-          | Chance: 10%
+          | Chance: 26.29%
           | Count: 1
+          | Average: 0.3
         ali:item minecraft:stick x1-2
-          | Chance: 10%
+          | Chance: 26.29%
           | Count: 1 to 2
+          | Average: 0.45
       ali:loot_pool
         | Selects random entry
         | Rolls: 1

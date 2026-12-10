@@ -4,419 +4,497 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:honeycomb x1-3
-      | Chance: 25%
-      |   -> Bad Luck: 33.33%
-      |   -> Luck 1: 20%
-      |   -> Luck 2: 16.67%
-      |   -> Luck 3: 14.29%
-      |   -> Luck 4: 12.5%
+      | Chance: 56.64%
+      |   -> Bad Luck: 68.72%
+      |   -> Luck 1: 47.95%
+      |   -> Luck 2: 41.49%
+      |   -> Luck 3: 36.53%
+      |   -> Luck 4: 32.61%
       | Count: 1 to 3
+      | Average: 1.5
+      |   -> Bad Luck: 2
+      |   -> Luck 1: 1.2
+      |   -> Luck 2: 1
+      |   -> Luck 3: 0.86
+      |   -> Luck 4: 0.75
     ali:item minecraft:glow_berries x1-4
-      | Chance: 16.67%
-      |   -> Bad Luck: 22.22%
-      |   -> Luck 1: 13.33%
-      |   -> Luck 2: 11.11%
-      |   -> Luck 3: 9.52%
-      |   -> Luck 4: 8.33%
+      | Chance: 41.49%
+      |   -> Bad Luck: 51.95%
+      |   -> Luck 1: 34.46%
+      |   -> Luck 2: 29.44%
+      |   -> Luck 3: 25.69%
+      |   -> Luck 4: 22.78%
       | Count: 1 to 4
+      | Average: 1.25
+      |   -> Bad Luck: 1.67
+      |   -> Luck 1: 1
+      |   -> Luck 2: 0.83
+      |   -> Luck 3: 0.71
+      |   -> Luck 4: 0.63
     ali:item minecraft:gunpowder x1-3
-      | Chance: 16.67%
-      |   -> Bad Luck: 22.22%
-      |   -> Luck 1: 13.33%
-      |   -> Luck 2: 11.11%
-      |   -> Luck 3: 9.52%
-      |   -> Luck 4: 8.33%
+      | Chance: 41.49%
+      |   -> Bad Luck: 51.95%
+      |   -> Luck 1: 34.46%
+      |   -> Luck 2: 29.44%
+      |   -> Luck 3: 25.69%
+      |   -> Luck 4: 22.78%
       | Count: 1 to 3
+      | Average: 1
+      |   -> Bad Luck: 1.33
+      |   -> Luck 1: 0.8
+      |   -> Luck 2: 0.67
+      |   -> Luck 3: 0.57
+      |   -> Luck 4: 0.5
     ali:item minecraft:writable_book x1
-      | Chance: 8.33%
-      |   -> Bad Luck: 11.11%
-      |   -> Luck 1: 6.67%
-      |   -> Luck 2: 5.56%
-      |   -> Luck 3: 4.76%
-      |   -> Luck 4: 4.17%
+      | Chance: 22.78%
+      |   -> Bad Luck: 29.44%
+      |   -> Luck 1: 18.57%
+      |   -> Luck 2: 15.67%
+      |   -> Luck 3: 13.55%
+      |   -> Luck 4: 11.93%
       | Count: 1
+      | Average: 0.25
+      |   -> Bad Luck: 0.33
+      |   -> Luck 1: 0.2
+      |   -> Luck 2: 0.17
+      |   -> Luck 3: 0.14
+      |   -> Luck 4: 0.13
     ali:item minecraft:book x1-3
-      | Chance: 8.33%
-      |   -> Bad Luck: 11.11%
-      |   -> Luck 1: 6.67%
-      |   -> Luck 2: 5.56%
-      |   -> Luck 3: 4.76%
-      |   -> Luck 4: 4.17%
+      | Chance: 22.78%
+      |   -> Bad Luck: 29.44%
+      |   -> Luck 1: 18.57%
+      |   -> Luck 2: 15.67%
+      |   -> Luck 3: 13.55%
+      |   -> Luck 4: 11.93%
       | Count: 1 to 3
+      | Average: 0.5
+      |   -> Bad Luck: 0.67
+      |   -> Luck 1: 0.4
+      |   -> Luck 2: 0.33
+      |   -> Luck 3: 0.29
+      |   -> Luck 4: 0.25
     ali:item minecraft:raw_gold x1
       | Quality: 1
-      | Chance: 8.33%
+      | Chance: 22.78%
       |   -> Bad Luck: 0%
-      |   -> Luck 1: 13.33%
-      |   -> Luck 2: 16.67%
-      |   -> Luck 3: 19.05%
-      |   -> Luck 4: 20.83%
+      |   -> Luck 1: 34.46%
+      |   -> Luck 2: 41.49%
+      |   -> Luck 3: 46.16%
+      |   -> Luck 4: 49.48%
       | Count: 1
+      | Average: 0.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.4
+      |   -> Luck 2: 0.5
+      |   -> Luck 3: 0.57
+      |   -> Luck 4: 0.63
     ali:item minecraft:raw_iron x1
       | Quality: 1
-      | Chance: 8.33%
+      | Chance: 22.78%
       |   -> Bad Luck: 0%
-      |   -> Luck 1: 13.33%
-      |   -> Luck 2: 16.67%
-      |   -> Luck 3: 19.05%
-      |   -> Luck 4: 20.83%
+      |   -> Luck 1: 34.46%
+      |   -> Luck 2: 41.49%
+      |   -> Luck 3: 46.16%
+      |   -> Luck 4: 49.48%
       | Count: 1
+      | Average: 0.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.4
+      |   -> Luck 2: 0.5
+      |   -> Luck 3: 0.57
+      |   -> Luck 4: 0.63
     ali:item minecraft:raw_copper x1
       | Quality: 1
-      | Chance: 8.33%
+      | Chance: 22.78%
       |   -> Bad Luck: 0%
-      |   -> Luck 1: 13.33%
-      |   -> Luck 2: 16.67%
-      |   -> Luck 3: 19.05%
-      |   -> Luck 4: 20.83%
+      |   -> Luck 1: 34.46%
+      |   -> Luck 2: 41.49%
+      |   -> Luck 3: 46.16%
+      |   -> Luck 4: 49.48%
       | Count: 1
+      | Average: 0.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.4
+      |   -> Luck 2: 0.5
+      |   -> Luck 3: 0.57
+      |   -> Luck 4: 0.63
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:amethyst_shard x3-7
       | Chance:
-      |   -> 29.51%
+      |   -> 34.38%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 29.7%
-      |     -> Luck 1: 29.32%
-      |     -> Luck 2: 29.13%
-      |     -> Luck 3: 28.94%
-      |     -> Luck 4: 28.75%
-      |   -> otherwise 33.96%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 34.22%
-      |     -> Luck 1: 33.71%
-      |     -> Luck 2: 33.46%
-      |     -> Luck 3: 33.21%
-      |     -> Luck 4: 32.97%
-      |   -> otherwise 35.86%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 36.29%
-      |     -> Luck 1: 35.43%
-      |     -> Luck 2: 35.02%
-      |     -> Luck 3: 34.62%
-      |     -> Luck 4: 34.22%
-      |   -> otherwise 35.29%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 35.86%
-      |     -> Luck 1: 34.75%
-      |     -> Luck 2: 34.22%
-      |     -> Luck 3: 33.71%
-      |     -> Luck 4: 33.21%
-      |   -> otherwise 36%
-      |     -> Bad Luck: 36.29%
-      |     -> Luck 1: 35.71%
-      |     -> Luck 2: 35.43%
-      |     -> Luck 3: 35.16%
-      |     -> Luck 4: 34.88%
+      |     -> Bad Luck: 38.13%
+      |     -> Luck 1: 31.29%
+      |     -> Luck 2: 28.71%
+      |     -> Luck 3: 26.52%
+      |     -> Luck 4: 24.64%
+      |   -> otherwise 44.59%
+      |     -> Bad Luck: 47.85%
+      |     -> Luck 1: 41.74%
+      |     -> Luck 2: 39.22%
+      |     -> Luck 3: 36.99%
+      |     -> Luck 4: 34.99%
       | Count: 3 to 7
+      | Average:
+      |   -> 1.88
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 2.1
+      |     -> Luck 1: 1.69
+      |     -> Luck 2: 1.54
+      |     -> Luck 3: 1.42
+      |     -> Luck 4: 1.31
+      |   -> otherwise 2.51
+      |     -> Bad Luck: 2.72
+      |     -> Luck 1: 2.33
+      |     -> Luck 2: 2.17
+      |     -> Luck 3: 2.03
+      |     -> Luck 4: 1.91
     ali:item minecraft:emerald x1-3
       | Chance:
-      |   -> 21.31%
+      |   -> 25.45%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 21.45%
-      |     -> Luck 1: 21.17%
-      |     -> Luck 2: 21.04%
-      |     -> Luck 3: 20.9%
-      |     -> Luck 4: 20.77%
-      |   -> otherwise 24.53%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 24.71%
-      |     -> Luck 1: 24.34%
-      |     -> Luck 2: 24.16%
-      |     -> Luck 3: 23.99%
-      |     -> Luck 4: 23.81%
-      |   -> otherwise 25.9%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 26.21%
-      |     -> Luck 1: 25.59%
-      |     -> Luck 2: 25.29%
-      |     -> Luck 3: 25%
-      |     -> Luck 4: 24.71%
-      |   -> otherwise 25.49%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 25.9%
-      |     -> Luck 1: 25.1%
-      |     -> Luck 2: 24.71%
-      |     -> Luck 3: 24.34%
-      |     -> Luck 4: 23.99%
-      |   -> otherwise 26%
-      |     -> Bad Luck: 26.21%
-      |     -> Luck 1: 25.79%
-      |     -> Luck 2: 25.59%
-      |     -> Luck 3: 25.39%
-      |     -> Luck 4: 25.19%
+      |     -> Bad Luck: 28.32%
+      |     -> Luck 1: 23.11%
+      |     -> Luck 2: 21.16%
+      |     -> Luck 3: 19.51%
+      |     -> Luck 4: 18.1%
+      |   -> otherwise 33.33%
+      |     -> Bad Luck: 35.88%
+      |     -> Luck 1: 31.11%
+      |     -> Luck 2: 29.17%
+      |     -> Luck 3: 27.45%
+      |     -> Luck 4: 25.93%
       | Count: 1 to 3
+      | Average:
+      |   -> 0.54
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.61
+      |     -> Luck 1: 0.49
+      |     -> Luck 2: 0.45
+      |     -> Luck 3: 0.41
+      |     -> Luck 4: 0.38
+      |   -> otherwise 0.72
+      |     -> Bad Luck: 0.79
+      |     -> Luck 1: 0.67
+      |     -> Luck 2: 0.63
+      |     -> Luck 3: 0.59
+      |     -> Luck 4: 0.55
     ali:item minecraft:diamond x1-2
-      | Chance: 18.03%
-      |   -> Bad Luck: 18.15%
-      |   -> Luck 1: 17.92%
-      |   -> Luck 2: 17.8%
-      |   -> Luck 3: 17.68%
-      |   -> Luck 4: 17.57%
+      | Chance: 21.75%
+      |   -> Bad Luck: 24.23%
+      |   -> Luck 1: 19.73%
+      |   -> Luck 2: 18.05%
+      |   -> Luck 3: 16.63%
+      |   -> Luck 4: 15.42%
       | Count: 1 to 2
+      | Average: 0.34
+      |   -> Bad Luck: 0.39
+      |   -> Luck 1: 0.31
+      |   -> Luck 2: 0.28
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.24
       | ----- Predicates -----
       | Player carries an Essence of the Bees
     ali:item minecraft:decorated_pot x1
       | Chance:
-      |   -> 8.2%
+      |   -> 10.18%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 8.25%
-      |     -> Luck 1: 8.14%
-      |     -> Luck 2: 8.09%
-      |     -> Luck 3: 8.04%
-      |     -> Luck 4: 7.99%
-      |   -> otherwise 9.43%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 9.51%
-      |     -> Luck 1: 9.36%
-      |     -> Luck 2: 9.29%
-      |     -> Luck 3: 9.23%
-      |     -> Luck 4: 9.16%
-      |   -> otherwise 9.96%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 10.08%
-      |     -> Luck 1: 9.84%
-      |     -> Luck 2: 9.73%
-      |     -> Luck 3: 9.62%
-      |     -> Luck 4: 9.51%
-      |   -> otherwise 9.8%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 9.96%
-      |     -> Luck 1: 9.65%
-      |     -> Luck 2: 9.51%
-      |     -> Luck 3: 9.36%
-      |     -> Luck 4: 9.23%
-      |   -> otherwise 10%
-      |     -> Bad Luck: 10.08%
-      |     -> Luck 1: 9.92%
-      |     -> Luck 2: 9.84%
-      |     -> Luck 3: 9.77%
-      |     -> Luck 4: 9.69%
+      |     -> Bad Luck: 11.38%
+      |     -> Luck 1: 9.2%
+      |     -> Luck 2: 8.4%
+      |     -> Luck 3: 7.72%
+      |     -> Luck 4: 7.15%
+      |   -> otherwise 13.51%
+      |     -> Bad Luck: 14.61%
+      |     -> Luck 1: 12.56%
+      |     -> Luck 2: 11.73%
+      |     -> Luck 3: 11.01%
+      |     -> Luck 4: 10.37%
       | Count: 1
+      | Average:
+      |   -> 0.1
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.12
+      |     -> Luck 1: 0.094
+      |     -> Luck 2: 0.086
+      |     -> Luck 3: 0.079
+      |     -> Luck 4: 0.073
+      |   -> otherwise 0.14
+      |     -> Bad Luck: 0.15
+      |     -> Luck 1: 0.13
+      |     -> Luck 2: 0.12
+      |     -> Luck 3: 0.11
+      |     -> Luck 4: 0.11
     ali:item the_bumblezone:stinger_spear x1 {Damage:0}
       | Chance:
-      |   -> 6.56%
+      |   -> 8.18%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 6.6%
-      |     -> Luck 1: 6.51%
-      |     -> Luck 2: 6.47%
-      |     -> Luck 3: 6.43%
-      |     -> Luck 4: 6.39%
-      |   -> otherwise 7.55%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 7.6%
-      |     -> Luck 1: 7.49%
-      |     -> Luck 2: 7.43%
-      |     -> Luck 3: 7.38%
-      |     -> Luck 4: 7.33%
-      |   -> otherwise 7.97%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 8.06%
-      |     -> Luck 1: 7.87%
-      |     -> Luck 2: 7.78%
-      |     -> Luck 3: 7.69%
-      |     -> Luck 4: 7.6%
-      |   -> otherwise 7.84%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 7.97%
-      |     -> Luck 1: 7.72%
-      |     -> Luck 2: 7.6%
-      |     -> Luck 3: 7.49%
-      |     -> Luck 4: 7.38%
-      |   -> otherwise 8%
-      |     -> Bad Luck: 8.06%
-      |     -> Luck 1: 7.94%
-      |     -> Luck 2: 7.87%
-      |     -> Luck 3: 7.81%
-      |     -> Luck 4: 7.75%
+      |     -> Bad Luck: 9.15%
+      |     -> Luck 1: 7.39%
+      |     -> Luck 2: 6.75%
+      |     -> Luck 3: 6.2%
+      |     -> Luck 4: 5.74%
+      |   -> otherwise 10.88%
+      |     -> Bad Luck: 11.77%
+      |     -> Luck 1: 10.11%
+      |     -> Luck 2: 9.44%
+      |     -> Luck 3: 8.85%
+      |     -> Luck 4: 8.34%
       | Count: 1
+      | Average:
+      |   -> 0.083
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.093
+      |     -> Luck 1: 0.075
+      |     -> Luck 2: 0.068
+      |     -> Luck 3: 0.063
+      |     -> Luck 4: 0.058
+      |   -> otherwise 0.11
+      |     -> Bad Luck: 0.12
+      |     -> Luck 1: 0.1
+      |     -> Luck 2: 0.096
+      |     -> Luck 3: 0.09
+      |     -> Luck 4: 0.085
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
-    ali:item minecraft:netherite_scrap x1
-      | Chance: 5.66%
-      |   -> Bad Luck: 5.7%
-      |   -> Luck 1: 5.62%
-      |   -> Luck 2: 5.58%
-      |   -> Luck 3: 5.54%
-      |   -> Luck 4: 5.49%
+    ali:item #minecraft:decorated_pot_sherds x1
+      | Quality: 1
+      | Chance:
+      |   -> 8.18%
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0%
+      |     -> Luck 1: 14.54%
+      |     -> Luck 2: 19.61%
+      |     -> Luck 3: 23.75%
+      |     -> Luck 4: 27.19%
+      |   -> otherwise 10.88%
+      |     -> Bad Luck: 0%
+      |     -> Luck 1: 19.74%
+      |     -> Luck 2: 27.08%
+      |     -> Luck 3: 33.24%
+      |     -> Luck 4: 38.48%
+      | Chance per item:
+      |   -> 0.42%
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0%
+      |     -> Luck 1: 0.75%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 1.25%
+      |     -> Luck 4: 1.45%
+      |   -> otherwise 0.56%
+      |     -> Bad Luck: 0%
+      |     -> Luck 1: 1.03%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.8%
+      |     -> Luck 4: 2.11%
       | Count: 1
+      | Average:
+      |   -> 0.083
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0
+      |     -> Luck 1: 0.15
+      |     -> Luck 2: 0.21
+      |     -> Luck 3: 0.25
+      |     -> Luck 4: 0.29
+      |   -> otherwise 0.11
+      |     -> Bad Luck: 0
+      |     -> Luck 1: 0.21
+      |     -> Luck 2: 0.29
+      |     -> Luck 3: 0.36
+      |     -> Luck 4: 0.42
+    ali:item #minecraft:trim_templates x1
+      | Quality: 1
+      | Chance: 6.57%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 11.71%
+      |   -> Luck 2: 15.84%
+      |   -> Luck 3: 19.23%
+      |   -> Luck 4: 22.05%
+      | Chance per item: 0.42%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 0.75%
+      |   -> Luck 2: 1.03%
+      |   -> Luck 3: 1.25%
+      |   -> Luck 4: 1.45%
+      | Count: 1
+      | Average: 0.067
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.12
+      |   -> Luck 2: 0.16
+      |   -> Luck 3: 0.2
+      |   -> Luck 4: 0.23
+      | ----- Predicates -----
+      | Player carries an Essence of the Bees
+    ali:item minecraft:netherite_scrap x1
+      | Chance: 6.16%
+      |   -> Bad Luck: 6.9%
+      |   -> Luck 1: 5.57%
+      |   -> Luck 2: 5.08%
+      |   -> Luck 3: 4.67%
+      |   -> Luck 4: 4.32%
+      | Count: 1
+      | Average: 0.063
+      |   -> Bad Luck: 0.07
+      |   -> Luck 1: 0.056
+      |   -> Luck 2: 0.051
+      |   -> Luck 3: 0.047
+      |   -> Luck 4: 0.044
       | ----- Predicates -----
       | Player carries an Essence of the Bees
     ali:item the_bumblezone:banner_pattern_arrows x1
       | Quality: 1
       | Chance:
-      |   -> 1.97%
+      |   -> 2.49%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.65%
-      |     -> Luck 1: 2.28%
-      |     -> Luck 2: 2.59%
-      |     -> Luck 3: 2.89%
-      |     -> Luck 4: 3.19%
-      |   -> otherwise 2.26%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.9%
+      |     -> Bad Luck: 2.32%
       |     -> Luck 1: 2.62%
-      |     -> Luck 2: 2.97%
-      |     -> Luck 3: 3.32%
-      |     -> Luck 4: 3.66%
-      |   -> otherwise 2.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 2.02%
-      |     -> Luck 1: 2.76%
-      |     -> Luck 2: 3.11%
-      |     -> Luck 3: 3.46%
-      |     -> Luck 4: 3.8%
-      |   -> otherwise 2.35%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.99%
-      |     -> Luck 1: 2.7%
-      |     -> Luck 2: 3.04%
-      |     -> Luck 3: 3.37%
-      |     -> Luck 4: 3.69%
-      |   -> otherwise 2.4%
-      |     -> Bad Luck: 2.02%
-      |     -> Luck 1: 2.78%
-      |     -> Luck 2: 3.15%
-      |     -> Luck 3: 3.52%
-      |     -> Luck 4: 3.88%
+      |     -> Luck 2: 2.72%
+      |     -> Luck 3: 2.81%
+      |     -> Luck 4: 2.89%
+      |   -> otherwise 3.32%
+      |     -> Bad Luck: 3%
+      |     -> Luck 1: 3.59%
+      |     -> Luck 2: 3.83%
+      |     -> Luck 3: 4.03%
+      |     -> Luck 4: 4.21%
       | Count: 1
+      | Average:
+      |   -> 0.025
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.023
+      |     -> Luck 1: 0.026
+      |     -> Luck 2: 0.027
+      |     -> Luck 3: 0.028
+      |     -> Luck 4: 0.029
+      |   -> otherwise 0.033
+      |     -> Bad Luck: 0.03
+      |     -> Luck 1: 0.036
+      |     -> Luck 2: 0.039
+      |     -> Luck 3: 0.041
+      |     -> Luck 4: 0.042
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:5}
       | Chance:
-      |   -> 1.97%
+      |   -> 2.49%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.98%
-      |     -> Luck 1: 1.95%
-      |     -> Luck 2: 1.94%
-      |     -> Luck 3: 1.93%
-      |     -> Luck 4: 1.92%
-      |   -> otherwise 2.26%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 2.28%
-      |     -> Luck 1: 2.25%
-      |     -> Luck 2: 2.23%
-      |     -> Luck 3: 2.21%
-      |     -> Luck 4: 2.2%
-      |   -> otherwise 2.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 2.42%
-      |     -> Luck 1: 2.36%
-      |     -> Luck 2: 2.33%
-      |     -> Luck 3: 2.31%
-      |     -> Luck 4: 2.28%
-      |   -> otherwise 2.35%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 2.39%
-      |     -> Luck 1: 2.32%
-      |     -> Luck 2: 2.28%
-      |     -> Luck 3: 2.25%
-      |     -> Luck 4: 2.21%
-      |   -> otherwise 2.4%
-      |     -> Bad Luck: 2.42%
-      |     -> Luck 1: 2.38%
-      |     -> Luck 2: 2.36%
-      |     -> Luck 3: 2.34%
-      |     -> Luck 4: 2.33%
+      |     -> Bad Luck: 2.79%
+      |     -> Luck 1: 2.24%
+      |     -> Luck 2: 2.05%
+      |     -> Luck 3: 1.88%
+      |     -> Luck 4: 1.74%
+      |   -> otherwise 3.32%
+      |     -> Bad Luck: 3.6%
+      |     -> Luck 1: 3.08%
+      |     -> Luck 2: 2.88%
+      |     -> Luck 3: 2.69%
+      |     -> Luck 4: 2.54%
       | Count: 1
+      | Average:
+      |   -> 0.025
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.028
+      |     -> Luck 1: 0.023
+      |     -> Luck 2: 0.021
+      |     -> Luck 3: 0.019
+      |     -> Luck 4: 0.017
+      |   -> otherwise 0.033
+      |     -> Bad Luck: 0.036
+      |     -> Luck 1: 0.031
+      |     -> Luck 2: 0.029
+      |     -> Luck 3: 0.027
+      |     -> Luck 4: 0.025
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {ShieldLevel:5}
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
-    ali:item the_bumblezone:royal_jelly_bottle x1
-      | Quality: 2
-      | Chance: 1.96%
-      |   -> Bad Luck: 1.2%
-      |   -> Luck 1: 2.7%
-      |   -> Luck 2: 3.42%
-      |   -> Luck 3: 4.12%
-      |   -> Luck 4: 4.8%
-      | Count: 1
-      | ----- Predicates -----
-      | Player carries an Essence of the Bees
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:6}
       | Chance:
-      |   -> 1.64%
+      |   -> 2.07%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.65%
-      |     -> Luck 1: 1.63%
-      |     -> Luck 2: 1.62%
-      |     -> Luck 3: 1.61%
-      |     -> Luck 4: 1.6%
-      |   -> otherwise 1.89%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.9%
+      |     -> Bad Luck: 2.32%
       |     -> Luck 1: 1.87%
-      |     -> Luck 2: 1.86%
-      |     -> Luck 3: 1.85%
-      |     -> Luck 4: 1.83%
-      |   -> otherwise 1.99%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 2.02%
-      |     -> Luck 1: 1.97%
-      |     -> Luck 2: 1.95%
-      |     -> Luck 3: 1.92%
-      |     -> Luck 4: 1.9%
-      |   -> otherwise 1.96%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.99%
-      |     -> Luck 1: 1.93%
-      |     -> Luck 2: 1.9%
-      |     -> Luck 3: 1.87%
-      |     -> Luck 4: 1.85%
-      |   -> otherwise 2%
-      |     -> Bad Luck: 2.02%
-      |     -> Luck 1: 1.98%
-      |     -> Luck 2: 1.97%
-      |     -> Luck 3: 1.95%
-      |     -> Luck 4: 1.94%
+      |     -> Luck 2: 1.71%
+      |     -> Luck 3: 1.57%
+      |     -> Luck 4: 1.45%
+      |   -> otherwise 2.77%
+      |     -> Bad Luck: 3%
+      |     -> Luck 1: 2.57%
+      |     -> Luck 2: 2.4%
+      |     -> Luck 3: 2.25%
+      |     -> Luck 4: 2.11%
       | Count: 1
+      | Average:
+      |   -> 0.021
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.023
+      |     -> Luck 1: 0.019
+      |     -> Luck 2: 0.017
+      |     -> Luck 3: 0.016
+      |     -> Luck 4: 0.015
+      |   -> otherwise 0.028
+      |     -> Bad Luck: 0.03
+      |     -> Luck 1: 0.026
+      |     -> Luck 2: 0.024
+      |     -> Luck 3: 0.023
+      |     -> Luck 4: 0.021
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {ShieldLevel:6}
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
+    ali:item the_bumblezone:royal_jelly_bottle x1
+      | Quality: 2
+      | Chance: 2.07%
+      |   -> Bad Luck: 1.4%
+      |   -> Luck 1: 2.62%
+      |   -> Luck 2: 3.06%
+      |   -> Luck 3: 3.43%
+      |   -> Luck 4: 3.75%
+      | Count: 1
+      | Average: 0.021
+      |   -> Bad Luck: 0.014
+      |   -> Luck 1: 0.026
+      |   -> Luck 2: 0.031
+      |   -> Luck 3: 0.035
+      |   -> Luck 4: 0.038
+      | ----- Predicates -----
+      | Player carries an Essence of the Bees
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:7}
       | Chance:
-      |   -> 1.31%
+      |   -> 1.66%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.32%
-      |     -> Luck 1: 1.3%
-      |     -> Luck 2: 1.29%
-      |     -> Luck 3: 1.29%
-      |     -> Luck 4: 1.28%
-      |   -> otherwise 1.51%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.52%
+      |     -> Bad Luck: 1.86%
       |     -> Luck 1: 1.5%
-      |     -> Luck 2: 1.49%
-      |     -> Luck 3: 1.48%
-      |     -> Luck 4: 1.47%
-      |   -> otherwise 1.59%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.61%
-      |     -> Luck 1: 1.57%
-      |     -> Luck 2: 1.56%
-      |     -> Luck 3: 1.54%
-      |     -> Luck 4: 1.52%
-      |   -> otherwise 1.57%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.59%
-      |     -> Luck 1: 1.54%
-      |     -> Luck 2: 1.52%
-      |     -> Luck 3: 1.5%
-      |     -> Luck 4: 1.48%
-      |   -> otherwise 1.6%
-      |     -> Bad Luck: 1.61%
-      |     -> Luck 1: 1.59%
-      |     -> Luck 2: 1.57%
-      |     -> Luck 3: 1.56%
-      |     -> Luck 4: 1.55%
+      |     -> Luck 2: 1.37%
+      |     -> Luck 3: 1.25%
+      |     -> Luck 4: 1.16%
+      |   -> otherwise 2.22%
+      |     -> Bad Luck: 2.41%
+      |     -> Luck 1: 2.06%
+      |     -> Luck 2: 1.92%
+      |     -> Luck 3: 1.8%
+      |     -> Luck 4: 1.69%
       | Count: 1
+      | Average:
+      |   -> 0.017
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.019
+      |     -> Luck 1: 0.015
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.013
+      |     -> Luck 4: 0.012
+      |   -> otherwise 0.022
+      |     -> Bad Luck: 0.024
+      |     -> Luck 1: 0.021
+      |     -> Luck 2: 0.019
+      |     -> Luck 3: 0.018
+      |     -> Luck 4: 0.017
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {ShieldLevel:7}
@@ -425,41 +503,34 @@ ali:loot_table
       |   -> Treasure: True
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:8}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {ShieldLevel:8}
@@ -468,341 +539,274 @@ ali:loot_table
       |   -> Treasure: True
     ali:item the_bumblezone:stingless_bee_helmet_1 x1 {Damage:0}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:stingless_bee_helmet_2 x1 {Damage:0}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:honey_bee_leggings_1 x1 {Damage:0}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:honey_bee_leggings_2 x1 {Damage:0}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:carpenter_bee_boots_1 x1 {Damage:0}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:carpenter_bee_boots_2 x1 {Damage:0}
       | Chance:
-      |   -> 0.98%
+      |   -> 1.25%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.99%
-      |     -> Luck 1: 0.98%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 0.96%
-      |     -> Luck 4: 0.96%
-      |   -> otherwise 1.13%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.14%
+      |     -> Bad Luck: 1.4%
       |     -> Luck 1: 1.12%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.11%
-      |     -> Luck 4: 1.1%
-      |   -> otherwise 1.2%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.18%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.15%
-      |     -> Luck 4: 1.14%
-      |   -> otherwise 1.18%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 1.2%
-      |     -> Luck 1: 1.16%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.12%
-      |     -> Luck 4: 1.11%
-      |   -> otherwise 1.2%
-      |     -> Bad Luck: 1.21%
-      |     -> Luck 1: 1.19%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.17%
-      |     -> Luck 4: 1.16%
+      |     -> Luck 2: 1.03%
+      |     -> Luck 3: 0.94%
+      |     -> Luck 4: 0.87%
+      |   -> otherwise 1.67%
+      |     -> Bad Luck: 1.81%
+      |     -> Luck 1: 1.55%
+      |     -> Luck 2: 1.44%
+      |     -> Luck 3: 1.35%
+      |     -> Luck 4: 1.27%
       | Count: 1
+      | Average:
+      |   -> 0.013
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.014
+      |     -> Luck 1: 0.011
+      |     -> Luck 2: 0.01
+      |     -> Luck 3: 0.0094
+      |     -> Luck 4: 0.0087
+      |   -> otherwise 0.017
+      |     -> Bad Luck: 0.018
+      |     -> Luck 1: 0.016
+      |     -> Luck 2: 0.014
+      |     -> Luck 3: 0.014
+      |     -> Luck 4: 0.013
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:9}
       | Chance:
-      |   -> 0.66%
+      |   -> 0.83%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.66%
-      |     -> Luck 1: 0.65%
-      |     -> Luck 2: 0.65%
-      |     -> Luck 3: 0.64%
-      |     -> Luck 4: 0.64%
-      |   -> otherwise 0.75%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.76%
+      |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
-      |     -> Luck 2: 0.74%
-      |     -> Luck 3: 0.74%
-      |     -> Luck 4: 0.73%
-      |   -> otherwise 0.8%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.81%
-      |     -> Luck 1: 0.79%
-      |     -> Luck 2: 0.78%
-      |     -> Luck 3: 0.77%
-      |     -> Luck 4: 0.76%
-      |   -> otherwise 0.78%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.8%
-      |     -> Luck 1: 0.77%
-      |     -> Luck 2: 0.76%
-      |     -> Luck 3: 0.75%
-      |     -> Luck 4: 0.74%
-      |   -> otherwise 0.8%
-      |     -> Bad Luck: 0.81%
-      |     -> Luck 1: 0.79%
-      |     -> Luck 2: 0.79%
-      |     -> Luck 3: 0.78%
-      |     -> Luck 4: 0.78%
+      |     -> Luck 2: 0.68%
+      |     -> Luck 3: 0.63%
+      |     -> Luck 4: 0.58%
+      |   -> otherwise 1.11%
+      |     -> Bad Luck: 1.21%
+      |     -> Luck 1: 1.03%
+      |     -> Luck 2: 0.96%
+      |     -> Luck 3: 0.9%
+      |     -> Luck 4: 0.85%
       | Count: 1
+      | Average:
+      |   -> 0.0083
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.0093
+      |     -> Luck 1: 0.0075
+      |     -> Luck 2: 0.0068
+      |     -> Luck 3: 0.0063
+      |     -> Luck 4: 0.0058
+      |   -> otherwise 0.011
+      |     -> Bad Luck: 0.012
+      |     -> Luck 1: 0.01
+      |     -> Luck 2: 0.0096
+      |     -> Luck 3: 0.009
+      |     -> Luck 4: 0.0085
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {ShieldLevel:9}
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
-    ali:item #minecraft:trim_templates x1
-      | Quality: 1
-      | Chance: 0.4%
-      |   -> Bad Luck: 0%
-      |   -> Luck 1: 0.79%
-      |   -> Luck 2: 1.17%
-      |   -> Luck 3: 1.54%
-      |   -> Luck 4: 1.9%
-      | Count: 1
-      | ----- Predicates -----
-      | Player carries an Essence of the Bees
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:10}
       | Chance:
-      |   -> 0.33%
+      |   -> 0.42%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.33%
-      |     -> Luck 1: 0.33%
-      |     -> Luck 2: 0.32%
-      |     -> Luck 3: 0.32%
-      |     -> Luck 4: 0.32%
-      |   -> otherwise 0.38%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.38%
-      |     -> Luck 1: 0.37%
-      |     -> Luck 2: 0.37%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.38%
-      |     -> Luck 4: 0.38%
-      |   -> otherwise 0.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.38%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.4%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.39%
-      |     -> Luck 4: 0.39%
+      |     -> Bad Luck: 0.47%
+      |     -> Luck 1: 0.38%
+      |     -> Luck 2: 0.34%
+      |     -> Luck 3: 0.31%
+      |     -> Luck 4: 0.29%
+      |   -> otherwise 0.56%
+      |     -> Bad Luck: 0.6%
+      |     -> Luck 1: 0.52%
+      |     -> Luck 2: 0.48%
+      |     -> Luck 3: 0.45%
+      |     -> Luck 4: 0.42%
       | Count: 1
+      | Average:
+      |   -> 0.0042
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.0047
+      |     -> Luck 1: 0.0038
+      |     -> Luck 2: 0.0034
+      |     -> Luck 3: 0.0031
+      |     -> Luck 4: 0.0029
+      |   -> otherwise 0.0056
+      |     -> Bad Luck: 0.006
+      |     -> Luck 1: 0.0052
+      |     -> Luck 2: 0.0048
+      |     -> Luck 3: 0.0045
+      |     -> Luck 4: 0.0042
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {ShieldLevel:10}
@@ -811,289 +815,283 @@ ali:loot_table
       |   -> Treasure: True
     ali:item the_bumblezone:bumble_bee_chestplate_1 x1 {Damage:0}
       | Chance:
-      |   -> 0.33%
+      |   -> 0.42%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.33%
-      |     -> Luck 1: 0.33%
-      |     -> Luck 2: 0.32%
-      |     -> Luck 3: 0.32%
-      |     -> Luck 4: 0.32%
-      |   -> otherwise 0.38%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.38%
-      |     -> Luck 1: 0.37%
-      |     -> Luck 2: 0.37%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.38%
-      |     -> Luck 4: 0.38%
-      |   -> otherwise 0.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.38%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.4%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.39%
-      |     -> Luck 4: 0.39%
+      |     -> Bad Luck: 0.47%
+      |     -> Luck 1: 0.38%
+      |     -> Luck 2: 0.34%
+      |     -> Luck 3: 0.31%
+      |     -> Luck 4: 0.29%
+      |   -> otherwise 0.56%
+      |     -> Bad Luck: 0.6%
+      |     -> Luck 1: 0.52%
+      |     -> Luck 2: 0.48%
+      |     -> Luck 3: 0.45%
+      |     -> Luck 4: 0.42%
       | Count: 1
+      | Average:
+      |   -> 0.0042
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.0047
+      |     -> Luck 1: 0.0038
+      |     -> Luck 2: 0.0034
+      |     -> Luck 3: 0.0031
+      |     -> Luck 4: 0.0029
+      |   -> otherwise 0.0056
+      |     -> Bad Luck: 0.006
+      |     -> Luck 1: 0.0052
+      |     -> Luck 2: 0.0048
+      |     -> Luck 3: 0.0045
+      |     -> Luck 4: 0.0042
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:bumble_bee_chestplate_2 x1 {Damage:0}
       | Chance:
-      |   -> 0.33%
+      |   -> 0.42%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.33%
-      |     -> Luck 1: 0.33%
-      |     -> Luck 2: 0.32%
-      |     -> Luck 3: 0.32%
-      |     -> Luck 4: 0.32%
-      |   -> otherwise 0.38%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.38%
-      |     -> Luck 1: 0.37%
-      |     -> Luck 2: 0.37%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.38%
-      |     -> Luck 4: 0.38%
-      |   -> otherwise 0.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.38%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.4%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.39%
-      |     -> Luck 4: 0.39%
+      |     -> Bad Luck: 0.47%
+      |     -> Luck 1: 0.38%
+      |     -> Luck 2: 0.34%
+      |     -> Luck 3: 0.31%
+      |     -> Luck 4: 0.29%
+      |   -> otherwise 0.56%
+      |     -> Bad Luck: 0.6%
+      |     -> Luck 1: 0.52%
+      |     -> Luck 2: 0.48%
+      |     -> Luck 3: 0.45%
+      |     -> Luck 4: 0.42%
       | Count: 1
+      | Average:
+      |   -> 0.0042
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.0047
+      |     -> Luck 1: 0.0038
+      |     -> Luck 2: 0.0034
+      |     -> Luck 3: 0.0031
+      |     -> Luck 4: 0.0029
+      |   -> otherwise 0.0056
+      |     -> Bad Luck: 0.006
+      |     -> Luck 1: 0.0052
+      |     -> Luck 2: 0.0048
+      |     -> Luck 3: 0.0045
+      |     -> Luck 4: 0.0042
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:bumble_bee_chestplate_trans_1 x1 {Damage:0}
       | Chance:
-      |   -> 0.33%
+      |   -> 0.42%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.33%
-      |     -> Luck 1: 0.33%
-      |     -> Luck 2: 0.32%
-      |     -> Luck 3: 0.32%
-      |     -> Luck 4: 0.32%
-      |   -> otherwise 0.38%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.38%
-      |     -> Luck 1: 0.37%
-      |     -> Luck 2: 0.37%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.38%
-      |     -> Luck 4: 0.38%
-      |   -> otherwise 0.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.38%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.4%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.39%
-      |     -> Luck 4: 0.39%
+      |     -> Bad Luck: 0.47%
+      |     -> Luck 1: 0.38%
+      |     -> Luck 2: 0.34%
+      |     -> Luck 3: 0.31%
+      |     -> Luck 4: 0.29%
+      |   -> otherwise 0.56%
+      |     -> Bad Luck: 0.6%
+      |     -> Luck 1: 0.52%
+      |     -> Luck 2: 0.48%
+      |     -> Luck 3: 0.45%
+      |     -> Luck 4: 0.42%
       | Count: 1
+      | Average:
+      |   -> 0.0042
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.0047
+      |     -> Luck 1: 0.0038
+      |     -> Luck 2: 0.0034
+      |     -> Luck 3: 0.0031
+      |     -> Luck 4: 0.0029
+      |   -> otherwise 0.0056
+      |     -> Bad Luck: 0.006
+      |     -> Luck 1: 0.0052
+      |     -> Luck 2: 0.0048
+      |     -> Luck 3: 0.0045
+      |     -> Luck 4: 0.0042
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
     ali:item the_bumblezone:bumble_bee_chestplate_trans_2 x1 {Damage:0}
       | Chance:
-      |   -> 0.33%
+      |   -> 0.42%
       |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.33%
-      |     -> Luck 1: 0.33%
-      |     -> Luck 2: 0.32%
-      |     -> Luck 3: 0.32%
-      |     -> Luck 4: 0.32%
-      |   -> otherwise 0.38%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.38%
-      |     -> Luck 1: 0.37%
-      |     -> Luck 2: 0.37%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.38%
-      |     -> Luck 4: 0.38%
-      |   -> otherwise 0.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.39%
-      |     -> Luck 2: 0.38%
-      |     -> Luck 3: 0.37%
-      |     -> Luck 4: 0.37%
-      |   -> otherwise 0.4%
-      |     -> Bad Luck: 0.4%
-      |     -> Luck 1: 0.4%
-      |     -> Luck 2: 0.39%
-      |     -> Luck 3: 0.39%
-      |     -> Luck 4: 0.39%
+      |     -> Bad Luck: 0.47%
+      |     -> Luck 1: 0.38%
+      |     -> Luck 2: 0.34%
+      |     -> Luck 3: 0.31%
+      |     -> Luck 4: 0.29%
+      |   -> otherwise 0.56%
+      |     -> Bad Luck: 0.6%
+      |     -> Luck 1: 0.52%
+      |     -> Luck 2: 0.48%
+      |     -> Luck 3: 0.45%
+      |     -> Luck 4: 0.42%
       | Count: 1
+      | Average:
+      |   -> 0.0042
+      |     -> Player carries an Essence of the Bees
+      |     -> Bad Luck: 0.0047
+      |     -> Luck 1: 0.0038
+      |     -> Luck 2: 0.0034
+      |     -> Luck 3: 0.0031
+      |     -> Luck 4: 0.0029
+      |   -> otherwise 0.0056
+      |     -> Bad Luck: 0.006
+      |     -> Luck 1: 0.0052
+      |     -> Luck 2: 0.0048
+      |     -> Luck 3: 0.0045
+      |     -> Luck 4: 0.0042
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Treasure: True
-    ali:item #minecraft:decorated_pot_sherds x1
-      | Quality: 1
-      | Chance:
-      |   -> 0.33%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0%
-      |     -> Luck 1: 0.65%
-      |     -> Luck 2: 0.97%
-      |     -> Luck 3: 1.29%
-      |     -> Luck 4: 1.6%
-      |   -> otherwise 0.38%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0%
-      |     -> Luck 1: 0.75%
-      |     -> Luck 2: 1.12%
-      |     -> Luck 3: 1.48%
-      |     -> Luck 4: 1.83%
-      |   -> otherwise 0.4%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0%
-      |     -> Luck 1: 0.79%
-      |     -> Luck 2: 1.17%
-      |     -> Luck 3: 1.54%
-      |     -> Luck 4: 1.9%
-      |   -> otherwise 0.39%
-      |     -> Player carries an Essence of the Bees
-      |     -> Bad Luck: 0%
-      |     -> Luck 1: 0.77%
-      |     -> Luck 2: 1.14%
-      |     -> Luck 3: 1.5%
-      |     -> Luck 4: 1.85%
-      |   -> otherwise 0.4%
-      |     -> Bad Luck: 0%
-      |     -> Luck 1: 0.79%
-      |     -> Luck 2: 1.18%
-      |     -> Luck 3: 1.56%
-      |     -> Luck 4: 1.94%
-      | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item the_bumblezone:bee_stinger x1-2
-      | Chance: 20%
-      |   -> Bad Luck: 22.73%
-      |   -> Luck 1: 17.86%
-      |   -> Luck 2: 16.13%
-      |   -> Luck 3: 14.71%
-      |   -> Luck 4: 13.51%
+      | Chance: 48.8%
+      |   -> Bad Luck: 53.86%
+      |   -> Luck 1: 44.57%
+      |   -> Luck 2: 41%
+      |   -> Luck 3: 37.95%
+      |   -> Luck 4: 35.31%
       | Count: 1 to 2
+      | Average: 0.9
+      |   -> Bad Luck: 1.02
+      |   -> Luck 1: 0.8
+      |   -> Luck 2: 0.73
+      |   -> Luck 3: 0.66
+      |   -> Luck 4: 0.61
     ali:item minecraft:white_dye x1-3
       | Quality: 1
-      | Chance: 12%
-      |   -> Bad Luck: 9.09%
-      |   -> Luck 1: 14.29%
-      |   -> Luck 2: 16.13%
-      |   -> Luck 3: 17.65%
-      |   -> Luck 4: 18.92%
+      | Chance: 31.85%
+      |   -> Bad Luck: 24.87%
+      |   -> Luck 1: 37.03%
+      |   -> Luck 2: 41%
+      |   -> Luck 3: 44.15%
+      |   -> Luck 4: 46.7%
       | Count: 1 to 3
+      | Average: 0.72
+      |   -> Bad Luck: 0.55
+      |   -> Luck 1: 0.86
+      |   -> Luck 2: 0.97
+      |   -> Luck 3: 1.06
+      |   -> Luck 4: 1.14
     ali:item minecraft:spider_eye x1-4
-      | Chance: 12%
-      |   -> Bad Luck: 13.64%
-      |   -> Luck 1: 10.71%
-      |   -> Luck 2: 9.68%
-      |   -> Luck 3: 8.82%
-      |   -> Luck 4: 8.11%
+      | Chance: 31.85%
+      |   -> Bad Luck: 35.58%
+      |   -> Luck 1: 28.82%
+      |   -> Luck 2: 26.31%
+      |   -> Luck 3: 24.2%
+      |   -> Luck 4: 22.41%
       | Count: 1 to 4
+      | Average: 0.9
+      |   -> Bad Luck: 1.02
+      |   -> Luck 1: 0.8
+      |   -> Luck 2: 0.73
+      |   -> Luck 3: 0.66
+      |   -> Luck 4: 0.61
     ali:item minecraft:string x1-4
-      | Chance: 12%
-      |   -> Bad Luck: 13.64%
-      |   -> Luck 1: 10.71%
-      |   -> Luck 2: 9.68%
-      |   -> Luck 3: 8.82%
-      |   -> Luck 4: 8.11%
+      | Chance: 31.85%
+      |   -> Bad Luck: 35.58%
+      |   -> Luck 1: 28.82%
+      |   -> Luck 2: 26.31%
+      |   -> Luck 3: 24.2%
+      |   -> Luck 4: 22.41%
       | Count: 1 to 4
+      | Average: 0.9
+      |   -> Bad Luck: 1.02
+      |   -> Luck 1: 0.8
+      |   -> Luck 2: 0.73
+      |   -> Luck 3: 0.66
+      |   -> Luck 4: 0.61
     ali:item minecraft:bone x1-3
-      | Chance: 12%
-      |   -> Bad Luck: 13.64%
-      |   -> Luck 1: 10.71%
-      |   -> Luck 2: 9.68%
-      |   -> Luck 3: 8.82%
-      |   -> Luck 4: 8.11%
+      | Chance: 31.85%
+      |   -> Bad Luck: 35.58%
+      |   -> Luck 1: 28.82%
+      |   -> Luck 2: 26.31%
+      |   -> Luck 3: 24.2%
+      |   -> Luck 4: 22.41%
       | Count: 1 to 3
+      | Average: 0.72
+      |   -> Bad Luck: 0.82
+      |   -> Luck 1: 0.64
+      |   -> Luck 2: 0.58
+      |   -> Luck 3: 0.53
+      |   -> Luck 4: 0.49
     ali:item minecraft:paper x1-3
-      | Chance: 8%
-      |   -> Bad Luck: 9.09%
-      |   -> Luck 1: 7.14%
-      |   -> Luck 2: 6.45%
-      |   -> Luck 3: 5.88%
-      |   -> Luck 4: 5.41%
+      | Chance: 22.13%
+      |   -> Bad Luck: 24.87%
+      |   -> Luck 1: 19.93%
+      |   -> Luck 2: 18.13%
+      |   -> Luck 3: 16.63%
+      |   -> Luck 4: 15.36%
       | Count: 1 to 3
+      | Average: 0.48
+      |   -> Bad Luck: 0.55
+      |   -> Luck 1: 0.43
+      |   -> Luck 2: 0.39
+      |   -> Luck 3: 0.35
+      |   -> Luck 4: 0.32
     ali:item minecraft:cobweb x1
-      | Chance: 8%
-      |   -> Bad Luck: 9.09%
-      |   -> Luck 1: 7.14%
-      |   -> Luck 2: 6.45%
-      |   -> Luck 3: 5.88%
-      |   -> Luck 4: 5.41%
+      | Chance: 22.13%
+      |   -> Bad Luck: 24.87%
+      |   -> Luck 1: 19.93%
+      |   -> Luck 2: 18.13%
+      |   -> Luck 3: 16.63%
+      |   -> Luck 4: 15.36%
       | Count: 1
+      | Average: 0.24
+      |   -> Bad Luck: 0.27
+      |   -> Luck 1: 0.21
+      |   -> Luck 2: 0.19
+      |   -> Luck 3: 0.18
+      |   -> Luck 4: 0.16
     ali:item minecraft:white_candle x1
       | Quality: 1
-      | Chance: 8%
-      |   -> Bad Luck: 4.55%
-      |   -> Luck 1: 10.71%
-      |   -> Luck 2: 12.9%
-      |   -> Luck 3: 14.71%
-      |   -> Luck 4: 16.22%
+      | Chance: 22.13%
+      |   -> Bad Luck: 13.03%
+      |   -> Luck 1: 28.82%
+      |   -> Luck 2: 33.93%
+      |   -> Luck 3: 37.95%
+      |   -> Luck 4: 41.19%
       | Count: 1
+      | Average: 0.24
+      |   -> Bad Luck: 0.14
+      |   -> Luck 1: 0.32
+      |   -> Luck 2: 0.39
+      |   -> Luck 3: 0.44
+      |   -> Luck 4: 0.49
     ali:item minecraft:chain x1
-      | Chance: 4%
-      |   -> Bad Luck: 4.55%
-      |   -> Luck 1: 3.57%
-      |   -> Luck 2: 3.23%
-      |   -> Luck 3: 2.94%
-      |   -> Luck 4: 2.7%
+      | Chance: 11.53%
+      |   -> Bad Luck: 13.03%
+      |   -> Luck 1: 10.34%
+      |   -> Luck 2: 9.37%
+      |   -> Luck 3: 8.57%
+      |   -> Luck 4: 7.89%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0.14
+      |   -> Luck 1: 0.11
+      |   -> Luck 2: 0.097
+      |   -> Luck 3: 0.088
+      |   -> Luck 4: 0.081
     ali:item minecraft:flower_pot x1
       | Quality: 1
-      | Chance: 4%
+      | Chance: 11.53%
       |   -> Bad Luck: 0%
-      |   -> Luck 1: 7.14%
-      |   -> Luck 2: 9.68%
-      |   -> Luck 3: 11.76%
-      |   -> Luck 4: 13.51%
+      |   -> Luck 1: 19.93%
+      |   -> Luck 2: 26.31%
+      |   -> Luck 3: 31.3%
+      |   -> Luck 4: 35.31%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.21
+      |   -> Luck 2: 0.29
+      |   -> Luck 3: 0.35
+      |   -> Luck 4: 0.41

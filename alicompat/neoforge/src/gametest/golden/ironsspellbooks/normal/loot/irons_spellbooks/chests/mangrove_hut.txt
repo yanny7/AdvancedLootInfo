@@ -4,23 +4,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 10
     ali:item minecraft:fern x1
-      | Chance: 28.57%
+      | Chance: 96.54%
       | Count: 1
+      | Average: 2.86
     ali:item irons_spellbooks:arcane_essence x1-3
-      | Chance: 17.86%
+      | Chance: 86.01%
       | Count: 1 to 3
+      | Average: 3.57
     ali:item minecraft:nether_wart x1
-      | Chance: 17.86%
+      | Chance: 86.01%
       | Count: 1
+      | Average: 1.79
     ali:item minecraft:brown_mushroom x1
-      | Chance: 17.86%
+      | Chance: 86.01%
       | Count: 1
+      | Average: 1.79
     ali:item minecraft:red_mushroom x1
-      | Chance: 10.71%
+      | Chance: 67.8%
       | Count: 1
+      | Average: 1.07
     ali:item minecraft:copper_ingot x1
-      | Chance: 7.14%
+      | Chance: 52.34%
       | Count: 1
+      | Average: 0.71
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
@@ -33,131 +39,155 @@ ali:loot_table
           | Rolls: 1
           ali:reference
             | Selects all entries
-            | Chance: 66.67%
+            | Chance: 83.95%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:fire_resistance"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Fire Resistance
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Healing
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_healing"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Healing
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Weakness
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:leaping"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Leaping
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:swiftness"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Swiftness
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:long_swiftness"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Swiftness
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Strength
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Regeneration
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_one"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Mana
                 ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_two"}}
-                  | Chance: 6.06%
+                  | Chance: 11.64%
                   | Count: 1
+                  | Average: 0.12
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Mana
           ali:reference
             | Selects all entries
-            | Chance: 33.33%
+            | Chance: 53.09%
             ali:loot_table
               | Selects all entries
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:item irons_spellbooks:evasion_elixir x1
-                  | Chance: 6.67%
+                  | Chance: 12.75%
                   | Count: 1
+                  | Average: 0.13
                 ali:item irons_spellbooks:oakskin_elixir x1
-                  | Chance: 6.67%
+                  | Chance: 12.75%
                   | Count: 1
+                  | Average: 0.13
                 ali:item irons_spellbooks:invisibility_elixir x1
-                  | Chance: 6.67%
+                  | Chance: 12.75%
                   | Count: 1
+                  | Average: 0.13
                 ali:item irons_spellbooks:greater_evasion_elixir x1
-                  | Chance: 3.33%
+                  | Chance: 6.52%
                   | Count: 1
+                  | Average: 0.067
                 ali:item irons_spellbooks:greater_oakskin_elixir x1
-                  | Chance: 3.33%
+                  | Chance: 6.52%
                   | Count: 1
+                  | Average: 0.067
                 ali:item irons_spellbooks:greater_invisibility_elixir x1
-                  | Chance: 3.33%
+                  | Chance: 6.52%
                   | Count: 1
+                  | Average: 0.067
                 ali:item irons_spellbooks:greater_healing_potion x1
-                  | Chance: 3.33%
+                  | Chance: 6.52%
                   | Count: 1
+                  | Average: 0.067
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 5
     ali:reference
       | Selects all entries
+      | Chance: 83.33%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 78%
+            | Chance: 78.63%
             | Count: 1
+            | Average: 1.95
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 20%
+            | Chance: 38.51%
             | Count: 1
+            | Average: 0.5
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 2%
+            | Chance: 4.87%
             | Count: 1
+            | Average: 0.05
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 2
     ali:item irons_spellbooks:scroll x1
+      | Chance: 66.67%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.1 to 0.65
@@ -169,6 +199,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 40%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

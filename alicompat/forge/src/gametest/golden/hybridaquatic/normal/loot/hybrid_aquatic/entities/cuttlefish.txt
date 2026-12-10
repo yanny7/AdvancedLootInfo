@@ -15,6 +15,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item hybrid_aquatic:raw_tentacle x1-3
       | Count: 1 to 3
+      | Average: 2
       | ----- Modifiers -----
       | Furnace Smelt
       |   -> Predicates:

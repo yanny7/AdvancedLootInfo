@@ -5,6 +5,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item minecraft:echo_shard x6-9
       | Count: max(0; U[6; 9])
+      | Average: 7.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 9

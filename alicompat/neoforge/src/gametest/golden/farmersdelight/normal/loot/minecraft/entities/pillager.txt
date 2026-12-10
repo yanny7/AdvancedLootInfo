@@ -16,27 +16,6 @@ ali:entity_loot_table
       | ----- Modifiers -----
       | Set Ominous Bottle Amplifier:
       |   -> Amplifier: 0 to 4
-  ali:item farmersdelight:onion x1
-    | Chance: 2%
-    |   -> Looting I: 3%
-    |   -> Looting II: 4%
-    |   -> Looting III: 5%
-    | Count: 1
-    | ----- Predicates -----
-    | Any Of:
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Pillager
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Evoker
-    |   -> Entity Properties:
-    |     -> Target: This Entity
-    |     -> Predicate:
-    |       -> Entity Type: Vindicator
-    | Killed by player
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -59,3 +38,24 @@ ali:entity_loot_table
       | Set Damage:
       |   -> Damage: 0% to 100%
       |   -> Add: False
+  ali:item farmersdelight:onion x1
+    | Chance: 2%
+    |   -> Looting I: 3%
+    |   -> Looting II: 4%
+    |   -> Looting III: 5%
+    | Count: 1
+    | ----- Predicates -----
+    | Any Of:
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Pillager
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Evoker
+    |   -> Entity Properties:
+    |     -> Target: This Entity
+    |     -> Predicate:
+    |       -> Entity Type: Vindicator
+    | Killed by player

@@ -15,8 +15,10 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:crossbow x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 2.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
         | Count: 1
+        | Average: 0.075
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: U[10%; 50%)
@@ -26,10 +28,9 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:crossbow x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 7.69%
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -40,29 +41,36 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_sword x1
-        | Chance: 2.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
         | Count: 1
+        | Average: 0.075
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:golden_sword x1
-        | Chance: 7.69%
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 2.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
         | Count: 1
+        | Average: 0.075
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -72,10 +80,9 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 7.69%
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -86,11 +93,15 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 2.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
         | Count: 1
+        | Average: 0.075
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -100,10 +111,9 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 7.69%
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -114,11 +124,15 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 2.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
         | Count: 1
+        | Average: 0.075
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -128,24 +142,9 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 7.69%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Count:
-        |   -> Count: 1
-        |   -> Add: False
-        | Enchant Randomly:
-        |   -> Enchantments:
-        |     -> Tag: minecraft:on_random_loot
-        |   -> Only Compatible: True
-        |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 2.69%
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -158,9 +157,13 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 7.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
         | Count: 1
+        | Average: 0.075
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -170,10 +173,9 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 2.69%
+      ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -186,8 +188,25 @@ ali:loot_table
         |   -> Include Additional Cost Component: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 7.69%
+        | Chance: 7.38%
+        | Chance per roll: 5%
+        | Count: 1
+        | Average: 0.075
+        | ----- Modifiers -----
+        | Set Count:
+        |   -> Count: 1
+        |   -> Add: False
+        | Enchant Randomly:
+        |   -> Enchantments:
+        |     -> Tag: minecraft:on_random_loot
+        |   -> Only Compatible: True
+        |   -> Include Additional Cost Component: False
+      ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 4%
+        | Chance per roll: 2.69%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -198,44 +217,58 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:item minecraft:spectral_arrow x10-28
-      | Chance: 7.69%
+      | Chance: 11.24%
+      | Chance per roll: 7.69%
       | Count: max(0; U[10; 28])
+      | Average: 2.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 28
       |   -> Add: False
     ali:item minecraft:gilded_blackstone x8-12
-      | Chance: 7.69%
+      | Chance: 11.24%
+      | Chance per roll: 7.69%
       | Count: max(0; U[8; 12])
+      | Average: 1.15
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 12
       |   -> Add: False
     ali:item minecraft:crying_obsidian x3-8
-      | Chance: 7.69%
+      | Chance: 11.24%
+      | Chance per roll: 7.69%
       | Count: max(0; U[3; 8])
+      | Average: 0.63
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
       |   -> Add: False
     ali:item minecraft:gold_block x1
-      | Chance: 7.69%
+      | Chance: 11.24%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:gold_ingot x4-9
-      | Chance: 7.69%
+      | Chance: 11.24%
+      | Chance per roll: 7.69%
       | Count: max(0; U[4; 9])
+      | Average: 0.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
       |   -> Add: False
     ali:item minecraft:iron_ingot x4-9
-      | Chance: 7.69%
+      | Chance: 11.24%
+      | Chance per roll: 7.69%
       | Count: max(0; U[4; 9])
+      | Average: 0.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
@@ -244,36 +277,46 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:string x1-6
-      | Chance: 20%
+      | Chance: 47.95%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 6])
+      | Average: 2.1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
       |   -> Add: False
     ali:item minecraft:leather x1-3
-      | Chance: 20%
+      | Chance: 47.95%
+      | Chance per roll: 20%
       | Count: max(0; U[1; 3])
+      | Average: 1.2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:arrow x5-17
-      | Chance: 20%
+      | Chance: 47.95%
+      | Chance per roll: 20%
       | Count: max(0; U[5; 17])
+      | Average: 6.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 17
       |   -> Add: False
     ali:item minecraft:iron_nugget x2-6
-      | Chance: 20%
+      | Chance: 47.95%
+      | Chance per roll: 20%
       | Count: max(0; U[2; 6])
+      | Average: 2.4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:gold_nugget x2-6
-      | Chance: 20%
+      | Chance: 47.95%
+      | Chance per roll: 20%
       | Count: max(0; U[2; 6])
+      | Average: 2.4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6

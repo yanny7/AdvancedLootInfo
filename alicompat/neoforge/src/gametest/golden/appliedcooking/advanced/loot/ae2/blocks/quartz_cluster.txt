@@ -20,6 +20,11 @@ ali:loot_table
         |   -> Fortune I: 4 to 5
         |   -> Fortune II: 4 to 6
         |   -> Fortune III: 4 to 7
+        | Average: 4
+        |   -> Fortune LVL: 4 + LVL × 0.5
+        |   -> Fortune I: 4.5
+        |   -> Fortune II: 5
+        |   -> Fortune III: 5.5
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 4

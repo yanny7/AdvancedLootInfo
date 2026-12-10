@@ -10,7 +10,7 @@ import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.api.TradeLevelInfo;
 import com.yanny.ali.language.Lang;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.core.Holder;
 import net.minecraft.network.RegistryFriendlyByteBuf;

@@ -14,6 +14,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:crossbow x1
       | Count: 1
+      | Average: 1.5
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 15% to 35%
@@ -23,23 +24,29 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:arrow x0-32
       | Count: 0 to 32
+      | Average: 16
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:lantern x0-8
       | Count: 0 to 8
+      | Average: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:soul_sand x4-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 4 to 8
+      | Average: 4.5
     ali:item minecraft:bone x4-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 4 to 8
+      | Average: 4.5
     ali:item minecraft:flint x4-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 4 to 8
+      | Average: 4.5
     ali:item irons_spellbooks:arcane_essence x2-5
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 2 to 5
+      | Average: 2.63

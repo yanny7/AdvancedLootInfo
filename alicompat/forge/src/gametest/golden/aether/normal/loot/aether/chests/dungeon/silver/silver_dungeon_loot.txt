@@ -21,6 +21,7 @@ ali:loot_table
     ali:item aether:golden_gummy_swet x1-3
       | Chance: 5.88%
       | Count: 1 to 3
+      | Average: 0.12
     ali:item aether:zanite_pickaxe x1 {Damage:0}
       | Chance: 5.88%
       | Count: 1
@@ -37,83 +38,109 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 6
     ali:item aether:golden_dart x4-10
-      | Chance: 12.9%
+      | Chance: 41.35%
       | Count: 4 to 10
+      | Average: 3.61
     ali:item aether:blue_moa_egg x1
-      | Chance: 9.68%
+      | Chance: 32.75%
       | Count: 1
+      | Average: 0.39
     ali:item aether:aechor_petal x1-2
-      | Chance: 9.68%
+      | Chance: 32.75%
       | Count: 1 to 2
+      | Average: 0.58
     ali:item aether:golden_amber x1-2
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 1 to 2
+      | Average: 0.39
     ali:item aether:enchanted_dart x2-6
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 2 to 6
+      | Average: 1.03
     ali:item aether:poison_dart x2-5
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 2 to 5
+      | Average: 0.9
     ali:item aether:golden_pendant x1
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 1
+      | Average: 0.26
     ali:item aether:iron_pendant x1
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 1
+      | Average: 0.26
     ali:item aether:zanite_pendant x1 {Damage:0}
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 1
+      | Average: 0.26
     ali:item aether:zanite_ring x1 {Damage:0}
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 1
+      | Average: 0.26
     ali:item aether:healing_stone x1-3
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 1 to 3
+      | Average: 0.52
     ali:item aether:enchanted_berry x2-8
-      | Chance: 6.45%
+      | Chance: 23.07%
       | Count: 2 to 8
+      | Average: 1.29
     ali:item aether:zanite_gemstone x1-2
-      | Chance: 3.23%
+      | Chance: 12.2%
       | Count: 1 to 2
+      | Average: 0.19
     ali:item aether:skyroot_remedy_bucket x1
-      | Chance: 3.23%
+      | Chance: 12.2%
       | Count: 1
+      | Average: 0.13
     ali:item aether:blue_gummy_swet x1-2
-      | Chance: 3.23%
+      | Chance: 12.2%
       | Count: 1 to 2
+      | Average: 0.19
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item aether:ambrosium_shard x1-4
-      | Chance: 23.08%
+      | Chance: 39.46%
       | Count: 1 to 4
+      | Average: 1.15
     ali:item aether:ambrosium_torch x2-10
-      | Chance: 19.23%
+      | Chance: 33.77%
       | Count: 2 to 10
+      | Average: 2.31
     ali:item minecraft:flint x1
-      | Chance: 11.54%
+      | Chance: 21.35%
       | Count: 1
+      | Average: 0.23
     ali:item minecraft:feather x1
-      | Chance: 7.69%
+      | Chance: 14.61%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:string x1
-      | Chance: 7.69%
+      | Chance: 14.61%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:arrow x2-10
-      | Chance: 7.69%
+      | Chance: 14.61%
       | Count: 2 to 10
+      | Average: 0.92
     ali:item aether:golden_ring x1
-      | Chance: 7.69%
+      | Chance: 14.61%
       | Count: 1
+      | Average: 0.15
     ali:item aether:pillar x1-3
-      | Chance: 3.85%
+      | Chance: 7.5%
       | Count: 1 to 3
+      | Average: 0.15
     ali:item aether:pillar_top x1-3
-      | Chance: 3.85%
+      | Chance: 7.5%
       | Count: 1 to 3
+      | Average: 0.15
     ali:item aether:angelic_stone x1
-      | Chance: 3.85%
+      | Chance: 7.5%
       | Count: 1
+      | Average: 0.077
     ali:item aether:light_angelic_stone x1
-      | Chance: 3.85%
+      | Chance: 7.5%
       | Count: 1
+      | Average: 0.077

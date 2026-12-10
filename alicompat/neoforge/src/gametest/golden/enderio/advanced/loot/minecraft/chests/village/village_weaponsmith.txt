@@ -4,84 +4,118 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:bread x1-3
-      | Chance: 15.96%
+      | Chance: 59.85%
+      | Chance per roll: 15.96%
       | Count: max(0; U[1; 3])
+      | Average: 1.76
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:apple x1-3
-      | Chance: 15.96%
+      | Chance: 59.85%
+      | Chance per roll: 15.96%
       | Count: max(0; U[1; 3])
+      | Average: 1.76
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 10.64%
+      | Chance: 45.13%
+      | Chance per roll: 10.64%
       | Count: max(0; U[1; 5])
+      | Average: 1.76
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: max(0; U[1; 3])
+      | Average: 0.59
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:iron_pickaxe x1
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:iron_sword x1
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:iron_chestplate x1
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:iron_helmet x1
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:iron_leggings x1
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:iron_boots x1
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:obsidian x3-7
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: max(0; U[3; 7])
+      | Average: 1.46
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
       |   -> Add: False
     ali:item minecraft:oak_sapling x3-7
-      | Chance: 5.32%
+      | Chance: 25.64%
+      | Chance per roll: 5.32%
       | Count: max(0; U[3; 7])
+      | Average: 1.46
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
       |   -> Add: False
     ali:item minecraft:diamond x1-3
-      | Chance: 3.19%
+      | Chance: 16.21%
+      | Chance per roll: 3.19%
       | Count: max(0; U[1; 3])
+      | Average: 0.35
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:saddle x1
-      | Chance: 3.19%
+      | Chance: 16.21%
+      | Chance per roll: 3.19%
       | Count: 1
+      | Average: 0.18
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1.06%
+      | Chance: 5.7%
+      | Chance per roll: 1.06%
       | Count: 1
+      | Average: 0.059
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.06%
+      | Chance: 5.7%
+      | Chance per roll: 1.06%
       | Count: 1
+      | Average: 0.059
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.06%
+      | Chance: 5.7%
+      | Chance per roll: 1.06%
       | Count: 1
+      | Average: 0.059
   ali:reference
     | Selects all entries
     | Any Of:
@@ -97,8 +131,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 0 to 2
         ali:item enderio:redstone_alloy_ingot x1-3
-          | Chance: 20.2%
+          | Chance: 18.84%
           | Count: max(0; U[1; 3])
+          | Average: 0.4
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -114,8 +149,9 @@ ali:loot_table
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item enderio:pulsating_alloy_ingot x1
-          | Chance: 16.9%
+          | Chance: 15.95%
           | Count: 1
+          | Average: 0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -131,8 +167,9 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item enderio:iron_gear x1
-          | Chance: 13.76%
+          | Chance: 13.13%
           | Count: 1
+          | Average: 0.14
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -148,8 +185,9 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item enderio:conductive_alloy_ingot x1-2
-          | Chance: 10.76%
+          | Chance: 10.38%
           | Count: max(0; U[1; 2])
+          | Average: 0.16
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -165,8 +203,9 @@ ali:loot_table
           |   -> Count: 1 to 2
           |   -> Add: False
         ali:item enderio:vibrant_alloy_ingot x1
-          | Chance: 10.76%
+          | Chance: 10.38%
           | Count: 1
+          | Average: 0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -182,8 +221,9 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item enderio:energized_gear x1
-          | Chance: 6.52%
+          | Chance: 6.38%
           | Count: 1
+          | Average: 0.065
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -199,8 +239,9 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item enderio:vibrant_gear x1
-          | Chance: 3.18%
+          | Chance: 3.15%
           | Count: 1
+          | Average: 0.032
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

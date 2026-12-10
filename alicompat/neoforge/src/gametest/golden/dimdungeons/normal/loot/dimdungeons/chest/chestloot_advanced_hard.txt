@@ -196,6 +196,7 @@ ali:loot_table
           ali:item minecraft:ancient_debris x1-3
             | Chance: 3%
             | Count: 1 to 3
+            | Average: 0.06
           ali:item minecraft:totem_of_undying x1
             | Chance: 3%
             | Count: 1
@@ -205,6 +206,7 @@ ali:loot_table
           ali:item minecraft:ghast_tear x3-6
             | Chance: 3%
             | Count: 3 to 6
+            | Average: 0.14
           ali:item minecraft:enchanted_golden_apple x1
             | Chance: 3%
             | Count: 1
@@ -286,6 +288,7 @@ ali:loot_table
           ali:item minecraft:diamond_block x1-2
             | Chance: 2%
             | Count: 1 to 2
+            | Average: 0.03
           ali:reference
             | Selects all entries
             | Chance: 1%

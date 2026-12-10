@@ -6,8 +6,9 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
+        | Average: 0.1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 80% to 100%
@@ -17,10 +18,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -31,11 +30,14 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_spear x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
+        | Average: 0.1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 80% to 100%
@@ -45,10 +47,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_spear x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -59,11 +59,14 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
+        | Average: 0.1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 80% to 100%
@@ -73,10 +76,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -87,11 +88,14 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
+        | Average: 0.1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 80% to 100%
@@ -101,10 +105,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -115,11 +117,14 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
+        | Average: 0.1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 80% to 100%
@@ -129,10 +134,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -143,11 +146,14 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
+        | Average: 0.1
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 80% to 100%
@@ -157,10 +163,8 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
@@ -171,114 +175,137 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
         |   -> Include Additional Cost Component: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_sword x1
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
+        | Average: 0.1
       ali:item minecraft:diamond_sword x1
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_spear x1
-        | Chance: 1.87%
+        | Chance: 10.09%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
+        | Average: 0.1
       ali:item minecraft:diamond_spear x1
-        | Chance: 5.36%
+        | Chance: 5.52%
         | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1
-        | Chance: 1.56%
+        | Chance: 8.46%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
+        | Average: 0.087
       ali:item minecraft:diamond_chestplate x1
-        | Chance: 4.46%
+        | Chance: 4.61%
         | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_helmet x1
-        | Chance: 1.56%
+        | Chance: 8.46%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
+        | Average: 0.087
       ali:item minecraft:diamond_helmet x1
-        | Chance: 4.46%
-        | Count: 1
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:diamond_boots x1
-        | Chance: 1.56%
+        | Chance: 4.61%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_boots x1
-        | Chance: 4.46%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
-      ali:item minecraft:diamond_leggings x1
-        | Chance: 1.56%
+      ali:item minecraft:diamond_boots x1
+        | Chance: 8.46%
+        | Count: 1
+        | Average: 0.087
+      ali:item minecraft:diamond_boots x1
+        | Chance: 4.61%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:diamond_leggings x1
-        | Chance: 4.46%
+        | Chance: 8.46%
         | Count: 1
+        | Average: 0.087
+      ali:item minecraft:diamond_leggings x1
+        | Chance: 4.61%
+        | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:item minecraft:netherite_ingot x1
-      | Chance: 13.39%
+      | Chance: 35.04%
       | Count: 1
+      | Average: 0.4
     ali:item minecraft:ancient_debris x1
-      | Chance: 8.93%
+      | Chance: 24.47%
       | Count: 1
+      | Average: 0.27
     ali:item minecraft:netherite_scrap x1
-      | Chance: 7.14%
+      | Chance: 19.93%
       | Count: 1
+      | Average: 0.21
     ali:item minecraft:diamond x2-6
-      | Chance: 4.46%
+      | Chance: 12.8%
       | Count: 2 to 6
+      | Average: 0.54
     ali:item minecraft:ancient_debris x2
-      | Chance: 3.57%
+      | Chance: 10.34%
       | Count: 2
+      | Average: 0.21
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 1.79%
+      | Chance: 5.26%
       | Count: 1
+      | Average: 0.054
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 4
     ali:item minecraft:spectral_arrow x12-25
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 12 to 25
+      | Average: 7.19
     ali:item minecraft:gold_block x2-5
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 2 to 5
+      | Average: 1.36
     ali:item minecraft:iron_block x2-5
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 2 to 5
+      | Average: 1.36
     ali:item minecraft:gold_ingot x3-9
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 9
+      | Average: 2.33
     ali:item minecraft:iron_ingot x3-9
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 9
+      | Average: 2.33
     ali:item minecraft:crying_obsidian x3-5
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 5
+      | Average: 1.56
     ali:item minecraft:quartz x8-23
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 8 to 23
+      | Average: 6.03
     ali:item minecraft:gilded_blackstone x5-15
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 5 to 15
+      | Average: 3.89
     ali:item minecraft:magma_cream x3-8
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 8
+      | Average: 2.14
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

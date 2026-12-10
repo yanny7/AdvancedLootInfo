@@ -10,6 +10,11 @@ ali:entity_loot_table
       |   -> Looting II: 32 to 57  ~40 to 49 (6%)
       |   -> Looting III: 34 to 63  ~46 to 51 (6%)
       |   [chart 0..17 28-45 base=true modes=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 2..23 30-51 base=false modes=[false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=0.0000,0.0000,0.1250,0.3750,0.6250,0.8750,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.8750,0.6250,0.3750,0.1250,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 4..29 32-57 base=false modes=[false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=0.0000,0.0000,0.0000,0.0000,0.0625,0.1875,0.3125,0.4375,0.5625,0.6875,0.8125,0.9375,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9375,0.8125,0.6875,0.5625,0.4375,0.3125,0.1875,0.0625,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 6..35 34-63 base=false modes=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, true, true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false] heights=0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0417,0.1250,0.2083,0.2917,0.3750,0.4583,0.5417,0.6250,0.7083,0.7917,0.8750,0.9583,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.9583,0.8750,0.7917,0.7083,0.6250,0.5417,0.4583,0.3750,0.2917,0.2083,0.1250,0.0417]
+      | Average: 36.5
+      |   -> Looting LVL: 36.5 + LVL × 4
+      |   -> Looting I: 40.5
+      |   -> Looting II: 44.5
+      |   -> Looting III: 48.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 28 to 45
@@ -20,16 +25,20 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 2
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0.5; 1)
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:blank_rune x1
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
@@ -41,14 +50,20 @@ ali:entity_loot_table
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 37.5%
+            | Chance: 75.59%
+            | Chance per roll: 37.5%
             | Count: 1
+            | Average: 1.13
           ali:item irons_spellbooks:legendary_ink x1
-            | Chance: 37.5%
+            | Chance: 75.59%
+            | Chance per roll: 37.5%
             | Count: 1
+            | Average: 1.13
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 25%
+            | Chance: 57.81%
+            | Chance per roll: 25%
             | Count: 1
+            | Average: 0.75
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

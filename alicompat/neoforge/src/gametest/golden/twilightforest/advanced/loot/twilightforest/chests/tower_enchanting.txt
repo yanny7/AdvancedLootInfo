@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:lapis_lazuli x4-12
       | Count: max(0; U[4; 12])
+      | Average: 8
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
@@ -14,6 +15,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:experience_bottle x5-15
       | Count: max(0; U[5; 15])
+      | Average: 10
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 15
@@ -23,6 +25,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:book x16-32
       | Count: max(0; U[16; 32])
+      | Average: 24
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 16 to 32

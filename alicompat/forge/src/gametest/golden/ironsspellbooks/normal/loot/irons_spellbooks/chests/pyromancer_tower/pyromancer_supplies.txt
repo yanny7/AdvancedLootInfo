@@ -4,47 +4,59 @@ ali:loot_table
     | Selects random entry
     | Rolls: 15
     ali:item minecraft:blaze_rod x1
-      | Chance: 28.57%
+      | Chance: 99.36%
       | Count: 1
+      | Average: 4.29
     ali:item irons_spellbooks:arcane_essence x1-3
-      | Chance: 17.86%
+      | Chance: 94.77%
       | Count: 1 to 3
+      | Average: 5.36
     ali:item minecraft:candle x1
-      | Chance: 17.86%
+      | Chance: 94.77%
       | Count: 1
+      | Average: 2.68
     ali:item minecraft:paper x1
-      | Chance: 17.86%
+      | Chance: 94.77%
       | Count: 1
+      | Average: 2.68
     ali:item minecraft:obsidian x1
-      | Chance: 10.71%
+      | Chance: 81.73%
       | Count: 1
+      | Average: 1.61
     ali:item minecraft:pumpkin x1
-      | Chance: 7.14%
+      | Chance: 67.1%
       | Count: 1
+      | Average: 1.07
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 5
     ali:reference
       | Selects all entries
+      | Chance: 83.33%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 78%
+            | Chance: 78.63%
             | Count: 1
+            | Average: 1.95
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 20%
+            | Chance: 38.51%
             | Count: 1
+            | Average: 0.5
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 2%
+            | Chance: 4.87%
             | Count: 1
+            | Average: 0.05
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 2
     ali:item irons_spellbooks:scroll x1
+      | Chance: 66.67%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.1 to 0.65
@@ -56,6 +68,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 40%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

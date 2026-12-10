@@ -4,14 +4,18 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 6
     ali:item minecraft:red_mushroom x1-5
-      | Chance: 27.78%
+      | Chance: 79.65%
       | Count: 1 to 5
+      | Average: 4.17
     ali:item minecraft:brown_mushroom x1-5
-      | Chance: 27.78%
+      | Chance: 79.65%
       | Count: 1 to 5
+      | Average: 4.17
     ali:item ribbits:giant_lilypad x1-2
-      | Chance: 27.78%
+      | Chance: 79.65%
       | Count: 1 to 2
+      | Average: 2.08
     ali:item minecraft:amethyst_shard x1-2
-      | Chance: 16.67%
+      | Chance: 59.37%
       | Count: 1 to 2
+      | Average: 1.25

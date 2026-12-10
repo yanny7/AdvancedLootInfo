@@ -10,7 +10,7 @@ import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.GroupNode;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.server.LootCount;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -25,10 +25,7 @@ import java.util.List;
 public class TradeUtils {
     @NotNull
     public static IDataNode getSlotNode(IServerUtils utils, LootPoolEntryContainer entry) {
-        List<TooltipNode> conditions = new ArrayList<>();
-        NumberExpr sumWeight = NodeUtils.getTotalWeight(utils, List.of(entry), conditions);
-
-        return NodeUtils.getChildren(utils, List.of(entry), NumberExpr.constant(1), sumWeight, conditions, List.of(), List.of()).getFirst();
+        return NodeUtils.getEntryNode(utils, entry);
     }
 
     @NotNull

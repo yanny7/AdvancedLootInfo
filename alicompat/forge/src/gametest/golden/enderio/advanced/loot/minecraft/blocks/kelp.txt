@@ -14,6 +14,13 @@ ali:loot_table
         |     -> Level: ≥ 1
         | Survives Explosion
       ali:item minecraft:kelp x1
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Enchantments:
+        |         -> Enchantment: Auto Smelt
+        |         -> Level: ≥ 1
+        |   -> otherwise 100%
         | Count: 1
         | ----- Predicates -----
         | Survives Explosion

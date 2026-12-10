@@ -21,6 +21,10 @@ ali:loot_table
         |   -> Fortune II: 2 to 4  ~4 (50%)
         |   -> Fortune III: 2 to 4  ~4 (63%)
         |   [chart 0..1 2-3 base=true modes=[false, false, false] heights=0.8000,0.8000,0.0000 | 0..2 2-4 base=false modes=[false, true, false] heights=0.4000,0.8000,0.4000 | 0..2 2-4 base=false modes=[false, false, true] heights=0.2667,0.5333,0.8000 | 0..2 2-4 base=false modes=[false, false, true] heights=0.2000,0.4000,1.0000]
+        | Average: 2.5
+        |   -> Fortune I: 3
+        |   -> Fortune II: 3.33
+        |   -> Fortune III: 3.5
         | ----- Predicates -----
         | Survives Explosion
         | ----- Modifiers -----

@@ -5,22 +5,34 @@ ali:loot_table
     | Rolls: 1 to 5
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:iron_helmet x1 {Damage:0}
+        | Chance:
+        |   -> 31.81%
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 24.85%
+        | Count: 1
+        | Average:
+        |   -> 0.38
+        |     -> Loot Table Id:
+        |       -> aether:chests/ruined_portal
+        |   -> otherwise 0.28
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3.13%
+        | Chance: 8.99%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/ruined_portal
-      ali:item minecraft:iron_helmet x1 {Damage:0}
-        | Chance: 12.5%
-        | Count: 1
     ali:item minecraft:bread x1-4
-      | Chance: 50%
+      | Chance: 80.63%
       | Count: 1 to 4
+      | Average: 3.75
     ali:item minecraft:iron_ingot x1-3
-      | Chance: 25%
+      | Chance: 54.24%
       | Count: 1 to 3
+      | Average: 1.5
     ali:item minecraft:emerald x1
-      | Chance: 12.5%
+      | Chance: 31.81%
       | Count: 1
+      | Average: 0.38

@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item immersiveengineering:stick_treated x2-7
-      | Chance: 13.51%
+      | Chance: 44.05%
+      | Chance per roll: 13.51%
       | Count: max(0; U[2; 7])
+      | Average: 2.43
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -31,8 +33,10 @@ ali:loot_table
       |   -> Count: 2 to 7
       |   -> Add: False
     ali:item immersiveengineering:stick_iron x1-4
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 4])
+      | Average: 0.68
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -58,8 +62,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item immersiveengineering:stick_aluminum x1-4
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 4])
+      | Average: 0.68
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -85,8 +91,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item immersiveengineering:hemp_fabric x1-3
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 3])
+      | Average: 0.54
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -112,8 +120,10 @@ ali:loot_table
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item immersiveengineering:coal_coke x1-3
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 3])
+      | Average: 0.54
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -139,8 +149,10 @@ ali:loot_table
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 4])
+      | Average: 0.68
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -166,8 +178,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:copper_ingot x1-4
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 4])
+      | Average: 0.68
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -193,8 +207,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item immersiveengineering:ingot_aluminum x1-4
-      | Chance: 6.76%
+      | Chance: 24.41%
+      | Chance per roll: 6.76%
       | Count: max(0; U[1; 4])
+      | Average: 0.68
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -220,8 +236,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item immersiveengineering:nugget_lead x1-4
-      | Chance: 6.08%
+      | Chance: 22.19%
+      | Chance per roll: 6.08%
       | Count: max(0; U[1; 4])
+      | Average: 0.61
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -247,8 +265,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item immersiveengineering:component_iron x1-2
-      | Chance: 5.41%
+      | Chance: 19.93%
+      | Chance per roll: 5.41%
       | Count: max(0; U[1; 2])
+      | Average: 0.32
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -274,8 +294,10 @@ ali:loot_table
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item immersiveengineering:nugget_silver x1-2
-      | Chance: 4.73%
+      | Chance: 17.62%
+      | Chance per roll: 4.73%
       | Count: max(0; U[1; 2])
+      | Average: 0.28
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -301,8 +323,10 @@ ali:loot_table
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item immersiveengineering:nugget_nickel x1-2
-      | Chance: 4.73%
+      | Chance: 17.62%
+      | Chance per roll: 4.73%
       | Count: max(0; U[1; 2])
+      | Average: 0.28
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -328,8 +352,10 @@ ali:loot_table
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item immersiveengineering:stick_steel x1-4
-      | Chance: 4.05%
+      | Chance: 15.26%
+      | Chance per roll: 4.05%
       | Count: max(0; U[1; 4])
+      | Average: 0.41
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -355,8 +381,10 @@ ali:loot_table
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item immersiveengineering:component_steel x1
-      | Chance: 3.38%
+      | Chance: 12.84%
+      | Chance per roll: 3.38%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -382,8 +410,10 @@ ali:loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item immersiveengineering:blueprint x1 {"immersiveengineering:blueprint":"components"}
-      | Chance: 2.7%
+      | Chance: 10.38%
+      | Chance per roll: 2.7%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -414,8 +444,10 @@ ali:loot_table
       |     -> Random Chance:
       |       -> Chance: 0.13
     ali:item immersiveengineering:blueprint x1 {"immersiveengineering:blueprint":"bullet"}
-      | Chance: 2.7%
+      | Chance: 10.38%
+      | Chance per roll: 2.7%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -446,8 +478,10 @@ ali:loot_table
       |     -> Random Chance:
       |       -> Chance: 0.13
     ali:item immersiveengineering:blueprint x1 {"immersiveengineering:blueprint":"specialBullet"}
-      | Chance: 2.7%
+      | Chance: 10.38%
+      | Chance per roll: 2.7%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -478,8 +512,10 @@ ali:loot_table
       |     -> Random Chance:
       |       -> Chance: 0.13
     ali:item immersiveengineering:blueprint x1 {"immersiveengineering:blueprint":"molds"}
-      | Chance: 2.7%
+      | Chance: 10.38%
+      | Chance per roll: 2.7%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:

@@ -5,96 +5,128 @@ ali:loot_table
     | Rolls: 1 to 3
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:chainmail_chestplate x1
+        | Chance:
+        |   -> 14.94%
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 11.35%
+        | Count: 1
+        | Average:
+        |   -> 0.16
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 0.12
       ali:item aether:chainmail_gloves x1
-        | Chance: 1.97%
+        | Chance: 3.89%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/dungeon/gold/gold_dungeon_reward
-      ali:item minecraft:chainmail_chestplate x1
-        | Chance: 7.87%
-        | Count: 1
     ali:item minecraft:lead x1
-      | Chance: 15.75%
+      | Chance: 28.32%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:name_tag x1
-      | Chance: 15.75%
+      | Chance: 28.32%
       | Count: 1
+      | Average: 0.31
     ali:item minecraft:golden_apple x1
-      | Chance: 11.81%
+      | Chance: 21.82%
       | Count: 1
+      | Average: 0.24
     ali:item minecraft:music_disc_13 x1
-      | Chance: 11.81%
+      | Chance: 21.82%
       | Count: 1
+      | Average: 0.24
     ali:item minecraft:music_disc_cat x1
-      | Chance: 11.81%
+      | Chance: 21.82%
       | Count: 1
+      | Average: 0.24
     ali:item minecraft:diamond_hoe x1
-      | Chance: 11.81%
+      | Chance: 21.82%
       | Count: 1
+      | Average: 0.24
     ali:item minecraft:enchanted_book x1
-      | Chance: 7.87%
+      | Chance: 14.94%
       | Count: 1
+      | Average: 0.16
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
       |     -> Tag: minecraft:on_random_loot
       |   -> Only Compatible: True
     ali:item minecraft:diamond_chestplate x1
-      | Chance: 3.94%
+      | Chance: 7.67%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 1.57%
+      | Chance: 3.12%
       | Count: 1
+      | Average: 0.031
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:bread x1
-      | Chance: 16%
+      | Chance: 34.1%
       | Count: 1
+      | Average: 0.4
     ali:item minecraft:wheat x1-4
-      | Chance: 16%
+      | Chance: 34.1%
       | Count: 1 to 4
+      | Average: 1
     ali:item minecraft:redstone x1-4
-      | Chance: 12%
+      | Chance: 26.61%
       | Count: 1 to 4
+      | Average: 0.75
     ali:item minecraft:coal x1-4
-      | Chance: 12%
+      | Chance: 26.61%
       | Count: 1 to 4
+      | Average: 0.75
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 8%
+      | Chance: 18.46%
       | Count: 1 to 4
+      | Average: 0.5
     ali:item minecraft:bucket x1
-      | Chance: 8%
+      | Chance: 18.46%
       | Count: 1
+      | Average: 0.2
     ali:item minecraft:melon_seeds x2-4
-      | Chance: 8%
+      | Chance: 18.46%
       | Count: 2 to 4
+      | Average: 0.6
     ali:item minecraft:pumpkin_seeds x2-4
-      | Chance: 8%
+      | Chance: 18.46%
       | Count: 2 to 4
+      | Average: 0.6
     ali:item minecraft:beetroot_seeds x2-4
-      | Chance: 8%
+      | Chance: 18.46%
       | Count: 2 to 4
+      | Average: 0.6
     ali:item minecraft:gold_ingot x1-4
-      | Chance: 4%
+      | Chance: 9.61%
       | Count: 1 to 4
+      | Average: 0.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:bone x1-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 1 to 8
+      | Average: 3.38
     ali:item minecraft:gunpowder x1-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 1 to 8
+      | Average: 3.38
     ali:item minecraft:rotten_flesh x1-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 1 to 8
+      | Average: 3.38
     ali:item minecraft:string x1-8
-      | Chance: 25%
+      | Chance: 57.81%
       | Count: 1 to 8
+      | Average: 3.38
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

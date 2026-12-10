@@ -22,65 +22,84 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item undergarden:underbeans x4-7
-      | Chance: 33.33%
+      | Chance: 68.72%
       | Count: 4 to 7
+      | Average: 5.5
     ali:item undergarden:raw_gwibling x1-3
-      | Chance: 20%
+      | Chance: 47.95%
       | Count: 1 to 3
+      | Average: 1.2
     ali:item undergarden:raw_gloomper_leg x1-2
-      | Chance: 20%
+      | Chance: 47.95%
       | Count: 1 to 2
+      | Average: 0.9
     ali:item undergarden:raw_undergar_fillet x1-3
-      | Chance: 20%
+      | Chance: 47.95%
       | Count: 1 to 3
+      | Average: 1.2
     ali:item undergarden:slop_bowl x1
-      | Chance: 6.67%
+      | Chance: 18.57%
       | Count: 1
+      | Average: 0.2
   ali:loot_pool
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:stick x1-12
-      | Chance: 16.95%
+      | Chance: 52.43%
       | Count: 1 to 12
+      | Average: 4.41
     ali:item undergarden:twistytwig x1-12
-      | Chance: 16.95%
+      | Chance: 52.43%
       | Count: 1 to 12
+      | Average: 4.41
     ali:item undergarden:wigglewood_planks x1-12
-      | Chance: 16.95%
+      | Chance: 52.43%
       | Count: 1 to 12
+      | Average: 4.41
     ali:item undergarden:smogstem_planks x1-12
-      | Chance: 16.95%
+      | Chance: 52.43%
       | Count: 1 to 12
+      | Average: 4.41
     ali:item undergarden:grongle_planks x1-12
-      | Chance: 16.95%
+      | Chance: 52.43%
       | Count: 1 to 12
+      | Average: 4.41
     ali:item undergarden:wigglewood_log x1-3
-      | Chance: 5.08%
+      | Chance: 18.84%
       | Count: 1 to 3
+      | Average: 0.41
     ali:item undergarden:smogstem_log x1-3
-      | Chance: 5.08%
+      | Chance: 18.84%
       | Count: 1 to 3
+      | Average: 0.41
     ali:item undergarden:grongle_log x1-3
-      | Chance: 5.08%
+      | Chance: 18.84%
       | Count: 1 to 3
+      | Average: 0.41
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 2
     ali:item undergarden:cloggrum_nugget x2-3
-      | Chance: 30%
+      | Chance: 40.5%
       | Count: 2 to 3
+      | Average: 1.13
     ali:item undergarden:ditchbulb x1-2
-      | Chance: 30%
+      | Chance: 40.5%
       | Count: 1 to 2
+      | Average: 0.68
     ali:item undergarden:regalium_crystal x1
-      | Chance: 10%
+      | Chance: 14.5%
       | Count: 1
+      | Average: 0.15
     ali:item undergarden:rotten_blisterberry x1
-      | Chance: 10%
+      | Chance: 14.5%
       | Count: 1
+      | Average: 0.15
     ali:item undergarden:goo_ball x1
-      | Chance: 10%
+      | Chance: 14.5%
       | Count: 1
+      | Average: 0.15
     ali:item undergarden:gronglet x1
-      | Chance: 10%
+      | Chance: 14.5%
       | Count: 1
+      | Average: 0.15

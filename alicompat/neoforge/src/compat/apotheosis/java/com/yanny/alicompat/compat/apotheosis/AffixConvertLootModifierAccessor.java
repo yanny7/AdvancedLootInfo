@@ -4,17 +4,18 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.Modification;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.common.nodes.ModifiedNode;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
 import com.yanny.ali.plugin.glm.LootPage;
 import com.yanny.ali.plugin.glm.Verdict;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
@@ -48,7 +49,7 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
 
     @Override
     public Optional<IPageLootModifier> getLootModifier(IServerUtils utils) {
-        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> getOperations(utils, page, c)));
+        return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> getModifications(utils, page, c)));
     }
 
     @NotNull
@@ -58,35 +59,35 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
     }
 
     @NotNull
-    private List<IOperation> getOperations(IServerUtils utils, LootPage page, List<LootItemCondition> conditions) {
+    private List<Modification> getModifications(IServerUtils utils, LootPage page, List<LootItemCondition> conditions) {
         AffixConvertLootModifier.AffixConversionEntry entry = matching(page.tableId());
 
         if (entry == null || entry.chance() <= 0) {
             return Collections.emptyList();
         }
 
-        return Collections.singletonList(new IOperation.ReplaceOperation(
+        return Collections.singletonList(new Modification.Replace(Prob.and(List.of(NodeUtils.getProbability(utils, conditions), Prob.constant(entry.chance()))),
                 (itemStack) -> !LootCategory.forItem(itemStack).isNone(),
-                (src) -> getNodes(utils, conditions, entry, src)));
+                (src, itemChance) -> getNode(utils, conditions, entry, src, itemChance)));
     }
 
     @NotNull
-    private static List<IDataNode> getNodes(IServerUtils utils, List<LootItemCondition> conditions, AffixConvertLootModifier.AffixConversionEntry entry, IDataNode src) {
-        IItemNode node = (IItemNode) src;
+    private static IDataNode getNode(IServerUtils utils, List<LootItemCondition> conditions, AffixConvertLootModifier.AffixConversionEntry entry, IDataNode src, LootChance itemChance) {
+        if (!(src instanceof IItemNode node)) {
+            return src;
+        }
+
         List<LootItemCondition> shownConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
         List<LootItemCondition> allConditions = Stream.concat(shownConditions.stream(), Stream.of(LootItemRandomChanceCondition.randomChance(entry.chance()).build())).toList();
-        LootCount itemChance = NodeUtils.getChance(utils, allConditions, node.getChance());
         NumberExpr count = node.getCount();
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, itemChance, LootCount.of(count), NodeUtils.getCountLimit(node.getItem()), node.getFunctions(), shownConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, new LootChance(itemChance.chance(), itemChance.perRoll(), null, null), LootCount.of(count), node.getFunctions(), shownConditions);
 
         tooltip.add(TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, entry.chance()).build(Lang.Value.PROBABILITY));
             b.add(utils.getValueTooltip(utils, entry.rarities()).build(ApotheosisLang.Branch.RARITY));
         }, ApotheosisLang.GlobalLootModifier.AFFIX_CONVERSION));
 
-        ItemNode replacement = new ItemNode(node.getChance(), count, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
-
-        return List.of(new ModifiedNode(utils, src, replacement));
+        return new ItemNode(NodeUtils.toFloat(itemChance.chance().value()), count, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
     }
 
     @Nullable

@@ -11,11 +11,11 @@ ali:loot_table
     |     -> loot_table_id: ali_gametest:glm/target
     |     -> type: neoforge:loot_table_id
     |   -> item: minecraft:stick
+  ali:item minecraft:emerald x2
+    | Count: 2
   ali:item minecraft:gold_nugget x1
     | Chance: 50%
     | Count: 1
-  ali:item minecraft:emerald x2
-    | Count: 2
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

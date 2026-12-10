@@ -9,6 +9,7 @@ ali:trade
       | Reward Experience: True
       ali:item minecraft:paper x20-28
         | Count: 20 to 28
+        | Average: 24
       ali:item minecraft:air x0
       ali:item minecraft:emerald x1
         | Count: 1
@@ -19,6 +20,7 @@ ali:trade
       | Reward Experience: True
       ali:item minecraft:emerald x8-11
         | Count: 8 to 11
+        | Average: 9.5
       ali:item minecraft:book x1
         | Count: 1
       ali:item minecraft:enchanted_book x1

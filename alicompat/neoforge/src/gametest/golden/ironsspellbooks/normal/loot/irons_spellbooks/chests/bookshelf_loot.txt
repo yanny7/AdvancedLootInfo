@@ -4,14 +4,17 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:paper x2-6
-      | Chance: 66.67%
+      | Chance: 92.59%
       | Count: 2 to 6
+      | Average: 6.67
     ali:item minecraft:book x1-2
-      | Chance: 25%
+      | Chance: 50.78%
       | Count: 1 to 2
+      | Average: 0.94
     ali:item irons_spellbooks:arcane_essence x1-3
-      | Chance: 8.33%
+      | Chance: 19.47%
       | Count: 1 to 3
+      | Average: 0.42
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -39,17 +42,21 @@ ali:loot_table
     | Rolls: 0 to 5
     ali:reference
       | Selects all entries
+      | Chance: 58.33%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 54.6%
+            | Chance: 55.04%
             | Count: 1
+            | Average: 1.36
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 14%
+            | Chance: 26.96%
             | Count: 1
+            | Average: 0.35
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 1.4%
+            | Chance: 3.41%
             | Count: 1
+            | Average: 0.035

@@ -10,6 +10,11 @@ ali:entity_loot_table
       |   -> Looting II: 0 to 6  ~2 to 4 (20%)
       |   -> Looting III: 0 to 7  ~3 to 4 (20%)
       |   [chart 0..4 0-4 base=true modes=[false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..5 0-5 base=false modes=[false, true, true, true, true, false, false, false] heights=0.5000,1.0000,1.0000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..6 0-6 base=false modes=[false, false, true, true, true, false, false, false] heights=0.2500,0.7500,1.0000,1.0000,1.0000,0.7500,0.2500,0.0000 | 0..7 0-7 base=false modes=[false, false, false, true, true, false, false, false] heights=0.1667,0.5000,0.8333,1.0000,1.0000,0.8333,0.5000,0.1667]
+      | Average: 2
+      |   -> Looting LVL: 2 + LVL × 0.5
+      |   -> Looting I: 2.5
+      |   -> Looting II: 3
+      |   -> Looting III: 3.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 4
@@ -27,6 +32,11 @@ ali:entity_loot_table
       |   -> Looting II: 4 to 10  ~6 to 8 (20%)
       |   -> Looting III: 4 to 11  ~7 to 8 (20%)
       |   [chart 0..4 4-8 base=true modes=[false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..5 4-9 base=false modes=[false, true, true, true, true, false, false, false] heights=0.5000,1.0000,1.0000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..6 4-10 base=false modes=[false, false, true, true, true, false, false, false] heights=0.2500,0.7500,1.0000,1.0000,1.0000,0.7500,0.2500,0.0000 | 0..7 4-11 base=false modes=[false, false, false, true, true, false, false, false] heights=0.1667,0.5000,0.8333,1.0000,1.0000,0.8333,0.5000,0.1667]
+      | Average: 6
+      |   -> Looting LVL: 6 + LVL × 0.5
+      |   -> Looting I: 6.5
+      |   -> Looting II: 7
+      |   -> Looting III: 7.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8

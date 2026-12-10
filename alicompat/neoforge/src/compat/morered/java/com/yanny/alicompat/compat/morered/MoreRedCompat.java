@@ -4,13 +4,13 @@ import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerRegistry;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.IModCompat;
 import net.commoble.morered.MoreRed;
@@ -40,7 +40,7 @@ public class MoreRedCompat implements IModCompat {
         registry.registerFunctionTooltip(WireCountLootFunction.class, MoreRedCompat::wireCountTooltip);
         registry.registerCountModifier(WireCountLootFunction.class, MoreRedCompat::applyWireCount);
 
-        registry.registerEntry(GearsLootEntry.class, MoreRedCompat::gearsNode);
+        registry.registerEntryExpander(GearsLootEntry.class, MoreRedCompat::gearsModel);
         registry.registerEntryTooltip(GearsLootEntry.class, MoreRedCompat::gearsTooltip);
     }
 
@@ -54,16 +54,18 @@ public class MoreRedCompat implements IModCompat {
     }
 
     @NotNull
-    private static IDataNode gearsNode(IServerUtils utils, GearsLootEntry entry, NumberExpr rawChance, NumberExpr sumWeight, List<TooltipNode> chanceConditions,
-                                       List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    private static LootModel gearsModel(IServerUtils utils, GearsLootEntry entry, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(entry, conditions);
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(entry, functions);
-        LootCount chance = NodeUtils.getChance(utils, entry, rawChance, sumWeight, chanceConditions);
         Either<ItemStack, TagKey<? extends ItemLike>> item = Either.right(MoreRed.Tags.Items.GEARS);
-        LootCount count = NodeUtils.getCount(utils, GEAR_COUNT, allFunctions);
-        TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, NodeUtils.getChance(utils, allConditions, chance), count, NodeUtils.getCountLimit(item), allFunctions, allConditions).build();
 
-        return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), item, tooltip, allFunctions, allConditions);
+        LootCount count = NodeUtils.getCount(utils, item, GEAR_COUNT, allFunctions);
+
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, entry.conditions), NodeUtils.getWeight(entry), 1, item, count, (chance) -> {
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, entry.quality, chance, count, allFunctions, allConditions).build();
+
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), item, tooltip, allFunctions, allConditions);
+        });
     }
 
     @NotNull

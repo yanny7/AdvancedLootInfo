@@ -13,14 +13,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: max(0%; 8500% + floor(−100% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)) + max(0%; 500% + floor(200% × luck)))
+      |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 85.15%
       |     -> Luck 1: 84.85%
       |     -> Luck 2: 84.69%
       |     -> Luck 3: 84.54%
       |     -> Luck 4: 84.38%
       |   -> otherwise 89.47%
-      |     -> luck: max(0%; 8500% + floor(−100% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
+      |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)))
       |     -> Bad Luck: 87.76%
       |     -> Luck 1: 91.3%
       |     -> Luck 2: 93.26%
@@ -32,41 +32,109 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:cod x1
-            | Chance: 52.34%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 51%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 60%
+            |     -> Bad Luck: 51.09%
+            |     -> Luck 1: 50.91%
+            |     -> Luck 2: 50.82%
+            |     -> Luck 3: 50.72%
+            |     -> Luck 4: 50.63%
+            |   -> otherwise 53.68%
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 60%
+            |     -> Bad Luck: 52.65%
+            |     -> Luck 1: 54.78%
+            |     -> Luck 2: 55.96%
+            |     -> Luck 3: 57.21%
+            |     -> Luck 4: 58.55%
+            | Count: 1
           ali:item minecraft:salmon x1
-            | Chance: 21.81%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 21.25%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 25%
+            |     -> Bad Luck: 21.29%
+            |     -> Luck 1: 21.21%
+            |     -> Luck 2: 21.17%
+            |     -> Luck 3: 21.13%
+            |     -> Luck 4: 21.09%
+            |   -> otherwise 22.37%
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 25%
+            |     -> Bad Luck: 21.94%
+            |     -> Luck 1: 22.83%
+            |     -> Luck 2: 23.31%
+            |     -> Luck 3: 23.84%
+            |     -> Luck 4: 24.4%
+            | Count: 1
           ali:item minecraft:pufferfish x1
-            | Chance: 11.34%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 11.05%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 13%
+            |     -> Bad Luck: 11.07%
+            |     -> Luck 1: 11.03%
+            |     -> Luck 2: 11.01%
+            |     -> Luck 3: 10.99%
+            |     -> Luck 4: 10.97%
+            |   -> otherwise 11.63%
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 13%
+            |     -> Bad Luck: 11.41%
+            |     -> Luck 1: 11.87%
+            |     -> Luck 2: 12.12%
+            |     -> Luck 3: 12.4%
+            |     -> Luck 4: 12.69%
+            | Count: 1
           ali:item minecraft:tropical_fish x1
-            | Chance: 1.74%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 1.7%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 2%
+            |     -> Bad Luck: 1.7%
+            |     -> Luck 1: 1.7%
+            |     -> Luck 2: 1.69%
+            |     -> Luck 3: 1.69%
+            |     -> Luck 4: 1.69%
+            |   -> otherwise 1.79%
+            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 2%
+            |     -> Bad Luck: 1.76%
+            |     -> Luck 1: 1.83%
+            |     -> Luck 2: 1.87%
+            |     -> Luck 3: 1.91%
+            |     -> Luck 4: 1.95%
+            | Count: 1
     ali:reference
       | Selects all entries
       | Quality: -2
@@ -77,14 +145,14 @@ ali:loot_table
       |       -> Predicate:
       |         -> Entity Sub Predicate:
       |           -> Is In Open Water: True
-      |     -> luck: max(0%; 1000% + floor(−200% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)) + max(0%; 500% + floor(200% × luck)))
+      |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck)))
       |     -> Bad Luck: 11.88%
       |     -> Luck 1: 8.08%
       |     -> Luck 2: 6.12%
       |     -> Luck 3: 4.12%
       |     -> Luck 4: 2.08%
       |   -> otherwise 10.53%
-      |     -> luck: max(0%; 1000% + floor(−200% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
+      |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck)))
       |     -> Bad Luck: 12.24%
       |     -> Luck 1: 8.7%
       |     -> Luck 2: 6.74%
@@ -96,86 +164,725 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:lily_pad x1
-            | Chance: 1.67%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 1.55%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 15.45%
+            |     -> Bad Luck: 1.84%
+            |     -> Luck 1: 1.25%
+            |     -> Luck 2: 0.95%
+            |     -> Luck 3: 0.64%
+            |     -> Luck 4: 0.32%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 1.63%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 15.45%
+            |     -> Bad Luck: 1.89%
+            |     -> Luck 1: 1.34%
+            |     -> Luck 2: 1.04%
+            |     -> Luck 3: 0.72%
+            |     -> Luck 4: 0.37%
+            |   -> otherwise 1.7%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 17%
+            |     -> Bad Luck: 2.02%
+            |     -> Luck 1: 1.37%
+            |     -> Luck 2: 1.04%
+            |     -> Luck 3: 0.7%
+            |     -> Luck 4: 0.35%
+            |   -> otherwise 1.79%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 17%
+            |     -> Bad Luck: 2.08%
+            |     -> Luck 1: 1.48%
+            |     -> Luck 2: 1.15%
+            |     -> Luck 3: 0.79%
+            |     -> Luck 4: 0.41%
+            | Count: 1
           ali:item minecraft:leather_boots x1 {Damage:0}
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: U[0%; 90%)
             |   -> Add: False
           ali:item minecraft:leather x1
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
           ali:item minecraft:bone x1
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
           ali:item minecraft:potion x1 {Potion:"minecraft:water"}
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Water Bottle
           ali:item minecraft:bowl x1
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
           ali:item minecraft:tripwire_hook x1
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
           ali:item minecraft:rotten_flesh x1
-            | Chance: 0.98%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.91%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.96%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
+            |   -> otherwise 1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.19%
+            |     -> Luck 1: 0.81%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.41%
+            |     -> Luck 4: 0.21%
+            |   -> otherwise 1.05%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |     -> Bad Luck: 1.22%
+            |     -> Luck 1: 0.87%
+            |     -> Luck 2: 0.67%
+            |     -> Luck 3: 0.47%
+            |     -> Luck 4: 0.24%
+            | Count: 1
           ali:item minecraft:bamboo x1
-            | Chance: 0.93%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.91%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.08%
+            |     -> Luck 1: 0.73%
+            |     -> Luck 2: 0.56%
+            |     -> Luck 3: 0.37%
+            |     -> Luck 4: 0.19%
+            |   -> otherwise 0.96%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |     -> Bad Luck: 1.11%
+            |     -> Luck 1: 0.79%
+            |     -> Luck 2: 0.61%
+            |     -> Luck 3: 0.42%
+            |     -> Luck 4: 0.22%
             | Count: 1
             | ----- Predicates -----
             | Any Of:
@@ -188,51 +895,438 @@ ali:loot_table
             |   -> Location Check:
             |     -> Location:
             |       -> Biome: Bamboo Jungle
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
           ali:item minecraft:string x1
-            | Chance: 0.49%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
+            |     -> Bad Luck: 0.54%
+            |     -> Luck 1: 0.37%
+            |     -> Luck 2: 0.28%
+            |     -> Luck 3: 0.19%
+            |     -> Luck 4: 0.095%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.48%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
+            |     -> Bad Luck: 0.56%
+            |     -> Luck 1: 0.4%
+            |     -> Luck 2: 0.31%
+            |     -> Luck 3: 0.21%
+            |     -> Luck 4: 0.11%
+            |   -> otherwise 0.5%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |     -> Bad Luck: 0.59%
+            |     -> Luck 1: 0.4%
+            |     -> Luck 2: 0.31%
+            |     -> Luck 3: 0.21%
+            |     -> Luck 4: 0.1%
+            |   -> otherwise 0.53%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |     -> Bad Luck: 0.61%
+            |     -> Luck 1: 0.43%
+            |     -> Luck 2: 0.34%
+            |     -> Luck 3: 0.23%
+            |     -> Luck 4: 0.12%
+            | Count: 1
           ali:item minecraft:stick x1
-            | Chance: 0.49%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.45%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
+            |     -> Bad Luck: 0.54%
+            |     -> Luck 1: 0.37%
+            |     -> Luck 2: 0.28%
+            |     -> Luck 3: 0.19%
+            |     -> Luck 4: 0.095%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.48%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
+            |     -> Bad Luck: 0.56%
+            |     -> Luck 1: 0.4%
+            |     -> Luck 2: 0.31%
+            |     -> Luck 3: 0.21%
+            |     -> Luck 4: 0.11%
+            |   -> otherwise 0.5%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |     -> Bad Luck: 0.59%
+            |     -> Luck 1: 0.4%
+            |     -> Luck 2: 0.31%
+            |     -> Luck 3: 0.21%
+            |     -> Luck 4: 0.1%
+            |   -> otherwise 0.53%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |     -> Bad Luck: 0.61%
+            |     -> Luck 1: 0.43%
+            |     -> Luck 2: 0.34%
+            |     -> Luck 3: 0.23%
+            |     -> Luck 4: 0.12%
+            | Count: 1
           ali:item minecraft:fishing_rod x1 {Damage:0}
-            | Chance: 0.2%
-            | Count: 1
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.18%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1.82%
+            |     -> Bad Luck: 0.22%
+            |     -> Luck 1: 0.15%
+            |     -> Luck 2: 0.11%
+            |     -> Luck 3: 0.075%
+            |     -> Luck 4: 0.038%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.19%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1.82%
+            |     -> Bad Luck: 0.22%
+            |     -> Luck 1: 0.16%
+            |     -> Luck 2: 0.12%
+            |     -> Luck 3: 0.085%
+            |     -> Luck 4: 0.044%
+            |   -> otherwise 0.2%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 2%
+            |     -> Bad Luck: 0.24%
+            |     -> Luck 1: 0.16%
+            |     -> Luck 2: 0.12%
+            |     -> Luck 3: 0.082%
+            |     -> Luck 4: 0.042%
+            |   -> otherwise 0.21%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 2%
+            |     -> Bad Luck: 0.24%
+            |     -> Luck 1: 0.17%
+            |     -> Luck 2: 0.13%
+            |     -> Luck 3: 0.093%
+            |     -> Luck 4: 0.048%
+            | Count: 1
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: U[0%; 90%)
             |   -> Add: False
           ali:item minecraft:ink_sac x10
-            | Chance: 0.098%
-            | Count: 10
-            | ----- Predicates -----
-            | Inverted:
-            |   -> All Of:
+            | Chance:
+            |   -> 0%
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.091%
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.91%
+            |     -> Bad Luck: 0.11%
+            |     -> Luck 1: 0.073%
+            |     -> Luck 2: 0.056%
+            |     -> Luck 3: 0.037%
+            |     -> Luck 4: 0.019%
+            |   -> otherwise 0%
             |     -> Location Check:
             |       -> Location:
             |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.096%
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.91%
+            |     -> Bad Luck: 0.11%
+            |     -> Luck 1: 0.079%
+            |     -> Luck 2: 0.061%
+            |     -> Luck 3: 0.042%
+            |     -> Luck 4: 0.022%
+            |   -> otherwise 0.1%
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1%
+            |     -> Bad Luck: 0.12%
+            |     -> Luck 1: 0.081%
+            |     -> Luck 2: 0.061%
+            |     -> Luck 3: 0.041%
+            |     -> Luck 4: 0.021%
+            |   -> otherwise 0.11%
+            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1%
+            |     -> Bad Luck: 0.12%
+            |     -> Luck 1: 0.087%
+            |     -> Luck 2: 0.067%
+            |     -> Luck 3: 0.047%
+            |     -> Luck 4: 0.024%
+            | Count: 10
+            | Average:
+            |   -> 0
+            |     -> All Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Dimension: The Bumblezone
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |   -> otherwise 0.0091
+            |     -> All Of:
+            |       -> Any Of:
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Sparse Jungle
+            |         -> Location Check:
+            |           -> Location:
+            |             -> Biome: Bamboo Jungle
+            |       -> Entity Properties:
+            |         -> Target: This Entity
+            |         -> Predicate:
+            |           -> Entity Sub Predicate:
+            |             -> Is In Open Water: True
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |     -> Bad Luck: 0.011
+            |     -> Luck 1: 0.0073
+            |     -> Luck 2: 0.0056
+            |     -> Luck 3: 0.0037
+            |     -> Luck 4: 0.0019
+            |   -> otherwise 0
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.0096
+            |     -> Any Of:
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Sparse Jungle
+            |       -> Location Check:
+            |         -> Location:
+            |           -> Biome: Bamboo Jungle
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |     -> Bad Luck: 0.011
+            |     -> Luck 1: 0.0079
+            |     -> Luck 2: 0.0061
+            |     -> Luck 3: 0.0042
+            |     -> Luck 4: 0.0022
+            |   -> otherwise 0.01
+            |     -> Entity Properties:
+            |       -> Target: This Entity
+            |       -> Predicate:
+            |         -> Entity Sub Predicate:
+            |           -> Is In Open Water: True
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |     -> Bad Luck: 0.012
+            |     -> Luck 1: 0.0081
+            |     -> Luck 2: 0.0061
+            |     -> Luck 3: 0.0041
+            |     -> Luck 4: 0.0021
+            |   -> otherwise 0.011
+            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |     -> Bad Luck: 0.012
+            |     -> Luck 1: 0.0087
+            |     -> Luck 2: 0.0067
+            |     -> Luck 3: 0.0047
+            |     -> Luck 4: 0.0024
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 10
@@ -241,7 +1335,7 @@ ali:loot_table
       | Selects all entries
       | Quality: 2
       | Chance: 5%
-      |   -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 1000% + floor(−200% × luck)) + max(0%; 500% + floor(200% × luck)) + max(0%; 8500% + floor(−100% × luck)))
+      |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck)))
       |   -> Bad Luck: 2.97%
       |   -> Luck 1: 7.07%
       |   -> Luck 2: 9.18%
@@ -253,7 +1347,18 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:name_tag x1
-            | Chance: 0.83%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.83%
+            |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            |     -> Bad Luck: 0.5%
+            |     -> Luck 1: 1.18%
+            |     -> Luck 2: 1.53%
+            |     -> Luck 3: 1.89%
+            |     -> Luck 4: 2.26%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -261,13 +1366,19 @@ ali:loot_table
             |   -> Predicate:
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
           ali:item minecraft:saddle x1
-            | Chance: 0.83%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.83%
+            |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            |     -> Bad Luck: 0.5%
+            |     -> Luck 1: 1.18%
+            |     -> Luck 2: 1.53%
+            |     -> Luck 3: 1.89%
+            |     -> Luck 4: 2.26%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -275,13 +1386,19 @@ ali:loot_table
             |   -> Predicate:
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
           ali:item minecraft:bow x1 {Damage:0}
-            | Chance: 0.83%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.83%
+            |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            |     -> Bad Luck: 0.5%
+            |     -> Luck 1: 1.18%
+            |     -> Luck 2: 1.53%
+            |     -> Luck 3: 1.89%
+            |     -> Luck 4: 2.26%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -289,11 +1406,6 @@ ali:loot_table
             |   -> Predicate:
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: U[0%; 25%)
@@ -302,7 +1414,18 @@ ali:loot_table
             |   -> Levels: 30
             |   -> Treasure: True
           ali:item minecraft:fishing_rod x1 {Damage:0}
-            | Chance: 0.83%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.83%
+            |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            |     -> Bad Luck: 0.5%
+            |     -> Luck 1: 1.18%
+            |     -> Luck 2: 1.53%
+            |     -> Luck 3: 1.89%
+            |     -> Luck 4: 2.26%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -310,11 +1433,6 @@ ali:loot_table
             |   -> Predicate:
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: U[0%; 25%)
@@ -323,7 +1441,18 @@ ali:loot_table
             |   -> Levels: 30
             |   -> Treasure: True
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.83%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.83%
+            |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            |     -> Bad Luck: 0.5%
+            |     -> Luck 1: 1.18%
+            |     -> Luck 2: 1.53%
+            |     -> Luck 3: 1.89%
+            |     -> Luck 4: 2.26%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -331,17 +1460,23 @@ ali:loot_table
             |   -> Predicate:
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
             |   -> Treasure: True
           ali:item minecraft:nautilus_shell x1
-            | Chance: 0.83%
+            | Chance:
+            |   -> 0%
+            |     -> Location Check:
+            |       -> Location:
+            |         -> Dimension: The Bumblezone
+            |   -> otherwise 0.83%
+            |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            |     -> Bad Luck: 0.5%
+            |     -> Luck 1: 1.18%
+            |     -> Luck 2: 1.53%
+            |     -> Luck 3: 1.89%
+            |     -> Luck 4: 2.26%
             | Count: 1
             | ----- Predicates -----
             | Entity Properties:
@@ -349,11 +1484,6 @@ ali:loot_table
             |   -> Predicate:
             |     -> Entity Sub Predicate:
             |       -> Is In Open Water: True
-            | Inverted:
-            |   -> All Of:
-            |     -> Location Check:
-            |       -> Location:
-            |         -> Dimension: The Bumblezone
   ali:reference
     | Selects all entries
     | ----- Predicates -----
@@ -368,105 +1498,146 @@ ali:loot_table
         ali:reference
           | Selects all entries
           | Quality: -4
-          | Chance:
-          |   -> 93.75%
-          |     -> Entity Properties:
-          |       -> Target: This Entity
-          |       -> Predicate:
-          |         -> Entity Sub Predicate:
-          |           -> Is In Open Water: True
-          |     -> luck: max(0%; 7500% + floor(−400% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck)))
-          |     -> Bad Luck: 96.34%
-          |     -> Luck 1: 91.03%
-          |     -> Luck 2: 88.16%
-          |     -> Luck 3: 85.14%
-          |     -> Luck 4: 81.94%
-          |   -> otherwise 100%
-          |     -> luck: max(0%; 7500% + floor(−400% × luck)) ÷ max(0%; 7500% + floor(−400% × luck))
-          |     -> Bad Luck: 100%
-          |     -> Luck 1: 100%
-          |     -> Luck 2: 100%
-          |     -> Luck 3: 100%
-          |     -> Luck 4: 100%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
               | Selects random entry
               | Rolls: 1
               ali:item the_bumblezone:bee_stinger x1
-                | Chance: 15.59%
+                | Chance:
+                |   -> 15.78%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 16.83%
+                |     -> Bad Luck: 16.22%
+                |     -> Luck 1: 15.32%
+                |     -> Luck 2: 14.84%
+                |     -> Luck 3: 14.33%
+                |     -> Luck 4: 13.79%
+                |   -> otherwise 16.83%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:dirt_pellet x1
-                | Chance: 9.17%
+                | Chance:
+                |   -> 9.28%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.9%
+                |     -> Bad Luck: 9.54%
+                |     -> Luck 1: 9.01%
+                |     -> Luck 2: 8.73%
+                |     -> Luck 3: 8.43%
+                |     -> Luck 4: 8.11%
+                |   -> otherwise 9.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_crystal_shards x1
-                | Chance: 9.17%
+                | Chance:
+                |   -> 9.28%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.9%
+                |     -> Bad Luck: 9.54%
+                |     -> Luck 1: 9.01%
+                |     -> Luck 2: 8.73%
+                |     -> Luck 3: 8.43%
+                |     -> Luck 4: 8.11%
+                |   -> otherwise 9.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:string x1
-                | Chance: 9.17%
+                | Chance:
+                |   -> 9.28%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.9%
+                |     -> Bad Luck: 9.54%
+                |     -> Luck 1: 9.01%
+                |     -> Luck 2: 8.73%
+                |     -> Luck 3: 8.43%
+                |     -> Luck 4: 8.11%
+                |   -> otherwise 9.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:sugar_water_bottle x1
-                | Chance: 9.17%
+                | Chance:
+                |   -> 9.28%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.9%
+                |     -> Bad Luck: 9.54%
+                |     -> Luck 1: 9.01%
+                |     -> Luck 2: 8.73%
+                |     -> Luck 3: 8.43%
+                |     -> Luck 4: 8.11%
+                |   -> otherwise 9.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:bowl x1
-                | Chance: 9.17%
+                | Chance:
+                |   -> 9.28%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.9%
+                |     -> Bad Luck: 9.54%
+                |     -> Luck 1: 9.01%
+                |     -> Luck 2: 8.73%
+                |     -> Luck 3: 8.43%
+                |     -> Luck 4: 8.11%
+                |   -> otherwise 9.9%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:dirt_pellet x1
-                | Chance: 8.73%
+                | Chance:
+                |   -> 8.45%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.01%
+                |     -> Bad Luck: 8.68%
+                |     -> Luck 1: 8.2%
+                |     -> Luck 2: 7.94%
+                |     -> Luck 3: 7.67%
+                |     -> Luck 4: 7.38%
+                |   -> otherwise 9.01%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -476,13 +1647,21 @@ ali:loot_table
                 |   -> Location Check:
                 |     -> Location:
                 |       -> Biome: Floral Meadows
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_crystal_shards x1
-                | Chance: 8.73%
+                | Chance:
+                |   -> 8.45%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 9.01%
+                |     -> Bad Luck: 8.68%
+                |     -> Luck 1: 8.2%
+                |     -> Luck 2: 7.94%
+                |     -> Luck 3: 7.67%
+                |     -> Luck 4: 7.38%
+                |   -> otherwise 9.01%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -492,75 +1671,110 @@ ali:loot_table
                 |   -> Location Check:
                 |     -> Location:
                 |       -> Biome: Crystal Canyon
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:tripwire_hook x1
-                | Chance: 7.34%
+                | Chance:
+                |   -> 7.43%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 7.92%
+                |     -> Bad Luck: 7.63%
+                |     -> Luck 1: 7.21%
+                |     -> Luck 2: 6.98%
+                |     -> Luck 3: 6.74%
+                |     -> Luck 4: 6.49%
+                |   -> otherwise 7.92%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:stick x1
-                | Chance: 7.34%
+                | Chance:
+                |   -> 7.43%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 7.92%
+                |     -> Bad Luck: 7.63%
+                |     -> Luck 1: 7.21%
+                |     -> Luck 2: 6.98%
+                |     -> Luck 3: 6.74%
+                |     -> Luck 4: 6.49%
+                |   -> otherwise 7.92%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:leather_boots x1 {Damage:0}
-                | Chance: 7.34%
+                | Chance:
+                |   -> 7.43%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 7.92%
+                |     -> Bad Luck: 7.63%
+                |     -> Luck 1: 7.21%
+                |     -> Luck 2: 6.98%
+                |     -> Luck 3: 6.74%
+                |     -> Luck 4: 6.49%
+                |   -> otherwise 7.92%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Damage:
                 |   -> Damage: U[2%; 90%)
                 |   -> Add: False
               ali:item minecraft:honeycomb x1
-                | Chance: 7.34%
+                | Chance:
+                |   -> 7.43%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 7.92%
+                |     -> Bad Luck: 7.63%
+                |     -> Luck 1: 7.21%
+                |     -> Luck 2: 6.98%
+                |     -> Luck 3: 6.74%
+                |     -> Luck 4: 6.49%
+                |   -> otherwise 7.92%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:fishing_rod x1 {Damage:0}
-                | Chance: 1.83%
+                | Chance:
+                |   -> 1.86%
+                |     -> Entity Properties:
+                |       -> Target: This Entity
+                |       -> Predicate:
+                |         -> Entity Sub Predicate:
+                |           -> Is In Open Water: True
+                |     -> luck: max(0; 75 + floor(−4 × luck)) ÷ (max(0; 75 + floor(−4 × luck)) + max(0; 5 + floor(2 × luck))) × 1.98%
+                |     -> Bad Luck: 1.91%
+                |     -> Luck 1: 1.8%
+                |     -> Luck 2: 1.75%
+                |     -> Luck 3: 1.69%
+                |     -> Luck 4: 1.62%
+                |   -> otherwise 1.98%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
                 |   -> Location:
                 |     -> Dimension: The Bumblezone
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Damage:
                 |   -> Damage: U[0%; 90%)
@@ -569,7 +1783,7 @@ ali:loot_table
           | Selects all entries
           | Quality: 2
           | Chance: 6.25%
-          |   -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck)))
+          |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck)))
           |   -> Bad Luck: 3.66%
           |   -> Luck 1: 8.97%
           |   -> Luck 2: 11.84%
@@ -581,7 +1795,13 @@ ali:loot_table
               | Selects random entry
               | Rolls: 1
               ali:item minecraft:name_tag x1
-                | Chance: 0.9%
+                | Chance: 0.82%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 12 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.5%
+                |   -> Luck 1: 1.15%
+                |   -> Luck 2: 1.47%
+                |   -> Luck 3: 1.78%
+                |   -> Luck 4: 2.1%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -592,13 +1812,14 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item minecraft:enchanted_book x1
-                | Chance: 0.9%
+                | Chance: 0.82%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 12 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.5%
+                |   -> Luck 1: 1.15%
+                |   -> Luck 2: 1.47%
+                |   -> Luck 3: 1.78%
+                |   -> Luck 4: 2.1%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -609,17 +1830,25 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Enchant With Levels:
                 |   -> Levels: 30
                 |   -> Treasure: True
-              ali:item minecraft:fishing_rod x1 {Damage:0}
-                | Chance: 0.75%
+              ali:item #the_bumblezone:music_discs x1
+                | Chance: 0.82%
+                |   -> luck: 1200% × max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.5%
+                |   -> Luck 1: 1.15%
+                |   -> Luck 2: 1.47%
+                |   -> Luck 3: 1.78%
+                |   -> Luck 4: 2.1%
+                | Chance per item: 0.069%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.042%
+                |   -> Luck 1: 0.095%
+                |   -> Luck 2: 0.12%
+                |   -> Luck 3: 0.15%
+                |   -> Luck 4: 0.18%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -630,11 +1859,24 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
+              ali:item minecraft:fishing_rod x1 {Damage:0}
+                | Chance: 0.69%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 10 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.42%
+                |   -> Luck 1: 0.95%
+                |   -> Luck 2: 1.22%
+                |   -> Luck 3: 1.49%
+                |   -> Luck 4: 1.75%
+                | Count: 1
+                | ----- Predicates -----
+                | Location Check:
+                |   -> Location:
+                |     -> Dimension: The Bumblezone
+                | Entity Properties:
+                |   -> Target: This Entity
+                |   -> Predicate:
+                |     -> Entity Sub Predicate:
+                |       -> Is In Open Water: True
                 | ----- Modifiers -----
                 | Set Damage:
                 |   -> Damage: U[25%; 75%)
@@ -643,7 +1885,13 @@ ali:loot_table
                 |   -> Levels: 30
                 |   -> Treasure: True
               ali:item minecraft:saddle x1
-                | Chance: 0.75%
+                | Chance: 0.69%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 10 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.42%
+                |   -> Luck 1: 0.95%
+                |   -> Luck 2: 1.22%
+                |   -> Luck 3: 1.49%
+                |   -> Luck 4: 1.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -654,13 +1902,14 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:buzzing_briefcase x1
-                | Chance: 0.75%
+                | Chance: 0.69%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 10 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.42%
+                |   -> Luck 1: 0.95%
+                |   -> Luck 2: 1.22%
+                |   -> Luck 3: 1.49%
+                |   -> Luck 4: 1.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -671,13 +1920,14 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:bee_cannon x1 {Damage:0}
-                | Chance: 0.75%
+                | Chance: 0.69%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 10 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.42%
+                |   -> Luck 1: 0.95%
+                |   -> Luck 2: 1.22%
+                |   -> Luck 3: 1.49%
+                |   -> Luck 4: 1.75%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -688,11 +1938,6 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Damage:
                 |   -> Damage: U[2%; 25%)
@@ -701,7 +1946,13 @@ ali:loot_table
                 |   -> Levels: 30
                 |   -> Treasure: True
               ali:item the_bumblezone:crystal_cannon x1 {Damage:0}
-                | Chance: 0.45%
+                | Chance: 0.41%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 6 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.25%
+                |   -> Luck 1: 0.57%
+                |   -> Luck 2: 0.73%
+                |   -> Luck 3: 0.89%
+                |   -> Luck 4: 1.05%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -712,11 +1963,6 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Damage:
                 |   -> Damage: U[2%; 25%)
@@ -725,7 +1971,13 @@ ali:loot_table
                 |   -> Levels: 30
                 |   -> Treasure: True
               ali:item the_bumblezone:crystalline_flower x1
-                | Chance: 0.44%
+                | Chance: 0.39%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 6 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.23%
+                |   -> Luck 1: 0.54%
+                |   -> Luck 2: 0.69%
+                |   -> Luck 3: 0.84%
+                |   -> Luck 4: 0.99%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -740,13 +1992,14 @@ ali:loot_table
                 |   -> Location Check:
                 |     -> Location:
                 |       -> Biome: Crystal Canyon
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_compass x1
-                | Chance: 0.15%
+                | Chance: 0.14%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 2 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.083%
+                |   -> Luck 1: 0.19%
+                |   -> Luck 2: 0.24%
+                |   -> Luck 3: 0.3%
+                |   -> Luck 4: 0.35%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -757,13 +2010,15 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_mystery_structure",Locked:1b}
-                | Chance: 0.15%
+                | Quality: 1
+                | Chance: 0.14%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 86 + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.042%
+                |   -> Luck 1: 0.29%
+                |   -> Luck 2: 0.49%
+                |   -> Luck 3: 0.74%
+                |   -> Luck 4: 1.05%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -774,11 +2029,6 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Nbt:
                 |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_mystery_structure"}
@@ -791,7 +2041,14 @@ ali:loot_table
                 |   -> Search Radius: 50
                 |   -> Skip Known Structures: False
               ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure",Locked:1b}
-                | Chance: 0.15%
+                | Quality: 1
+                | Chance: 0.14%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 86 + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.042%
+                |   -> Luck 1: 0.29%
+                |   -> Luck 2: 0.49%
+                |   -> Luck 3: 0.74%
+                |   -> Luck 4: 1.05%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -802,11 +2059,6 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Nbt:
                 |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure"}
@@ -818,25 +2070,14 @@ ali:loot_table
                 |   -> Destination: the_bumblezone:honey_compass/lesser_misc_locating
                 |   -> Search Radius: 50
                 |   -> Skip Known Structures: False
-              ali:item #the_bumblezone:music_discs x1
-                | Chance: 0.075%
-                | Count: 1
-                | ----- Predicates -----
-                | Location Check:
-                |   -> Location:
-                |     -> Dimension: The Bumblezone
-                | Entity Properties:
-                |   -> Target: This Entity
-                |   -> Predicate:
-                |     -> Entity Sub Predicate:
-                |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:sentry_watcher_spawn_egg x1
-                | Chance: 0.075%
+                | Chance: 0.069%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.042%
+                |   -> Luck 1: 0.095%
+                |   -> Luck 2: 0.12%
+                |   -> Luck 3: 0.15%
+                |   -> Luck 4: 0.18%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -847,13 +2088,15 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
               ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_throne_description",CustomName:"item.the_bumblezone.honey_compass_throne_structure",Locked:1b}
-                | Chance: 0.075%
+                | Quality: 1
+                | Chance: 0.069%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)))
+                |   -> Bad Luck: 0%
+                |   -> Luck 1: 0.19%
+                |   -> Luck 2: 0.37%
+                |   -> Luck 3: 0.59%
+                |   -> Luck 4: 0.88%
                 | Count: 1
                 | ----- Predicates -----
                 | Location Check:
@@ -864,11 +2107,6 @@ ali:loot_table
                 |   -> Predicate:
                 |     -> Entity Sub Predicate:
                 |       -> Is In Open Water: True
-                | Inverted:
-                |   -> All Of:
-                |     -> Location Check:
-                |       -> Location:
-                |         -> Dimension: The Bumblezone
                 | ----- Modifiers -----
                 | Set Nbt:
                 |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_throne_structure"}
@@ -882,25 +2120,13 @@ ali:loot_table
                 |   -> Skip Known Structures: False
               ali:reference
                 | Selects all entries
-                | Chance:
-                |   -> 0.073%
-                |     -> Any Of:
-                |       -> Location Check:
-                |         -> Location:
-                |           -> Biome: Crystal Canyon
-                |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (8100% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck)))
-                |     -> Bad Luck: 0.044%
-                |     -> Luck 1: 0.1%
-                |     -> Luck 2: 0.13%
-                |     -> Luck 3: 0.16%
-                |     -> Luck 4: 0.18%
-                |   -> otherwise 0.078%
-                |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (7500% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck)))
-                |     -> Bad Luck: 0.048%
-                |     -> Luck 1: 0.11%
-                |     -> Luck 2: 0.14%
-                |     -> Luck 3: 0.17%
-                |     -> Luck 4: 0.2%
+                | Chance: 0.069%
+                |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+                |   -> Bad Luck: 0.042%
+                |   -> Luck 1: 0.095%
+                |   -> Luck 2: 0.12%
+                |   -> Luck 3: 0.15%
+                |   -> Luck 4: 0.18%
                 ali:loot_table
                   | Selects all entries
                   ali:loot_pool
@@ -909,24 +2135,24 @@ ali:loot_table
                     ali:empty
                       | Drops nothing
                       | Chance:
-                      |   -> 0.067%
+                      |   -> 0.06%
                       |     -> Any Of:
                       |       -> Location Check:
                       |         -> Location:
                       |           -> Biome: Crystal Canyon
-                      |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (8100% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck))) × 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
-                      |     -> Bad Luck: 0.044%
-                      |     -> Luck 1: 0.087%
-                      |     -> Luck 2: 0.1%
-                      |     -> Luck 3: 0.12%
-                      |     -> Luck 4: 0.13%
-                      |   -> otherwise 0.072%
-                      |     -> luck: max(0%; 500% + floor(200% × luck)) ÷ (max(0%; 7500% + floor(−400% × luck)) + max(0%; 500% + floor(200% × luck))) × 100% ÷ (7500% + max(0%; 200% + floor(luck)) + max(0%; 200% + floor(luck)) + max(0%; 100% + floor(luck))) × 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
-                      |     -> Bad Luck: 0.048%
-                      |     -> Luck 1: 0.093%
-                      |     -> Luck 2: 0.11%
-                      |     -> Luck 3: 0.13%
-                      |     -> Luck 4: 0.14%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × 74 ÷ (74 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+                      |     -> Bad Luck: 0.039%
+                      |     -> Luck 1: 0.077%
+                      |     -> Luck 2: 0.092%
+                      |     -> Luck 3: 0.11%
+                      |     -> Luck 4: 0.12%
+                      |   -> otherwise 0.064%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × 74 ÷ (74 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+                      |     -> Bad Luck: 0.042%
+                      |     -> Luck 1: 0.082%
+                      |     -> Luck 2: 0.098%
+                      |     -> Luck 3: 0.11%
+                      |     -> Luck 4: 0.12%
                       | ----- Predicates -----
                       | Location Check:
                       |   -> Location:
@@ -938,7 +2164,26 @@ ali:loot_table
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0.00094%
+                      | Quality: 1
+                      | Chance:
+                      |   -> 0.00081%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0021%
+                      |     -> Luck 2: 0.0037%
+                      |     -> Luck 3: 0.0057%
+                      |     -> Luck 4: 0.008%
+                      |   -> otherwise 0.00086%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0022%
+                      |     -> Luck 2: 0.004%
+                      |     -> Luck 3: 0.0061%
+                      |     -> Luck 4: 0.0084%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -950,11 +2195,6 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
-                      | Inverted:
-                      |   -> All Of:
-                      |     -> Location Check:
-                      |       -> Location:
-                      |         -> Dimension: The Bumblezone
                       | ----- Modifiers -----
                       | Set Nbt:
                       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_sanctum_structure"}
@@ -967,7 +2207,26 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0.00094%
+                      | Quality: 1
+                      | Chance:
+                      |   -> 0.00081%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0021%
+                      |     -> Luck 2: 0.0037%
+                      |     -> Luck 3: 0.0057%
+                      |     -> Luck 4: 0.008%
+                      |   -> otherwise 0.00086%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0022%
+                      |     -> Luck 2: 0.004%
+                      |     -> Luck 3: 0.0061%
+                      |     -> Luck 4: 0.0084%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -979,11 +2238,6 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
-                      | Inverted:
-                      |   -> All Of:
-                      |     -> Location Check:
-                      |       -> Location:
-                      |         -> Dimension: The Bumblezone
                       | ----- Modifiers -----
                       | Set Nbt:
                       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_sanctum_structure"}
@@ -996,7 +2250,26 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0.00094%
+                      | Quality: 1
+                      | Chance:
+                      |   -> 0.00081%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0021%
+                      |     -> Luck 2: 0.0037%
+                      |     -> Luck 3: 0.0057%
+                      |     -> Luck 4: 0.008%
+                      |   -> otherwise 0.00086%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0022%
+                      |     -> Luck 2: 0.004%
+                      |     -> Luck 3: 0.0061%
+                      |     -> Luck 4: 0.0084%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -1008,11 +2281,6 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
-                      | Inverted:
-                      |   -> All Of:
-                      |     -> Location Check:
-                      |       -> Location:
-                      |         -> Dimension: The Bumblezone
                       | ----- Modifiers -----
                       | Set Nbt:
                       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_sanctum_structure"}
@@ -1025,7 +2293,26 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0.00094%
+                      | Quality: 1
+                      | Chance:
+                      |   -> 0.00081%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0021%
+                      |     -> Luck 2: 0.0037%
+                      |     -> Luck 3: 0.0057%
+                      |     -> Luck 4: 0.008%
+                      |   -> otherwise 0.00086%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0022%
+                      |     -> Luck 2: 0.004%
+                      |     -> Luck 3: 0.0061%
+                      |     -> Luck 4: 0.0084%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -1037,11 +2324,6 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
-                      | Inverted:
-                      |   -> All Of:
-                      |     -> Location Check:
-                      |       -> Location:
-                      |         -> Dimension: The Bumblezone
                       | ----- Modifiers -----
                       | Set Nbt:
                       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_sanctum_structure"}
@@ -1054,7 +2336,26 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0.00094%
+                      | Quality: 1
+                      | Chance:
+                      |   -> 0.00081%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0021%
+                      |     -> Luck 2: 0.0037%
+                      |     -> Luck 3: 0.0057%
+                      |     -> Luck 4: 0.008%
+                      |   -> otherwise 0.00086%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0022%
+                      |     -> Luck 2: 0.004%
+                      |     -> Luck 3: 0.0061%
+                      |     -> Luck 4: 0.0084%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -1066,11 +2367,6 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
-                      | Inverted:
-                      |   -> All Of:
-                      |     -> Location Check:
-                      |       -> Location:
-                      |         -> Dimension: The Bumblezone
                       | ----- Modifiers -----
                       | Set Nbt:
                       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_sanctum_structure"}
@@ -1083,7 +2379,26 @@ ali:loot_table
                       |   -> Search Radius: 50
                       |   -> Skip Known Structures: False
                     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
-                      | Chance: 0.00094%
+                      | Quality: 1
+                      | Chance:
+                      |   -> 0.00081%
+                      |     -> Any Of:
+                      |       -> Location Check:
+                      |         -> Location:
+                      |           -> Biome: Crystal Canyon
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (92 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0021%
+                      |     -> Luck 2: 0.0037%
+                      |     -> Luck 3: 0.0057%
+                      |     -> Luck 4: 0.008%
+                      |   -> otherwise 0.00086%
+                      |     -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 75 + floor(−4 × luck))) × 1 ÷ (86 + max(0; 2 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck))) × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+                      |     -> Bad Luck: 0%
+                      |     -> Luck 1: 0.0022%
+                      |     -> Luck 2: 0.004%
+                      |     -> Luck 3: 0.0061%
+                      |     -> Luck 4: 0.0084%
                       | Count: 1
                       | ----- Predicates -----
                       | Location Check:
@@ -1095,11 +2410,6 @@ ali:loot_table
                       |     -> Entity Sub Predicate:
                       |       -> Is In Open Water: True
                       | Player carries an Essence of the Bees
-                      | Inverted:
-                      |   -> All Of:
-                      |     -> Location Check:
-                      |       -> Location:
-                      |         -> Dimension: The Bumblezone
                       | ----- Modifiers -----
                       | Set Nbt:
                       |   -> Tag: {CustomName:"item.the_bumblezone.honey_compass_sanctum_structure"}

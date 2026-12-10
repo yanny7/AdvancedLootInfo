@@ -83,6 +83,26 @@ public class NumberExprTest {
     }
 
     @Test
+    public void testDistributionMean() {
+        assertEquals(0.3, mean(constant(0.3)), 1e-9);
+        assertEquals(0.4, mean(uniformFloat(0.2, 0.6)), 1e-9);
+        assertEquals(0.75, mean(clamp(uniformFloat(0, 2), constant(0), constant(1))), 1e-9);
+        assertEquals(0.25, mean(clamp(uniformFloat(-1, 1), constant(0), constant(1))), 1e-9);
+        assertEquals(0.35, mean(weighted(List.of(new WeightedEntry(1, constant(0.2)), new WeightedEntry(1, uniformFloat(0, 1))))), 1e-9);
+        assertEquals(0.5, mean(mul(binomial(constant(4), constant(0.5)), constant(0.25))), 1e-9);
+    }
+
+    @Test
+    public void testDistributionProbability() {
+        assertEquals(2.0 / 6, probability(uniformInt(1, 6), NumberInterval.closed(2, 3)), 1e-9);
+        assertEquals(1.0 / 6, probability(uniformInt(1, 6), new NumberInterval(2, 3, false, true)), 1e-9);
+        assertEquals(0.3, probability(uniformFloat(0, 10), NumberInterval.closed(2, 5)), 1e-9);
+        assertEquals(0.375, probability(binomial(constant(3), constant(0.5)), NumberInterval.point(1)), 1e-9);
+        assertEquals(0.5, probability(clamp(uniformFloat(-1, 1), constant(0), constant(1)), NumberInterval.point(0)), 1e-9);
+        assertEquals(0.8, probability(uniformFloat(0, 10), new NumberInterval(2, Double.POSITIVE_INFINITY, true, false)), 1e-9);
+    }
+
+    @Test
     public void testConstant() {
         assertLevels(constant(1), false, List.of("1"));
     }
@@ -154,6 +174,15 @@ public class NumberExprTest {
         assertLevels(chance, true, List.of("2.5%", "3.5%", "4.5%", "5.5%"));
         assertEquals("2.5% + LVL × 1%", format(chance, true, true));
         assertEquals("12.5%", format(chance.bind(LOOTING, 10), false, true));
+    }
+
+    @Test
+    public void testRatioOperandsArePlain() {
+        NumberExpr weight = add(constant(10), mul(LOOTING, constant(-2)));
+        NumberExpr chance = mul(ratio(weight, add(weight, constant(85))), constant(0.17));
+
+        assertEquals("(10 + LVL × −2) ÷ (10 + LVL × −2 + 85) × 17%", format(chance, true, true));
+        assertEquals("1.79%", format(chance.bind(LOOTING, 0), false, true));
     }
 
     @Test
@@ -468,6 +497,14 @@ public class NumberExprTest {
 
         parts.add(NumberText.str(")"));
         return NumberText.seq(parts);
+    }
+
+    private static double mean(NumberExpr expr) {
+        return Objects.requireNonNull(expr.distribution()).mean();
+    }
+
+    private static double probability(NumberExpr expr, NumberInterval interval) {
+        return Objects.requireNonNull(expr.distribution()).probability(interval);
     }
 
     private static Identifier test(String path) {

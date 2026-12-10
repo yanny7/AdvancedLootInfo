@@ -4,32 +4,42 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 5
     ali:item farlanders:endumium_crystal x1-2
-      | Chance: 19.05%
+      | Chance: 56.41%
       | Count: 1 to 2
+      | Average: 1.14
     ali:item minecraft:iron_ingot x3-4
-      | Chance: 16.67%
+      | Chance: 51.24%
       | Count: 3 to 4
+      | Average: 2.33
     ali:item minecraft:gold_ingot x1
-      | Chance: 14.29%
+      | Chance: 45.59%
       | Count: 1
+      | Average: 0.57
     ali:item minecraft:emerald x1-2
-      | Chance: 11.9%
+      | Chance: 39.45%
       | Count: 1 to 2
+      | Average: 0.71
     ali:item minecraft:coal x4-5
-      | Chance: 11.9%
+      | Chance: 39.45%
       | Count: 4 to 5
+      | Average: 2.14
     ali:item minecraft:spider_eye x2-4
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 2 to 4
+      | Average: 0.86
     ali:item minecraft:slime_ball x1-2
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1 to 2
+      | Average: 0.43
     ali:item minecraft:experience_bottle x1
-      | Chance: 4.76%
+      | Chance: 17.66%
       | Count: 1
+      | Average: 0.19
     ali:item minecraft:ender_pearl x1-2
-      | Chance: 4.76%
+      | Chance: 17.66%
       | Count: 1 to 2
+      | Average: 0.29
     ali:item minecraft:blaze_powder x1-2
-      | Chance: 2.38%
+      | Chance: 9.17%
       | Count: 1 to 2
+      | Average: 0.14

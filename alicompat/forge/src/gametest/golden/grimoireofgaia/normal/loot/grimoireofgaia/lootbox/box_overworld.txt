@@ -6,24 +6,31 @@ ali:loot_table
     ali:item minecraft:iron_ore x1-4
       | Chance: 17.65%
       | Count: 1 to 4
+      | Average: 0.44
     ali:item minecraft:copper_ore x1-4
       | Chance: 17.65%
       | Count: 1 to 4
+      | Average: 0.44
     ali:item minecraft:coal_ore x2-8
       | Chance: 17.65%
       | Count: 2 to 8
+      | Average: 0.88
     ali:item minecraft:gold_ore x1-4
       | Chance: 11.76%
       | Count: 1 to 4
+      | Average: 0.29
     ali:item minecraft:lapis_ore x1-4
       | Chance: 11.76%
       | Count: 1 to 4
+      | Average: 0.29
     ali:item minecraft:redstone_ore x2-8
       | Chance: 11.76%
       | Count: 2 to 8
+      | Average: 0.59
     ali:item minecraft:diamond_ore x1-2
       | Chance: 5.88%
       | Count: 1 to 2
+      | Average: 0.088
     ali:item minecraft:emerald_ore x1
       | Chance: 5.88%
       | Count: 1

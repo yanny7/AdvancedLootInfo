@@ -4,35 +4,44 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item the_bumblezone:bee_bread x2-6
-      | Chance: 28.57%
+      | Chance: 53.77%
       | Count: 2 to 6
+      | Average: 2.86
     ali:item minecraft:honeycomb x2-6
-      | Chance: 28.57%
+      | Chance: 53.77%
       | Count: 2 to 6
+      | Average: 2.86
     ali:item the_bumblezone:bee_stinger x3-7
-      | Chance: 21.43%
+      | Chance: 43.27%
       | Count: 3 to 7
+      | Average: 2.68
     ali:item the_bumblezone:pollen_puff x3-6
-      | Chance: 10.71%
+      | Chance: 24.07%
       | Count: 3 to 6
+      | Average: 1.21
     ali:item minecraft:raw_gold x3-5
-      | Chance: 7.14%
+      | Chance: 16.63%
       | Count: 3 to 5
+      | Average: 0.71
     ali:item minecraft:raw_gold_block x1-2
-      | Chance: 3.57%
+      | Chance: 8.62%
       | Count: 1 to 2
+      | Average: 0.13
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:honey_block x1-3
-      | Chance: 24.32%
+      | Chance: 41.24%
       | Count: 1 to 3
+      | Average: 0.97
     ali:item minecraft:stone_sword x1
-      | Chance: 12.16%
+      | Chance: 22.41%
       | Count: 1
+      | Average: 0.24
     ali:item minecraft:leather_boots x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 12.16%
+      | Chance: 22.41%
       | Count: 1
+      | Average: 0.24
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -40,8 +49,9 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_leggings x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 12.16%
+      | Chance: 22.41%
       | Count: 1
+      | Average: 0.24
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -49,8 +59,9 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_chestplate x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 12.16%
+      | Chance: 22.41%
       | Count: 1
+      | Average: 0.24
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -58,8 +69,9 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:leather_helmet x1 {"minecraft:dyed_color":{rgb:16701501,show_in_tooltip:0b}}
-      | Chance: 12.16%
+      | Chance: 22.41%
       | Count: 1
+      | Average: 0.24
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -67,20 +79,24 @@ ali:loot_table
       |       -> RGB: 16701501
       |       -> Show In Tooltip: False
     ali:item minecraft:iron_sword x1
-      | Chance: 9.46%
+      | Chance: 17.75%
       | Count: 1
+      | Average: 0.19
     ali:item the_bumblezone:honey_compass x1
-      | Chance: 4.05%
+      | Chance: 7.89%
       | Count: 1
+      | Average: 0.081
     ali:item minecraft:spyglass x1
-      | Chance: 1.35%
+      | Chance: 2.68%
       | Count: 1
+      | Average: 0.027
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_mystery_structure_description",customName:"item.the_bumblezone.honey_compass_mystery_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -98,8 +114,9 @@ ali:loot_table
       |   -> Search Radius: 50
       |   -> Skip Known Structures: False
     ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",customName:"item.the_bumblezone.honey_compass_lesser_mystery_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -120,11 +137,13 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:map x1
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1
     ali:item minecraft:map x1
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Exploration Map:
       |   -> Destination: the_bumblezone:explorer_map/pirate_locating

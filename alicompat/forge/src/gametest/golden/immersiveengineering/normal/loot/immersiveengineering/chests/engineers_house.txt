@@ -4,62 +4,79 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item immersiveengineering:stick_treated x2-7
-      | Chance: 13.89%
+      | Chance: 45.02%
       | Count: 2 to 7
+      | Average: 2.5
     ali:item immersiveengineering:stick_iron x1-4
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item immersiveengineering:stick_aluminum x1-4
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item immersiveengineering:hemp_fabric x1-3
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 3
+      | Average: 0.56
     ali:item immersiveengineering:coal_coke x1-3
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 3
+      | Average: 0.56
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item minecraft:copper_ingot x1-4
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item immersiveengineering:ingot_aluminum x1-4
-      | Chance: 6.94%
+      | Chance: 25.02%
       | Count: 1 to 4
+      | Average: 0.69
     ali:item immersiveengineering:nugget_lead x1-4
-      | Chance: 6.25%
+      | Chance: 22.75%
       | Count: 1 to 4
+      | Average: 0.63
     ali:item immersiveengineering:component_iron x1-2
-      | Chance: 5.56%
+      | Chance: 20.44%
       | Count: 1 to 2
+      | Average: 0.33
     ali:item immersiveengineering:nugget_silver x1-2
-      | Chance: 4.86%
+      | Chance: 18.07%
       | Count: 1 to 2
+      | Average: 0.29
     ali:item immersiveengineering:nugget_nickel x1-2
-      | Chance: 4.86%
+      | Chance: 18.07%
       | Count: 1 to 2
+      | Average: 0.29
     ali:item immersiveengineering:stick_steel x1-4
-      | Chance: 4.17%
+      | Chance: 15.65%
       | Count: 1 to 4
+      | Average: 0.42
     ali:item immersiveengineering:component_steel x1
-      | Chance: 3.47%
+      | Chance: 13.18%
       | Count: 1
+      | Average: 0.14
     ali:item immersiveengineering:blueprint x1 {blueprint:"bullet"}
-      | Chance: 2.78%
+      | Chance: 10.66%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {blueprint:"bullet"}
     ali:item immersiveengineering:blueprint x1 {blueprint:"specialBullet"}
-      | Chance: 2.78%
+      | Chance: 10.66%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {blueprint:"specialBullet"}
     ali:item immersiveengineering:blueprint x1 {blueprint:"electrode"}
-      | Chance: 2.78%
+      | Chance: 10.66%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {blueprint:"electrode"}

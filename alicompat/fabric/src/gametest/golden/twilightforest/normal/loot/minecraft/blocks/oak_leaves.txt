@@ -21,6 +21,11 @@ ali:loot_table
           |         -> Enchantment: Silk Touch
           |         -> Level: ≥ 1
         ali:item minecraft:oak_leaves x1
+          | Chance:
+          |   -> 0%
+          |     -> Giant Pick Used:
+          |       -> This Entity
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -48,6 +53,10 @@ ali:loot_table
       |   -> Fortune II: 2.5%
       |   -> Fortune III: 3.33%
       | Count: 1 to 2
+      | Average: 0.03
+      |   -> Fortune I: 0.033
+      |   -> Fortune II: 0.038
+      |   -> Fortune III: 0.05
       | ----- Predicates -----
       | Inverted:
       |   -> Any Of:

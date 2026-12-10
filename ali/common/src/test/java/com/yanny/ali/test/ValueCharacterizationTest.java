@@ -1,5 +1,6 @@
 package com.yanny.ali.test;
 
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.api.NumberMode;
@@ -98,12 +99,10 @@ public class ValueCharacterizationTest {
     }
 
     @Test
-    public void testSetCountAboveMaxStackIsNotClampedByLimit() {
-        NumberExpr count = NodeUtils.getCount(UTILS, List.of(SetItemCountFunction.setCount(ContextIntProviders.exactly(100)).build())).value();
-        NumberInterval limit = NodeUtils.getCountLimit(new ItemStack(Items.STONE));
+    public void testSetCountAboveMaxStackIsNotClamped() {
+        NumberExpr count = NodeUtils.getCount(UTILS, Either.left(new ItemStack(Items.STONE)), List.of(SetItemCountFunction.setCount(ContextIntProviders.exactly(100)).build())).value();
 
         assertEquals("100.00..100.00", format(count, 1));
-        assertEquals(NumberInterval.point(100), count.bounds().clamp(limit.lo(), limit.hi()));
     }
 
     @Test
@@ -135,7 +134,7 @@ public class ValueCharacterizationTest {
     }
 
     private static List<String> chance(LootItemCondition... conditions) {
-        return describe(NodeUtils.getChance(UTILS, List.of(conditions), 1).value(), 100);
+        return describe(ChanceTestUtils.chance(UTILS, List.of(conditions), 1).value(), 100);
     }
 
     private static List<String> describe(NumberExpr expr, double scale) {

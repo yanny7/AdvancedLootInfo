@@ -4,29 +4,37 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:bread x1-3
-      | Chance: 24.19%
+      | Chance: 47.54%
       | Count: 1 to 3
+      | Average: 1.21
     ali:item minecraft:apple x1-3
-      | Chance: 24.19%
+      | Chance: 47.54%
       | Count: 1 to 3
+      | Average: 1.21
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 16.13%
+      | Chance: 34.33%
       | Count: 1 to 5
+      | Average: 1.21
     ali:item minecraft:coal x3-8
-      | Chance: 16.13%
+      | Chance: 34.33%
       | Count: 3 to 8
+      | Average: 2.22
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 8.06%
+      | Chance: 18.6%
       | Count: 1 to 3
+      | Average: 0.4
     ali:item minecraft:redstone x4-9
-      | Chance: 8.06%
+      | Chance: 18.6%
       | Count: 4 to 9
+      | Average: 1.31
     ali:item minecraft:iron_pickaxe x1
-      | Chance: 1.61%
+      | Chance: 3.97%
       | Count: 1
+      | Average: 0.04
     ali:item minecraft:enchanted_book x1
-      | Chance: 1.61%
+      | Chance: 3.97%
       | Count: 1
+      | Average: 0.04
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
@@ -79,8 +87,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 3
         ali:item minecraft:ender_pearl x1
-          | Chance: 24.38%
+          | Chance: 41.31%
           | Count: 1
+          | Average: 0.49
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -122,8 +131,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 19.75%
+          | Chance: 34.56%
           | Count: 1 to 3
+          | Average: 0.79
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -165,8 +175,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:loot_capacitor x1
-          | Chance: 11.25%
+          | Chance: 20.86%
           | Count: 1
+          | Average: 0.23
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

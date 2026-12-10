@@ -4,56 +4,67 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:honeycomb x2-6
-      | Chance: 47.06%
+      | Chance: 74.08%
       | Count: 2 to 6
+      | Average: 4.71
     ali:item minecraft:honey_block x1-3
-      | Chance: 29.41%
+      | Chance: 54.9%
       | Count: 1 to 3
+      | Average: 1.47
     ali:item minecraft:honey_bottle x1-3
-      | Chance: 23.53%
+      | Chance: 46.53%
       | Count: 1 to 3
+      | Average: 1.18
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 5
     ali:item minecraft:raw_gold x3-5
-      | Chance: 35.71%
+      | Chance: 81.79%
       | Count: 3 to 5
+      | Average: 5.71
     ali:item minecraft:raw_gold_block x1-2
-      | Chance: 21.43%
+      | Chance: 61.15%
       | Count: 1 to 2
+      | Average: 1.29
     ali:item minecraft:spyglass x1
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:golden_sword x1 {Damage:0}
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:golden_boots x1 {Damage:0}
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 30% to 70%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:golden_leggings x1 {Damage:0}
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 30% to 70%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:golden_chestplate x1 {Damage:0}
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 30% to 70%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:golden_helmet x1 {Damage:0}
-      | Chance: 7.14%
+      | Chance: 25.52%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 30% to 70%

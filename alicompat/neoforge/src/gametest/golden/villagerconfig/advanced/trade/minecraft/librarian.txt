@@ -9,6 +9,7 @@ ali:trade
       | Reward Experience: True
       ali:item minecraft:paper x20-28
         | Count: max(0; U[20; 28])
+        | Average: 24
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 20 to 28
@@ -23,6 +24,7 @@ ali:trade
       | Reward Experience: True
       ali:item minecraft:emerald x8-11
         | Count: max(0; U[3; 6] + 5)
+        | Average: 9.5
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: U[3; 6] + 5

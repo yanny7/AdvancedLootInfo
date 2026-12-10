@@ -8,12 +8,12 @@
     },
     "condition": {
       "title": "Loot conditions",
-      "registry": "registerConditionTooltip / registerChanceModifier / registerConditionUnwrapper",
+      "registry": "registerConditionTooltip / registerConditionProbability / registerConditionUnwrapper",
       "bases": ["net/minecraft/world/level/storage/loot/predicates/LootItemCondition"]
     },
     "entry": {
       "title": "Loot pool entries",
-      "registry": "registerEntry / registerEntryTooltip / registerEntryWeight / registerEntryChildren",
+      "registry": "registerEntryExpander / registerEntryTooltip",
       "bases": ["net/minecraft/world/level/storage/loot/entries/LootPoolEntryContainer"]
     },
     "number_provider": {

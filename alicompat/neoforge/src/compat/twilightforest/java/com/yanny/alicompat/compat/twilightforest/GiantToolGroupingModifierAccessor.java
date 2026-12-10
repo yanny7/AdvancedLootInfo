@@ -1,7 +1,6 @@
 package com.yanny.alicompat.compat.twilightforest;
 
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -35,9 +34,7 @@ public class GiantToolGroupingModifierAccessor extends BaseAccessor<GiantToolGro
         }
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(this.conditions), (page, c) -> conversions.entrySet().stream()
-                .map((entry) -> (IOperation) new IOperation.ReplaceOperation(
-                        (itemStack) -> itemStack.getItem().equals(entry.getKey().asItem()),
-                        (src) -> GlmNodeUtils.replacedNode(utils, c, src, entry.getValue().getDefaultInstance(), NumberExpr.constant(1))))
+                .map((entry) -> GlmNodeUtils.replaceItem(utils, c, (itemStack) -> itemStack.getItem().equals(entry.getKey().asItem()), entry.getValue().getDefaultInstance(), NumberExpr.constant(1)))
                 .toList()));
     }
 }

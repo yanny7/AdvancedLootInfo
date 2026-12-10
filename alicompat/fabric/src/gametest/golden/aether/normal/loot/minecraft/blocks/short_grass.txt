@@ -11,21 +11,28 @@ ali:loot_table
         | Match Tool:
         |   -> Item: Shears
       ali:item minecraft:wheat_seeds x1-7
-        | Chance: 12.5%
-        | Count: 1
-        |   -> Fortune I: 1 to 3
-        |   -> Fortune II: 1 to 5
-        |   -> Fortune III: 1 to 7
-        | ----- Predicates -----
-        | Inverted:
-        |   -> All Of:
+        | Chance:
+        |   -> 0%
         |     -> Any Of:
         |       -> Block State Property:
         |         -> Block: Short Grass
         |       -> Block State Property:
         |         -> Block: Tall Grass
-        |     -> Inverted:
-        |       -> Match Tool:
-        |         -> Item: Shears
+        |   -> otherwise 12.5%
+        | Count: 1
+        |   -> Fortune I: 1 to 3
+        |   -> Fortune II: 1 to 5
+        |   -> Fortune III: 1 to 7
+        | Average:
+        |   -> 0
+        |     -> Any Of:
+        |       -> Block State Property:
+        |         -> Block: Short Grass
+        |       -> Block State Property:
+        |         -> Block: Tall Grass
+        |   -> otherwise 0.13
+        |     -> Fortune I: 0.25
+        |     -> Fortune II: 0.38
+        |     -> Fortune III: 0.5
         | ----- Modifiers -----
         | Explosion Decay

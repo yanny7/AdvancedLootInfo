@@ -6,6 +6,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x1-7
       | Chance: 75%
       | Count: max(0; U[1; 7])
+      | Average: 3
       | ----- Predicates -----
       | Random Chance:
       |   -> Probability: 0.75
@@ -18,6 +19,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 7.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

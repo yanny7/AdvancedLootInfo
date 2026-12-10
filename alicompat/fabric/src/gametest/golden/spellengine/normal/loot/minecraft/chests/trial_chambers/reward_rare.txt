@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:emerald x2-4
       | Chance: 13.04%
       | Count: 2 to 4
+      | Average: 0.39
     ali:item minecraft:shield x1
       | Chance: 13.04%
       | Count: 1
@@ -52,6 +53,7 @@ ali:loot_table
     ali:item minecraft:golden_carrot x1-2
       | Chance: 8.7%
       | Count: 1 to 2
+      | Average: 0.13
     ali:item minecraft:enchanted_book x1
       | Chance: 8.7%
       | Count: 1
@@ -107,7 +109,19 @@ ali:loot_table
     |   -> Luck 4: 0 to 1  ~0 (75%)
     |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333]
     ali:item spell_engine:spell_scroll x1
+      | Chance: 25%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 25%
+      |   -> Luck 2: 25%
+      |   -> Luck 3: 25%
+      |   -> Luck 4: 25%
       | Count: 1
+      | Average: 0.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.25
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.25
+      |   -> Luck 4: 0.25
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: 3 to 4

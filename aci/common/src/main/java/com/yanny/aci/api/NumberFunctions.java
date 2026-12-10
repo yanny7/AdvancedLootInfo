@@ -14,6 +14,7 @@ public final class NumberFunctions {
     public static final Identifier SUB = aci("sub");
     public static final Identifier MUL = aci("mul");
     public static final Identifier DIV = aci("div");
+    public static final Identifier RATIO = aci("ratio");
     public static final Identifier NEG = aci("neg");
     public static final Identifier MOD = aci("mod");
     public static final Identifier FLOOR_MOD = aci("floor_mod");
