@@ -6,14 +6,17 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:wooden_axe x1
-        | Chance: 18.06%
+        | Chance: 38.91%
+        | Chance per roll: 18.06%
         | Count: 1
+        | Average: 0.45
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
         |   -> Add: False
       ali:item minecraft:wooden_axe x1
-        | Chance: 9.72%
+        | Chance: 22.46%
+        | Chance per roll: 9.72%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -22,29 +25,37 @@ ali:loot_table
         | Affix Conversion:
         |   -> Probability: 0.35
     ali:item minecraft:honeycomb x2-8
-      | Chance: 27.78%
+      | Chance: 55.08%
+      | Chance per roll: 27.78%
       | Count: max(0; U[2; 8])
+      | Average: 3.47
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
       |   -> Add: False
     ali:item minecraft:arrow x5-10
-      | Chance: 27.78%
+      | Chance: 55.08%
+      | Chance per roll: 27.78%
       | Count: max(0; U[5; 10])
+      | Average: 5.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
       |   -> Add: False
     ali:item minecraft:stick x2-5
-      | Chance: 13.89%
+      | Chance: 31%
+      | Chance per roll: 13.89%
       | Count: max(0; U[2; 5])
+      | Average: 1.22
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item minecraft:trial_key x1
-      | Chance: 2.78%
+      | Chance: 6.79%
+      | Chance per roll: 2.78%
       | Count: 1
+      | Average: 0.069
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

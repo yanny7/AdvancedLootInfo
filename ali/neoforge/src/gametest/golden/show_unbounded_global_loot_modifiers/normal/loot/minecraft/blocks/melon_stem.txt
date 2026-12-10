@@ -46,6 +46,48 @@ ali:loot_table
       |       -> Properties:
       |         -> age: 0
       |   -> otherwise 1
+      | Average:
+      |   -> 0.2
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 0
+      |   -> otherwise 0.4
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 1
+      |   -> otherwise 0.6
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 2
+      |   -> otherwise 0.8
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 3
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 4
+      |   -> otherwise 1.2
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 5
+      |   -> otherwise 1.4
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 6
+      |   -> otherwise 1.6
+      |     -> Block State Property:
+      |       -> Block: Melon Stem
+      |       -> Properties:
+      |         -> age: 7
+      |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 3  ~0 (81%)

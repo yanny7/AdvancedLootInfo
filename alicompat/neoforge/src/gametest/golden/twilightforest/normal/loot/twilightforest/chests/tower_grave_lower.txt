@@ -13,15 +13,19 @@ ali:loot_table
           ali:item minecraft:bone x15
             | Chance: 24.88%
             | Count: 15
+            | Average: 3.73
           ali:item minecraft:bone x16
             | Chance: 24.88%
             | Count: 16
+            | Average: 3.98
           ali:item minecraft:bone x12-13
             | Chance: 24.88%
             | Count: 12 to 13
+            | Average: 3.11
           ali:item minecraft:bone x13
             | Chance: 24.88%
             | Count: 13
+            | Average: 3.23
           ali:reference
             | Selects all entries
             | Chance: 0.5%
@@ -33,12 +37,14 @@ ali:loot_table
                 ali:item minecraft:bone x49-50
                   | Chance: 0.5%
                   | Count: 49 to 50
+                  | Average: 0.25
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:item minecraft:bone x39
                   | Chance: 0.5%
                   | Count: 39
+                  | Average: 0.19
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

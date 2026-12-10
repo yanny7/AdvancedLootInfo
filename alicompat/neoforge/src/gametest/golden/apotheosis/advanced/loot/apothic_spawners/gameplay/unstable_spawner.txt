@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 48 to 64
     ali:item apotheosis:spawner_chain x1
       | Count: 1
+      | Average: 56
   ali:item apotheosis:gem x1
     | Chance: 4%
     | Count: 1

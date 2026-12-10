@@ -63,6 +63,26 @@ ali:loot_table
         |       -> Properties:
         |         -> pickles: 2
         |   -> otherwise 1
+        | Average:
+        |   -> 0
+        |     -> Match Tool:
+        |       -> Item: Fiery Pickaxe
+        |   -> otherwise 2
+        |     -> Block State Property:
+        |       -> Block: Sea Pickle
+        |       -> Properties:
+        |         -> pickles: 2
+        |   -> otherwise 3
+        |     -> Block State Property:
+        |       -> Block: Sea Pickle
+        |       -> Properties:
+        |         -> pickles: 3
+        |   -> otherwise 4
+        |     -> Block State Property:
+        |       -> Block: Sea Pickle
+        |       -> Properties:
+        |         -> pickles: 4
+        |   -> otherwise 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 2

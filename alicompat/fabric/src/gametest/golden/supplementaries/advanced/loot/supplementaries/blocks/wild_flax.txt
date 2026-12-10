@@ -17,6 +17,11 @@ ali:loot_table
         |   -> Fortune I: 1 to 3
         |   -> Fortune II: 1 to 5
         |   -> Fortune III: 1 to 7
+        | Average: 1
+        |   -> Fortune LVL: 1 + 2 × LVL × 0.5
+        |   -> Fortune I: 2
+        |   -> Fortune II: 3
+        |   -> Fortune III: 4
         | ----- Modifiers -----
         | Apply Bonus:
         |   -> Enchantment: Fortune

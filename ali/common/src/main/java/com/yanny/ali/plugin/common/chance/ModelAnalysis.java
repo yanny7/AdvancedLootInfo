@@ -3,6 +3,7 @@ package com.yanny.ali.plugin.common.chance;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.Guarded;
+import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
 import org.jetbrains.annotations.NotNull;
@@ -75,6 +76,7 @@ final class ModelAnalysis {
     private void collectTable(LootModel.Table table, List<Prob> path, List<Guarded> chain, List<Step> preceding, Set<TooltipNode> outer) {
         for (LootModel.Pool pool : table.pools()) {
             collectProb(pool.guard());
+            collectNumber(pool.rolls());
 
             List<Prob> poolPath = append(path, pool.guard());
             List<Guarded> poolChain = append(chain, pool);
@@ -97,6 +99,10 @@ final class ModelAnalysis {
 
         List<Prob> entryPath = append(path, entry.guard());
         List<Guarded> entryChain = append(chain, entry);
+
+        if (entry instanceof LootModel.Leaf leaf && leaf.count() != null) {
+            leaf.count().conditions().forEach(this::collectAtom);
+        }
 
         if (entry instanceof LootModel.Candidate candidate) {
             Set<TooltipNode> targetReach = new LinkedHashSet<>(reach);
@@ -143,11 +149,20 @@ final class ModelAnalysis {
         }
     }
 
+    private void collectNumber(LootCount number) {
+        number.conditions().forEach(this::collectAtom);
+        collectVariables(number.value());
+    }
+
+    private void collectAtom(TooltipNode condition) {
+        if (!atoms.contains(condition)) {
+            atoms.add(condition);
+        }
+    }
+
     private void collectProb(Prob prob) {
         if (prob instanceof Prob.Atom atom) {
-            if (!atoms.contains(atom.condition())) {
-                atoms.add(atom.condition());
-            }
+            collectAtom(atom.condition());
         } else if (prob instanceof Prob.Not not) {
             collectProb(not.term());
         } else if (prob instanceof Prob.And and) {
@@ -236,7 +251,7 @@ final class ModelAnalysis {
         }
     }
 
-    private static boolean isStepped(NumberExpr.Var variable) {
+    static boolean isStepped(NumberExpr.Var variable) {
         return Double.isFinite(variable.min()) && Double.isFinite(variable.max()) && variable.min() <= 0 && variable.max() >= 0
                 && variable.min() == Math.floor(variable.min()) && variable.max() == Math.floor(variable.max());
     }

@@ -38,78 +38,89 @@ ali:loot_table
           | Selects random entry
           | Rolls: 2 to 4
           ali:item minecraft:bread x1-3
-            | Chance: 1.39%
+            | Chance: 3.52%
             | Count: max(0; U[1; 3])
+            | Average: 0.083
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:glow_berries x3-6
-            | Chance: 1.39%
+            | Chance: 3.52%
             | Count: max(0; U[3; 6])
+            | Average: 0.19
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 6
             |   -> Add: False
           ali:item minecraft:iron_ingot x1-5
-            | Chance: 0.93%
+            | Chance: 2.48%
             | Count: max(0; U[1; 5])
+            | Average: 0.083
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
             |   -> Add: False
           ali:item minecraft:coal x3-8
-            | Chance: 0.93%
+            | Chance: 2.48%
             | Count: max(0; U[3; 8])
+            | Average: 0.15
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 8
             |   -> Add: False
           ali:item minecraft:melon_seeds x2-4
-            | Chance: 0.93%
+            | Chance: 2.48%
             | Count: max(0; U[2; 4])
+            | Average: 0.083
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:pumpkin_seeds x2-4
-            | Chance: 0.93%
+            | Chance: 2.48%
             | Count: max(0; U[2; 4])
+            | Average: 0.083
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:beetroot_seeds x2-4
-            | Chance: 0.93%
+            | Chance: 2.48%
             | Count: max(0; U[2; 4])
+            | Average: 0.083
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:gold_ingot x1-3
-            | Chance: 0.46%
+            | Chance: 1.31%
             | Count: max(0; U[1; 3])
+            | Average: 0.028
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:redstone x4-9
-            | Chance: 0.46%
+            | Chance: 1.31%
             | Count: max(0; U[4; 9])
+            | Average: 0.09
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 9
             |   -> Add: False
           ali:item minecraft:lapis_lazuli x4-9
-            | Chance: 0.46%
+            | Chance: 1.31%
             | Count: max(0; U[4; 9])
+            | Average: 0.09
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 9
             |   -> Add: False
           ali:item minecraft:diamond x1-2
-            | Chance: 0.28%
+            | Chance: 0.81%
             | Count: max(0; U[1; 2])
+            | Average: 0.013
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -118,36 +129,41 @@ ali:loot_table
           | Selects random entry
           | Rolls: 3
           ali:item minecraft:rail x4-8
-            | Chance: 3.64%
+            | Chance: 7.13%
             | Count: max(0; U[4; 8])
+            | Average: 0.65
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 8
             |   -> Add: False
           ali:item minecraft:torch x1-16
-            | Chance: 2.73%
+            | Chance: 5.97%
             | Count: max(0; U[1; 16])
+            | Average: 0.7
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item minecraft:powered_rail x1-4
-            | Chance: 0.91%
+            | Chance: 2.46%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:detector_rail x1-4
-            | Chance: 0.91%
+            | Chance: 2.46%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:activator_rail x1-4
-            | Chance: 0.91%
+            | Chance: 2.46%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -161,104 +177,125 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1 to 3
           ali:item minecraft:saddle x1
-            | Chance: 1.41%
+            | Chance: 2.54%
             | Count: 1
+            | Average: 0.028
           ali:item minecraft:name_tag x1
-            | Chance: 1.41%
+            | Chance: 2.54%
             | Count: 1
+            | Average: 0.028
           ali:item minecraft:golden_apple x1
-            | Chance: 1.06%
+            | Chance: 1.96%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:music_disc_13 x1
-            | Chance: 1.06%
+            | Chance: 1.96%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:music_disc_cat x1
-            | Chance: 1.06%
+            | Chance: 1.96%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:iron_horse_armor x1
-            | Chance: 1.06%
+            | Chance: 1.96%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:golden_horse_armor x1
-            | Chance: 0.7%
+            | Chance: 1.34%
             | Count: 1
+            | Average: 0.014
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.7%
+            | Chance: 1.34%
             | Count: 1
+            | Average: 0.014
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:diamond_horse_armor x1
-            | Chance: 0.35%
+            | Chance: 0.69%
             | Count: 1
+            | Average: 0.007
           ali:item minecraft:enchanted_golden_apple x1
-            | Chance: 0.14%
+            | Chance: 0.28%
             | Count: 1
+            | Average: 0.0028
           ali:item minecraft:music_disc_otherside x1
-            | Chance: 0.14%
+            | Chance: 0.28%
             | Count: 1
+            | Average: 0.0028
         ali:loot_pool
           | Selects random entry
           | Rolls: 1 to 4
           ali:item minecraft:bread x1
-            | Chance: 1.45%
+            | Chance: 3.1%
             | Count: 1
+            | Average: 0.036
           ali:item minecraft:wheat x1-4
-            | Chance: 1.45%
+            | Chance: 3.1%
             | Count: max(0; U[1; 4])
+            | Average: 0.091
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:redstone x1-4
-            | Chance: 1.09%
+            | Chance: 2.42%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:coal x1-4
-            | Chance: 1.09%
+            | Chance: 2.42%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:iron_ingot x1-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[1; 4])
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:bucket x1
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: 1
+            | Average: 0.018
           ali:item minecraft:melon_seeds x2-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[2; 4])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:pumpkin_seeds x2-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[2; 4])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:beetroot_seeds x2-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[2; 4])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:gold_ingot x1-4
-            | Chance: 0.36%
+            | Chance: 0.87%
             | Count: max(0; U[1; 4])
+            | Average: 0.023
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -267,29 +304,33 @@ ali:loot_table
           | Selects random entry
           | Rolls: 3
           ali:item minecraft:bone x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:gunpowder x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:rotten_flesh x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:string x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
@@ -303,117 +344,136 @@ ali:loot_table
           | Selects random entry
           | Rolls: 2 to 4
           ali:item minecraft:bone x4-6
-            | Chance: 0.98%
+            | Chance: 2.61%
             | Count: max(0; U[4; 6])
+            | Average: 0.15
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 6
             |   -> Add: False
           ali:item minecraft:spider_eye x1-3
-            | Chance: 0.98%
+            | Chance: 2.61%
             | Count: max(0; U[1; 3])
+            | Average: 0.059
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:rotten_flesh x3-7
-            | Chance: 0.98%
+            | Chance: 2.61%
             | Count: max(0; U[3; 7])
+            | Average: 0.15
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 7
             |   -> Add: False
           ali:item minecraft:saddle x1
-            | Chance: 0.78%
+            | Chance: 2.14%
             | Count: 1
+            | Average: 0.024
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.78%
+            | Chance: 2.14%
             | Count: 1
+            | Average: 0.024
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_apple x1
-            | Chance: 0.78%
+            | Chance: 2.14%
             | Count: 1
+            | Average: 0.024
           ali:item minecraft:iron_ingot x1-5
-            | Chance: 0.59%
+            | Chance: 1.64%
             | Count: max(0; U[1; 5])
+            | Average: 0.053
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
             |   -> Add: False
           ali:item minecraft:gold_ingot x2-7
-            | Chance: 0.59%
+            | Chance: 1.64%
             | Count: max(0; U[2; 7])
+            | Average: 0.079
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 7
             |   -> Add: False
           ali:item minecraft:emerald x1-3
-            | Chance: 0.59%
+            | Chance: 1.64%
             | Count: max(0; U[1; 3])
+            | Average: 0.035
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:iron_horse_armor x1
-            | Chance: 0.59%
+            | Chance: 1.64%
             | Count: 1
+            | Average: 0.018
           ali:empty
             | Drops nothing
-            | Chance: 0.59%
+            | Chance: 1.64%
           ali:item minecraft:golden_horse_armor x1
-            | Chance: 0.39%
+            | Chance: 1.12%
             | Count: 1
+            | Average: 0.012
           ali:item minecraft:diamond x1-3
-            | Chance: 0.2%
+            | Chance: 0.57%
             | Count: max(0; U[1; 3])
+            | Average: 0.012
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:diamond_horse_armor x1
-            | Chance: 0.2%
+            | Chance: 0.57%
             | Count: 1
+            | Average: 0.0059
           ali:item minecraft:enchanted_golden_apple x1
-            | Chance: 0.078%
+            | Chance: 0.23%
             | Count: 1
+            | Average: 0.0024
         ali:loot_pool
           | Selects random entry
           | Rolls: 4
           ali:item minecraft:bone x1-8
-            | Chance: 1.82%
+            | Chance: 5.37%
             | Count: max(0; U[1; 8])
+            | Average: 0.33
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:gunpowder x1-8
-            | Chance: 1.82%
+            | Chance: 5.37%
             | Count: max(0; U[1; 8])
+            | Average: 0.33
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:rotten_flesh x1-8
-            | Chance: 1.82%
+            | Chance: 5.37%
             | Count: max(0; U[1; 8])
+            | Average: 0.33
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:string x1-8
-            | Chance: 1.82%
+            | Chance: 5.37%
             | Count: max(0; U[1; 8])
+            | Average: 0.33
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:sand x1-8
-            | Chance: 1.82%
+            | Chance: 5.37%
             | Count: max(0; U[1; 8])
+            | Average: 0.33
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
@@ -427,6 +487,7 @@ ali:loot_table
           ali:item minecraft:dune_armor_trim_smithing_template x2
             | Chance: 1.3%
             | Count: 2
+            | Average: 0.026
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2
@@ -440,69 +501,81 @@ ali:loot_table
           | Selects random entry
           | Rolls: 2 to 6
           ali:item minecraft:bone x4-6
-            | Chance: 2.07%
+            | Chance: 5.63%
             | Count: max(0; U[4; 6])
+            | Average: 0.41
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 6
             |   -> Add: False
           ali:item minecraft:rotten_flesh x3-7
-            | Chance: 1.65%
+            | Chance: 4.85%
             | Count: max(0; U[3; 7])
+            | Average: 0.33
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 7
             |   -> Add: False
           ali:item minecraft:gold_ingot x2-7
-            | Chance: 1.55%
+            | Chance: 4.63%
             | Count: max(0; U[2; 7])
+            | Average: 0.28
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 7
             |   -> Add: False
           ali:item minecraft:bamboo x1-3
-            | Chance: 1.55%
+            | Chance: 4.63%
             | Count: max(0; U[1; 3])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:iron_ingot x1-5
-            | Chance: 1.03%
+            | Chance: 3.4%
             | Count: max(0; U[1; 5])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
             |   -> Add: False
           ali:item minecraft:diamond x1-3
-            | Chance: 0.31%
+            | Chance: 1.17%
             | Count: max(0; U[1; 3])
+            | Average: 0.025
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:saddle x1
-            | Chance: 0.31%
+            | Chance: 1.17%
             | Count: 1
+            | Average: 0.012
           ali:item minecraft:emerald x1-3
-            | Chance: 0.21%
+            | Chance: 0.79%
             | Count: max(0; U[1; 3])
+            | Average: 0.017
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:iron_horse_armor x1
-            | Chance: 0.1%
+            | Chance: 0.41%
             | Count: 1
+            | Average: 0.0041
           ali:item minecraft:golden_horse_armor x1
-            | Chance: 0.1%
+            | Chance: 0.41%
             | Count: 1
+            | Average: 0.0041
           ali:item minecraft:diamond_horse_armor x1
-            | Chance: 0.1%
+            | Chance: 0.41%
             | Count: 1
+            | Average: 0.0041
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.1%
+            | Chance: 0.41%
             | Count: 1
+            | Average: 0.0041
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -517,6 +590,7 @@ ali:loot_table
           ali:item minecraft:wild_armor_trim_smithing_template x2
             | Chance: 3.03%
             | Count: 2
+            | Average: 0.061
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2
@@ -530,101 +604,121 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1 to 3
           ali:item minecraft:lead x1
-            | Chance: 1.43%
+            | Chance: 2.57%
             | Count: 1
+            | Average: 0.029
           ali:item minecraft:name_tag x1
-            | Chance: 1.43%
+            | Chance: 2.57%
             | Count: 1
+            | Average: 0.029
           ali:item minecraft:golden_apple x1
-            | Chance: 1.07%
+            | Chance: 1.98%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:music_disc_13 x1
-            | Chance: 1.07%
+            | Chance: 1.98%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:music_disc_cat x1
-            | Chance: 1.07%
+            | Chance: 1.98%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:diamond_hoe x1
-            | Chance: 1.07%
+            | Chance: 1.98%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:chainmail_chestplate x1
-            | Chance: 0.72%
+            | Chance: 1.36%
             | Count: 1
+            | Average: 0.014
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.72%
+            | Chance: 1.36%
             | Count: 1
+            | Average: 0.014
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:diamond_chestplate x1
-            | Chance: 0.36%
+            | Chance: 0.7%
             | Count: 1
+            | Average: 0.0072
           ali:item minecraft:enchanted_golden_apple x1
-            | Chance: 0.14%
+            | Chance: 0.28%
             | Count: 1
+            | Average: 0.0029
         ali:loot_pool
           | Selects random entry
           | Rolls: 1 to 4
           ali:item minecraft:bread x1
-            | Chance: 1.45%
+            | Chance: 3.1%
             | Count: 1
+            | Average: 0.036
           ali:item minecraft:wheat x1-4
-            | Chance: 1.45%
+            | Chance: 3.1%
             | Count: max(0; U[1; 4])
+            | Average: 0.091
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:redstone x1-4
-            | Chance: 1.09%
+            | Chance: 2.42%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:coal x1-4
-            | Chance: 1.09%
+            | Chance: 2.42%
             | Count: max(0; U[1; 4])
+            | Average: 0.068
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:iron_ingot x1-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[1; 4])
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:bucket x1
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: 1
+            | Average: 0.018
           ali:item minecraft:melon_seeds x2-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[2; 4])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:pumpkin_seeds x2-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[2; 4])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:beetroot_seeds x2-4
-            | Chance: 0.73%
+            | Chance: 1.68%
             | Count: max(0; U[2; 4])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:gold_ingot x1-4
-            | Chance: 0.36%
+            | Chance: 0.87%
             | Count: max(0; U[1; 4])
+            | Average: 0.023
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -633,29 +727,33 @@ ali:loot_table
           | Selects random entry
           | Rolls: 3
           ali:item minecraft:bone x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:gunpowder x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:rotten_flesh x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
             |   -> Add: False
           ali:item minecraft:string x1-8
-            | Chance: 2.27%
+            | Chance: 5.26%
             | Count: max(0; U[1; 8])
+            | Average: 0.31
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 8
@@ -678,53 +776,61 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1 to 4
           ali:item minecraft:bread x1-3
-            | Chance: 2.2%
+            | Chance: 4.32%
             | Count: max(0; U[1; 3])
+            | Average: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:apple x1-3
-            | Chance: 2.2%
+            | Chance: 4.32%
             | Count: max(0; U[1; 3])
+            | Average: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:iron_ingot x1-5
-            | Chance: 1.47%
+            | Chance: 3.12%
             | Count: max(0; U[1; 5])
+            | Average: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
             |   -> Add: False
           ali:item minecraft:coal x3-8
-            | Chance: 1.47%
+            | Chance: 3.12%
             | Count: max(0; U[3; 8])
+            | Average: 0.2
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 8
             |   -> Add: False
           ali:item minecraft:gold_ingot x1-3
-            | Chance: 0.73%
+            | Chance: 1.69%
             | Count: max(0; U[1; 3])
+            | Average: 0.037
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:redstone x4-9
-            | Chance: 0.73%
+            | Chance: 1.69%
             | Count: max(0; U[4; 9])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 9
             |   -> Add: False
           ali:item minecraft:iron_pickaxe x1
-            | Chance: 0.15%
+            | Chance: 0.36%
             | Count: 1
+            | Average: 0.0037
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.15%
+            | Chance: 0.36%
             | Count: 1
+            | Average: 0.0037
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -739,33 +845,38 @@ ali:loot_table
           | Selects random entry
           | Rolls: 2 to 10
           ali:item minecraft:book x1-3
-            | Chance: 3.5%
+            | Chance: 8.11%
             | Count: max(0; U[1; 3])
+            | Average: 0.42
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:paper x2-7
-            | Chance: 3.5%
+            | Chance: 8.11%
             | Count: max(0; U[2; 7])
+            | Average: 0.94
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 7
             |   -> Add: False
           ali:item minecraft:enchanted_book x1
-            | Chance: 1.75%
+            | Chance: 6.17%
             | Count: 1
+            | Average: 0.1
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
             |   -> Options:
             |     -> Tag: minecraft:on_random_loot
           ali:item minecraft:map x1
-            | Chance: 0.17%
+            | Chance: 0.99%
             | Count: 1
+            | Average: 0.01
           ali:item minecraft:compass x1
-            | Chance: 0.17%
+            | Chance: 0.99%
             | Count: 1
+            | Average: 0.01
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -781,153 +892,178 @@ ali:loot_table
           | Selects random entry
           | Rolls: 4 to 8
           ali:item minecraft:obsidian x1-2
-            | Chance: 0.91%
+            | Chance: 4.22%
             | Count: max(0; U[1; 2])
+            | Average: 0.082
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item minecraft:flint x1-4
-            | Chance: 0.91%
+            | Chance: 4.22%
             | Count: max(0; U[1; 4])
+            | Average: 0.14
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:iron_nugget x9-18
-            | Chance: 0.91%
+            | Chance: 4.22%
             | Count: max(0; U[9; 18])
+            | Average: 0.74
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 9 to 18
             |   -> Add: False
           ali:item minecraft:flint_and_steel x1
-            | Chance: 0.91%
+            | Chance: 4.22%
             | Count: 1
+            | Average: 0.055
           ali:item minecraft:fire_charge x1
-            | Chance: 0.91%
+            | Chance: 4.22%
             | Count: 1
+            | Average: 0.055
           ali:item minecraft:golden_apple x1
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
           ali:item minecraft:gold_nugget x4-24
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: max(0; U[4; 24])
+            | Average: 0.29
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 24
             |   -> Add: False
           ali:item minecraft:golden_sword x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_hoe x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_shovel x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.34%
+            | Chance: 1.86%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:glistering_melon_slice x4-12
-            | Chance: 0.11%
+            | Chance: 0.66%
             | Count: max(0; U[4; 12])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 12
             |   -> Add: False
           ali:item minecraft:golden_horse_armor x1
-            | Chance: 0.11%
+            | Chance: 0.66%
             | Count: 1
+            | Average: 0.0069
           ali:item minecraft:light_weighted_pressure_plate x1
-            | Chance: 0.11%
+            | Chance: 0.66%
             | Count: 1
+            | Average: 0.0069
           ali:item minecraft:golden_carrot x4-12
-            | Chance: 0.11%
+            | Chance: 0.66%
             | Count: max(0; U[4; 12])
+            | Average: 0.055
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 12
             |   -> Add: False
           ali:item minecraft:clock x1
-            | Chance: 0.11%
+            | Chance: 0.66%
             | Count: 1
+            | Average: 0.0069
           ali:item minecraft:gold_ingot x2-8
-            | Chance: 0.11%
+            | Chance: 0.66%
             | Count: max(0; U[2; 8])
+            | Average: 0.034
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 8
             |   -> Add: False
           ali:item minecraft:bell x1
-            | Chance: 0.023%
+            | Chance: 0.14%
             | Count: 1
+            | Average: 0.0014
           ali:item minecraft:enchanted_golden_apple x1
-            | Chance: 0.023%
+            | Chance: 0.14%
             | Count: 1
+            | Average: 0.0014
           ali:item minecraft:gold_block x1-2
-            | Chance: 0.023%
+            | Chance: 0.14%
             | Count: max(0; U[1; 2])
+            | Average: 0.0021
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -941,29 +1077,33 @@ ali:loot_table
           | Selects random entry
           | Rolls: 3 to 5
           ali:item minecraft:arrow x4-14
-            | Chance: 1.01%
+            | Chance: 3.39%
             | Count: max(0; U[4; 14])
+            | Average: 0.36
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 14
             |   -> Add: False
           ali:item minecraft:baked_potato x2-4
-            | Chance: 1.01%
+            | Chance: 3.39%
             | Count: max(0; U[2; 4])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item minecraft:glow_berries x2-10
-            | Chance: 1.01%
+            | Chance: 3.39%
             | Count: max(0; U[2; 10])
+            | Average: 0.24
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 10
             |   -> Add: False
           ali:item minecraft:stone_pickaxe x1
-            | Chance: 1.01%
+            | Chance: 3.39%
             | Count: 1
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1
@@ -972,8 +1112,9 @@ ali:loot_table
             |   -> Damage: U[15%; 80%)
             |   -> Add: False
           ali:item minecraft:tipped_arrow x4-8 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[4; 8])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 8
@@ -981,8 +1122,9 @@ ali:loot_table
             | Set Potion:
             |   -> Potion: Potion of Poison
           ali:item minecraft:tipped_arrow x4-8 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[4; 8])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 8
@@ -990,43 +1132,49 @@ ali:loot_table
             | Set Potion:
             |   -> Potion: Potion of Slowness
           ali:item minecraft:acacia_planks x3-6
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[3; 6])
+            | Average: 0.091
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 6
             |   -> Add: False
           ali:item minecraft:moss_block x2-5
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[2; 5])
+            | Average: 0.071
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 5
             |   -> Add: False
           ali:item minecraft:bone_meal x2-5
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[2; 5])
+            | Average: 0.071
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 5
             |   -> Add: False
           ali:item minecraft:tuff x5-10
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[5; 10])
+            | Average: 0.15
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 5 to 10
             |   -> Add: False
           ali:item minecraft:torch x3-6
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: max(0; U[3; 6])
+            | Average: 0.091
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 6
             |   -> Add: False
           ali:item minecraft:potion x2 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: 2
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2
@@ -1034,8 +1182,9 @@ ali:loot_table
             | Set Potion:
             |   -> Potion: Potion of Regeneration
           ali:item minecraft:potion x2 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: 2
+            | Average: 0.04
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2
@@ -1043,8 +1192,9 @@ ali:loot_table
             | Set Potion:
             |   -> Potion: Potion of Strength
           ali:item minecraft:milk_bucket x1
-            | Chance: 0.51%
+            | Chance: 1.85%
             | Count: 1
+            | Average: 0.02
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1
@@ -1058,28 +1208,32 @@ ali:loot_table
           | Selects random entry
           | Rolls: 0 to 1
           ali:item minecraft:crossbow x1
-            | Chance: 9.09%
+            | Chance: 4.55%
             | Count: 1
+            | Average: 0.045
         ali:loot_pool
           | Selects random entry
           | Rolls: 2 to 3
           ali:item minecraft:wheat x3-5
-            | Chance: 3.74%
+            | Chance: 6.59%
             | Count: max(0; U[3; 5])
+            | Average: 0.37
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 5
             |   -> Add: False
           ali:item minecraft:potato x2-5
-            | Chance: 2.67%
+            | Chance: 5.23%
             | Count: max(0; U[2; 5])
+            | Average: 0.23
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 5
             |   -> Add: False
           ali:item minecraft:carrot x3-5
-            | Chance: 2.67%
+            | Chance: 5.23%
             | Count: max(0; U[3; 5])
+            | Average: 0.27
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 5
@@ -1090,6 +1244,7 @@ ali:loot_table
           ali:item minecraft:dark_oak_log x2-3
             | Chance: 9.09%
             | Count: max(0; U[2; 3])
+            | Average: 0.45
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 3
@@ -1098,39 +1253,45 @@ ali:loot_table
           | Selects random entry
           | Rolls: 2 to 3
           ali:item minecraft:experience_bottle x1
-            | Chance: 2.89%
+            | Chance: 5.54%
             | Count: 1
+            | Average: 0.072
           ali:item minecraft:string x1-6
-            | Chance: 1.65%
+            | Chance: 3.56%
             | Count: max(0; U[1; 6])
+            | Average: 0.14
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 6
             |   -> Add: False
           ali:item minecraft:arrow x2-7
-            | Chance: 1.65%
+            | Chance: 3.56%
             | Count: max(0; U[2; 7])
+            | Average: 0.19
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 7
             |   -> Add: False
           ali:item minecraft:tripwire_hook x1-3
-            | Chance: 1.24%
+            | Chance: 2.77%
             | Count: max(0; U[1; 3])
+            | Average: 0.062
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:iron_ingot x1-3
-            | Chance: 1.24%
+            | Chance: 2.77%
             | Count: max(0; U[1; 3])
+            | Average: 0.062
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.41%
+            | Chance: 1%
             | Count: 1
+            | Average: 0.01
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -1140,8 +1301,9 @@ ali:loot_table
           | Selects random entry
           | Rolls: 0 to 1
           ali:item minecraft:goat_horn x1
-            | Chance: 9.09%
+            | Chance: 4.55%
             | Count: 1
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Instrument:
             |   -> Options: minecraft:regular_goat_horns
@@ -1154,6 +1316,7 @@ ali:loot_table
           ali:item minecraft:sentry_armor_trim_smithing_template x2
             | Chance: 2.27%
             | Count: 2
+            | Average: 0.045
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2
@@ -1167,8 +1330,9 @@ ali:loot_table
           | Selects random entry
           | Rolls: 3 to 10
           ali:item minecraft:suspicious_stew x1
-            | Chance: 1.08%
+            | Chance: 4.93%
             | Count: 1
+            | Average: 0.07
             | ----- Modifiers -----
             | Set Stew Effect:
             |   -> Night Vision
@@ -1184,117 +1348,133 @@ ali:loot_table
             |   -> Saturation
             |     -> Duration: 7 to 10
           ali:item minecraft:paper x1-12
-            | Chance: 0.87%
+            | Chance: 4.22%
             | Count: max(0; U[1; 12])
+            | Average: 0.37
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 12
             |   -> Add: False
           ali:item minecraft:potato x2-6
-            | Chance: 0.76%
+            | Chance: 3.82%
             | Count: max(0; U[2; 6])
+            | Average: 0.2
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 6
             |   -> Add: False
           ali:item minecraft:moss_block x1-4
-            | Chance: 0.76%
+            | Chance: 3.82%
             | Count: max(0; U[1; 4])
+            | Average: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item minecraft:poisonous_potato x2-6
-            | Chance: 0.76%
+            | Chance: 3.82%
             | Count: max(0; U[2; 6])
+            | Average: 0.2
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 6
             |   -> Add: False
           ali:item minecraft:carrot x4-8
-            | Chance: 0.76%
+            | Chance: 3.82%
             | Count: max(0; U[4; 8])
+            | Average: 0.3
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 8
             |   -> Add: False
           ali:item minecraft:wheat x8-21
-            | Chance: 0.76%
+            | Chance: 3.82%
             | Count: max(0; U[8; 21])
+            | Average: 0.71
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 8 to 21
             |   -> Add: False
           ali:item minecraft:coal x2-8
-            | Chance: 0.65%
+            | Chance: 3.39%
             | Count: max(0; U[2; 8])
+            | Average: 0.21
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 8
             |   -> Add: False
           ali:item minecraft:rotten_flesh x5-24
-            | Chance: 0.54%
+            | Chance: 2.93%
             | Count: max(0; U[5; 24])
+            | Average: 0.51
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 5 to 24
             |   -> Add: False
           ali:item minecraft:gunpowder x1-5
-            | Chance: 0.32%
+            | Chance: 1.89%
             | Count: max(0; U[1; 5])
+            | Average: 0.063
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
             |   -> Add: False
           ali:item minecraft:leather_helmet x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.32%
+            | Chance: 1.89%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:leather_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.32%
+            | Chance: 1.89%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:leather_leggings x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.32%
+            | Chance: 1.89%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:leather_boots x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.32%
+            | Chance: 1.89%
             | Count: 1
+            | Average: 0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
             |     -> Tag: minecraft:on_random_loot
             |   -> Only Compatible: True
           ali:item minecraft:pumpkin x1-3
-            | Chance: 0.22%
+            | Chance: 1.31%
             | Count: max(0; U[1; 3])
+            | Average: 0.028
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:bamboo x1-3
-            | Chance: 0.22%
+            | Chance: 1.31%
             | Count: max(0; U[1; 3])
+            | Average: 0.028
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item minecraft:tnt x1-2
-            | Chance: 0.11%
+            | Chance: 0.68%
             | Count: max(0; U[1; 2])
+            | Average: 0.011
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -1308,6 +1488,7 @@ ali:loot_table
           ali:item minecraft:coast_armor_trim_smithing_template x2
             | Chance: 1.52%
             | Count: 2
+            | Average: 0.03
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2

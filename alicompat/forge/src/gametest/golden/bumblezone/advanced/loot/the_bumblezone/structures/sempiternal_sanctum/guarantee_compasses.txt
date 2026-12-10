@@ -6,7 +6,6 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: [0%; 16.67%; 16.67%; 16.67%; 16.67%; 16.67%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 16.67%
       |   -> Luck 2: 16.67%
@@ -29,7 +28,6 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: [0%; 16.67%; 16.67%; 16.67%; 16.67%; 16.67%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 16.67%
       |   -> Luck 2: 16.67%
@@ -52,7 +50,6 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: [0%; 16.67%; 16.67%; 16.67%; 16.67%; 16.67%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 16.67%
       |   -> Luck 2: 16.67%
@@ -75,7 +72,6 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: [0%; 16.67%; 16.67%; 16.67%; 16.67%; 16.67%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 16.67%
       |   -> Luck 2: 16.67%
@@ -98,7 +94,6 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: [0%; 16.67%; 16.67%; 16.67%; 16.67%; 16.67%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 16.67%
       |   -> Luck 2: 16.67%
@@ -121,7 +116,6 @@ ali:loot_table
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
       | Quality: 1
       | Chance: 16.67%
-      |   -> luck: [0%; 16.67%; 16.67%; 16.67%; 16.67%; 16.67%][min(luck + 1; 5)]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 16.67%
       |   -> Luck 2: 16.67%

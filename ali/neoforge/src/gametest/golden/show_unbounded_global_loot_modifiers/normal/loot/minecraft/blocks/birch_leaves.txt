@@ -33,6 +33,10 @@ ali:loot_table
       |   -> Fortune II: 2.5%
       |   -> Fortune III: 3.33%
       | Count: 1 to 2
+      | Average: 0.03
+      |   -> Fortune I: 0.033
+      |   -> Fortune II: 0.038
+      |   -> Fortune III: 0.05
       | ----- Predicates -----
       | Inverted:
       |   -> Any Of:

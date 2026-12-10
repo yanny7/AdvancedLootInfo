@@ -4,23 +4,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 5
     ali:item minecraft:porkchop x1-3
-      | Chance: 21.43%
+      | Chance: 48.63%
       | Count: 1 to 3
+      | Average: 1.29
     ali:item minecraft:wheat x1-3
-      | Chance: 21.43%
+      | Chance: 48.63%
       | Count: 1 to 3
+      | Average: 1.29
     ali:item minecraft:beef x1-3
-      | Chance: 21.43%
+      | Chance: 48.63%
       | Count: 1 to 3
+      | Average: 1.29
     ali:item minecraft:mutton x1-3
-      | Chance: 21.43%
+      | Chance: 48.63%
       | Count: 1 to 3
+      | Average: 1.29
     ali:item minecraft:coal x1-3
-      | Chance: 10.71%
+      | Chance: 27.9%
       | Count: 1 to 3
+      | Average: 0.64
     ali:item minecraft:emerald x1
-      | Chance: 3.57%
+      | Chance: 10.22%
       | Count: 1
+      | Average: 0.11
   ali:reference
     | Selects all entries
     ali:loot_table

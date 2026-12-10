@@ -16,7 +16,9 @@ import com.yanny.alicompat.accessor.FieldAccessor;
 import com.yanny.alicompat.accessor.IEntryExpander;
 import com.yanny.alicompat.accessor.IEntryTooltip;
 import dev.shadowsoffire.placebo.loot.StackLootEntry;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 
@@ -43,11 +45,13 @@ public class StackLootEntryAccessor extends BaseAccessor<StackLootEntry> impleme
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(parent, functions);
         ItemStack itemStack = TooltipUtils.getItemStack(utils, stack.copy(), allFunctions);
 
-        return new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(parent.conditions)), NodeUtils.getWeight(parent), 1, Either.left(itemStack), (chance, each) -> {
-            LootCount count = NodeUtils.getCount(utils, NumberExpr.uniformInt(min, max), allFunctions);
-            TooltipNode tooltip = TooltipUtils.getTooltip(utils, parent.quality, chance, count, NodeUtils.getCountLimit(itemStack), allFunctions, allConditions).build();
+        Either<ItemStack, TagKey<? extends ItemLike>> item = Either.left(itemStack);
+        LootCount count = NodeUtils.getCount(utils, item, NumberExpr.uniformInt(min, max), allFunctions);
 
-            return new ItemNode(NodeUtils.toFloat(chance.value()), count.value(), itemStack, tooltip, allFunctions, allConditions);
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(parent.conditions)), NodeUtils.getWeight(parent), 1, item, count, (chance) -> {
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, parent.quality, chance, count, allFunctions, allConditions).build();
+
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), itemStack, tooltip, allFunctions, allConditions);
         });
     }
 

@@ -4,114 +4,140 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:potion x1 {Potion:"minecraft:water"}
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1
+      | Average: 0.39
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:water"}
     ali:item minecraft:glass_bottle x1-6
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 6
+      | Average: 1.35
     ali:item minecraft:sugar x1-5
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 5
+      | Average: 1.16
     ali:item minecraft:spider_eye x1-3
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 3
+      | Average: 0.77
     ali:item minecraft:ghast_tear x1
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1
+      | Average: 0.39
     ali:item minecraft:magma_cream x1-2
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 2
+      | Average: 0.58
     ali:item minecraft:fermented_spider_eye x1
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1
+      | Average: 0.39
     ali:item minecraft:glistering_melon_slice x1-2
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 2
+      | Average: 0.58
     ali:item minecraft:blaze_powder x1-3
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 3
+      | Average: 0.77
     ali:item minecraft:paper x1-6
-      | Chance: 9.68%
+      | Chance: 33.44%
       | Count: 1 to 6
+      | Average: 1.35
     ali:reference
       | Selects all entries
-      | Chance: 3.23%
+      | Chance: 12.29%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:poppy x1-4
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 4
+            | Average: 0.032
           ali:item minecraft:dandelion x1-4
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 4
+            | Average: 0.032
           ali:item minecraft:feather x1-3
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 3
+            | Average: 0.026
           ali:item minecraft:wheat_seeds x1-2
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 2
+            | Average: 0.019
           ali:item minecraft:flint x1-2
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 2
+            | Average: 0.019
           ali:item minecraft:cactus x1-2
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 2
+            | Average: 0.019
           ali:item minecraft:sugar_cane x1-4
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 4
+            | Average: 0.032
           ali:item minecraft:sand x1-4
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1 to 4
+            | Average: 0.032
           ali:item minecraft:flower_pot x1
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1
+            | Average: 0.013
           ali:item minecraft:bone_meal x1
-            | Chance: 0.32%
+            | Chance: 1.28%
             | Count: 1
+            | Average: 0.013
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:golden_sword x1 {Damage:0}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10
       |   -> Treasure: False
     ali:item minecraft:golden_sword x1 {Damage:0}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 7
       |   -> Treasure: False
     ali:item minecraft:potion x1 {Potion:"minecraft:swiftness"}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:swiftness"}
     ali:item minecraft:potion x1 {Potion:"minecraft:healing"}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:healing"}
     ali:item minecraft:potion x1 {Potion:"minecraft:fire_resistance"}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:fire_resistance"}
     ali:item minecraft:potion x1 {Potion:"minecraft:harming"}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:harming"}
@@ -128,6 +154,7 @@ ali:loot_table
     ali:item twilightforest:transformation_powder x1-12
       | Chance: 10%
       | Count: 1 to 12
+      | Average: 0.65
     ali:item twilightforest:charm_of_keeping_1 x1
       | Chance: 10%
       | Count: 1
@@ -180,3 +207,4 @@ ali:loot_table
     ali:item minecraft:obsidian x1-4
       | Chance: 3.33%
       | Count: 1 to 4
+      | Average: 0.083

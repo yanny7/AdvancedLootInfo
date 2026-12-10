@@ -24,3 +24,4 @@ ali:loot_table
       ali:item minecraft:arrow x2
         | Chance: 50%
         | Count: 2
+        | Average: 1

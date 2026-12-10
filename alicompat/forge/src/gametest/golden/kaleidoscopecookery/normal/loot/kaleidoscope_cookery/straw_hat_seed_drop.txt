@@ -9,6 +9,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.095
+      |   -> Fortune I: 0.19
+      |   -> Fortune II: 0.28
+      |   -> Fortune III: 0.38
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -19,6 +23,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.095
+      |   -> Fortune I: 0.19
+      |   -> Fortune II: 0.28
+      |   -> Fortune III: 0.38
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -29,6 +37,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.095
+      |   -> Fortune I: 0.19
+      |   -> Fortune II: 0.28
+      |   -> Fortune III: 0.38
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -39,6 +51,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.095
+      |   -> Fortune I: 0.19
+      |   -> Fortune II: 0.28
+      |   -> Fortune III: 0.38
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -49,6 +65,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.095
+      |   -> Fortune I: 0.19
+      |   -> Fortune II: 0.28
+      |   -> Fortune III: 0.38
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -59,6 +79,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.014
+      |   -> Fortune I: 0.029
+      |   -> Fortune II: 0.043
+      |   -> Fortune III: 0.058
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -69,6 +93,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.014
+      |   -> Fortune I: 0.029
+      |   -> Fortune II: 0.043
+      |   -> Fortune III: 0.058
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head
@@ -79,6 +107,10 @@ ali:loot_table
       |   -> Fortune I: 1 to 3
       |   -> Fortune II: 1 to 5
       |   -> Fortune III: 1 to 7
+      | Average: 0.014
+      |   -> Fortune I: 0.029
+      |   -> Fortune II: 0.043
+      |   -> Fortune III: 0.058
       | ----- Predicates -----
       | Breaker Equipment:
       |   -> Equipment Slot: Head

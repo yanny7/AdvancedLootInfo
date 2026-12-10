@@ -5,6 +5,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.common.NodeUtils;
@@ -37,15 +38,15 @@ public class AetherNodeUtils {
     }
 
     @NotNull
-    private static IDataNode countedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootCount chance, UnaryOperator<NumberExpr> count) {
+    private static IDataNode countedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootChance chance, UnaryOperator<NumberExpr> count) {
         if (!(original instanceof IItemNode node)) {
             return original;
         }
 
         NumberExpr counted = count.apply(node.getCount());
         List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
-        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, LootCount.of(counted), NodeUtils.getCountLimit(node.getItem()), node.getFunctions(), allConditions);
+        TooltipBuilder tooltip = TooltipUtils.getTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, new LootChance(chance.chance(), chance.perRoll(), null, null), LootCount.of(counted), node.getFunctions(), allConditions);
 
-        return new ItemNode(NodeUtils.toFloat(chance.value()), counted, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
+        return new ItemNode(NodeUtils.toFloat(chance.chance().value()), counted, node.getItem(), tooltip.build(), node.getFunctions(), allConditions);
     }
 }

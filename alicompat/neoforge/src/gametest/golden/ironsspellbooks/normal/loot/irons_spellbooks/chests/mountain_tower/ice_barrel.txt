@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 2
     ali:item irons_spellbooks:scroll x1
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0 to 0.75
@@ -31,8 +32,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 6 to 12
     ali:item minecraft:snowball x1-2
-      | Chance: 50%
+      | Chance: 99.56%
       | Count: 1 to 2
+      | Average: 6.75
     ali:item minecraft:ice x2-4
-      | Chance: 50%
+      | Chance: 99.56%
       | Count: 2 to 4
+      | Average: 13.5

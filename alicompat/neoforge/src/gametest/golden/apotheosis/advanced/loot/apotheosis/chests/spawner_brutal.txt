@@ -11,7 +11,13 @@ ali:loot_table
     |   -> Luck 4: 5 to 8
     ali:item minecraft:iron_ingot x2-5
       | Quality: 3
-      | Chance: 18.18%
+      | Chance: 72.18%
+      |   -> Bad Luck: 92.28%
+      |   -> Luck 1: 52.15%
+      |   -> Luck 2: 44.17%
+      |   -> Luck 3: 39.94%
+      |   -> Luck 4: 37.33%
+      | Chance per roll: 18.18%
       |   -> luck: max(0; 10 + floor(3 × luck)) ÷ (max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 38.89%
       |   -> Luck 1: 10.83%
@@ -19,9 +25,21 @@ ali:loot_table
       |   -> Luck 3: 7.6%
       |   -> Luck 4: 6.98%
       | Count: 2 to 5
+      | Average: 4.14
+      |   -> Bad Luck: 7.49
+      |   -> Luck 1: 2.46
+      |   -> Luck 2: 1.97
+      |   -> Luck 3: 1.73
+      |   -> Luck 4: 1.59
     ali:item minecraft:gold_ingot x3-6
       | Quality: 3
-      | Chance: 18.18%
+      | Chance: 72.18%
+      |   -> Bad Luck: 92.28%
+      |   -> Luck 1: 52.15%
+      |   -> Luck 2: 44.17%
+      |   -> Luck 3: 39.94%
+      |   -> Luck 4: 37.33%
+      | Chance per roll: 18.18%
       |   -> luck: max(0; 10 + floor(3 × luck)) ÷ (max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 38.89%
       |   -> Luck 1: 10.83%
@@ -29,9 +47,21 @@ ali:loot_table
       |   -> Luck 3: 7.6%
       |   -> Luck 4: 6.98%
       | Count: 3 to 6
+      | Average: 5.32
+      |   -> Bad Luck: 9.63
+      |   -> Luck 1: 3.17
+      |   -> Luck 2: 2.53
+      |   -> Luck 3: 2.22
+      |   -> Luck 4: 2.04
     ali:item minecraft:diamond x1-3
       | Quality: 5
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 35.95%
+      |   -> Luck 2: 37.52%
+      |   -> Luck 3: 38.26%
+      |   -> Luck 4: 38.69%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(5 × luck)) ÷ (max(0; 3 + floor(5 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 6.67%
@@ -39,9 +69,21 @@ ali:loot_table
       |   -> Luck 3: 7.2%
       |   -> Luck 4: 7.3%
       | Count: 1 to 3
+      | Average: 0.71
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.87
+      |   -> Luck 2: 0.91
+      |   -> Luck 3: 0.94
+      |   -> Luck 4: 0.95
     ali:item minecraft:emerald x1-3
       | Quality: 5
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 35.95%
+      |   -> Luck 2: 37.52%
+      |   -> Luck 3: 38.26%
+      |   -> Luck 4: 38.69%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(5 × luck)) ÷ (max(0; 3 + floor(5 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 6.67%
@@ -49,9 +91,21 @@ ali:loot_table
       |   -> Luck 3: 7.2%
       |   -> Luck 4: 7.3%
       | Count: 1 to 3
+      | Average: 0.71
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.87
+      |   -> Luck 2: 0.91
+      |   -> Luck 3: 0.94
+      |   -> Luck 4: 0.95
     ali:item minecraft:slime_ball x1-3
       | Quality: 3
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 28.23%
+      |   -> Luck 2: 27.57%
+      |   -> Luck 3: 27.26%
+      |   -> Luck 4: 27.07%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(3 × luck)) ÷ (max(0; 3 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 5%
@@ -59,9 +113,21 @@ ali:loot_table
       |   -> Luck 3: 4.8%
       |   -> Luck 4: 4.76%
       | Count: 1 to 3
+      | Average: 0.71
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.65
+      |   -> Luck 2: 0.63
+      |   -> Luck 3: 0.62
+      |   -> Luck 4: 0.62
     ali:item minecraft:bucket x1
       | Quality: 2
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 26.83%
+      |   -> Luck 1: 24.08%
+      |   -> Luck 2: 22.1%
+      |   -> Luck 3: 21.14%
+      |   -> Luck 4: 20.57%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(2 × luck)) ÷ (max(0; 3 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 5.56%
       |   -> Luck 1: 4.17%
@@ -69,9 +135,21 @@ ali:loot_table
       |   -> Luck 3: 3.6%
       |   -> Luck 4: 3.49%
       | Count: 1
+      | Average: 0.35
+      |   -> Bad Luck: 0.31
+      |   -> Luck 1: 0.27
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.23
+      |   -> Luck 4: 0.23
     ali:item minecraft:anvil x1
       | Quality: 5
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 35.95%
+      |   -> Luck 2: 37.52%
+      |   -> Luck 3: 38.26%
+      |   -> Luck 4: 38.69%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(5 × luck)) ÷ (max(0; 3 + floor(5 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 6.67%
@@ -79,9 +157,21 @@ ali:loot_table
       |   -> Luck 3: 7.2%
       |   -> Luck 4: 7.3%
       | Count: 1
+      | Average: 0.35
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.43
+      |   -> Luck 2: 0.46
+      |   -> Luck 3: 0.47
+      |   -> Luck 4: 0.47
     ali:item minecraft:enchanting_table x1
       | Quality: 5
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 35.95%
+      |   -> Luck 2: 37.52%
+      |   -> Luck 3: 38.26%
+      |   -> Luck 4: 38.69%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(5 × luck)) ÷ (max(0; 3 + floor(5 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 6.67%
@@ -89,9 +179,21 @@ ali:loot_table
       |   -> Luck 3: 7.2%
       |   -> Luck 4: 7.3%
       | Count: 1
+      | Average: 0.35
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.43
+      |   -> Luck 2: 0.46
+      |   -> Luck 3: 0.47
+      |   -> Luck 4: 0.47
     ali:item minecraft:iron_block x1
       | Quality: 2
-      | Chance: 5.45%
+      | Chance: 30.41%
+      |   -> Bad Luck: 26.83%
+      |   -> Luck 1: 24.08%
+      |   -> Luck 2: 22.1%
+      |   -> Luck 3: 21.14%
+      |   -> Luck 4: 20.57%
+      | Chance per roll: 5.45%
       |   -> luck: max(0; 3 + floor(2 × luck)) ÷ (max(0; 3 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 5.56%
       |   -> Luck 1: 4.17%
@@ -99,8 +201,20 @@ ali:loot_table
       |   -> Luck 3: 3.6%
       |   -> Luck 4: 3.49%
       | Count: 1
+      | Average: 0.35
+      |   -> Bad Luck: 0.31
+      |   -> Luck 1: 0.27
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.23
+      |   -> Luck 4: 0.23
     ali:item minecraft:tnt x1-4
-      | Chance: 3.64%
+      | Chance: 21.33%
+      |   -> Bad Luck: 47.23%
+      |   -> Luck 1: 10.33%
+      |   -> Luck 2: 6.81%
+      |   -> Luck 3: 5.08%
+      |   -> Luck 4: 4.05%
+      | Chance per roll: 3.64%
       |   -> luck: 2 ÷ (2 + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 11.11%
       |   -> Luck 1: 1.67%
@@ -108,9 +222,21 @@ ali:loot_table
       |   -> Luck 3: 0.8%
       |   -> Luck 4: 0.63%
       | Count: 1 to 4
+      | Average: 0.59
+      |   -> Bad Luck: 1.53
+      |   -> Luck 1: 0.27
+      |   -> Luck 2: 0.18
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.1
     ali:item minecraft:enchanted_book x1
       | Quality: 5
-      | Chance: 3.64%
+      | Chance: 21.33%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 32.19%
+      |   -> Luck 2: 35.15%
+      |   -> Luck 3: 36.53%
+      |   -> Luck 4: 37.33%
+      | Chance per roll: 3.64%
       |   -> luck: max(0; 2 + floor(5 × luck)) ÷ (max(0; 2 + floor(5 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 5.83%
@@ -118,6 +244,12 @@ ali:loot_table
       |   -> Luck 3: 6.8%
       |   -> Luck 4: 6.98%
       | Count: 1
+      | Average: 0.24
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.38
+      |   -> Luck 2: 0.42
+      |   -> Luck 3: 0.44
+      |   -> Luck 4: 0.45
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -125,7 +257,13 @@ ali:loot_table
       |   -> Only Compatible: True
     ali:item minecraft:skeleton_skull x1
       | Quality: 2
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 15.14%
+      |   -> Luck 2: 16.27%
+      |   -> Luck 3: 16.81%
+      |   -> Luck 4: 17.13%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 2.5%
@@ -133,9 +271,21 @@ ali:loot_table
       |   -> Luck 3: 2.8%
       |   -> Luck 4: 2.86%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.16
+      |   -> Luck 2: 0.18
+      |   -> Luck 3: 0.18
+      |   -> Luck 4: 0.19
     ali:item minecraft:wither_skeleton_skull x1
       | Quality: 2
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 15.14%
+      |   -> Luck 2: 16.27%
+      |   -> Luck 3: 16.81%
+      |   -> Luck 4: 17.13%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 2.5%
@@ -143,9 +293,21 @@ ali:loot_table
       |   -> Luck 3: 2.8%
       |   -> Luck 4: 2.86%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.16
+      |   -> Luck 2: 0.18
+      |   -> Luck 3: 0.18
+      |   -> Luck 4: 0.19
     ali:item minecraft:creeper_head x1
       | Quality: 2
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 15.14%
+      |   -> Luck 2: 16.27%
+      |   -> Luck 3: 16.81%
+      |   -> Luck 4: 17.13%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 2.5%
@@ -153,9 +315,21 @@ ali:loot_table
       |   -> Luck 3: 2.8%
       |   -> Luck 4: 2.86%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.16
+      |   -> Luck 2: 0.18
+      |   -> Luck 3: 0.18
+      |   -> Luck 4: 0.19
     ali:item minecraft:zombie_head x1
       | Quality: 2
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 15.14%
+      |   -> Luck 2: 16.27%
+      |   -> Luck 3: 16.81%
+      |   -> Luck 4: 17.13%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 2.5%
@@ -163,9 +337,21 @@ ali:loot_table
       |   -> Luck 3: 2.8%
       |   -> Luck 4: 2.86%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.16
+      |   -> Luck 2: 0.18
+      |   -> Luck 3: 0.18
+      |   -> Luck 4: 0.19
     ali:item minecraft:player_head x1
       | Quality: 2
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 15.14%
+      |   -> Luck 2: 16.27%
+      |   -> Luck 3: 16.81%
+      |   -> Luck 4: 17.13%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 2.5%
@@ -173,9 +359,21 @@ ali:loot_table
       |   -> Luck 3: 2.8%
       |   -> Luck 4: 2.86%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.16
+      |   -> Luck 2: 0.18
+      |   -> Luck 3: 0.18
+      |   -> Luck 4: 0.19
     ali:item minecraft:golden_apple x1
       | Quality: 3
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 19.72%
+      |   -> Luck 2: 22.1%
+      |   -> Luck 3: 23.23%
+      |   -> Luck 4: 23.88%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(3 × luck)) ÷ (max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 3.33%
@@ -183,9 +381,21 @@ ali:loot_table
       |   -> Luck 3: 4%
       |   -> Luck 4: 4.13%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.27
     ali:item minecraft:name_tag x1
       | Quality: 3
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 19.72%
+      |   -> Luck 2: 22.1%
+      |   -> Luck 3: 23.23%
+      |   -> Luck 4: 23.88%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(3 × luck)) ÷ (max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 3.33%
@@ -193,9 +403,21 @@ ali:loot_table
       |   -> Luck 3: 4%
       |   -> Luck 4: 4.13%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.27
     ali:item minecraft:lead x1
       | Quality: 3
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 19.72%
+      |   -> Luck 2: 22.1%
+      |   -> Luck 3: 23.23%
+      |   -> Luck 4: 23.88%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(3 × luck)) ÷ (max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 3.33%
@@ -203,9 +425,21 @@ ali:loot_table
       |   -> Luck 3: 4%
       |   -> Luck 4: 4.13%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.27
     ali:item minecraft:saddle x1
       | Quality: 3
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 19.72%
+      |   -> Luck 2: 22.1%
+      |   -> Luck 3: 23.23%
+      |   -> Luck 4: 23.88%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(3 × luck)) ÷ (max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(5 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 3.33%
@@ -213,9 +447,21 @@ ali:loot_table
       |   -> Luck 3: 4%
       |   -> Luck 4: 4.13%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.25
+      |   -> Luck 3: 0.26
+      |   -> Luck 4: 0.27
     ali:item minecraft:diamond_horse_armor x1
       | Quality: 5
-      | Chance: 1.82%
+      | Chance: 11.22%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 28.23%
+      |   -> Luck 2: 32.71%
+      |   -> Luck 3: 34.77%
+      |   -> Luck 4: 35.95%
+      | Chance per roll: 1.82%
       |   -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + max(0; 1 + floor(2 × luck)) + 2 + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 10 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 1 + floor(3 × luck)) + max(0; 3 + floor(3 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(5 × luck)) + max(0; 3 + floor(2 × luck)) + max(0; 2 + floor(5 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 5%
@@ -223,6 +469,12 @@ ali:loot_table
       |   -> Luck 3: 6.4%
       |   -> Luck 4: 6.67%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.33
+      |   -> Luck 2: 0.39
+      |   -> Luck 3: 0.42
+      |   -> Luck 4: 0.43
   ali:empty
     | Chance: 30%
     | Count: 1

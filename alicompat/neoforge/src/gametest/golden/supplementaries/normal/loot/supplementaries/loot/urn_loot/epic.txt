@@ -9,24 +9,40 @@ ali:loot_table
       |     -> Data Conditions
       |   -> otherwise 20%
       | Count: 10 to 64
+      | Average:
+      |   -> 6.17
+      |     -> Data Conditions
+      |   -> otherwise 7.4
     ali:item minecraft:diamond x5-8
       | Chance:
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
       | Count: 5 to 8
+      | Average:
+      |   -> 1.08
+      |     -> Data Conditions
+      |   -> otherwise 1.3
     ali:item minecraft:ender_pearl x1-4
       | Chance:
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
       | Count: 1 to 4
+      | Average:
+      |   -> 0.42
+      |     -> Data Conditions
+      |   -> otherwise 0.5
     ali:item minecraft:slime_ball x4-12
       | Chance:
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
       | Count: 4 to 12
+      | Average:
+      |   -> 1.33
+      |     -> Data Conditions
+      |   -> otherwise 1.6
     ali:item supplementaries:bomb_blue x1
       | Chance: 16.67%
       | Count: 1

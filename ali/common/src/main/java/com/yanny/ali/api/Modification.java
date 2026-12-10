@@ -27,6 +27,6 @@ public sealed interface Modification permits Modification.Add, Modification.Remo
 
     interface Factory {
         @Nullable
-        IDataNode create(IDataNode original, LootCount chance);
+        IDataNode create(IDataNode original, LootChance chance);
     }
 }

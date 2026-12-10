@@ -47,11 +47,12 @@ public class ReplaceLootModifierAccessor extends BaseAccessor<ReplaceLootModifie
             LootModel reference = NodeUtils.getReferenceModel(utils, lootTable, Prob.ALWAYS, NumberExpr.constant(1), List.of(), c, (tableChance, node) -> {
                 TooltipNode tooltip = TooltipBuilder.array((b) -> {
                     b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
-                    b.add(TooltipUtils.getChanceTooltip(tableChance));
+                    b.add(TooltipUtils.getChanceTooltip(tableChance.chance()));
+                    b.add(TooltipUtils.getPerRollTooltip(tableChance));
                     b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, c));
                 }).build();
 
-                return new ReferenceNode(List.of(node), NodeUtils.toFloat(tableChance.value()), tooltip);
+                return new ReferenceNode(List.of(node), NodeUtils.toFloat(tableChance.chance().value()), tooltip);
             });
             LootModel.Table table = new LootModel.Table(List.of(new LootModel.Pool(Prob.ALWAYS, List.of(reference), List::getFirst)), List::getFirst);
 

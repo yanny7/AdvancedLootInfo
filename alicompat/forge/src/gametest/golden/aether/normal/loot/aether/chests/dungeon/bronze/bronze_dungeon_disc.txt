@@ -13,17 +13,22 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 10
     ali:item aether:ambrosium_shard x3-8
-      | Chance: 26.67%
+      | Chance: 83.06%
       | Count: 3 to 8
+      | Average: 9.53
     ali:item aether:ambrosium_torch x2-16
-      | Chance: 26.67%
+      | Chance: 83.06%
       | Count: 2 to 16
+      | Average: 15.6
     ali:item minecraft:flint x1-3
-      | Chance: 20%
+      | Chance: 73.37%
       | Count: 1 to 3
+      | Average: 2.6
     ali:item aether:zanite_gemstone x1
-      | Chance: 13.33%
+      | Chance: 58.4%
       | Count: 1
+      | Average: 0.87
     ali:item aether:skyroot_pickaxe x1 {Damage:0}
-      | Chance: 13.33%
+      | Chance: 58.4%
       | Count: 1
+      | Average: 0.87

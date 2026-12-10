@@ -66,9 +66,11 @@ ali:loot_table
     ali:item minecraft:fire_charge x1-3
       | Chance: 20%
       | Count: 1 to 3
+      | Average: 0.4
     ali:item minecraft:wind_charge x1-3
       | Chance: 20%
       | Count: 1 to 3
+      | Average: 0.4
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

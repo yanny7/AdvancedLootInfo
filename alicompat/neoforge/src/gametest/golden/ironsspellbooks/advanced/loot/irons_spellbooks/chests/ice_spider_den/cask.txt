@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:honey_bottle x1-4
       | Count: max(0; U[1; 4])
+      | Average: 2.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -14,6 +15,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:glass_bottle x4-10
       | Count: max(0; U[4; 10])
+      | Average: 7
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 10
@@ -23,6 +25,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:sweet_berries x5-16
       | Count: max(0; U[5; 16])
+      | Average: 10.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 16
@@ -32,6 +35,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:ice x15-25
       | Count: max(0; U[15; 25])
+      | Average: 20
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 15 to 25

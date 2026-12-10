@@ -14,5 +14,6 @@ ali:loot_table
         |     -> Level: ≥ 1
       ali:item deeperdarker:grime_ball x2-4
         | Count: 2 to 4
+        | Average: 3
         | ----- Modifiers -----
         | Explosion Decay

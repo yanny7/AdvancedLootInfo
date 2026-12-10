@@ -14,6 +14,7 @@ import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.ILootModifier;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.ListNode;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.lootjs.AbstractLootModifier;
@@ -56,7 +57,7 @@ import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
 import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 
 public class LootModifierTest {
-    private static final LootCount CERTAIN = LootCount.of(NumberExpr.constant(1));
+    private static final LootChance CERTAIN = LootChance.of(LootCount.of(NumberExpr.constant(1)));
 
     @Test
     public void testUnknownActionIsSkipped() {
@@ -144,6 +145,7 @@ public class LootModifierTest {
         assertTooltip(node(modifications, 0).getTooltip(), List.of(
                 "Chance: 25%",
                 "Count: 3",
+                "Average: 0.75",
                 "----- Predicates -----",
                 "Random Chance:",
                 "  -> Chance: 0.25",

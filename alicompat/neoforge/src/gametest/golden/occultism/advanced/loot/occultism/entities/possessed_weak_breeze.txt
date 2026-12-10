@@ -10,6 +10,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item minecraft:ominous_bottle x1-2
       | Count: max(0; U[1; 2])
+      | Average: 1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

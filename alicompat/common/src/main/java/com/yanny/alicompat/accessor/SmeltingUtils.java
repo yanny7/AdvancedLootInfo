@@ -4,7 +4,7 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IItemNode;
 import com.yanny.ali.api.IServerUtils;
-import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.Modification;
 import com.yanny.ali.plugin.common.NodeUtils;
 import net.minecraft.server.level.ServerLevel;
@@ -59,7 +59,7 @@ public class SmeltingUtils {
     }
 
     @NotNull
-    private static IDataNode smeltedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootCount chance) {
+    private static IDataNode smeltedNode(IServerUtils utils, List<LootItemCondition> conditions, IDataNode original, LootChance chance) {
         if (!(original instanceof IItemNode node)) {
             return original;
         }

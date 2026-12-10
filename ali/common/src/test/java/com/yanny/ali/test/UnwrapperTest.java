@@ -84,18 +84,18 @@ public class UnwrapperTest {
     public void testFunctionSequenceCount() {
         LootItemFunction sequence = SequenceFunction.of(List.of(SetItemCountFunction.setCount(ConstantValue.exactly(10)).build()));
 
-        assertTooltip(getCountTooltip(getCount(UTILS, List.of(sequence)), null).build(), List.of("Count: 10"));
+        assertTooltip(getCountTooltip(getCount(UTILS, List.of(sequence))).build(), List.of("Count: 10"));
     }
 
     @Test
     public void testFunctionReferenceCount() {
         IServerUtils utils = resolvingUtils();
 
-        assertTooltip(getCountTooltip(getCount(utils, List.of(FunctionReference.functionReference(MODIFIER).build())), null).build(), List.of("Count: 10"));
+        assertTooltip(getCountTooltip(getCount(utils, List.of(FunctionReference.functionReference(MODIFIER).build()))).build(), List.of("Count: 10"));
         assertTooltip(getCountTooltip(getCount(utils, List.of(
                 FunctionReference.functionReference(MODIFIER).when(LootItemRandomChanceCondition.randomChance(0.5f)).build()
-        )), null).build(), List.of("Count: 1"));
-        assertTooltip(getCountTooltip(getCount(utils, List.of(FunctionReference.functionReference(MISSING_MODIFIER).build())), null).build(), List.of("Count: 1"));
+        ))).build(), List.of("Count: 1"));
+        assertTooltip(getCountTooltip(getCount(utils, List.of(FunctionReference.functionReference(MISSING_MODIFIER).build()))).build(), List.of("Count: 1"));
     }
 
     @Test

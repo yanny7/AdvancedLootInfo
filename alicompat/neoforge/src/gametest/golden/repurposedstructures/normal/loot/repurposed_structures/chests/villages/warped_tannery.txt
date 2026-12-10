@@ -4,35 +4,45 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:nether_wart x1-4
-      | Chance: 19.23%
+      | Chance: 67.01%
       | Count: 1 to 4
+      | Average: 2.64
     ali:item minecraft:leather x2-6
-      | Chance: 11.54%
+      | Chance: 47.93%
       | Count: 2 to 6
+      | Average: 2.54
     ali:item minecraft:porkchop x1-4
-      | Chance: 11.54%
+      | Chance: 47.93%
       | Count: 1 to 4
+      | Average: 1.59
     ali:item minecraft:cooked_porkchop x1-4
-      | Chance: 11.54%
+      | Chance: 47.93%
       | Count: 1 to 4
+      | Average: 1.59
     ali:item minecraft:saddle x1
-      | Chance: 11.54%
+      | Chance: 47.93%
       | Count: 1
+      | Average: 0.63
     ali:item minecraft:leather_chestplate x1
-      | Chance: 7.69%
+      | Chance: 35.01%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:leather_boots x1
-      | Chance: 7.69%
+      | Chance: 35.01%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:leather_helmet x1
-      | Chance: 7.69%
+      | Chance: 35.01%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:leather_leggings x1
-      | Chance: 7.69%
+      | Chance: 35.01%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:gold_ingot x1-4
-      | Chance: 3.85%
+      | Chance: 19.22%
       | Count: 1 to 4
+      | Average: 0.53
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -42,26 +52,34 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 5
         ali:item minecraft:bread x1-4
-          | Chance: 31.25%
+          | Chance: 62.76%
           | Count: 1 to 4
+          | Average: 2.34
         ali:item minecraft:leather_chestplate x1
-          | Chance: 12.5%
+          | Chance: 31.81%
           | Count: 1
+          | Average: 0.38
         ali:item minecraft:leather_boots x1
-          | Chance: 12.5%
+          | Chance: 31.81%
           | Count: 1
+          | Average: 0.38
         ali:item minecraft:leather_helmet x1
-          | Chance: 12.5%
+          | Chance: 31.81%
           | Count: 1
+          | Average: 0.38
         ali:item minecraft:leather_leggings x1
-          | Chance: 12.5%
+          | Chance: 31.81%
           | Count: 1
+          | Average: 0.38
         ali:item minecraft:leather x1-3
-          | Chance: 6.25%
+          | Chance: 17.26%
           | Count: 1 to 3
+          | Average: 0.38
         ali:item minecraft:saddle x1
-          | Chance: 6.25%
+          | Chance: 17.26%
           | Count: 1
+          | Average: 0.19
         ali:item minecraft:emerald x1-4
-          | Chance: 6.25%
+          | Chance: 17.26%
           | Count: 1 to 4
+          | Average: 0.47

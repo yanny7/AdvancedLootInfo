@@ -13,11 +13,13 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:iron_ingot x1
-      | Chance: 70%
+      | Chance: 86.1%
       | Count: 1
+      | Average: 1.4
     ali:item minecraft:gold_ingot x1
-      | Chance: 30%
+      | Chance: 48.9%
       | Count: 1
+      | Average: 0.6
   ali:alternatives
     | Selects only first successful entry
     ali:item minecraft:apple x1

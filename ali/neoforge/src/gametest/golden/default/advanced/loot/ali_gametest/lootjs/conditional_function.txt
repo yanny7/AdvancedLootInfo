@@ -21,6 +21,7 @@ ali:loot_table
       ali:item minecraft:arrow x2-4
         | Chance: 50%
         | Count: max(0; U[2; 4])
+        | Average: 1.5
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 2 to 4
@@ -28,6 +29,7 @@ ali:loot_table
   ali:item minecraft:emerald x3
     | Chance: 50%
     | Count: 3
+    | Average: 1.5
     | ----- Predicates -----
     | Random Chance:
     |   -> Chance: 0.5

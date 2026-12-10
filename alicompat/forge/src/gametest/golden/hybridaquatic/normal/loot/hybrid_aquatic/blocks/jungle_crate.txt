@@ -33,24 +33,28 @@ ali:loot_table
             ali:item minecraft:iron_ingot x3-9
               | Chance: 11.11%
               | Count: 3 to 9
+              | Average: 0.67
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
             ali:item minecraft:gold_ingot x3-9
               | Chance: 11.11%
               | Count: 3 to 9
+              | Average: 0.67
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
             ali:item minecraft:diamond x1-3
               | Chance: 11.11%
               | Count: 1 to 3
+              | Average: 0.22
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
             ali:item minecraft:emerald x1-3
               | Chance: 11.11%
               | Count: 1 to 3
+              | Average: 0.22
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -63,6 +67,7 @@ ali:loot_table
             ali:item minecraft:coast_armor_trim_smithing_template x1-4
               | Chance: 11.11%
               | Count: 1 to 4
+              | Average: 0.28
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -72,6 +77,7 @@ ali:loot_table
             ali:item hybrid_aquatic:driftwood_log x16-32
               | Chance: 50%
               | Count: 16 to 32
+              | Average: 12
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -126,24 +132,28 @@ ali:loot_table
             ali:item minecraft:jungle_log x8-32
               | Chance: 25%
               | Count: 8 to 32
+              | Average: 5
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
             ali:item minecraft:jungle_sapling x1-4
               | Chance: 25%
               | Count: 1 to 4
+              | Average: 0.63
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
             ali:item minecraft:melon x3-9
               | Chance: 25%
               | Count: 3 to 9
+              | Average: 1.5
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
             ali:item minecraft:cocoa_beans x3-9
               | Chance: 25%
               | Count: 3 to 9
+              | Average: 1.5
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
