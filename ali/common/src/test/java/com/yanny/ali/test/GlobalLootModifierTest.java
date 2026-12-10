@@ -601,7 +601,7 @@ public class GlobalLootModifierTest {
             return List.of();
         });
 
-        modifier.getOperations(page, modifier.test(page));
+        modifier.getModifications(page, modifier.test(page));
         return retained;
     }
 

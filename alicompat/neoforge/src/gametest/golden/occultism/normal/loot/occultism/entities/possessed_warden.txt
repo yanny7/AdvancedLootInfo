@@ -5,6 +5,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item minecraft:echo_shard x6-9
       | Count: 6 to 9
+      | Average: 7.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

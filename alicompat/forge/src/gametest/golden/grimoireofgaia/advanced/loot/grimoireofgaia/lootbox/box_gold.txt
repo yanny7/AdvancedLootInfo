@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:gold_ingot x1-9
       | Count: max(0; U[1; 9])
+      | Average: 5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 9

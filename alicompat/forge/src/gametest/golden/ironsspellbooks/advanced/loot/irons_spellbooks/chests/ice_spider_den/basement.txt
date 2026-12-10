@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 25%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -96,7 +97,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 0 to 2
     ali:item irons_spellbooks:ice_venom_vial x1
+      | Chance: 66.67%
+      | Chance per roll: 100%
       | Count: 1
+      | Average: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -110,34 +114,43 @@ ali:loot_table
     | Selects random entry
     | Rolls: 6 to 12
     ali:item minecraft:snowball x1-2
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 2])
+      | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:ice x2-4
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: max(0; U[2; 4])
+      | Average: 6.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:cobweb x2-4
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: max(0; U[2; 4])
+      | Average: 6.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item irons_spellbooks:frozen_bone x1
-      | Chance: 25%
+      | Chance: 91.19%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 2.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x10-30
       | Count: max(0; U[10; 30])
+      | Average: 20
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 30
@@ -147,14 +160,19 @@ ali:loot_table
     | Rolls: 5
     ali:empty
       | Drops nothing
-      | Chance: 61.54%
+      | Chance: 99.16%
+      | Chance per roll: 61.54%
     ali:item minecraft:emerald x2-3
-      | Chance: 30.77%
+      | Chance: 84.1%
+      | Chance per roll: 30.77%
       | Count: max(0; U[2; 3])
+      | Average: 3.85
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:diamond x1
-      | Chance: 7.69%
+      | Chance: 32.98%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.38

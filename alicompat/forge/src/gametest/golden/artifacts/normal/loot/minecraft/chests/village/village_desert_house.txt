@@ -4,29 +4,37 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:cactus x1-4
-      | Chance: 27.78%
+      | Chance: 80.6%
       | Count: 1 to 4
+      | Average: 3.82
     ali:item minecraft:wheat x1-7
-      | Chance: 27.78%
+      | Chance: 80.6%
       | Count: 1 to 7
+      | Average: 6.11
     ali:item minecraft:bread x1-4
-      | Chance: 27.78%
+      | Chance: 80.6%
       | Count: 1 to 4
+      | Average: 3.82
     ali:item minecraft:dead_bush x1-3
-      | Chance: 5.56%
+      | Chance: 26.63%
       | Count: 1 to 3
+      | Average: 0.61
     ali:item minecraft:clay_ball x1
-      | Chance: 2.78%
+      | Chance: 14.25%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:green_dye x1
-      | Chance: 2.78%
+      | Chance: 14.25%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:book x1
-      | Chance: 2.78%
+      | Chance: 14.25%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:emerald x1-3
-      | Chance: 2.78%
+      | Chance: 14.25%
       | Count: 1 to 3
+      | Average: 0.31
   ali:reference
     | Selects all entries
     ali:loot_table

@@ -4,26 +4,33 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 5
     ali:item minecraft:wheat_seeds x1-3
-      | Chance: 27.27%
+      | Chance: 57.52%
       | Count: 1 to 3
+      | Average: 1.64
     ali:item minecraft:cod x1-3
-      | Chance: 18.18%
+      | Chance: 43%
       | Count: 1 to 3
+      | Average: 1.09
     ali:item minecraft:coal x1-3
-      | Chance: 18.18%
+      | Chance: 43%
       | Count: 1 to 3
+      | Average: 1.09
     ali:item minecraft:emerald x1
-      | Chance: 9.09%
+      | Chance: 24.18%
       | Count: 1
+      | Average: 0.27
     ali:item minecraft:salmon x1-3
-      | Chance: 9.09%
+      | Chance: 24.18%
       | Count: 1 to 3
+      | Average: 0.55
     ali:item minecraft:water_bucket x1
-      | Chance: 9.09%
+      | Chance: 24.18%
       | Count: 1
+      | Average: 0.27
     ali:item minecraft:barrel x1-3
-      | Chance: 9.09%
+      | Chance: 24.18%
       | Count: 1 to 3
+      | Average: 0.55
   ali:item relics:arrow_quiver x1
     | Chance: 2.5%
     | Count: 1

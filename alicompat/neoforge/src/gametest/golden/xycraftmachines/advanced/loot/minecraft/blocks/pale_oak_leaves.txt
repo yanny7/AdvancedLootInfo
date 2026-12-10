@@ -24,6 +24,13 @@ ali:loot_table
           |           -> Enchantment: Silk Touch
           |           -> Level: ≥ 1
         ali:item minecraft:pale_oak_leaves x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Components:
+          |         -> Expected Components:
+          |           -> xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Any Of:
@@ -61,6 +68,11 @@ ali:loot_table
       |   -> Fortune II: 2.5%
       |   -> Fortune III: 3.33%
       | Count: max(0; U[1; 2])
+      | Average: 0.03
+      |   -> Fortune LVL: 1.5 × [0.02; 0.022; 0.025; 0.033; 0.1][min(LVL; 4)]
+      |   -> Fortune I: 0.033
+      |   -> Fortune II: 0.038
+      |   -> Fortune III: 0.05
       | ----- Predicates -----
       | Inverted:
       |   -> Any Of:

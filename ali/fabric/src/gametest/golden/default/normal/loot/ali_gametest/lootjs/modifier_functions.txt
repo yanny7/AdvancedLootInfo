@@ -5,11 +5,13 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:arrow x2-4
       | Count: 2 to 4
+      | Average: 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:iron_ingot x2-4
       | Count: 2 to 4
+      | Average: 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

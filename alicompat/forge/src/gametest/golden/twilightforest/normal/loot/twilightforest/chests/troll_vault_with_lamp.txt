@@ -11,23 +11,28 @@ ali:loot_table
           | Selects random entry
           | Rolls: 4
           ali:item minecraft:coal x1-16
-            | Chance: 33.33%
+            | Chance: 80.25%
             | Count: 1 to 16
+            | Average: 11.33
           ali:item twilightforest:torchberries x1-16
-            | Chance: 33.33%
+            | Chance: 80.25%
             | Count: 1 to 16
+            | Average: 11.33
           ali:item minecraft:emerald x1-6
-            | Chance: 33.33%
+            | Chance: 80.25%
             | Count: 1 to 6
+            | Average: 4.67
         ali:loot_pool
           | Selects random entry
           | Rolls: 2
           ali:item twilightforest:trollsteinn x1-6
-            | Chance: 50%
+            | Chance: 75%
             | Count: 1 to 6
+            | Average: 3.5
           ali:item minecraft:obsidian x1-6
-            | Chance: 50%
+            | Chance: 75%
             | Count: 1 to 6
+            | Average: 3.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

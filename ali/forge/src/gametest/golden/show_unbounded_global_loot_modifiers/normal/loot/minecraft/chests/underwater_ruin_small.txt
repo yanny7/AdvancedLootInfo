@@ -4,20 +4,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 8
     ali:item minecraft:coal x1-4
-      | Chance: 35.71%
+      | Chance: 84.22%
       | Count: 1 to 4
+      | Average: 4.46
     ali:item minecraft:wheat x2-3
-      | Chance: 35.71%
+      | Chance: 84.22%
       | Count: 2 to 3
+      | Average: 4.46
     ali:item minecraft:rotten_flesh x1
-      | Chance: 17.86%
+      | Chance: 59.64%
       | Count: 1
+      | Average: 0.89
     ali:item minecraft:stone_axe x1
-      | Chance: 7.14%
+      | Chance: 30.2%
       | Count: 1
+      | Average: 0.36
     ali:item minecraft:emerald x1
-      | Chance: 3.57%
+      | Chance: 16.41%
       | Count: 1
+      | Average: 0.18
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

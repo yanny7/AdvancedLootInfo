@@ -4,43 +4,54 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 5
     ali:item the_bumblezone:bee_bread x2-6
-      | Chance: 19.05%
+      | Chance: 56.41%
       | Count: 2 to 6
+      | Average: 3.05
     ali:item minecraft:honeycomb x2-6
-      | Chance: 19.05%
+      | Chance: 56.41%
       | Count: 2 to 6
+      | Average: 3.05
     ali:item the_bumblezone:honey_crystal_shards x2-5
-      | Chance: 14.29%
+      | Chance: 45.59%
       | Count: 2 to 5
+      | Average: 2
     ali:item the_bumblezone:pollen_puff x3-6
-      | Chance: 9.52%
+      | Chance: 32.77%
       | Count: 3 to 6
+      | Average: 1.71
     ali:item the_bumblezone:sticky_honey_residue x2-6
-      | Chance: 9.52%
+      | Chance: 32.77%
       | Count: 2 to 6
+      | Average: 1.52
     ali:item the_bumblezone:honey_web x2-6
-      | Chance: 9.52%
+      | Chance: 32.77%
       | Count: 2 to 6
+      | Average: 1.52
     ali:item the_bumblezone:filled_porous_honeycomb_block x1-3
-      | Chance: 4.76%
+      | Chance: 17.66%
       | Count: 1 to 3
+      | Average: 0.38
     ali:item the_bumblezone:honeycomb_brood_block x1-3
-      | Chance: 4.76%
+      | Chance: 17.66%
       | Count: 1 to 3
+      | Average: 0.38
     ali:item the_bumblezone:bee_stinger x1-3
-      | Chance: 4.76%
+      | Chance: 17.66%
       | Count: 1 to 3
+      | Average: 0.38
     ali:reference
       | Selects all entries
-      | Chance: 4.76%
+      | Chance: 17.66%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item #minecraft:flowers x1
-            | Chance: 4.76%
+            | Chance: 17.66%
+            | Chance per item: 0.79%
             | Count: 1
+            | Average: 0.19
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
@@ -48,32 +59,41 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:honey_bottle x1-6
-      | Chance: 19.35%
+      | Chance: 41.26%
       | Count: 1 to 6
+      | Average: 1.69
     ali:item the_bumblezone:honey_crystal x1-6
-      | Chance: 16.13%
+      | Chance: 35.33%
       | Count: 1 to 6
+      | Average: 1.41
     ali:item minecraft:honey_block x1-3
-      | Chance: 12.9%
+      | Chance: 29.04%
       | Count: 1 to 3
+      | Average: 0.65
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0}
-      | Chance: 12.9%
+      | Chance: 29.04%
       | Count: 1
+      | Average: 0.32
     ali:item the_bumblezone:stinger_spear x1 {Damage:0}
-      | Chance: 12.9%
+      | Chance: 29.04%
       | Count: 1
+      | Average: 0.32
     ali:item minecraft:orange_candle x1-2
-      | Chance: 12.9%
+      | Chance: 29.04%
       | Count: 1 to 2
+      | Average: 0.48
     ali:item minecraft:candle x1-2
-      | Chance: 6.45%
+      | Chance: 15.31%
       | Count: 1 to 2
+      | Average: 0.24
     ali:item minecraft:yellow_candle x1-2
-      | Chance: 3.23%
+      | Chance: 7.86%
       | Count: 1 to 2
+      | Average: 0.12
     ali:item minecraft:pink_candle x1-2
-      | Chance: 3.23%
+      | Chance: 7.86%
       | Count: 1 to 2
+      | Average: 0.12
   ali:loot_pool
     | Selects random entry
     | Rolls: 0
@@ -82,109 +102,202 @@ ali:loot_table
     |   -> Luck 2: 2
     |   -> Luck 3: 3
     |   -> Luck 4: 4
-    ali:empty
-      | Drops nothing
-      | Chance: 43.48%
-    ali:item the_bumblezone:honey_crystal_shards x1
-      | Chance: 21.74%
-      | Count: 1
-    ali:item the_bumblezone:honey_crystal x1
-      | Chance: 13.04%
-      | Count: 1
     ali:item the_bumblezone:stinger_spear x1 {Damage:0}
-      | Chance: 4.35%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 4.35%
+      |   -> Luck 2: 8.51%
+      |   -> Luck 3: 12.48%
+      |   -> Luck 4: 16.29%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.087
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.17
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
-      | Chance: 4.35%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 4.35%
+      |   -> Luck 2: 8.51%
+      |   -> Luck 3: 12.48%
+      |   -> Luck 4: 16.29%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.087
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.17
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_leggings x1 {Damage:0,display:{color:16701501}}
-      | Chance: 4.35%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 4.35%
+      |   -> Luck 2: 8.51%
+      |   -> Luck 3: 12.48%
+      |   -> Luck 4: 16.29%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.087
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.17
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_chestplate x1 {Damage:0,display:{color:16701501}}
-      | Chance: 4.35%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 4.35%
+      |   -> Luck 2: 8.51%
+      |   -> Luck 3: 12.48%
+      |   -> Luck 4: 16.29%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.087
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.17
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_helmet x1 {Damage:0,display:{color:16701501}}
-      | Chance: 4.35%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 4.35%
+      |   -> Luck 2: 8.51%
+      |   -> Luck 3: 12.48%
+      |   -> Luck 4: 16.29%
       | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.087
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.17
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
+    ali:item the_bumblezone:honey_crystal x1
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 13.04%
+      |   -> Luck 2: 24.39%
+      |   -> Luck 3: 34.25%
+      |   -> Luck 4: 42.82%
+      | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.13
+      |   -> Luck 2: 0.26
+      |   -> Luck 3: 0.39
+      |   -> Luck 4: 0.52
+    ali:item the_bumblezone:honey_crystal_shards x1
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 21.74%
+      |   -> Luck 2: 38.75%
+      |   -> Luck 3: 52.07%
+      |   -> Luck 4: 62.49%
+      | Count: 1
+      | Average: 0
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.22
+      |   -> Luck 2: 0.43
+      |   -> Luck 3: 0.65
+      |   -> Luck 4: 0.87
+    ali:empty
+      | Drops nothing
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 43.48%
+      |   -> Luck 2: 68.05%
+      |   -> Luck 3: 81.94%
+      |   -> Luck 4: 89.79%
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:empty
       | Drops nothing
-      | Chance: 30%
+      | Chance: 65.7%
     ali:item the_bumblezone:honeycomb_brood_block x1
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1
+      | Average: 0.3
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0}
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1
+      | Average: 0.3
     ali:item the_bumblezone:stinger_spear x1 {Damage:0}
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1
+      | Average: 0.3
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_leggings x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_leggings x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_chestplate x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_chestplate x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_helmet x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_helmet x1 {Damage:0,display:{color:16701501}}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
@@ -194,6 +307,7 @@ ali:loot_table
     | Rolls: 2
     ali:item the_bumblezone:honeycomb_brood_block x1
       | Count: 1
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

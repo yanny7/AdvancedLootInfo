@@ -29,6 +29,38 @@ ali:loot_table
       |     -> Block: Red Thread
       |     -> Properties:
       |       -> down: true
+      | Average:
+      |   -> 1
+      |     -> Block State Property:
+      |       -> Block: Red Thread
+      |       -> Properties:
+      |         -> east: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Red Thread
+      |       -> Properties:
+      |         -> west: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Red Thread
+      |       -> Properties:
+      |         -> north: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Red Thread
+      |       -> Properties:
+      |         -> south: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Red Thread
+      |       -> Properties:
+      |         -> up: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Red Thread
+      |       -> Properties:
+      |         -> down: true
+      |   -> otherwise 0
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

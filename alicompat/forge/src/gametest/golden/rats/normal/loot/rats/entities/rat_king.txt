@@ -7,13 +7,14 @@ ali:entity_loot_table
       | Chance: 50%
       |   -> Looting I: 75%
       |   -> Looting II: 100%
-      |   -> Looting III: 125%
+      |   -> Looting III: 100%
       | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item rats:filth x1-3
       | Count: 1 to 3
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

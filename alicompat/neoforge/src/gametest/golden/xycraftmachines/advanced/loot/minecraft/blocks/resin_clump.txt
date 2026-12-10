@@ -66,6 +66,13 @@ ali:loot_table
         |   -> Add: True
         | Explosion Decay
       ali:item minecraft:resin_clump x0-6
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Components:
+        |         -> Expected Components:
+        |           -> xycraft_machines:auto_smelt
+        |   -> otherwise 100%
         | Count: max(0; (max(0; (max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) − 1)
         |   -> Block State Property:
         |     -> Block: Resin Clump
@@ -91,6 +98,38 @@ ali:loot_table
         |     -> Block: Resin Clump
         |     -> Properties:
         |       -> east: true
+        | Average:
+        |   -> 1
+        |     -> Block State Property:
+        |       -> Block: Resin Clump
+        |       -> Properties:
+        |         -> down: true
+        |   -> otherwise 1
+        |     -> Block State Property:
+        |       -> Block: Resin Clump
+        |       -> Properties:
+        |         -> up: true
+        |   -> otherwise 1
+        |     -> Block State Property:
+        |       -> Block: Resin Clump
+        |       -> Properties:
+        |         -> north: true
+        |   -> otherwise 1
+        |     -> Block State Property:
+        |       -> Block: Resin Clump
+        |       -> Properties:
+        |         -> south: true
+        |   -> otherwise 1
+        |     -> Block State Property:
+        |       -> Block: Resin Clump
+        |       -> Properties:
+        |         -> west: true
+        |   -> otherwise 1
+        |     -> Block State Property:
+        |       -> Block: Resin Clump
+        |       -> Properties:
+        |         -> east: true
+        |   -> otherwise 0
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1

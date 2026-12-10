@@ -4,108 +4,133 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:netherite_ingot x1
-      | Chance: 15%
+      | Chance: 38.59%
       | Count: 1
+      | Average: 0.45
     ali:item minecraft:ancient_debris x1
-      | Chance: 10%
+      | Chance: 27.1%
       | Count: 1
+      | Average: 0.3
     ali:item minecraft:netherite_scrap x1
-      | Chance: 8%
+      | Chance: 22.13%
       | Count: 1
+      | Average: 0.24
     ali:item minecraft:diamond_sword x1 {Damage:0}
-      | Chance: 6%
+      | Chance: 16.94%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 80% to 100%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_chestplate x1 {Damage:0}
-      | Chance: 6%
+      | Chance: 16.94%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 80% to 100%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_helmet x1 {Damage:0}
-      | Chance: 6%
+      | Chance: 16.94%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 80% to 100%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_leggings x1 {Damage:0}
-      | Chance: 6%
+      | Chance: 16.94%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 80% to 100%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_boots x1 {Damage:0}
-      | Chance: 6%
+      | Chance: 16.94%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 80% to 100%
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_sword x1 {Damage:0}
-      | Chance: 6%
+      | Chance: 16.94%
       | Count: 1
+      | Average: 0.18
     ali:item minecraft:diamond_chestplate x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:diamond_helmet x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:diamond_boots x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:diamond_leggings x1 {Damage:0}
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:diamond x2-6
-      | Chance: 5%
+      | Chance: 14.26%
       | Count: 2 to 6
+      | Average: 0.6
     ali:item minecraft:ancient_debris x2
-      | Chance: 4%
+      | Chance: 11.53%
       | Count: 2
+      | Average: 0.24
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 2%
+      | Chance: 5.88%
       | Count: 1
+      | Average: 0.06
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 4
     ali:item minecraft:spectral_arrow x12-25
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 12 to 25
+      | Average: 7.19
     ali:item minecraft:gold_block x2-5
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 2 to 5
+      | Average: 1.36
     ali:item minecraft:iron_block x2-5
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 2 to 5
+      | Average: 1.36
     ali:item minecraft:gold_ingot x3-9
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 9
+      | Average: 2.33
     ali:item minecraft:iron_ingot x3-9
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 9
+      | Average: 2.33
     ali:item minecraft:crying_obsidian x3-5
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 5
+      | Average: 1.56
     ali:item minecraft:quartz x8-23
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 8 to 23
+      | Average: 6.03
     ali:item minecraft:gilded_blackstone x5-15
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 5 to 15
+      | Average: 3.89
     ali:item minecraft:magma_cream x3-8
-      | Chance: 11.11%
+      | Chance: 33.67%
       | Count: 3 to 8
+      | Average: 2.14
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -140,6 +165,7 @@ ali:loot_table
         ali:item irons_spellbooks:arcane_essence x1-7
           | Chance: 75%
           | Count: 1 to 7
+          | Average: 3
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -155,6 +181,7 @@ ali:loot_table
         | Rolls: 1
         ali:reference
           | Selects all entries
+          | Chance: 7.5%
           ali:loot_table
             | Selects all entries
             ali:loot_pool

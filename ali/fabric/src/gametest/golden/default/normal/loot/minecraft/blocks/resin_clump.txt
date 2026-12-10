@@ -29,6 +29,38 @@ ali:loot_table
       |     -> Block: Resin Clump
       |     -> Properties:
       |       -> east: true
+      | Average:
+      |   -> 1
+      |     -> Block State Property:
+      |       -> Block: Resin Clump
+      |       -> Properties:
+      |         -> down: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Resin Clump
+      |       -> Properties:
+      |         -> up: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Resin Clump
+      |       -> Properties:
+      |         -> north: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Resin Clump
+      |       -> Properties:
+      |         -> south: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Resin Clump
+      |       -> Properties:
+      |         -> west: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Resin Clump
+      |       -> Properties:
+      |         -> east: true
+      |   -> otherwise 0
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

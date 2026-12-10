@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:brown_mushroom x1
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1
     ali:item minecraft:red_mushroom x1
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1

@@ -4,65 +4,85 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:bread x1-3
-      | Chance: 14.02%
+      | Chance: 54.96%
       | Count: 1 to 3
+      | Average: 1.54
     ali:item minecraft:apple x1-3
-      | Chance: 14.02%
+      | Chance: 54.96%
       | Count: 1 to 3
+      | Average: 1.54
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 9.35%
+      | Chance: 40.88%
       | Count: 1 to 5
+      | Average: 1.54
     ali:item minecraft:copper_spear x1
-      | Chance: 6.54%
+      | Chance: 30.61%
       | Count: 1
+      | Average: 0.36
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1 to 3
+      | Average: 0.51
     ali:item minecraft:iron_pickaxe x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_sword x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_spear x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_chestplate x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_helmet x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_leggings x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:iron_boots x1
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 1
+      | Average: 0.26
     ali:item minecraft:obsidian x3-7
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 3 to 7
+      | Average: 1.29
     ali:item minecraft:oak_sapling x3-7
-      | Chance: 4.67%
+      | Chance: 22.88%
       | Count: 3 to 7
+      | Average: 1.29
     ali:item minecraft:diamond x1-3
-      | Chance: 2.8%
+      | Chance: 14.38%
       | Count: 1 to 3
+      | Average: 0.31
     ali:item minecraft:saddle x1
-      | Chance: 2.8%
+      | Chance: 14.38%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:copper_horse_armor x1
-      | Chance: 0.93%
+      | Chance: 5.02%
       | Count: 1
+      | Average: 0.051
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 0.93%
+      | Chance: 5.02%
       | Count: 1
+      | Average: 0.051
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 0.93%
+      | Chance: 5.02%
       | Count: 1
+      | Average: 0.051
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 0.93%
+      | Chance: 5.02%
       | Count: 1
+      | Average: 0.051
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

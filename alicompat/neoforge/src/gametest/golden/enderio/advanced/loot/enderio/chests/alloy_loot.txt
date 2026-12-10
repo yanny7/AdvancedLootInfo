@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 0 to 2
     ali:item enderio:redstone_alloy_ingot x1-3
-      | Chance: 20.2%
+      | Chance: 18.84%
+      | Chance per roll: 20.2%
       | Count: max(0; U[1; 3])
+      | Average: 0.4
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.35
@@ -14,8 +16,10 @@ ali:loot_table
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item enderio:pulsating_alloy_ingot x1
-      | Chance: 16.9%
+      | Chance: 15.95%
+      | Chance per roll: 16.9%
       | Count: 1
+      | Average: 0.17
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.3
@@ -24,8 +28,10 @@ ali:loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item enderio:iron_gear x1
-      | Chance: 13.76%
+      | Chance: 13.13%
+      | Chance per roll: 13.76%
       | Count: 1
+      | Average: 0.14
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.25
@@ -34,8 +40,10 @@ ali:loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item enderio:conductive_alloy_ingot x1-2
-      | Chance: 10.76%
+      | Chance: 10.38%
+      | Chance per roll: 10.76%
       | Count: max(0; U[1; 2])
+      | Average: 0.16
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.2
@@ -44,8 +52,10 @@ ali:loot_table
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item enderio:vibrant_alloy_ingot x1
-      | Chance: 10.76%
+      | Chance: 10.38%
+      | Chance per roll: 10.76%
       | Count: 1
+      | Average: 0.11
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.2
@@ -54,8 +64,10 @@ ali:loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item enderio:energized_gear x1
-      | Chance: 6.52%
+      | Chance: 6.38%
+      | Chance per roll: 6.52%
       | Count: 1
+      | Average: 0.065
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.13
@@ -64,8 +76,10 @@ ali:loot_table
       |   -> Count: 1
       |   -> Add: False
     ali:item enderio:vibrant_gear x1
-      | Chance: 3.18%
+      | Chance: 3.15%
+      | Chance per roll: 3.18%
       | Count: 1
+      | Average: 0.032
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.063

@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item farmersdelight:tomato_seeds x1-3
-      | Chance: 50%
+      | Chance: 70.83%
       | Count: 1 to 3
+      | Average: 2
     ali:item farmersdelight:rice x1-3
-      | Chance: 50%
+      | Chance: 70.83%
       | Count: 1 to 3
+      | Average: 2

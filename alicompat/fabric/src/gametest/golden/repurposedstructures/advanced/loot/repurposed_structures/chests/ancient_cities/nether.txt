@@ -4,8 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 10
     ali:item minecraft:enchanted_book x1
-      | Chance: 8.77%
+      | Chance: 49.15%
+      | Chance per roll: 8.77%
       | Count: 1
+      | Average: 0.66
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -13,15 +15,19 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:gold_ingot x6-15
-      | Chance: 8.19%
+      | Chance: 46.74%
+      | Chance per roll: 8.19%
       | Count: max(0; U[6; 15])
+      | Average: 6.45
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 15
       |   -> Add: False
     ali:item minecraft:potion x1-3 {"minecraft:potion_contents":{potion:"minecraft:strong_regeneration"}}
-      | Chance: 5.85%
+      | Chance: 36.02%
+      | Chance per roll: 5.85%
       | Count: max(0; U[1; 3])
+      | Average: 0.88
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -29,36 +35,46 @@ ali:loot_table
       | Set Potion:
       |   -> Potion: Potion of Regeneration
     ali:item minecraft:book x3-10
-      | Chance: 5.85%
+      | Chance: 36.02%
+      | Chance per roll: 5.85%
       | Count: max(0; U[3; 10])
+      | Average: 2.85
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 10
       |   -> Add: False
     ali:item minecraft:bone x1-15
-      | Chance: 5.85%
+      | Chance: 36.02%
+      | Chance per roll: 5.85%
       | Count: max(0; U[1; 15])
+      | Average: 3.51
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 15
       |   -> Add: False
     ali:item minecraft:glowstone x1-3
-      | Chance: 5.85%
+      | Chance: 36.02%
+      | Chance per roll: 5.85%
       | Count: max(0; U[1; 3])
+      | Average: 0.88
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:blaze_powder x1-3
-      | Chance: 4.68%
+      | Chance: 29.95%
+      | Chance per roll: 4.68%
       | Count: max(0; U[1; 3])
+      | Average: 0.7
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:enchanted_book x1
-      | Chance: 4.09%
+      | Chance: 26.72%
+      | Chance per roll: 4.09%
       | Count: 1
+      | Average: 0.31
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -71,43 +87,55 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:black_candle x1-4
-      | Chance: 3.51%
+      | Chance: 23.36%
+      | Chance per roll: 3.51%
       | Count: max(0; U[1; 4])
+      | Average: 0.66
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:red_candle x1-4
-      | Chance: 3.51%
+      | Chance: 23.36%
+      | Chance per roll: 3.51%
       | Count: max(0; U[1; 4])
+      | Average: 0.66
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:ghast_tear x1-15
-      | Chance: 3.51%
+      | Chance: 23.36%
+      | Chance per roll: 3.51%
       | Count: max(0; U[1; 15])
+      | Average: 2.11
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 15
       |   -> Add: False
     ali:item minecraft:experience_bottle x1-3
-      | Chance: 3.51%
+      | Chance: 23.36%
+      | Chance per roll: 3.51%
       | Count: max(0; U[1; 3])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:quartz x1-15
-      | Chance: 3.51%
+      | Chance: 23.36%
+      | Chance per roll: 3.51%
       | Count: max(0; U[1; 15])
+      | Average: 2.11
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 15
       |   -> Add: False
     ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.51%
+      | Chance: 23.36%
+      | Chance per roll: 3.51%
       | Count: 1
+      | Average: 0.26
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -115,29 +143,37 @@ ali:loot_table
       |     -> Tag: minecraft:on_random_loot
       |   -> Include Additional Cost Component: False
     ali:item minecraft:disc_fragment_5 x1-3
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: max(0; U[1; 3])
+      | Average: 0.35
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:compass x1
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:coal_block x2-4
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: max(0; U[2; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:netherite_hoe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -151,35 +187,47 @@ ali:loot_table
       |     -> Tag: minecraft:on_random_loot
       |   -> Include Additional Cost Component: False
     ali:item minecraft:lead x1
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:saddle x1
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
     ali:item minecraft:music_disc_blocks x1
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
     ali:item minecraft:music_disc_pigstep x1
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
     ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 2.34%
+      | Chance: 16.2%
+      | Chance per roll: 2.34%
       | Count: 1
+      | Average: 0.18
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 40 to 60
@@ -187,30 +235,40 @@ ali:loot_table
       |     -> Tag: minecraft:on_random_loot
       |   -> Include Additional Cost Component: False
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:fire_resistance"}}
-      | Chance: 1.75%
+      | Chance: 12.39%
+      | Chance per roll: 1.75%
       | Count: 1
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Fire Resistance
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_leaping"}}
-      | Chance: 1.75%
+      | Chance: 12.39%
+      | Chance per roll: 1.75%
       | Count: 1
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Leaping
     ali:item minecraft:enchanted_golden_apple x1-2
-      | Chance: 1.17%
+      | Chance: 8.43%
+      | Chance per roll: 1.17%
       | Count: max(0; U[1; 2])
+      | Average: 0.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:music_disc_otherside x1
-      | Chance: 1.17%
+      | Chance: 8.43%
+      | Chance per roll: 1.17%
       | Count: 1
+      | Average: 0.088
     ali:item minecraft:ancient_debris x1
-      | Chance: 0.58%
+      | Chance: 4.3%
+      | Chance per roll: 0.58%
       | Count: 1
+      | Average: 0.044
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -241,13 +299,40 @@ ali:loot_table
           |   -> Luck 4: 4
           ali:empty
             | Drops nothing
-            | Chance: 81.74%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 81.74%
+            |   -> Luck 2: 96.67%
+            |   -> Luck 3: 99.39%
+            |   -> Luck 4: 99.89%
           ali:item minecraft:experience_bottle x1
-            | Chance: 8.17%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 8.17%
+            |   -> Luck 2: 15.68%
+            |   -> Luck 3: 22.57%
+            |   -> Luck 4: 28.9%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.082
+            |   -> Luck 2: 0.16
+            |   -> Luck 3: 0.25
+            |   -> Luck 4: 0.33
           ali:item minecraft:black_banner x1 {"minecraft:banner_patterns":[{color:"lime",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:rhombus"},{color:"black",pattern:"minecraft:rhombus"},{color:"lime",pattern:"minecraft:stripe_downleft"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"lime",pattern:"minecraft:triangles_bottom"},{color:"black",pattern:"minecraft:curly_border"},{color:"black",pattern:"minecraft:curly_border"},{color:"black",pattern:"minecraft:curly_border"},{color:"black",pattern:"minecraft:curly_border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -277,8 +362,19 @@ ali:loot_table
             |     -> minecraft:curly_border
             |       -> Color: Black
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"light_blue",pattern:"minecraft:stripe_downleft"},{color:"light_blue",pattern:"minecraft:stripe_downleft"},{color:"light_blue",pattern:"minecraft:stripe_downleft"},{color:"light_blue",pattern:"minecraft:stripe_downleft"},{color:"white",pattern:"minecraft:stripe_left"},{color:"white",pattern:"minecraft:stripe_right"},{color:"white",pattern:"minecraft:stripe_left"},{color:"white",pattern:"minecraft:stripe_right"},{color:"white",pattern:"minecraft:stripe_left"},{color:"white",pattern:"minecraft:stripe_right"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -308,8 +404,19 @@ ali:loot_table
             |     -> minecraft:stripe_right
             |       -> Color: White
           ali:item minecraft:orange_banner x1 {"minecraft:banner_patterns":[{color:"orange",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:small_stripes"},{color:"white",pattern:"minecraft:small_stripes"},{color:"white",pattern:"minecraft:small_stripes"},{color:"white",pattern:"minecraft:stripe_right"},{color:"orange",pattern:"minecraft:curly_border"},{color:"orange",pattern:"minecraft:stripe_top"},{color:"orange",pattern:"minecraft:half_horizontal_bottom"},{color:"orange",pattern:"minecraft:curly_border"},{color:"orange",pattern:"minecraft:curly_border"},{color:"orange",pattern:"minecraft:stripe_top"},{color:"orange",pattern:"minecraft:stripe_top"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -339,8 +446,19 @@ ali:loot_table
             |     -> minecraft:stripe_top
             |       -> Color: Orange
           ali:item minecraft:red_banner x1 {"minecraft:banner_patterns":[{color:"red",pattern:"minecraft:half_horizontal_bottom"},{color:"red",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:rhombus"},{color:"white",pattern:"minecraft:rhombus"},{color:"white",pattern:"minecraft:rhombus"},{color:"red",pattern:"minecraft:half_vertical"},{color:"red",pattern:"minecraft:half_vertical"},{color:"red",pattern:"minecraft:half_vertical"},{color:"red",pattern:"minecraft:half_vertical"},{color:"red",pattern:"minecraft:half_vertical"},{color:"red",pattern:"minecraft:half_vertical"},{color:"red",pattern:"minecraft:half_vertical"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -370,8 +488,19 @@ ali:loot_table
             |     -> minecraft:half_vertical
             |       -> Color: Red
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"purple",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:rhombus"},{color:"white",pattern:"minecraft:rhombus"},{color:"purple",pattern:"minecraft:square_bottom_left"},{color:"purple",pattern:"minecraft:border"},{color:"purple",pattern:"minecraft:stripe_top"},{color:"purple",pattern:"minecraft:piglin"},{color:"purple",pattern:"minecraft:stripe_top"},{color:"purple",pattern:"minecraft:border"},{color:"purple",pattern:"minecraft:border"},{color:"purple",pattern:"minecraft:square_bottom_left"},{color:"purple",pattern:"minecraft:square_bottom_left"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -401,8 +530,19 @@ ali:loot_table
             |     -> minecraft:square_bottom_left
             |       -> Color: Purple
           ali:item minecraft:black_banner x1 {"minecraft:banner_patterns":[{color:"black",pattern:"minecraft:half_horizontal_bottom"},{color:"black",pattern:"minecraft:half_horizontal"},{color:"red",pattern:"minecraft:stripe_left"},{color:"red",pattern:"minecraft:stripe_left"},{color:"red",pattern:"minecraft:stripe_right"},{color:"red",pattern:"minecraft:stripe_right"},{color:"black",pattern:"minecraft:gradient"},{color:"red",pattern:"minecraft:stripe_downright"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -432,8 +572,19 @@ ali:loot_table
             |     -> minecraft:border
             |       -> Color: Black
           ali:item minecraft:lime_banner x1 {"minecraft:banner_patterns":[{color:"yellow",pattern:"minecraft:stripe_right"},{color:"yellow",pattern:"minecraft:square_bottom_right"},{color:"yellow",pattern:"minecraft:square_bottom_right"},{color:"yellow",pattern:"minecraft:square_bottom_right"},{color:"red",pattern:"minecraft:triangle_top"},{color:"red",pattern:"minecraft:triangle_top"},{color:"red",pattern:"minecraft:triangle_top"},{color:"red",pattern:"minecraft:square_top_left"},{color:"red",pattern:"minecraft:square_top_left"},{color:"white",pattern:"minecraft:circle"},{color:"white",pattern:"minecraft:circle"},{color:"blue",pattern:"minecraft:circle"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -463,8 +614,19 @@ ali:loot_table
             |     -> minecraft:circle
             |       -> Color: Blue
           ali:item minecraft:green_banner x1 {"minecraft:banner_patterns":[{color:"lime",pattern:"minecraft:triangle_bottom"},{color:"black",pattern:"minecraft:bricks"},{color:"lime",pattern:"minecraft:gradient_up"},{color:"black",pattern:"minecraft:rhombus"},{color:"lime",pattern:"minecraft:creeper"},{color:"green",pattern:"minecraft:diagonal_right"},{color:"green",pattern:"minecraft:diagonal_left"},{color:"green",pattern:"minecraft:diagonal_right"},{color:"green",pattern:"minecraft:diagonal_left"},{color:"lime",pattern:"minecraft:triangle_top"},{color:"orange",pattern:"minecraft:gradient"},{color:"green",pattern:"minecraft:gradient"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -494,8 +656,19 @@ ali:loot_table
             |     -> minecraft:gradient
             |       -> Color: Green
           ali:item minecraft:yellow_banner x1 {"minecraft:banner_patterns":[{color:"black",pattern:"minecraft:flower"},{color:"yellow",pattern:"minecraft:circle"},{color:"black",pattern:"minecraft:small_stripes"},{color:"yellow",pattern:"minecraft:border"},{color:"yellow",pattern:"minecraft:flower"},{color:"black",pattern:"minecraft:gradient_up"},{color:"black",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:curly_border"},{color:"lime",pattern:"minecraft:gradient_up"},{color:"black",pattern:"minecraft:triangle_bottom"},{color:"black",pattern:"minecraft:triangle_bottom"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -525,8 +698,19 @@ ali:loot_table
             |     -> minecraft:triangle_bottom
             |       -> Color: Black
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"red",pattern:"minecraft:square_top_left"},{color:"red",pattern:"minecraft:square_top_left"},{color:"lime",pattern:"minecraft:square_top_right"},{color:"lime",pattern:"minecraft:square_top_right"},{color:"light_blue",pattern:"minecraft:square_bottom_left"},{color:"yellow",pattern:"minecraft:square_bottom_right"},{color:"light_blue",pattern:"minecraft:square_bottom_left"},{color:"white",pattern:"minecraft:straight_cross"},{color:"white",pattern:"minecraft:straight_cross"},{color:"white",pattern:"minecraft:straight_cross"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -556,8 +740,19 @@ ali:loot_table
             |     -> minecraft:straight_cross
             |       -> Color: White
           ali:item minecraft:black_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_vertical_right"},{color:"red",pattern:"minecraft:straight_cross"},{color:"red",pattern:"minecraft:straight_cross"},{color:"red",pattern:"minecraft:straight_cross"},{color:"black",pattern:"minecraft:square_bottom_left"},{color:"white",pattern:"minecraft:square_bottom_right"},{color:"white",pattern:"minecraft:square_top_right"},{color:"black",pattern:"minecraft:square_top_left"},{color:"black",pattern:"minecraft:square_top_left"},{color:"white",pattern:"minecraft:square_top_right"},{color:"white",pattern:"minecraft:square_bottom_right"},{color:"black",pattern:"minecraft:square_bottom_left"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -587,8 +782,19 @@ ali:loot_table
             |     -> minecraft:square_bottom_left
             |       -> Color: Black
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"yellow",pattern:"minecraft:stripe_right"},{color:"yellow",pattern:"minecraft:stripe_right"},{color:"yellow",pattern:"minecraft:stripe_right"},{color:"yellow",pattern:"minecraft:stripe_right"},{color:"yellow",pattern:"minecraft:stripe_right"},{color:"purple",pattern:"minecraft:stripe_left"},{color:"purple",pattern:"minecraft:stripe_left"},{color:"purple",pattern:"minecraft:stripe_left"},{color:"purple",pattern:"minecraft:stripe_left"},{color:"purple",pattern:"minecraft:stripe_left"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -618,8 +824,19 @@ ali:loot_table
             |     -> minecraft:stripe_left
             |       -> Color: Purple
           ali:item minecraft:blue_banner x1 {"minecraft:banner_patterns":[{color:"yellow",pattern:"minecraft:half_horizontal"},{color:"yellow",pattern:"minecraft:half_horizontal_bottom"},{color:"blue",pattern:"minecraft:stripe_middle"},{color:"blue",pattern:"minecraft:stripe_top"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"blue",pattern:"minecraft:border"},{color:"blue",pattern:"minecraft:border"},{color:"blue",pattern:"minecraft:border"},{color:"blue",pattern:"minecraft:stripe_top"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"blue",pattern:"minecraft:stripe_middle"},{color:"blue",pattern:"minecraft:stripe_middle"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -649,8 +866,19 @@ ali:loot_table
             |     -> minecraft:stripe_middle
             |       -> Color: Blue
           ali:item minecraft:blue_banner x1 {"minecraft:banner_patterns":[{color:"blue",pattern:"minecraft:half_horizontal_bottom"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"yellow",pattern:"minecraft:flower"},{color:"yellow",pattern:"minecraft:flower"},{color:"yellow",pattern:"minecraft:flower"},{color:"blue",pattern:"minecraft:small_stripes"},{color:"blue",pattern:"minecraft:small_stripes"},{color:"blue",pattern:"minecraft:piglin"},{color:"blue",pattern:"minecraft:circle"},{color:"blue",pattern:"minecraft:circle"},{color:"blue",pattern:"minecraft:circle"},{color:"blue",pattern:"minecraft:border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -680,8 +908,19 @@ ali:loot_table
             |     -> minecraft:border
             |       -> Color: Blue
           ali:item minecraft:light_blue_banner x1 {"minecraft:banner_patterns":[{color:"light_blue",pattern:"minecraft:half_horizontal_bottom"},{color:"light_blue",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:triangles_bottom"},{color:"white",pattern:"minecraft:curly_border"},{color:"white",pattern:"minecraft:triangles_bottom"},{color:"white",pattern:"minecraft:curly_border"},{color:"light_blue",pattern:"minecraft:border"},{color:"light_blue",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:globe"},{color:"white",pattern:"minecraft:globe"},{color:"white",pattern:"minecraft:globe"},{color:"white",pattern:"minecraft:globe"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -711,8 +950,19 @@ ali:loot_table
             |     -> minecraft:globe
             |       -> Color: White
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"red",pattern:"minecraft:straight_cross"},{color:"red",pattern:"minecraft:straight_cross"},{color:"red",pattern:"minecraft:straight_cross"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:stripe_bottom"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -742,8 +992,19 @@ ali:loot_table
             |     -> minecraft:stripe_bottom
             |       -> Color: White
           ali:item minecraft:black_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:bricks"},{color:"white",pattern:"minecraft:bricks"},{color:"black",pattern:"minecraft:small_stripes"},{color:"black",pattern:"minecraft:small_stripes"},{color:"black",pattern:"minecraft:small_stripes"},{color:"black",pattern:"minecraft:small_stripes"},{color:"white",pattern:"minecraft:stripe_center"},{color:"white",pattern:"minecraft:stripe_center"},{color:"white",pattern:"minecraft:stripe_center"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -773,8 +1034,19 @@ ali:loot_table
             |     -> minecraft:border
             |       -> Color: Black
           ali:item minecraft:black_banner x1 {"minecraft:banner_patterns":[{color:"black",pattern:"minecraft:stripe_center"},{color:"red",pattern:"minecraft:stripe_left"},{color:"red",pattern:"minecraft:stripe_left"},{color:"red",pattern:"minecraft:stripe_left"},{color:"green",pattern:"minecraft:stripe_right"},{color:"green",pattern:"minecraft:stripe_right"},{color:"green",pattern:"minecraft:stripe_right"},{color:"green",pattern:"minecraft:stripe_right"},{color:"green",pattern:"minecraft:stripe_right"},{color:"red",pattern:"minecraft:stripe_left"},{color:"red",pattern:"minecraft:stripe_left"},{color:"black",pattern:"minecraft:stripe_center"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -804,8 +1076,19 @@ ali:loot_table
             |     -> minecraft:stripe_center
             |       -> Color: Black
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"black",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"magenta",pattern:"minecraft:stripe_top"},{color:"magenta",pattern:"minecraft:stripe_top"},{color:"magenta",pattern:"minecraft:stripe_top"},{color:"purple",pattern:"minecraft:stripe_middle"},{color:"purple",pattern:"minecraft:stripe_middle"},{color:"purple",pattern:"minecraft:stripe_middle"},{color:"purple",pattern:"minecraft:stripe_middle"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -835,8 +1118,19 @@ ali:loot_table
             |     -> minecraft:stripe_middle
             |       -> Color: Purple
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"gray",pattern:"minecraft:half_horizontal_bottom"},{color:"gray",pattern:"minecraft:half_horizontal_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"lime",pattern:"minecraft:half_horizontal"},{color:"green",pattern:"minecraft:stripe_top"},{color:"green",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:stripe_middle"},{color:"white",pattern:"minecraft:stripe_middle"},{color:"white",pattern:"minecraft:stripe_middle"},{color:"green",pattern:"minecraft:stripe_top"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -866,8 +1160,19 @@ ali:loot_table
             |     -> minecraft:stripe_top
             |       -> Color: Green
           ali:item minecraft:purple_banner x1 {"minecraft:banner_patterns":[{color:"purple",pattern:"minecraft:stripe_center"},{color:"magenta",pattern:"minecraft:stripe_left"},{color:"magenta",pattern:"minecraft:stripe_left"},{color:"magenta",pattern:"minecraft:stripe_left"},{color:"blue",pattern:"minecraft:stripe_right"},{color:"blue",pattern:"minecraft:stripe_right"},{color:"blue",pattern:"minecraft:stripe_right"},{color:"blue",pattern:"minecraft:stripe_right"},{color:"blue",pattern:"minecraft:stripe_right"},{color:"magenta",pattern:"minecraft:stripe_left"},{color:"magenta",pattern:"minecraft:stripe_left"},{color:"purple",pattern:"minecraft:stripe_center"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -897,8 +1202,19 @@ ali:loot_table
             |     -> minecraft:stripe_center
             |       -> Color: Purple
           ali:item minecraft:yellow_banner x1 {"minecraft:banner_patterns":[{color:"yellow",pattern:"minecraft:half_horizontal"},{color:"red",pattern:"minecraft:gradient"},{color:"red",pattern:"minecraft:gradient_up"},{color:"yellow",pattern:"minecraft:gradient"},{color:"yellow",pattern:"minecraft:gradient"},{color:"magenta",pattern:"minecraft:gradient_up"},{color:"purple",pattern:"minecraft:gradient_up"},{color:"yellow",pattern:"minecraft:gradient"},{color:"red",pattern:"minecraft:gradient"},{color:"white",pattern:"minecraft:stripe_middle"},{color:"white",pattern:"minecraft:stripe_middle"},{color:"white",pattern:"minecraft:stripe_middle"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -928,8 +1244,19 @@ ali:loot_table
             |     -> minecraft:stripe_middle
             |       -> Color: White
           ali:item minecraft:yellow_banner x1 {"minecraft:banner_patterns":[{color:"yellow",pattern:"minecraft:half_horizontal_bottom"},{color:"yellow",pattern:"minecraft:half_horizontal"},{color:"pink",pattern:"minecraft:stripe_top"},{color:"pink",pattern:"minecraft:stripe_top"},{color:"pink",pattern:"minecraft:stripe_top"},{color:"pink",pattern:"minecraft:stripe_top"},{color:"pink",pattern:"minecraft:stripe_top"},{color:"light_blue",pattern:"minecraft:stripe_bottom"},{color:"light_blue",pattern:"minecraft:stripe_bottom"},{color:"light_blue",pattern:"minecraft:stripe_bottom"},{color:"light_blue",pattern:"minecraft:stripe_bottom"},{color:"light_blue",pattern:"minecraft:stripe_bottom"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -959,8 +1286,19 @@ ali:loot_table
             |     -> minecraft:stripe_bottom
             |       -> Color: Light Blue
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_horizontal"},{color:"yellow",pattern:"minecraft:stripe_top"},{color:"yellow",pattern:"minecraft:stripe_top"},{color:"purple",pattern:"minecraft:half_horizontal_bottom"},{color:"purple",pattern:"minecraft:half_horizontal_bottom"},{color:"purple",pattern:"minecraft:half_horizontal_bottom"},{color:"purple",pattern:"minecraft:half_horizontal_bottom"},{color:"purple",pattern:"minecraft:half_horizontal_bottom"},{color:"purple",pattern:"minecraft:half_horizontal_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -990,8 +1328,19 @@ ali:loot_table
             |     -> minecraft:stripe_bottom
             |       -> Color: Black
           ali:item minecraft:light_gray_banner x1 {"minecraft:banner_patterns":[{color:"light_gray",pattern:"minecraft:half_horizontal"},{color:"black",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"purple",pattern:"minecraft:stripe_bottom"},{color:"purple",pattern:"minecraft:stripe_bottom"},{color:"purple",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_top"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1021,8 +1370,19 @@ ali:loot_table
             |     -> minecraft:stripe_top
             |       -> Color: Black
           ali:item minecraft:red_banner x1 {"minecraft:banner_patterns":[{color:"green",pattern:"minecraft:half_horizontal_bottom"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"blue",pattern:"minecraft:stripe_bottom"},{color:"purple",pattern:"minecraft:triangles_bottom"},{color:"yellow",pattern:"minecraft:half_horizontal"},{color:"orange",pattern:"minecraft:stripe_top"},{color:"orange",pattern:"minecraft:stripe_top"},{color:"red",pattern:"minecraft:triangles_top"},{color:"red",pattern:"minecraft:triangles_top"},{color:"purple",pattern:"minecraft:triangles_bottom"},{color:"purple",pattern:"minecraft:triangles_bottom"},{color:"red",pattern:"minecraft:triangles_top"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1052,8 +1412,19 @@ ali:loot_table
             |     -> minecraft:triangles_top
             |       -> Color: Red
           ali:item minecraft:yellow_banner x1 {"minecraft:banner_patterns":[{color:"yellow",pattern:"minecraft:half_horizontal_bottom"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"},{color:"blue",pattern:"minecraft:half_horizontal"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1083,8 +1454,19 @@ ali:loot_table
             |     -> minecraft:half_horizontal
             |       -> Color: Blue
           ali:item minecraft:pink_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:stripe_center"},{color:"white",pattern:"minecraft:stripe_center"},{color:"white",pattern:"minecraft:stripe_center"},{color:"light_blue",pattern:"minecraft:border"},{color:"light_blue",pattern:"minecraft:border"},{color:"light_blue",pattern:"minecraft:border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1102,8 +1484,19 @@ ali:loot_table
             |     -> minecraft:border
             |       -> Color: Light Blue
           ali:item minecraft:green_banner x1 {"minecraft:banner_patterns":[{color:"cyan",pattern:"minecraft:flower"},{color:"cyan",pattern:"minecraft:rhombus"},{color:"light_blue",pattern:"minecraft:circle"},{color:"black",pattern:"minecraft:globe"},{color:"green",pattern:"minecraft:globe"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:border"},{color:"black",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:stripe_bottom"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1133,8 +1526,19 @@ ali:loot_table
             |     -> minecraft:stripe_bottom
             |       -> Color: Black
           ali:item minecraft:red_banner x1 {"minecraft:banner_patterns":[{color:"red",pattern:"minecraft:gradient_up"},{color:"yellow",pattern:"minecraft:triangle_top"},{color:"yellow",pattern:"minecraft:triangle_top"},{color:"yellow",pattern:"minecraft:triangle_top"},{color:"yellow",pattern:"minecraft:stripe_right"},{color:"yellow",pattern:"minecraft:stripe_left"},{color:"red",pattern:"minecraft:border"},{color:"red",pattern:"minecraft:border"},{color:"red",pattern:"minecraft:border"},{color:"red",pattern:"minecraft:triangles_top"},{color:"red",pattern:"minecraft:triangles_top"},{color:"red",pattern:"minecraft:triangles_top"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1164,8 +1568,19 @@ ali:loot_table
             |     -> minecraft:triangles_top
             |       -> Color: Red
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"gray",pattern:"minecraft:gradient_up"},{color:"white",pattern:"minecraft:gradient"},{color:"black",pattern:"minecraft:cross"},{color:"black",pattern:"minecraft:cross"},{color:"lime",pattern:"minecraft:cross"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1181,8 +1596,19 @@ ali:loot_table
             |     -> minecraft:cross
             |       -> Color: Lime
           ali:item minecraft:red_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:circle"},{color:"red",pattern:"minecraft:flower"},{color:"white",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:curly_border"},{color:"white",pattern:"minecraft:curly_border"},{color:"white",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1212,8 +1638,19 @@ ali:loot_table
             |     -> minecraft:border
             |       -> Color: White
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:gradient_up"},{color:"white",pattern:"minecraft:gradient"},{color:"black",pattern:"minecraft:circle"},{color:"black",pattern:"minecraft:circle"},{color:"cyan",pattern:"minecraft:circle"},{color:"white",pattern:"minecraft:circle"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"lime",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:stripe_bottom"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1243,8 +1680,19 @@ ali:loot_table
             |     -> minecraft:stripe_bottom
             |       -> Color: White
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"green",pattern:"minecraft:stripe_center"},{color:"orange",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:small_stripes"},{color:"white",pattern:"minecraft:small_stripes"},{color:"white",pattern:"minecraft:small_stripes"},{color:"orange",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:stripe_left"},{color:"white",pattern:"minecraft:stripe_right"},{color:"white",pattern:"minecraft:stripe_left"},{color:"white",pattern:"minecraft:stripe_right"},{color:"white",pattern:"minecraft:curly_border"},{color:"white",pattern:"minecraft:curly_border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1274,8 +1722,19 @@ ali:loot_table
             |     -> minecraft:curly_border
             |       -> Color: White
           ali:item minecraft:white_banner x1 {"minecraft:banner_patterns":[{color:"white",pattern:"minecraft:half_horizontal_bottom"},{color:"white",pattern:"minecraft:half_horizontal"},{color:"light_blue",pattern:"minecraft:stripe_bottom"},{color:"light_blue",pattern:"minecraft:stripe_top"},{color:"white",pattern:"minecraft:curly_border"},{color:"white",pattern:"minecraft:rhombus"},{color:"light_blue",pattern:"minecraft:cross"},{color:"white",pattern:"minecraft:triangle_bottom"},{color:"light_blue",pattern:"minecraft:curly_border"},{color:"light_blue",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:border"},{color:"white",pattern:"minecraft:curly_border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1305,8 +1764,19 @@ ali:loot_table
             |     -> minecraft:curly_border
             |       -> Color: White
           ali:item minecraft:yellow_banner x1 {"minecraft:banner_patterns":[{color:"yellow",pattern:"minecraft:diagonal_up_right"},{color:"black",pattern:"minecraft:stripe_downright"},{color:"black",pattern:"minecraft:stripe_downright"},{color:"black",pattern:"minecraft:stripe_downright"},{color:"black",pattern:"minecraft:stripe_left"},{color:"black",pattern:"minecraft:stripe_left"},{color:"black",pattern:"minecraft:stripe_left"},{color:"black",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:stripe_top"},{color:"yellow",pattern:"minecraft:border"},{color:"yellow",pattern:"minecraft:border"},{color:"yellow",pattern:"minecraft:border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1336,8 +1806,19 @@ ali:loot_table
             |     -> minecraft:border
             |       -> Color: Yellow
           ali:item minecraft:lime_banner x1 {"minecraft:banner_patterns":[{color:"lime",pattern:"minecraft:half_horizontal_bottom"},{color:"lime",pattern:"minecraft:half_horizontal"},{color:"white",pattern:"minecraft:stripe_bottom"},{color:"white",pattern:"minecraft:stripe_top"},{color:"lime",pattern:"minecraft:curly_border"},{color:"lime",pattern:"minecraft:stripe_bottom"},{color:"lime",pattern:"minecraft:rhombus"},{color:"white",pattern:"minecraft:cross"},{color:"lime",pattern:"minecraft:border"},{color:"lime",pattern:"minecraft:curly_border"},{color:"lime",pattern:"minecraft:border"},{color:"lime",pattern:"minecraft:curly_border"}]}
-            | Chance: 0.27%
+            | Chance: 0%
+            |   -> Bad Luck: 0%
+            |   -> Luck 1: 0.27%
+            |   -> Luck 2: 0.54%
+            |   -> Luck 3: 0.82%
+            |   -> Luck 4: 1.09%
             | Count: 1
+            | Average: 0
+            |   -> Bad Luck: 0
+            |   -> Luck 1: 0.0027
+            |   -> Luck 2: 0.0054
+            |   -> Luck 3: 0.0082
+            |   -> Luck 4: 0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1377,10 +1858,29 @@ ali:loot_table
     |   -> Luck 4: 4
     ali:empty
       | Drops nothing
-      | Chance: 79.75%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 79.75%
+      |   -> Luck 2: 95.9%
+      |   -> Luck 3: 99.17%
+      |   -> Luck 4: 99.83%
+      | Chance per roll: 79.75%
     ali:item minecraft:red_banner x1 {"minecraft:banner_patterns":[{color:"black",pattern:"minecraft:bricks"},{color:"red",pattern:"minecraft:small_stripes"},{color:"black",pattern:"minecraft:gradient_up"},{color:"red",pattern:"minecraft:gradient_up"},{color:"black",pattern:"minecraft:rhombus"},{color:"red",pattern:"minecraft:square_bottom_right"},{color:"black",pattern:"minecraft:square_bottom_right"},{color:"red",pattern:"minecraft:square_bottom_left"},{color:"black",pattern:"minecraft:square_bottom_left"},{color:"red",pattern:"minecraft:triangles_bottom"},{color:"red",pattern:"minecraft:triangles_bottom"},{color:"black",pattern:"minecraft:triangles_bottom"}]}
-      | Chance: 18.4%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 18.4%
+      |   -> Luck 2: 33.42%
+      |   -> Luck 3: 45.68%
+      |   -> Luck 4: 55.67%
+      | Chance per roll: 18.4%
       | Count: 1
+      | Average: 0
+      |   -> luck: max(0; floor(luck)) × 0.18
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.18
+      |   -> Luck 2: 0.37
+      |   -> Luck 3: 0.55
+      |   -> Luck 4: 0.74
       | ----- Modifiers -----
       | Set Banner Pattern:
       |   -> Append: True
@@ -1410,5 +1910,18 @@ ali:loot_table
       |     -> minecraft:triangles_bottom
       |       -> Color: Black
     ali:item minecraft:gunpowder x1
-      | Chance: 1.84%
+      | Chance: 0%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 1.84%
+      |   -> Luck 2: 3.65%
+      |   -> Luck 3: 5.42%
+      |   -> Luck 4: 7.16%
+      | Chance per roll: 1.84%
       | Count: 1
+      | Average: 0
+      |   -> luck: max(0; floor(luck)) × 0.018
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.018
+      |   -> Luck 2: 0.037
+      |   -> Luck 3: 0.055
+      |   -> Luck 4: 0.074

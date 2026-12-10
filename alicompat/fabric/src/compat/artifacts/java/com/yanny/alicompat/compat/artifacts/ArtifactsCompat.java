@@ -32,7 +32,7 @@ public class ArtifactsCompat implements IModCompat {
         PluginUtils.registerConditionTooltip(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
         PluginUtils.registerConditionTooltip(registry, ConfigValueCondition.class, ConfigValueConditionAccessor.class);
 
-        PluginUtils.registerChanceModifier(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
+        PluginUtils.registerConditionProbability(registry, ConfigValueChance.class, ConfigValueChanceAccessor.class);
 
         registry.registerConsumeEffectTooltip(DamageItemConsumeEffect.class, ArtifactsCompat::getDamageItemTooltip);
         registry.registerConsumeEffectTooltip(HealConsumeEffect.class, ArtifactsCompat::getHealTooltip);

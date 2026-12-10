@@ -7,24 +7,27 @@ ali:entity_loot_table
     |   -> Looting II: ≥ 0
     |   -> Looting III: ≥ 0
     ali:item twilightforest:knightmetal_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 33.33%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:knightmetal_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 33.33%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:knightmetal_axe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 33.33%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -37,16 +40,18 @@ ali:entity_loot_table
     |   -> Looting II: ≥ 0
     |   -> Looting III: ≥ 0
     ali:item twilightforest:phantom_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 50%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:phantom_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 50%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -59,16 +64,18 @@ ali:entity_loot_table
     |   -> Looting II: ≥ 0
     |   -> Looting III: ≥ 0
     ali:item twilightforest:phantom_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 50%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:phantom_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 50%
+      | Chance: ? (ali:unknown_chance)
       | Count: 1
+      | Average: ? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

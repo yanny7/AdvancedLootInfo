@@ -4,53 +4,69 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:bread x1-3
-      | Chance: 24.19%
+      | Chance: 47.54%
+      | Chance per roll: 24.19%
       | Count: max(0; U[1; 3])
+      | Average: 1.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:apple x1-3
-      | Chance: 24.19%
+      | Chance: 47.54%
+      | Chance per roll: 24.19%
       | Count: max(0; U[1; 3])
+      | Average: 1.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 16.13%
+      | Chance: 34.33%
+      | Chance per roll: 16.13%
       | Count: max(0; U[1; 5])
+      | Average: 1.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:coal x3-8
-      | Chance: 16.13%
+      | Chance: 34.33%
+      | Chance per roll: 16.13%
       | Count: max(0; U[3; 8])
+      | Average: 2.22
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
       |   -> Add: False
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 8.06%
+      | Chance: 18.6%
+      | Chance per roll: 8.06%
       | Count: max(0; U[1; 3])
+      | Average: 0.4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:redstone x4-9
-      | Chance: 8.06%
+      | Chance: 18.6%
+      | Chance per roll: 8.06%
       | Count: max(0; U[4; 9])
+      | Average: 1.31
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
       |   -> Add: False
     ali:item minecraft:iron_pickaxe x1
-      | Chance: 1.61%
+      | Chance: 3.97%
+      | Chance per roll: 1.61%
       | Count: 1
+      | Average: 0.04
     ali:item minecraft:enchanted_book x1
-      | Chance: 1.61%
+      | Chance: 3.97%
+      | Chance per roll: 1.61%
       | Count: 1
+      | Average: 0.04
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

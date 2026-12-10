@@ -5,18 +5,13 @@ ali:loot_table
     | Rolls: 1
     ali:modified
       | Selects only first successful entry
-      ali:item aether:chainmail_gloves x1
-        | Chance: 6.25%
-        | Count: 1
-        | ----- Predicates -----
-        | Inverted:
-        |   -> Loot Table Id:
-        |     -> aether:chests/dungeon/gold/gold_dungeon_reward
       ali:item minecraft:chainmail_helmet x1
-        | Chance: 25%
+        | Chance:
+        |   -> 25%
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 18.75%
         | Count: 1
-    ali:modified
-      | Selects only first successful entry
       ali:item aether:chainmail_gloves x1
         | Chance: 6.25%
         | Count: 1
@@ -24,11 +19,15 @@ ali:loot_table
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/dungeon/gold/gold_dungeon_reward
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:chainmail_chestplate x1
-        | Chance: 25%
+        | Chance:
+        |   -> 25%
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 18.75%
         | Count: 1
-    ali:modified
-      | Selects only first successful entry
       ali:item aether:chainmail_gloves x1
         | Chance: 6.25%
         | Count: 1
@@ -36,11 +35,15 @@ ali:loot_table
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/dungeon/gold/gold_dungeon_reward
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:chainmail_leggings x1
-        | Chance: 25%
+        | Chance:
+        |   -> 25%
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 18.75%
         | Count: 1
-    ali:modified
-      | Selects only first successful entry
       ali:item aether:chainmail_gloves x1
         | Chance: 6.25%
         | Count: 1
@@ -48,6 +51,19 @@ ali:loot_table
         | Inverted:
         |   -> Loot Table Id:
         |     -> aether:chests/dungeon/gold/gold_dungeon_reward
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:chainmail_boots x1
-        | Chance: 25%
+        | Chance:
+        |   -> 25%
+        |     -> Loot Table Id:
+        |       -> aether:chests/dungeon/gold/gold_dungeon_reward
+        |   -> otherwise 18.75%
         | Count: 1
+      ali:item aether:chainmail_gloves x1
+        | Chance: 6.25%
+        | Count: 1
+        | ----- Predicates -----
+        | Inverted:
+        |   -> Loot Table Id:
+        |     -> aether:chests/dungeon/gold/gold_dungeon_reward

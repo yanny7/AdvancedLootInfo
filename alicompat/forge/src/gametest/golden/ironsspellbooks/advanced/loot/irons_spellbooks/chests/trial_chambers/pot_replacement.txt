@@ -6,6 +6,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x1-7
       | Chance: 78.95%
       | Count: max(0; U[1; 7])
+      | Average: 3.16
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7

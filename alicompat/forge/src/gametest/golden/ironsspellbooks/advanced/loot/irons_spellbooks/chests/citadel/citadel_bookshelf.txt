@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:paper x8-16
       | Count: max(0; U[8; 16])
+      | Average: 12
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 16
@@ -15,6 +16,7 @@ ali:loot_table
     ali:item irons_spellbooks:ancient_knowledge_fragment x0-5
       | Count: max(0; binom(5; 5%))  ~0 (77%)
       |   [chart 0..5 0-5 base=true modes=[true, false, false, false, false, false] heights=1.0000,0.2632,0.0277,0.0015,0.0000,0.0000]
+      | Average: 0.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: binom(5; 5%)  ~0 (77%)
@@ -26,6 +28,7 @@ ali:loot_table
     ali:item irons_spellbooks:chained_book x0-2
       | Count: max(0; binom(2; 15%))  ~0 (72%)
       |   [chart 0..2 0-2 base=true modes=[true, false, false] heights=1.0000,0.3529,0.0311]
+      | Average: 0.3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: binom(2; 15%)  ~0 (72%)
@@ -68,16 +71,20 @@ ali:loot_table
     | Rolls: binom(3; 25%)  ~0 to 1 (42%)
     |   [chart 0..3 0-3 base=true modes=[true, true, false, false] heights=1.0000,1.0000,0.3333,0.0370]
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 33.01%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 0.38
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0; 1)
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 33.01%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 0.38
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0; 1)
@@ -90,6 +97,7 @@ ali:loot_table
     ali:item minecraft:book x0-8
       | Count: max(0; binom(8; 25%))  ~2 (31%)
       |   [chart 0..8 0-8 base=true modes=[false, false, true, false, false, false, false, false, false] heights=0.3214,0.8571,1.0000,0.6667,0.2778,0.0741,0.0123,0.0012,0.0000]
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: binom(8; 25%)  ~2 (31%)
@@ -100,5 +108,6 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 50%
       ali:missing
         | Loot Table: irons_spellbooks:chests/citadel/citadel_tomes

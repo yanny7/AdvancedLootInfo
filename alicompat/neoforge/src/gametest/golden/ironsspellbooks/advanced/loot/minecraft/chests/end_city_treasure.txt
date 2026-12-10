@@ -4,164 +4,210 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 6
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 17.65%
+      | Chance: 52.25%
+      | Chance per roll: 17.65%
       | Count: max(0; U[2; 7])
+      | Average: 3.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
       |   -> Add: False
     ali:item minecraft:iron_ingot x4-8
-      | Chance: 11.76%
+      | Chance: 38.43%
+      | Chance per roll: 11.76%
       | Count: max(0; U[4; 8])
+      | Average: 2.82
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:diamond x2-7
-      | Chance: 5.88%
+      | Chance: 21.24%
+      | Chance per roll: 5.88%
       | Count: max(0; U[2; 7])
+      | Average: 1.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
       |   -> Add: False
     ali:item minecraft:beetroot_seeds x1-10
-      | Chance: 5.88%
+      | Chance: 21.24%
+      | Chance per roll: 5.88%
       | Count: max(0; U[1; 10])
+      | Average: 1.29
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
       |   -> Add: False
     ali:item minecraft:saddle x1
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
     ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:diamond_shovel x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:iron_shovel x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 3.53%
+      | Chance: 13.28%
+      | Chance per roll: 3.53%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:emerald x2-6
-      | Chance: 2.35%
+      | Chance: 9.03%
+      | Chance per roll: 2.35%
       | Count: max(0; U[2; 6])
+      | Average: 0.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
+      | Chance per roll: 1.18%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
+      | Chance per roll: 1.18%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
+      | Chance per roll: 1.18%
       | Count: 1
+      | Average: 0.047
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -180,6 +226,7 @@ ali:loot_table
         | Rolls: 1
         ali:item irons_spellbooks:arcane_essence x0-15
           | Count: max(0; U[0; 15])
+          | Average: 7.5
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 0 to 15
@@ -188,16 +235,18 @@ ali:loot_table
         | Selects random entry
         | Rolls: 0 to 2
         ali:item irons_spellbooks:scroll x1
-          | Chance: 50%
+          | Chance: 41.67%
           | Count: 1
+          | Average: 0.5
           | ----- Modifiers -----
           | Randomize Spell:
           |   -> Quality: U[0.4; 1)
           |   -> Applicable Spells:
           |     -> Force: False
         ali:item irons_spellbooks:scroll x1
-          | Chance: 50%
+          | Chance: 41.67%
           | Count: 1
+          | Average: 0.5
           | ----- Modifiers -----
           | Randomize Spell:
           |   -> Quality: U[0.4; 1)
@@ -209,54 +258,65 @@ ali:loot_table
         | Rolls: 0 to 2
         ali:reference
           | Selects all entries
-          | Chance: 66.67%
+          | Chance: 51.85%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
               | Selects random entry
               | Rolls: 1
               ali:item irons_spellbooks:evasion_elixir x1
-                | Chance: 13.33%
+                | Chance: 12.74%
                 | Count: 1
+                | Average: 0.13
               ali:item irons_spellbooks:oakskin_elixir x1
-                | Chance: 13.33%
+                | Chance: 12.74%
                 | Count: 1
+                | Average: 0.13
               ali:item irons_spellbooks:invisibility_elixir x1
-                | Chance: 13.33%
+                | Chance: 12.74%
                 | Count: 1
+                | Average: 0.13
               ali:item irons_spellbooks:greater_evasion_elixir x1
-                | Chance: 6.67%
+                | Chance: 6.52%
                 | Count: 1
+                | Average: 0.067
               ali:item irons_spellbooks:greater_oakskin_elixir x1
-                | Chance: 6.67%
+                | Chance: 6.52%
                 | Count: 1
+                | Average: 0.067
               ali:item irons_spellbooks:greater_invisibility_elixir x1
-                | Chance: 6.67%
+                | Chance: 6.52%
                 | Count: 1
+                | Average: 0.067
               ali:item irons_spellbooks:greater_healing_potion x1
-                | Chance: 6.67%
+                | Chance: 6.52%
                 | Count: 1
+                | Average: 0.067
         ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_one"}}
-          | Chance: 8.33%
+          | Chance: 8.1%
           | Count: 1
+          | Average: 0.083
           | ----- Modifiers -----
           | Set Potion:
           |   -> Potion: Potion of Mana
         ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_two"}}
-          | Chance: 8.33%
+          | Chance: 8.1%
           | Count: 1
+          | Average: 0.083
           | ----- Modifiers -----
           | Set Potion:
           |   -> Potion: Potion of Mana
         ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_three"}}
-          | Chance: 8.33%
+          | Chance: 8.1%
           | Count: 1
+          | Average: 0.083
           | ----- Modifiers -----
           | Set Potion:
           |   -> Potion: Potion of Mana
         ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_four"}}
-          | Chance: 8.33%
+          | Chance: 8.1%
           | Count: 1
+          | Average: 0.083
           | ----- Modifiers -----
           | Set Potion:
           |   -> Potion: Potion of Mana
@@ -274,6 +334,7 @@ ali:loot_table
         | Rolls: 1
         ali:reference
           | Selects all entries
+          | Chance: 50%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
@@ -366,33 +427,38 @@ ali:loot_table
         | Rolls: 3
         ali:reference
           | Selects all entries
-          | Chance: 50%
+          | Chance: 87.5%
           ali:loot_table
             | Selects all entries
             ali:loot_pool
               | Selects random entry
               | Rolls: 1
               ali:item irons_spellbooks:uncommon_ink x1
-                | Chance: 24.39%
+                | Chance: 56.78%
                 | Count: 1
+                | Average: 0.73
               ali:item irons_spellbooks:common_ink x1
-                | Chance: 14.63%
+                | Chance: 37.79%
                 | Count: 1
+                | Average: 0.44
               ali:item irons_spellbooks:rare_ink x1
-                | Chance: 7.32%
+                | Chance: 20.38%
                 | Count: 1
+                | Average: 0.22
               ali:item irons_spellbooks:epic_ink x1
-                | Chance: 3.66%
+                | Chance: 10.58%
                 | Count: 1
+                | Average: 0.11
         ali:empty
           | Drops nothing
-          | Chance: 50%
+          | Chance: 87.5%
       ali:loot_pool
         | Selects random entry
         | Rolls: 1
         ali:item irons_spellbooks:ancient_knowledge_fragment x0-3
           | Chance: 20%
           | Count: max(0; U[0; 3])
+          | Average: 0.3
           | ----- Predicates -----
           | Random Chance:
           |   -> Chance: 0.2

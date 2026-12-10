@@ -18,12 +18,12 @@ ali:loot_table
         |         -> Enchantment: Silk Touch
         |         -> Level: ≥ 1
         | ----- Modifiers -----
-        | Double Drops:
+        | Double Drops
       ali:item aether:white_apple x1
         | Count: 1
         | ----- Modifiers -----
         | Explosion Decay
-        | Double Drops:
+        | Double Drops
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -34,6 +34,11 @@ ali:loot_table
       |   -> Fortune II: 2.5%
       |   -> Fortune III: 3.33%
       | Count: max(0; U[1; 2])
+      | Average: 0.03
+      |   -> Fortune LVL: 1.5 × [0.02; 0.022; 0.025; 0.033; 0.1][min(LVL; 4)]
+      |   -> Fortune I: 0.033
+      |   -> Fortune II: 0.038
+      |   -> Fortune III: 0.05
       | ----- Predicates -----
       | Inverted:
       |   -> Any Of:
@@ -56,4 +61,4 @@ ali:loot_table
       |   -> Count: 1 to 2
       |   -> Add: False
       | Explosion Decay
-      | Double Drops:
+      | Double Drops

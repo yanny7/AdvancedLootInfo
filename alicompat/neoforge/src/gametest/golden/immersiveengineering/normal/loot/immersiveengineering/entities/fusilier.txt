@@ -9,11 +9,26 @@ ali:entity_loot_table
     |   -> Luck 3: 4
     |   -> Luck 4: 5
     ali:item minecraft:emerald x0-4
+      | Chance: 50%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 75%
+      |   -> Luck 2: 87.5%
+      |   -> Luck 3: 93.75%
+      |   -> Luck 4: 96.88%
       | Count: 0 to 1
       |   -> Looting I: 0 to 2  ~1 (50%)
       |   -> Looting II: 0 to 3  ~1 to 2 (38%)
       |   -> Looting III: 0 to 4  ~2 (33%)
       |   [chart 0..1 0-1 base=true modes=[false, false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000,0.0000 | 0..2 0-2 base=false modes=[false, true, false, false, false] heights=0.5000,1.0000,0.5000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false] heights=0.2500,0.7500,0.7500,0.2500,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false] heights=0.1667,0.5000,0.6667,0.5000,0.1667]
+      | Average: 0.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.5
+      |   -> Luck 2: 0.75
+      |   -> Luck 3: 1
+      |   -> Luck 4: 1.25
+      |   -> Looting I: 0.5
+      |   -> Looting II: 0.75
+      |   -> Looting III: 1
       | ----- Predicates -----
       | Killed by player
       | ----- Modifiers -----
@@ -21,6 +36,18 @@ ali:entity_loot_table
       |   -> Enchantment: Looting
       |   -> Value: 0 to 1
     ali:item immersiveengineering:stick_steel x1-4
+      | Chance: 50%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 75%
+      |   -> Luck 2: 87.5%
+      |   -> Luck 3: 93.75%
+      |   -> Luck 4: 96.88%
       | Count: 1 to 4
+      | Average: 1.25
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 2.5
+      |   -> Luck 2: 3.75
+      |   -> Luck 3: 5
+      |   -> Luck 4: 6.25
       | ----- Predicates -----
       | Killed by player

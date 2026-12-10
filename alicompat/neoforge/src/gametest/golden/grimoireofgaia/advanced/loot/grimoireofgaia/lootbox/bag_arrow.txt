@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x1-16 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 25%
       | Count: max(0; U[1; 16])
+      | Average: 2.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -15,6 +16,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x1-16 {"minecraft:potion_contents":{potion:"minecraft:harming"}}
       | Chance: 25%
       | Count: max(0; U[1; 16])
+      | Average: 2.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -24,6 +26,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x1-16 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 25%
       | Count: max(0; U[1; 16])
+      | Average: 2.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -33,6 +36,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x1-16 {"minecraft:potion_contents":{potion:"minecraft:weakness"}}
       | Chance: 25%
       | Count: max(0; U[1; 16])
+      | Average: 2.13
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16

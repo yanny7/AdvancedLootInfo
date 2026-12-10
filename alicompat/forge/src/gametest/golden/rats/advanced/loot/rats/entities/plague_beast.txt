@@ -4,17 +4,24 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 2
     ali:item rats:rat_pelt x1-6
-      | Chance: 58.33%
-      |   -> Looting LVL: (50% + LVL × 20%) × ((50% + LVL × 20%) × 33.33% + (100% − (50% + LVL × 20%)) × 50%) + (100% − (50% + LVL × 20%)) × ((50% + LVL × 20%) × 50% + 100% − (50% + LVL × 20%))
+      | Chance: 82.64%
+      |   -> Looting I: 71.2%
+      |   -> Looting II: 60.31%
+      |   -> Looting III: 55.56%
+      | Chance per roll: 58.33%
       |   -> Looting I: 46.33%
       |   -> Looting II: 37%
-      |   -> Looting III: 30.33%
+      |   -> Looting III: 33.33%
       | Count: max(0; U[1; 3])
       |   -> Looting LVL: max(0; U[1; 3]) + round(LVL × U[0; 1))
       |   -> Looting I: 1 to 4  ~2 to 3 (33%)
       |   -> Looting II: 1 to 5  ~3 (33%)
       |   -> Looting III: 1 to 6  ~3 to 4 (28%)
       |   [chart 0..2 1-3 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 1-5 base=false modes=[false, false, true, false, false, false] heights=0.2500,0.7500,1.0000,0.7500,0.2500,0.0000 | 0..5 1-6 base=false modes=[false, false, true, true, false, false] heights=0.1667,0.5000,0.8333,0.8333,0.5000,0.1667]
+      | Average: 2.33
+      |   -> Looting I: 2.32
+      |   -> Looting II: 2.22
+      |   -> Looting III: 2.33
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -22,23 +29,37 @@ ali:entity_loot_table
       | Looting Enchant:
       |   -> Value: U[0; 1)
     ali:item rats:filth x1
-      | Chance: 20.83%
-      |   -> Looting LVL: ((50% + LVL × 20%) × 33.33% + (100% − (50% + LVL × 20%)) × 50%) × (50% + LVL × 20%)
+      | Chance: 37.33%
+      |   -> Looting I: 46.47%
+      |   -> Looting II: 53.08%
+      |   -> Looting III: 55.56%
+      | Chance per roll: 20.83%
       |   -> Looting I: 26.83%
       |   -> Looting II: 31.5%
-      |   -> Looting III: 34.83%
+      |   -> Looting III: 33.33%
       | Count: 1
+      | Average: 0.42
+      |   -> Looting I: 0.54
+      |   -> Looting II: 0.63
+      |   -> Looting III: 0.67
       | ----- Predicates -----
       | Random Chance With Looting:
       |   -> Percent: 0.5
       |   -> Multiplier: 0.2
     ali:item rats:plague_leech x1
-      | Chance: 20.83%
-      |   -> Looting LVL: ((50% + LVL × 20%) × 33.33% + (100% − (50% + LVL × 20%)) × 50%) × (50% + LVL × 20%)
+      | Chance: 37.33%
+      |   -> Looting I: 46.47%
+      |   -> Looting II: 53.08%
+      |   -> Looting III: 55.56%
+      | Chance per roll: 20.83%
       |   -> Looting I: 26.83%
       |   -> Looting II: 31.5%
-      |   -> Looting III: 34.83%
+      |   -> Looting III: 33.33%
       | Count: 1
+      | Average: 0.42
+      |   -> Looting I: 0.54
+      |   -> Looting II: 0.63
+      |   -> Looting III: 0.67
       | ----- Predicates -----
       | Random Chance With Looting:
       |   -> Percent: 0.5

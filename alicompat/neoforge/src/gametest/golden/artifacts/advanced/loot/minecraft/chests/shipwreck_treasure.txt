@@ -4,52 +4,68 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 6
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 60%
+      | Chance: 97.4%
+      | Chance per roll: 60%
       | Count: max(0; U[1; 5])
+      | Average: 8.1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:emerald x1-5
-      | Chance: 26.67%
+      | Chance: 73.72%
+      | Chance per roll: 26.67%
       | Count: max(0; U[1; 5])
+      | Average: 3.6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:gold_ingot x1-5
-      | Chance: 6.67%
+      | Chance: 26.47%
+      | Chance per roll: 6.67%
       | Count: max(0; U[1; 5])
+      | Average: 0.9
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:diamond x1
-      | Chance: 3.33%
+      | Chance: 14.09%
+      | Chance per roll: 3.33%
       | Count: 1
+      | Average: 0.15
     ali:item minecraft:experience_bottle x1
-      | Chance: 3.33%
+      | Chance: 14.09%
+      | Chance per roll: 3.33%
       | Count: 1
+      | Average: 0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 5
     ali:item minecraft:iron_nugget x1-10
-      | Chance: 62.5%
+      | Chance: 94.49%
+      | Chance per roll: 62.5%
       | Count: max(0; U[1; 10])
+      | Average: 12.03
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
       |   -> Add: False
     ali:item minecraft:lapis_lazuli x1-10
-      | Chance: 25%
+      | Chance: 61.55%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 10])
+      | Average: 4.81
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
       |   -> Add: False
     ali:item minecraft:gold_nugget x1-10
-      | Chance: 12.5%
+      | Chance: 36.63%
+      | Chance per roll: 12.5%
       | Count: max(0; U[1; 10])
+      | Average: 2.41
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -63,6 +79,7 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
