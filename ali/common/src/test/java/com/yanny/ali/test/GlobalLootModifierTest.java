@@ -38,6 +38,8 @@ import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doAnswer;
 import static org.mockito.Mockito.doReturn;
@@ -225,7 +227,7 @@ public class GlobalLootModifierTest {
         LootItemCondition condition = inverted(entity(EntityType.ZOMBIE));
 
         assertEquals(Verdict.NO, verdict(entityPage(EntityType.ZOMBIE), condition));
-        assertEquals(Verdict.yes(false), verdict(entityPage(EntityType.CREEPER), condition));
+        assertEquals(Verdict.WEAK_YES, verdict(entityPage(EntityType.CREEPER), condition));
         assertEquals(Verdict.UNKNOWN, verdict(blockPage(Blocks.STONE), condition));
         assertEquals(Verdict.UNKNOWN, verdict(entityPage(EntityType.ZOMBIE), inverted(entity(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
                 .entityType(EntityTypePredicate.of(EntityType.ZOMBIE))
@@ -451,12 +453,43 @@ public class GlobalLootModifierTest {
     @Test
     public void invertedModConditions() {
         assertEquals(Verdict.NO, verdict(page(DUNGEON, LootContextParamSets.CHEST), inverted(new ConfigValueCondition(true))));
-        assertEquals(Verdict.yes(false), verdict(page(DUNGEON, LootContextParamSets.CHEST), inverted(new ConfigValueCondition(false))));
-        assertEquals(Verdict.yes(false), verdict(blockPage(Blocks.STONE), inverted(new KilledByRealPlayerCondition())));
+        assertEquals(Verdict.WEAK_YES, verdict(page(DUNGEON, LootContextParamSets.CHEST), inverted(new ConfigValueCondition(false))));
+        assertEquals(Verdict.WEAK_YES, verdict(blockPage(Blocks.STONE), inverted(new KilledByRealPlayerCondition())));
         assertEquals(Verdict.UNKNOWN, verdict(entityPage(EntityType.ZOMBIE), inverted(new KilledByRealPlayerCondition())));
         assertEquals(Verdict.NO, verdict(page(DUNGEON, LootContextParamSets.CHEST), inverted(new TableIdCondition(DUNGEON))));
-        assertEquals(Verdict.yes(false), verdict(page(FORTRESS, LootContextParamSets.CHEST), inverted(new TableIdCondition(DUNGEON))));
+        assertEquals(Verdict.WEAK_YES, verdict(page(FORTRESS, LootContextParamSets.CHEST), inverted(new TableIdCondition(DUNGEON))));
         assertEquals(List.of("InvertedLootItemCondition"), retained(page(FORTRESS, LootContextParamSets.CHEST), inverted(new TableIdCondition(DUNGEON))));
+    }
+
+    @Test
+    public void invertedTermsBindOnlyWeakly() {
+        LootItemCondition notDungeon = inverted(new TableIdCondition(DUNGEON));
+        LootPage fortress = page(FORTRESS, LootContextParamSets.CHEST);
+
+        assertEquals(new Verdict(Match.YES, false, false), verdict(fortress, allOf(notDungeon, new TableIdCondition(FORTRESS))));
+        assertEquals(new Verdict(Match.YES, true, true), verdict(fortress, allOf()));
+        assertEquals(Verdict.WEAK_YES, verdict(fortress, allOf(notDungeon, notDungeon)));
+        assertEquals(Verdict.WEAK_YES, verdict(fortress, anyOf(notDungeon, new TableIdCondition(FORTRESS))));
+        assertEquals(Verdict.NO, verdict(fortress, inverted(allOf())));
+        assertEquals(Verdict.UNKNOWN, verdict(fortress, inverted(notDungeon)));
+        assertEquals(new PageMatch(Match.YES, List.of(notDungeon), true), pageMatch(fortress, notDungeon));
+        assertEquals(new PageMatch(Match.YES, List.of(notDungeon), false), pageMatch(fortress, notDungeon, new TableIdCondition(FORTRESS)));
+    }
+
+    @Test
+    public void knifelessDropIsBoundStronglyOnlyOnItsMob() {
+        LootItemCondition knifeless = inverted(entity(LootContext.EntityTarget.KILLER, EntityPredicate.Builder.entity()
+                .equipment(EntityEquipmentPredicate.Builder.equipment().mainhand(ItemPredicate.Builder.item().of(Items.IRON_SWORD).build()).build())));
+        LootItemCondition notOnFire = entity(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                .flags(EntityFlagsPredicate.Builder.flags().setOnFire(false).build()));
+        LootItemCondition[] conditions = {knifeless, notOnFire, entity(EntityType.BAT), LootItemRandomChanceCondition.randomChance(0.5F).build()};
+
+        assertEquals(Match.YES, pageMatch(entityPage(EntityType.BAT), conditions).match());
+        assertFalse(pageMatch(entityPage(EntityType.BAT), conditions).weak());
+        assertEquals(Match.NO, pageMatch(entityPage(EntityType.ZOMBIE), conditions).match());
+        assertEquals(Match.YES, pageMatch(blockPage(Blocks.STONE), conditions).match());
+        assertTrue(pageMatch(blockPage(Blocks.STONE), conditions).weak());
+        assertTrue(pageMatch(page(DUNGEON, LootContextParamSets.CHEST), conditions).weak());
     }
 
     @Test
@@ -567,6 +600,11 @@ public class GlobalLootModifierTest {
     @NotNull
     private static Match utilsMatch(IServerUtils utils, LootPage page, @Nullable Object modifier, LootItemCondition... conditions) {
         return GlobalLootModifierUtils.getLootModifier(utils, modifier, List.of(conditions), (p, c) -> List.of()).test(page).match();
+    }
+
+    @NotNull
+    private static PageMatch pageMatch(LootPage page, LootItemCondition... conditions) {
+        return GlobalLootModifierUtils.getLootModifier(UTILS, null, List.of(conditions), (p, c) -> List.of()).test(page);
     }
 
     @NotNull

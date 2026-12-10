@@ -9,6 +9,7 @@
     "ali_gametest:add_to_entity",
     "ali_gametest:add_unbounded",
     "ali_gametest:remove_random_stone",
-    "ali_gametest:remove_killed_stone"
+    "ali_gametest:remove_killed_stone",
+    "ali_gametest:add_knifeless"
   ]
 }

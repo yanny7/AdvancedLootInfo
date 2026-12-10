@@ -68,6 +68,7 @@ public class GlobalLootModifierUtils {
                 boolean[] explained = new boolean[conditions.size()];
                 int explainedCount = 0;
                 Match result = Match.UNKNOWN;
+                boolean weak = true;
 
                 for (int i = 0; i < order.length; i++) {
                     int index = order[i];
@@ -79,6 +80,7 @@ public class GlobalLootModifierUtils {
                         return PageMatch.NO;
                     } else if (verdict.match() == Match.YES) {
                         result = Match.YES;
+                        weak &= verdict.weak();
                     }
 
                     if (index >= conditionOffset && verdict.explained()) {
@@ -87,7 +89,7 @@ public class GlobalLootModifierUtils {
                     }
                 }
 
-                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount));
+                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount), result == Match.YES && weak);
             }
 
             @NotNull
@@ -280,6 +282,7 @@ public class GlobalLootModifierUtils {
     private static Verdict testAllOf(IServerUtils utils, LootItemCondition[] terms, LootPage page) {
         boolean allYes = true;
         boolean explained = true;
+        boolean weak = true;
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
@@ -290,14 +293,16 @@ public class GlobalLootModifierUtils {
 
             allYes &= verdict.match() == Match.YES;
             explained &= verdict.explained();
+            weak &= verdict.weak();
         }
 
-        return allYes ? Verdict.yes(explained) : Verdict.UNKNOWN;
+        return allYes ? new Verdict(Match.YES, explained, weak) : Verdict.UNKNOWN;
     }
 
     @NotNull
     private static Verdict testAnyOf(IServerUtils utils, LootItemCondition[] terms, LootPage page) {
         boolean anyYes = false;
+        boolean anyWeak = false;
         boolean allNo = true;
         boolean explained = true;
 
@@ -305,12 +310,13 @@ public class GlobalLootModifierUtils {
             Verdict verdict = utils.testPage(utils, term, page);
 
             anyYes |= verdict.match() == Match.YES;
+            anyWeak |= verdict.match() == Match.YES && verdict.weak();
             allNo &= verdict.match() == Match.NO;
             explained &= verdict.explained();
         }
 
         if (anyYes) {
-            return Verdict.yes(explained);
+            return new Verdict(Match.YES, explained, anyWeak);
         }
 
         return allNo ? Verdict.NO : Verdict.UNKNOWN;
@@ -320,7 +326,7 @@ public class GlobalLootModifierUtils {
     private static Verdict invert(Verdict verdict) {
         return switch (verdict.match()) {
             case YES -> verdict.explained() ? Verdict.NO : Verdict.UNKNOWN;
-            case NO -> Verdict.yes(false);
+            case NO -> Verdict.WEAK_YES;
             case UNKNOWN -> Verdict.UNKNOWN;
         };
     }
@@ -328,6 +334,7 @@ public class GlobalLootModifierUtils {
     @NotNull
     private static Verdict combineParts(List<Verdict> parts) {
         boolean anyYes = false;
+        boolean weak = true;
         boolean explained = true;
 
         for (Verdict part : parts) {
@@ -336,10 +343,13 @@ public class GlobalLootModifierUtils {
             }
 
             anyYes |= part.match() == Match.YES;
+            weak &= part.match() != Match.YES || part.weak();
             explained &= part.explained();
         }
 
-        if (anyYes || parts.isEmpty()) {
+        if (anyYes) {
+            return new Verdict(Match.YES, explained, weak);
+        } else if (parts.isEmpty()) {
             return Verdict.yes(explained);
         }
 

@@ -486,6 +486,7 @@ public abstract class AbstractServer {
     @NotNull
     private static Set<IPageLootModifier> evaluatePages(AliConfig config, List<PendingPage> pages, List<IPageLootModifier> pageLootModifiers) {
         Set<IPageLootModifier> boundLootModifiers = Collections.newSetFromMap(new IdentityHashMap<>());
+        Set<IPageLootModifier> stronglyBoundLootModifiers = Collections.newSetFromMap(new IdentityHashMap<>());
 
         for (PendingPage pending : pages) {
             for (IPageLootModifier modifier : pageLootModifiers) {
@@ -494,9 +495,19 @@ public abstract class AbstractServer {
                 if (match.match() == Match.YES) {
                     pending.boundLootModifiers().add(new MatchedModifier(modifier, match));
                     boundLootModifiers.add(modifier);
+
+                    if (!match.weak()) {
+                        stronglyBoundLootModifiers.add(modifier);
+                    }
                 } else if (match.match() == Match.UNKNOWN && config.showUnboundedGlobalLootModifiers) {
                     pending.unknownLootModifiers().add(new MatchedModifier(modifier, match));
                 }
+            }
+        }
+
+        if (!stronglyBoundLootModifiers.isEmpty()) {
+            for (PendingPage pending : pages) {
+                pending.boundLootModifiers().removeIf((m) -> m.match().weak() && stronglyBoundLootModifiers.contains(m.modifier()));
             }
         }
 
@@ -521,6 +532,7 @@ public abstract class AbstractServer {
                                                                Set<Object> attachedLootModifiers) {
         Map<ResourceLocation, IDataNode> lootNodes = new HashMap<>();
         Map<IPageLootModifier, Integer> modifierOrder = new IdentityHashMap<>();
+        Map<IPageLootModifier, Boolean> stronglyBound = new IdentityHashMap<>();
         int defaultDropLootTables = 0;
         int itemlessPages = 0;
 
@@ -551,7 +563,7 @@ public abstract class AbstractServer {
                 }
 
                 if (!lazyLootModifiers.isEmpty()) {
-                    lootModifiers = addLazyCandidates(pending, lazyLootModifiers, modifierOrder, lootModifiers, table, attachedLootModifiers);
+                    lootModifiers = addLazyCandidates(pages, pending, lazyLootModifiers, modifierOrder, stronglyBound, lootModifiers, table, attachedLootModifiers);
                 }
 
                 IDataNode node = parseNode(serverRegistry, lootModifiers, table);
@@ -583,14 +595,15 @@ public abstract class AbstractServer {
     }
 
     @NotNull
-    private static List<Candidate> addLazyCandidates(PendingPage pending, List<IPageLootModifier> lazyLootModifiers, Map<IPageLootModifier, Integer> modifierOrder,
+    private static List<Candidate> addLazyCandidates(List<PendingPage> pages, PendingPage pending, List<IPageLootModifier> lazyLootModifiers,
+                                                     Map<IPageLootModifier, Integer> modifierOrder, Map<IPageLootModifier, Boolean> stronglyBound,
                                                      List<Candidate> candidates, PageTable table, Set<Object> attachedLootModifiers) {
         List<Candidate> lazyCandidates = new ArrayList<>();
 
         for (IPageLootModifier modifier : lazyLootModifiers) {
             PageMatch match = testModifier(modifier, pending.page());
 
-            if (match.match() == Match.YES) {
+            if (match.match() == Match.YES && (!match.weak() || !isStronglyBound(pages, modifier, stronglyBound))) {
                 addCandidate(lazyCandidates, modifier, () -> modifier.getModifications(pending.page(), match), false);
             }
         }
@@ -604,6 +617,10 @@ public abstract class AbstractServer {
         merged.addAll(filterByItems(lazyCandidates, table, attachedLootModifiers));
         merged.sort(Comparator.comparingInt((c) -> c.source() instanceof IPageLootModifier modifier ? 1 + modifierOrder.get(modifier) : 0));
         return merged;
+    }
+
+    private static boolean isStronglyBound(List<PendingPage> pages, IPageLootModifier modifier, Map<IPageLootModifier, Boolean> stronglyBound) {
+        return stronglyBound.computeIfAbsent(modifier, (m) -> pages.stream().map((p) -> testModifier(m, p.page())).anyMatch((match) -> match.match() == Match.YES && !match.weak()));
     }
 
     @Nullable
