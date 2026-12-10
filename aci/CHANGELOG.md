@@ -5,6 +5,7 @@
 - Added `mean` and `probability` to number distributions
 - Added `ratio` number function
 - Added `tabulated` to number tooltips
+- Updated Traditional Chinese translation (Andy2088-TW)
 
 ## [1.6.0]
 

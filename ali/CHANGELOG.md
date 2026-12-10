@@ -42,6 +42,7 @@
 - Drop chances include every roll of the loot pool and of referenced loot tables
 - Added the average number of items dropped
 - Added the chance per roll to advanced tooltips
+- Updated Traditional Chinese translation (Andy2088-TW)
 
 ## [2.6.0]
 

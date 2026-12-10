@@ -6,6 +6,7 @@
 - Fixed feature height shown from the first height modifier instead of the last
 - Fixed blocks placed by modded features missing on Fabric
 - Fixed the minimum recipe viewer version not being checked
+- Updated Traditional Chinese translation (Andy2088-TW)
 
 ## [1.3.3]
 
