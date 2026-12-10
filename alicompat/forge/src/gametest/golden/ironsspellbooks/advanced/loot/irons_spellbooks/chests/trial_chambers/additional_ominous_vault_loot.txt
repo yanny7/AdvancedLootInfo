@@ -60,6 +60,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x10-20
       | Chance: 12.5%
       | Count: max(0; U[10; 20])
+      | Average: 1.88
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 20

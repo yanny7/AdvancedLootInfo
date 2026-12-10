@@ -4,28 +4,38 @@ ali:loot_table
     | Selects random entry
     | Rolls: 15
     ali:item irons_spellbooks:frozen_bone x1
-      | Chance: 27.59%
+      | Chance: 99.21%
+      | Chance per roll: 27.59%
       | Count: 1
+      | Average: 4.14
     ali:item minecraft:amethyst_shard x1
-      | Chance: 20.69%
+      | Chance: 96.91%
+      | Chance per roll: 20.69%
       | Count: 1
+      | Average: 3.1
     ali:item irons_spellbooks:arcane_essence x1-3
-      | Chance: 17.24%
+      | Chance: 94.15%
+      | Chance per roll: 17.24%
       | Count: max(0; U[1; 3])
+      | Average: 5.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:paper x1-5
-      | Chance: 17.24%
+      | Chance: 94.15%
+      | Chance per roll: 17.24%
       | Count: max(0; U[1; 5])
+      | Average: 7.76
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
       |   -> Add: False
     ali:item minecraft:rabbit_stew x1
-      | Chance: 17.24%
+      | Chance: 94.15%
+      | Chance per roll: 17.24%
       | Count: 1
+      | Average: 2.59
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -39,6 +49,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item irons_spellbooks:scroll x1
       | Count: 1
+      | Average: 1.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0.1; 0.75)
@@ -63,6 +74,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 30%
       ali:loot_table
         | Selects all entries
         ali:loot_pool

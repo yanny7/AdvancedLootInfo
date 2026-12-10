@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x2-9
       | Count: max(0; U[2; 9])
+      | Average: 5.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 9
@@ -14,6 +15,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -105,15 +107,19 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:paper x2-6
-      | Chance: 72.73%
+      | Chance: 95.27%
+      | Chance per roll: 72.73%
       | Count: max(0; U[2; 6])
+      | Average: 7.27
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:book x1-2
-      | Chance: 27.27%
+      | Chance: 54.32%
+      | Chance per roll: 27.27%
       | Count: max(0; U[1; 2])
+      | Average: 1.02
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -122,8 +128,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:enchanted_book x1
-      | Chance: 66.67%
+      | Chance: 74.69%
+      | Chance per roll: 66.67%
       | Count: 1
+      | Average: 1.33
       | ----- Predicates -----
       | Random Chance:
       |   -> Probability: 0.8
@@ -132,8 +140,10 @@ ali:loot_table
       |   -> Levels: 30
       |   -> Treasure: False
     ali:item irons_spellbooks:scroll x1
-      | Chance: 13.33%
+      | Chance: 23.83%
+      | Chance per roll: 13.33%
       | Count: 1
+      | Average: 0.27
       | ----- Predicates -----
       | Random Chance:
       |   -> Probability: 0.8
@@ -153,23 +163,32 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 54%
+            | Chance: 83.31%
+            | Chance per roll: 54%
             | Count: 1
+            | Average: 1.62
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 40%
+            | Chance: 72.33%
+            | Chance per roll: 40%
             | Count: 1
+            | Average: 1.2
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 4%
+            | Chance: 11.38%
+            | Chance per roll: 4%
             | Count: 1
+            | Average: 0.12
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 2%
+            | Chance: 5.84%
+            | Chance per roll: 2%
             | Count: 1
+            | Average: 0.06
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:ancient_knowledge_fragment x1-2
       | Chance: 5%
       | Count: max(0; U[1; 2])
+      | Average: 0.075
       | ----- Predicates -----
       | Random Chance:
       |   -> Probability: 0.05

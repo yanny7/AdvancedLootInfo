@@ -12,6 +12,7 @@ ali:loot_table
         | Random Chance:
         |   -> Chance: 0.5
       ali:item minecraft:iron_ingot x1
+        | Chance: 50%
         | Count: 1
   ali:loot_pool
     | Selects random entry
@@ -30,7 +31,9 @@ ali:loot_table
         |   -> Add: False
         | Modified dynamically!
       ali:item minecraft:arrow x2
+        | Chance: 50%
         | Count: 2
+        | Average: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 2

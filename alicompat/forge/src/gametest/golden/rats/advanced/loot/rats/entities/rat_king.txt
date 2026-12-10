@@ -5,10 +5,9 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item rats:token_piece x1
       | Chance: 50%
-      |   -> Looting LVL: 50% + LVL × 25%
       |   -> Looting I: 75%
       |   -> Looting II: 100%
-      |   -> Looting III: 125%
+      |   -> Looting III: 100%
       | Count: 1
       | ----- Predicates -----
       | Random Chance With Looting:
@@ -19,6 +18,7 @@ ali:entity_loot_table
     | Rolls: 1
     ali:item rats:filth x1-3
       | Count: max(0; U[1; 3])
+      | Average: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3

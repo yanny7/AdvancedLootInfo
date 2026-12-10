@@ -25,15 +25,19 @@ ali:loot_table
           ali:item irons_spellbooks:uncommon_ink x1-2
             | Chance: 8.41%
             | Count: 1 to 2
+            | Average: 0.13
           ali:item irons_spellbooks:common_ink x1-2
             | Chance: 5.05%
             | Count: 1 to 2
+            | Average: 0.076
           ali:item irons_spellbooks:rare_ink x1-2
             | Chance: 2.52%
             | Count: 1 to 2
+            | Average: 0.038
           ali:item irons_spellbooks:epic_ink x1-2
             | Chance: 1.26%
             | Count: 1 to 2
+            | Average: 0.019
     ali:reference
       | Selects all entries
       | Chance: 10.34%
@@ -88,6 +92,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x10-20
       | Chance: 10.34%
       | Count: 10 to 20
+      | Average: 1.55
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -7,6 +7,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item undergarden:goo_ball x1-4
         | Count: max(0; U[1; 4])
+        | Average: 2.5
         | ----- Predicates -----
         | Entity Properties:
         |   -> Target: This Entity

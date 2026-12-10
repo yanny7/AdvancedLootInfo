@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 25%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -128,6 +129,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:paper x27-35
       | Count: max(0; U[27; 35])
+      | Average: 31
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 27 to 35

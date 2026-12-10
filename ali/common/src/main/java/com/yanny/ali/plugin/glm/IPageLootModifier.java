@@ -1,6 +1,6 @@
 package com.yanny.ali.plugin.glm;
 
-import com.yanny.ali.api.IOperation;
+import com.yanny.ali.api.Modification;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
@@ -10,7 +10,7 @@ public interface IPageLootModifier {
     PageMatch test(LootPage page);
 
     @NotNull
-    List<IOperation> getOperations(LootPage page, PageMatch match);
+    List<Modification> getModifications(LootPage page, PageMatch match);
 
     default boolean isAutoDetected() {
         return false;

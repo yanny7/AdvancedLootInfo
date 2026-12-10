@@ -18,23 +18,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:paper x1-10
-      | Chance: 52.63%
+      | Chance: 89.37%
       | Count: 1 to 10
+      | Average: 8.68
     ali:item minecraft:feather x1-5
-      | Chance: 26.32%
+      | Chance: 59.99%
       | Count: 1 to 5
+      | Average: 2.37
     ali:item minecraft:book x1-5
-      | Chance: 13.16%
+      | Chance: 34.51%
       | Count: 1 to 5
+      | Average: 1.18
     ali:item minecraft:compass x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:map x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:clock x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -44,6 +50,7 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33
   ali:reference
     | Selects all entries
     | ----- Predicates -----
@@ -92,8 +99,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 3
         ali:item enderio:wood_gear x1
-          | Chance: 33.47%
+          | Chance: 53.25%
           | Count: 1
+          | Average: 0.67
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -135,8 +143,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item minecraft:ender_pearl x1
-          | Chance: 17.97%
+          | Chance: 31.82%
           | Count: 1
+          | Average: 0.36
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -178,8 +187,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 14.62%
+          | Chance: 26.49%
           | Count: 1 to 3
+          | Average: 0.58
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -221,8 +231,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:loot_capacitor x1
-          | Chance: 8.39%
+          | Chance: 15.86%
           | Count: 1
+          | Average: 0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -267,8 +278,9 @@ ali:loot_table
           | Set Loot Capacitor:
           |   -> Range: 1 to 4
         ali:item enderio:dark_steel_sword x1 {Damage:0}
-          | Chance: 5.48%
+          | Chance: 10.56%
           | Count: 1
+          | Average: 0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

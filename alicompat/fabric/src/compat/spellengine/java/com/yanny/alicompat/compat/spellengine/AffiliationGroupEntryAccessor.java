@@ -1,21 +1,17 @@
 package com.yanny.alicompat.compat.spellengine;
 
-import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.GroupNode;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
-import com.yanny.alicompat.accessor.IEntry;
-import com.yanny.alicompat.accessor.IEntryChildren;
+import com.yanny.alicompat.accessor.IEntryExpander;
 import com.yanny.alicompat.accessor.IEntryTooltip;
-import com.yanny.alicompat.accessor.IEntryWeight;
-import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.spell_engine.rpg_series.loot.AffiliationGroupEntry;
@@ -23,7 +19,7 @@ import net.spell_engine.rpg_series.loot.LootConfig;
 
 import java.util.List;
 
-public class AffiliationGroupEntryAccessor extends BaseAccessor<AffiliationGroupEntry> implements IEntry, IEntryTooltip, IEntryWeight, IEntryChildren {
+public class AffiliationGroupEntryAccessor extends BaseAccessor<AffiliationGroupEntry> implements IEntryExpander, IEntryTooltip {
     @FieldAccessor
     private float extraWeight;
 
@@ -38,14 +34,15 @@ public class AffiliationGroupEntryAccessor extends BaseAccessor<AffiliationGroup
     }
 
     @Override
-    public IDataNode create(IServerUtils utils, NumberExpr chance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public LootModel expand(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(parent, conditions);
+        List<LootModel> children = parent.children().stream().map((c) -> utils.expandEntry(utils, c, functions, allConditions)).toList();
         TooltipNode tooltip = TooltipBuilder.array((b) -> {
             b.add(TooltipUtils.getGroupTooltip());
             addAffiliation(b, utils);
         }).build();
 
-        return new GroupNode(NodeUtils.getChildren(utils, parent.children(), chance, sumWeight, chanceConditions, functions, allConditions), tooltip);
+        return new LootModel.Composite(LootModel.Mode.ALL, NodeUtils.getProbability(utils, parent.conditions), children, (nodes) -> new GroupNode(nodes, tooltip));
     }
 
     @Override
@@ -55,16 +52,6 @@ public class AffiliationGroupEntryAccessor extends BaseAccessor<AffiliationGroup
             addAffiliation(b, utils);
             b.add(utils.getValueTooltip(utils, parent.conditions).build(Lang.Branch.PREDICATES));
         }, SpellEngineLang.Entry.AFFILIATION_GROUP);
-    }
-
-    @Override
-    public NumberExpr getEntryWeight(IServerUtils utils, List<TooltipNode> conditions) {
-        return NodeUtils.getTotalWeight(utils, parent.children(), conditions);
-    }
-
-    @Override
-    public List<LootPoolEntryContainer> getEntryChildren(IServerUtils utils) {
-        return parent.children();
     }
 
     private void addAffiliation(TooltipBuilder builder, IServerUtils utils) {

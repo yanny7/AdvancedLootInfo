@@ -10,7 +10,10 @@ ali:loot_table
         | Count: 2 to 3  ~3 (67%)
         |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
       ali:item minecraft:arrow x2-4
+        | Chance: 50%
         | Count: 2 to 4
+        | Average: 1.5
   ali:item minecraft:emerald x3
     | Chance: 50%
     | Count: 3
+    | Average: 1.5

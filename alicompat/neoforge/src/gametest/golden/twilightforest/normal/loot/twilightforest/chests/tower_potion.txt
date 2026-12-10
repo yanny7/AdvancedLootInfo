@@ -4,59 +4,74 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:glistering_melon_slice x3-6
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 3 to 6
+      | Average: 2
     ali:item minecraft:ghast_tear x1-3
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 1 to 3
+      | Average: 0.89
     ali:item minecraft:fermented_spider_eye x1-4
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 1 to 4
+      | Average: 1.11
     ali:item minecraft:blaze_powder x4-9
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 4 to 9
+      | Average: 2.89
     ali:item minecraft:glass_bottle x1-4
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 1 to 4
+      | Average: 1.11
     ali:item minecraft:magma_cream x1-3
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 1 to 3
+      | Average: 0.89
     ali:item minecraft:sugar x2-7
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 2 to 7
+      | Average: 2
     ali:item minecraft:gunpowder x8-20
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 8 to 20
+      | Average: 6.22
     ali:item minecraft:nether_wart x6-13
-      | Chance: 11.11%
+      | Chance: 37.57%
       | Count: 6 to 13
+      | Average: 4.22
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:golden_carrot x1-3
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1 to 3
+      | Average: 0.67
     ali:item minecraft:redstone x4-7
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 4 to 7
+      | Average: 1.83
     ali:item minecraft:glowstone_dust x2-6
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 2 to 6
+      | Average: 1.33
     ali:item minecraft:splash_potion x1 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Strength
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:fire_resistance"}}
-      | Chance: 16.67%
+      | Chance: 30.56%
       | Count: 1
+      | Average: 0.33
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Fire Resistance
@@ -66,9 +81,11 @@ ali:loot_table
     ali:item minecraft:golden_apple x1-2
       | Chance: 15%
       | Count: 1 to 2
+      | Average: 0.23
     ali:item minecraft:blaze_rod x1-4
       | Chance: 15%
       | Count: 1 to 4
+      | Average: 0.38
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_healing"}}
       | Chance: 15%
       | Count: 1
@@ -101,3 +118,4 @@ ali:loot_table
     | Rolls: 1
     ali:item twilightforest:brittle_potion_flask x3-5
       | Count: 3 to 5
+      | Average: 4

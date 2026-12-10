@@ -4,130 +4,153 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 6
     ali:item minecraft:gold_ingot x2-7
-      | Chance: 17.65%
+      | Chance: 52.25%
       | Count: 2 to 7
+      | Average: 3.18
     ali:item minecraft:iron_ingot x4-8
-      | Chance: 11.76%
+      | Chance: 38.43%
       | Count: 4 to 8
+      | Average: 2.82
     ali:item minecraft:diamond x2-7
-      | Chance: 5.88%
+      | Chance: 21.24%
       | Count: 2 to 7
+      | Average: 1.06
     ali:item minecraft:beetroot_seeds x1-10
-      | Chance: 5.88%
+      | Chance: 21.24%
       | Count: 1 to 10
+      | Average: 1.29
     ali:item minecraft:saddle x1
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
     ali:item minecraft:diamond_sword x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_boots x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_chestplate x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_leggings x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_helmet x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_pickaxe x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_shovel x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_sword x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_boots x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_chestplate x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_leggings x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_helmet x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_pickaxe x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_shovel x1 {Damage:0}
-      | Chance: 3.53%
+      | Chance: 13.28%
       | Count: 1
+      | Average: 0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:emerald x2-6
-      | Chance: 2.35%
+      | Chance: 9.03%
       | Count: 2 to 6
+      | Average: 0.38
     ali:item minecraft:iron_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:golden_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
       | Count: 1
+      | Average: 0.047
     ali:item minecraft:diamond_horse_armor x1
-      | Chance: 1.18%
+      | Chance: 4.61%
       | Count: 1
+      | Average: 0.047
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -185,8 +208,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 3
         ali:item enderio:wood_gear x1
-          | Chance: 33.47%
+          | Chance: 53.25%
           | Count: 1
+          | Average: 0.67
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -228,8 +252,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item minecraft:ender_pearl x1
-          | Chance: 17.97%
+          | Chance: 31.82%
           | Count: 1
+          | Average: 0.36
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -271,8 +296,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 14.62%
+          | Chance: 26.49%
           | Count: 1 to 3
+          | Average: 0.58
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -314,8 +340,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:loot_capacitor x1
-          | Chance: 8.39%
+          | Chance: 15.86%
           | Count: 1
+          | Average: 0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -360,8 +387,9 @@ ali:loot_table
           | Set Loot Capacitor:
           |   -> Range: 1 to 4
         ali:item enderio:dark_steel_sword x1 {Damage:0}
-          | Chance: 5.48%
+          | Chance: 10.56%
           | Count: 1
+          | Average: 0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:iron_ingot x1-9
       | Count: 1 to 9
+      | Average: 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

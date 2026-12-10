@@ -4,68 +4,85 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item the_bumblezone:bee_bread x2-6
-      | Chance: 28.57%
+      | Chance: 53.77%
       | Count: 2 to 6
+      | Average: 2.86
     ali:item minecraft:honeycomb x2-6
-      | Chance: 28.57%
+      | Chance: 53.77%
       | Count: 2 to 6
+      | Average: 2.86
     ali:item the_bumblezone:bee_stinger x3-7
-      | Chance: 21.43%
+      | Chance: 43.27%
       | Count: 3 to 7
+      | Average: 2.68
     ali:item the_bumblezone:pollen_puff x3-6
-      | Chance: 10.71%
+      | Chance: 24.07%
       | Count: 3 to 6
+      | Average: 1.21
     ali:item minecraft:raw_gold x3-5
-      | Chance: 7.14%
+      | Chance: 16.63%
       | Count: 3 to 5
+      | Average: 0.71
     ali:item minecraft:raw_gold_block x1-2
-      | Chance: 3.57%
+      | Chance: 8.62%
       | Count: 1 to 2
+      | Average: 0.13
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:honey_block x1-3
-      | Chance: 25.35%
+      | Chance: 39.46%
       | Count: 1 to 3
+      | Average: 0.92
     ali:item minecraft:stone_sword x1 {Damage:0}
-      | Chance: 11.27%
+      | Chance: 19.15%
       | Count: 1
+      | Average: 0.21
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
-      | Chance: 11.27%
+      | Chance: 19.15%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_leggings x1 {Damage:0,display:{color:16701501}}
-      | Chance: 11.27%
+      | Chance: 19.15%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_chestplate x1 {Damage:0,display:{color:16701501}}
-      | Chance: 11.27%
+      | Chance: 19.15%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_helmet x1 {Damage:0,display:{color:16701501}}
-      | Chance: 11.27%
+      | Chance: 19.15%
       | Count: 1
+      | Average: 0.21
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
-    ali:item minecraft:iron_sword x1 {Damage:0}
-      | Chance: 8.45%
-      | Count: 1
-    ali:item the_bumblezone:bee_soup x1-2
-      | Chance: 5.63%
-      | Count: 1 to 2
-    ali:item the_bumblezone:honey_compass x1
-      | Chance: 2.82%
-      | Count: 1
     ali:item #the_bumblezone:banner_patterns x1
-      | Chance: 1.41%
+      | Chance: 19.15%
+      | Chance per item: 2.54%
       | Count: 1
+      | Average: 0.21
+    ali:item minecraft:iron_sword x1 {Damage:0}
+      | Chance: 14.61%
+      | Count: 1
+      | Average: 0.15
+    ali:item the_bumblezone:bee_soup x1-2
+      | Chance: 9.91%
+      | Count: 1 to 2
+      | Average: 0.15
+    ali:item the_bumblezone:honey_compass x1
+      | Chance: 5.04%
+      | Count: 1
+      | Average: 0.051
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

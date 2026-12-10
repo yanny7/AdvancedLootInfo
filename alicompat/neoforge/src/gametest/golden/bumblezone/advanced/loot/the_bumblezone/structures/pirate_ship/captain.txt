@@ -4,22 +4,28 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:honeycomb x2-6
-      | Chance: 47.06%
+      | Chance: 74.08%
+      | Chance per roll: 47.06%
       | Count: max(0; U[2; 6])
+      | Average: 4.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:honey_block x1-3
-      | Chance: 29.41%
+      | Chance: 54.9%
+      | Chance per roll: 29.41%
       | Count: max(0; U[1; 3])
+      | Average: 1.47
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:honey_bottle x1-3
-      | Chance: 23.53%
+      | Chance: 46.53%
+      | Chance per roll: 23.53%
       | Count: max(0; U[1; 3])
+      | Average: 1.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -28,28 +34,38 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 5
     ali:item minecraft:raw_gold x3-5
-      | Chance: 35.71%
+      | Chance: 81.79%
+      | Chance per roll: 35.71%
       | Count: max(0; U[3; 5])
+      | Average: 5.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
       |   -> Add: False
     ali:item minecraft:raw_gold_block x1-2
-      | Chance: 21.43%
+      | Chance: 61.15%
+      | Chance per roll: 21.43%
       | Count: max(0; U[1; 2])
+      | Average: 1.29
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:spyglass x1
-      | Chance: 7.14%
+      | Chance: 25.52%
+      | Chance per roll: 7.14%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:golden_sword x1
-      | Chance: 7.14%
+      | Chance: 25.52%
+      | Chance per roll: 7.14%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 7.14%
+      | Chance: 25.52%
+      | Chance per roll: 7.14%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: U[30%; 70%)
@@ -57,8 +73,10 @@ ali:loot_table
       | Enchant Randomly:
       |   -> Only Compatible: True
     ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 7.14%
+      | Chance: 25.52%
+      | Chance per roll: 7.14%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: U[30%; 70%)
@@ -66,8 +84,10 @@ ali:loot_table
       | Enchant Randomly:
       |   -> Only Compatible: True
     ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 7.14%
+      | Chance: 25.52%
+      | Chance per roll: 7.14%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: U[30%; 70%)
@@ -75,8 +95,10 @@ ali:loot_table
       | Enchant Randomly:
       |   -> Only Compatible: True
     ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 7.14%
+      | Chance: 25.52%
+      | Chance per roll: 7.14%
       | Count: 1
+      | Average: 0.29
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: U[30%; 70%)
@@ -96,7 +118,7 @@ ali:loot_table
           ali:empty
             | Drops nothing
             | Chance: 92.5%
-            |   -> luck: 7400% ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: 74 ÷ (74 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
             |   -> Bad Luck: 100%
             |   -> Luck 1: 86.05%
             |   -> Luck 2: 80.43%
@@ -107,7 +129,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -135,7 +157,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -163,7 +185,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -191,7 +213,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -219,7 +241,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -247,7 +269,7 @@ ali:loot_table
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 1.25%
-            |   -> luck: max(0%; 100% + floor(luck)) ÷ (max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + max(0%; 100% + floor(luck)) + 7400%)
+            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%

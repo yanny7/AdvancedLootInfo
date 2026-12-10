@@ -6,12 +6,15 @@ ali:loot_table
     ali:item minecraft:cooked_beef x1-2
       | Chance: 30%
       | Count: 1 to 2
+      | Average: 0.45
     ali:item minecraft:baked_potato x2-4
       | Chance: 30%
       | Count: 2 to 4
+      | Average: 0.9
     ali:item minecraft:golden_carrot x1-2
       | Chance: 20%
       | Count: 1 to 2
+      | Average: 0.3
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
       | Chance: 10%
       | Count: 1

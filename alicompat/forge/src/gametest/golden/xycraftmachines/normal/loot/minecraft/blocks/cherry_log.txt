@@ -12,6 +12,11 @@ ali:loot_table
         |   -> Nbt: {modules:[{id:"xycraft_machines:module_auto_smelt"}]}
         | Survives Explosion
       ali:item minecraft:cherry_log x1
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Nbt: {modules:[{id:"xycraft_machines:module_auto_smelt"}]}
+        |   -> otherwise 100%
         | Count: 1
         | ----- Predicates -----
         | Survives Explosion

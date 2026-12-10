@@ -15,6 +15,7 @@ ali:loot_table
     ali:item the_bumblezone:honey_crystal_shards x2-8
       | Chance: 18.18%
       | Count: 2 to 8
+      | Average: 0.91
     ali:item minecraft:echo_shard x1
       | Chance: 9.09%
       | Count: 1

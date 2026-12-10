@@ -6,6 +6,7 @@ ali:loot_table
     ali:item minecraft:emerald x10-64
       | Chance: 16.67%
       | Count: max(0; U[10; 64])
+      | Average: 6.17
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 64
@@ -13,6 +14,7 @@ ali:loot_table
     ali:item minecraft:diamond x5-8
       | Chance: 16.67%
       | Count: max(0; U[5; 8])
+      | Average: 1.08
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 8
@@ -23,6 +25,7 @@ ali:loot_table
     ali:item minecraft:ender_pearl x1-4
       | Chance: 16.67%
       | Count: max(0; U[1; 4])
+      | Average: 0.42
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -30,6 +33,7 @@ ali:loot_table
     ali:item minecraft:slime_ball x4-12
       | Chance: 16.67%
       | Count: max(0; U[4; 12])
+      | Average: 1.33
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12

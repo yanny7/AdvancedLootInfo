@@ -7,7 +7,7 @@ ali:loot_table
       | Selects all entries
       | Quality: -5
       | Chance: 60%
-      |   -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 62.5%
       |   -> Luck 1: 55%
       |   -> Luck 2: 50%
@@ -19,14 +19,21 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item supplementaries:ash x2-8
-            | Chance: 32.73%
-            |   -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 54.55%
-            |   -> Bad Luck: 34.09%
-            |   -> Luck 1: 30%
-            |   -> Luck 2: 27.27%
-            |   -> Luck 3: 24.55%
-            |   -> Luck 4: 21.82%
+            | Chance: 29.03%
+            |   -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 48.39%
+            |   -> Bad Luck: 30.24%
+            |   -> Luck 1: 26.61%
+            |   -> Luck 2: 24.19%
+            |   -> Luck 3: 21.77%
+            |   -> Luck 4: 19.35%
             | Count: max(0; U[2; 8])
+            | Average: 1.45
+            |   -> luck: 5 × max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.48
+            |   -> Bad Luck: 1.51
+            |   -> Luck 1: 1.33
+            |   -> Luck 2: 1.21
+            |   -> Luck 3: 1.09
+            |   -> Luck 4: 0.97
             | ----- Predicates -----
             | Data Conditions
             | ----- Modifiers -----
@@ -35,73 +42,96 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:bone x2-6
             | Chance:
-            |   -> 16.36%
+            |   -> 14.52%
             |     -> Data Conditions
-            |     -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 27.27%
-            |     -> Bad Luck: 17.05%
-            |     -> Luck 1: 15%
-            |     -> Luck 2: 13.64%
-            |     -> Luck 3: 12.27%
-            |     -> Luck 4: 10.91%
-            |   -> otherwise 28.13%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 46.88%
-            |     -> Bad Luck: 29.3%
-            |     -> Luck 1: 25.78%
-            |     -> Luck 2: 23.44%
-            |     -> Luck 3: 21.09%
-            |     -> Luck 4: 18.75%
+            |     -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 24.19%
+            |     -> Bad Luck: 15.12%
+            |     -> Luck 1: 13.31%
+            |     -> Luck 2: 12.1%
+            |     -> Luck 3: 10.89%
+            |     -> Luck 4: 9.68%
             |   -> otherwise 36%
-            |     -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 60%
+            |     -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 60%
             |     -> Bad Luck: 37.5%
             |     -> Luck 1: 33%
             |     -> Luck 2: 30%
             |     -> Luck 3: 27%
             |     -> Luck 4: 24%
             | Count: max(0; U[2; 6])
+            | Average:
+            |   -> 0.58
+            |     -> Data Conditions
+            |     -> luck: 4 × max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.24
+            |     -> Bad Luck: 0.6
+            |     -> Luck 1: 0.53
+            |     -> Luck 2: 0.48
+            |     -> Luck 3: 0.44
+            |     -> Luck 4: 0.39
+            |   -> otherwise 1.44
+            |     -> luck: 4 × max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.6
+            |     -> Bad Luck: 1.5
+            |     -> Luck 1: 1.32
+            |     -> Luck 2: 1.2
+            |     -> Luck 3: 1.08
+            |     -> Luck 4: 0.96
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 6
             |   -> Add: False
           ali:item minecraft:torch x4-12
             | Chance:
-            |   -> 10.91%
+            |   -> 9.68%
             |     -> Data Conditions
-            |     -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 18.18%
-            |     -> Bad Luck: 11.36%
-            |     -> Luck 1: 10%
-            |     -> Luck 2: 9.09%
-            |     -> Luck 3: 8.18%
-            |     -> Luck 4: 7.27%
-            |   -> otherwise 18.75%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 31.25%
-            |     -> Bad Luck: 19.53%
-            |     -> Luck 1: 17.19%
-            |     -> Luck 2: 15.63%
-            |     -> Luck 3: 14.06%
-            |     -> Luck 4: 12.5%
+            |     -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 16.13%
+            |     -> Bad Luck: 10.08%
+            |     -> Luck 1: 8.87%
+            |     -> Luck 2: 8.06%
+            |     -> Luck 3: 7.26%
+            |     -> Luck 4: 6.45%
             |   -> otherwise 24%
-            |     -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 40%
+            |     -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 40%
             |     -> Bad Luck: 25%
             |     -> Luck 1: 22%
             |     -> Luck 2: 20%
             |     -> Luck 3: 18%
             |     -> Luck 4: 16%
             | Count: max(0; U[4; 12])
+            | Average:
+            |   -> 0.77
+            |     -> Data Conditions
+            |     -> luck: 8 × max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.16
+            |     -> Bad Luck: 0.81
+            |     -> Luck 1: 0.71
+            |     -> Luck 2: 0.65
+            |     -> Luck 3: 0.58
+            |     -> Luck 4: 0.52
+            |   -> otherwise 1.92
+            |     -> luck: 8 × max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.4
+            |     -> Bad Luck: 2
+            |     -> Luck 1: 1.76
+            |     -> Luck 2: 1.6
+            |     -> Luck 3: 1.44
+            |     -> Luck 4: 1.28
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 12
             |   -> Add: False
           ali:item supplementaries:flax_seeds x1-2
-            | Chance: 13.13%
-            |   -> luck: max(0%; 6000% + floor(−500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 21.88%
-            |   -> Bad Luck: 13.67%
-            |   -> Luck 1: 12.03%
-            |   -> Luck 2: 10.94%
-            |   -> Luck 3: 9.84%
-            |   -> Luck 4: 8.75%
+            | Chance: 6.77%
+            |   -> luck: max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 11.29%
+            |   -> Bad Luck: 7.06%
+            |   -> Luck 1: 6.21%
+            |   -> Luck 2: 5.65%
+            |   -> Luck 3: 5.08%
+            |   -> Luck 4: 4.52%
             | Count: max(0; U[1; 2])
+            | Average: 0.1
+            |   -> luck: 1.5 × max(0; 60 + floor(−5 × luck)) ÷ (max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.11
+            |   -> Bad Luck: 0.11
+            |   -> Luck 1: 0.093
+            |   -> Luck 2: 0.085
+            |   -> Luck 3: 0.076
+            |   -> Luck 4: 0.068
             | ----- Predicates -----
             | Data Conditions
             | ----- Modifiers -----
@@ -112,7 +142,7 @@ ali:loot_table
       | Selects all entries
       | Quality: -2
       | Chance: 32%
-      |   -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 32.69%
       |   -> Luck 1: 30%
       |   -> Luck 2: 28%
@@ -125,165 +155,172 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:emerald x2-6
             | Chance:
-            |   -> 8.14%
+            |   -> 6.08%
             |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 25.42%
-            |     -> Bad Luck: 8.31%
-            |     -> Luck 1: 7.63%
-            |     -> Luck 2: 7.12%
-            |     -> Luck 3: 6.61%
-            |     -> Luck 4: 6.1%
-            |   -> otherwise 8.14%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 25.42%
-            |     -> Bad Luck: 8.31%
-            |     -> Luck 1: 7.63%
-            |     -> Luck 2: 7.12%
-            |     -> Luck 3: 6.61%
-            |     -> Luck 4: 6.1%
-            |   -> otherwise 8.14%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 25.42%
-            |     -> Bad Luck: 8.31%
-            |     -> Luck 1: 7.63%
-            |     -> Luck 2: 7.12%
-            |     -> Luck 3: 6.61%
-            |     -> Luck 4: 6.1%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 18.99%
+            |     -> Bad Luck: 6.21%
+            |     -> Luck 1: 5.7%
+            |     -> Luck 2: 5.32%
+            |     -> Luck 3: 4.94%
+            |     -> Luck 4: 4.56%
             |   -> otherwise 9.8%
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 30.61%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 30.61%
             |     -> Bad Luck: 10.01%
             |     -> Luck 1: 9.18%
             |     -> Luck 2: 8.57%
             |     -> Luck 3: 7.96%
             |     -> Luck 4: 7.35%
             | Count: max(0; U[2; 6])
+            | Average:
+            |   -> 0.24
+            |     -> Data Conditions
+            |     -> luck: 4 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.19
+            |     -> Bad Luck: 0.25
+            |     -> Luck 1: 0.23
+            |     -> Luck 2: 0.21
+            |     -> Luck 3: 0.2
+            |     -> Luck 4: 0.18
+            |   -> otherwise 0.39
+            |     -> luck: 4 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.31
+            |     -> Bad Luck: 0.4
+            |     -> Luck 1: 0.37
+            |     -> Luck 2: 0.34
+            |     -> Luck 3: 0.32
+            |     -> Luck 4: 0.29
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 6
             |   -> Add: False
           ali:item minecraft:iron_nugget x8-32
             | Chance:
-            |   -> 5.42%
+            |   -> 4.05%
             |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 12.66%
+            |     -> Bad Luck: 4.14%
+            |     -> Luck 1: 3.8%
+            |     -> Luck 2: 3.54%
+            |     -> Luck 3: 3.29%
+            |     -> Luck 4: 3.04%
             |   -> otherwise 6.53%
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20.41%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 20.41%
             |     -> Bad Luck: 6.67%
             |     -> Luck 1: 6.12%
             |     -> Luck 2: 5.71%
             |     -> Luck 3: 5.31%
             |     -> Luck 4: 4.9%
             | Count: max(0; U[8; 32])
+            | Average:
+            |   -> 0.81
+            |     -> Data Conditions
+            |     -> luck: 20 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.13
+            |     -> Bad Luck: 0.83
+            |     -> Luck 1: 0.76
+            |     -> Luck 2: 0.71
+            |     -> Luck 3: 0.66
+            |     -> Luck 4: 0.61
+            |   -> otherwise 1.31
+            |     -> luck: 20 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.2
+            |     -> Bad Luck: 1.33
+            |     -> Luck 1: 1.22
+            |     -> Luck 2: 1.14
+            |     -> Luck 3: 1.06
+            |     -> Luck 4: 0.98
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 8 to 32
             |   -> Add: False
           ali:item minecraft:gold_nugget x8-32
             | Chance:
-            |   -> 5.42%
+            |   -> 4.05%
             |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 12.66%
+            |     -> Bad Luck: 4.14%
+            |     -> Luck 1: 3.8%
+            |     -> Luck 2: 3.54%
+            |     -> Luck 3: 3.29%
+            |     -> Luck 4: 3.04%
             |   -> otherwise 6.53%
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20.41%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 20.41%
             |     -> Bad Luck: 6.67%
             |     -> Luck 1: 6.12%
             |     -> Luck 2: 5.71%
             |     -> Luck 3: 5.31%
             |     -> Luck 4: 4.9%
             | Count: max(0; U[8; 32])
+            | Average:
+            |   -> 0.81
+            |     -> Data Conditions
+            |     -> luck: 20 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.13
+            |     -> Bad Luck: 0.83
+            |     -> Luck 1: 0.76
+            |     -> Luck 2: 0.71
+            |     -> Luck 3: 0.66
+            |     -> Luck 4: 0.61
+            |   -> otherwise 1.31
+            |     -> luck: 20 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.2
+            |     -> Bad Luck: 1.33
+            |     -> Luck 1: 1.22
+            |     -> Luck 2: 1.14
+            |     -> Luck 3: 1.06
+            |     -> Luck 4: 0.98
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 8 to 32
             |   -> Add: False
           ali:item minecraft:bone x2-4
             | Chance:
-            |   -> 5.42%
+            |   -> 4.05%
             |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
-            |   -> otherwise 5.42%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |     -> Bad Luck: 5.54%
-            |     -> Luck 1: 5.08%
-            |     -> Luck 2: 4.75%
-            |     -> Luck 3: 4.41%
-            |     -> Luck 4: 4.07%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 12.66%
+            |     -> Bad Luck: 4.14%
+            |     -> Luck 1: 3.8%
+            |     -> Luck 2: 3.54%
+            |     -> Luck 3: 3.29%
+            |     -> Luck 4: 3.04%
             |   -> otherwise 6.53%
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20.41%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 20.41%
             |     -> Bad Luck: 6.67%
             |     -> Luck 1: 6.12%
             |     -> Luck 2: 5.71%
             |     -> Luck 3: 5.31%
             |     -> Luck 4: 4.9%
             | Count: max(0; U[2; 4])
+            | Average:
+            |   -> 0.12
+            |     -> Data Conditions
+            |     -> luck: 3 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.13
+            |     -> Bad Luck: 0.12
+            |     -> Luck 1: 0.11
+            |     -> Luck 2: 0.11
+            |     -> Luck 3: 0.099
+            |     -> Luck 4: 0.091
+            |   -> otherwise 0.2
+            |     -> luck: 3 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.2
+            |     -> Bad Luck: 0.2
+            |     -> Luck 1: 0.18
+            |     -> Luck 2: 0.17
+            |     -> Luck 3: 0.16
+            |     -> Luck 4: 0.15
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 4
             |   -> Add: False
           ali:item supplementaries:ash x2-6
-            | Chance: 5.42%
-            |   -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |   -> Bad Luck: 5.54%
-            |   -> Luck 1: 5.08%
-            |   -> Luck 2: 4.75%
-            |   -> Luck 3: 4.41%
-            |   -> Luck 4: 4.07%
+            | Chance: 4.05%
+            |   -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 12.66%
+            |   -> Bad Luck: 4.14%
+            |   -> Luck 1: 3.8%
+            |   -> Luck 2: 3.54%
+            |   -> Luck 3: 3.29%
+            |   -> Luck 4: 3.04%
             | Count: max(0; U[2; 6])
+            | Average: 0.16
+            |   -> luck: 4 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.13
+            |   -> Bad Luck: 0.17
+            |   -> Luck 1: 0.15
+            |   -> Luck 2: 0.14
+            |   -> Luck 3: 0.13
+            |   -> Luck 4: 0.12
             | ----- Predicates -----
             | Data Conditions
             | ----- Modifiers -----
@@ -291,14 +328,21 @@ ali:loot_table
             |   -> Count: 2 to 6
             |   -> Add: False
           ali:item supplementaries:flax_seeds x1-4
-            | Chance: 5.42%
-            |   -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |   -> Bad Luck: 5.54%
-            |   -> Luck 1: 5.08%
-            |   -> Luck 2: 4.75%
-            |   -> Luck 3: 4.41%
-            |   -> Luck 4: 4.07%
+            | Chance: 4.05%
+            |   -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 12.66%
+            |   -> Bad Luck: 4.14%
+            |   -> Luck 1: 3.8%
+            |   -> Luck 2: 3.54%
+            |   -> Luck 3: 3.29%
+            |   -> Luck 4: 3.04%
             | Count: max(0; U[1; 4])
+            | Average: 0.1
+            |   -> luck: 2.5 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.13
+            |   -> Bad Luck: 0.1
+            |   -> Luck 1: 0.095
+            |   -> Luck 2: 0.089
+            |   -> Luck 3: 0.082
+            |   -> Luck 4: 0.076
             | ----- Predicates -----
             | Data Conditions
             | ----- Modifiers -----
@@ -306,14 +350,21 @@ ali:loot_table
             |   -> Count: 1 to 4
             |   -> Add: False
           ali:item supplementaries:antique_ink x1-3
-            | Chance: 5.42%
-            |   -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.95%
-            |   -> Bad Luck: 5.54%
-            |   -> Luck 1: 5.08%
-            |   -> Luck 2: 4.75%
-            |   -> Luck 3: 4.41%
-            |   -> Luck 4: 4.07%
+            | Chance: 4.05%
+            |   -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 12.66%
+            |   -> Bad Luck: 4.14%
+            |   -> Luck 1: 3.8%
+            |   -> Luck 2: 3.54%
+            |   -> Luck 3: 3.29%
+            |   -> Luck 4: 3.04%
             | Count: max(0; U[1; 3])
+            | Average: 0.081
+            |   -> luck: 2 × max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.13
+            |   -> Bad Luck: 0.083
+            |   -> Luck 1: 0.076
+            |   -> Luck 2: 0.071
+            |   -> Luck 3: 0.066
+            |   -> Luck 4: 0.061
             | ----- Predicates -----
             | Data Conditions
             | ----- Modifiers -----
@@ -322,32 +373,16 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:skeleton_skull x1
             | Chance:
-            |   -> 1.08%
+            |   -> 0.81%
             |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 3.39%
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 3.39%
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 3.39%
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 2.53%
+            |     -> Bad Luck: 0.83%
+            |     -> Luck 1: 0.76%
+            |     -> Luck 2: 0.71%
+            |     -> Luck 3: 0.66%
+            |     -> Luck 4: 0.61%
             |   -> otherwise 1.31%
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 4.08%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 4.08%
             |     -> Bad Luck: 1.33%
             |     -> Luck 1: 1.22%
             |     -> Luck 2: 1.14%
@@ -356,32 +391,16 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:zombie_head x1
             | Chance:
-            |   -> 1.08%
+            |   -> 0.81%
             |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 3.39%
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 3.39%
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
-            |   -> otherwise 1.08%
-            |     -> Data Conditions
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 3.39%
-            |     -> Bad Luck: 1.11%
-            |     -> Luck 1: 1.02%
-            |     -> Luck 2: 0.95%
-            |     -> Luck 3: 0.88%
-            |     -> Luck 4: 0.81%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 2.53%
+            |     -> Bad Luck: 0.83%
+            |     -> Luck 1: 0.76%
+            |     -> Luck 2: 0.71%
+            |     -> Luck 3: 0.66%
+            |     -> Luck 4: 0.61%
             |   -> otherwise 1.31%
-            |     -> luck: max(0%; 3200% + floor(−200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 4.08%
+            |     -> luck: max(0; 32 + floor(−2 × luck)) ÷ (max(0; 32 + floor(−2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 7 + floor(2 × luck)) + max(0; 1 + floor(5 × luck))) × 4.08%
             |     -> Bad Luck: 1.33%
             |     -> Luck 1: 1.22%
             |     -> Luck 2: 1.14%
@@ -392,7 +411,7 @@ ali:loot_table
       | Selects all entries
       | Quality: 2
       | Chance: 7%
-      |   -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck)))
       |   -> Bad Luck: 4.81%
       |   -> Luck 1: 9%
       |   -> Luck 2: 11%
@@ -407,20 +426,36 @@ ali:loot_table
             | Chance:
             |   -> 0.97%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 13.89%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 13.89%
             |     -> Bad Luck: 0.67%
             |     -> Luck 1: 1.25%
             |     -> Luck 2: 1.53%
             |     -> Luck 3: 1.81%
             |     -> Luck 4: 2.08%
             |   -> otherwise 1.04%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 14.85%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 14.85%
             |     -> Bad Luck: 0.71%
             |     -> Luck 1: 1.34%
             |     -> Luck 2: 1.63%
             |     -> Luck 3: 1.93%
             |     -> Luck 4: 2.23%
             | Count: max(0; U[2; 8])
+            | Average:
+            |   -> 0.049
+            |     -> Data Conditions
+            |     -> luck: 5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.14
+            |     -> Bad Luck: 0.033
+            |     -> Luck 1: 0.063
+            |     -> Luck 2: 0.076
+            |     -> Luck 3: 0.09
+            |     -> Luck 4: 0.1
+            |   -> otherwise 0.052
+            |     -> luck: 5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.15
+            |     -> Bad Luck: 0.036
+            |     -> Luck 1: 0.067
+            |     -> Luck 2: 0.082
+            |     -> Luck 3: 0.097
+            |     -> Luck 4: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 2 to 8
@@ -429,20 +464,36 @@ ali:loot_table
             | Chance:
             |   -> 0.78%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 11.11%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 11.11%
             |     -> Bad Luck: 0.53%
             |     -> Luck 1: 1%
             |     -> Luck 2: 1.22%
             |     -> Luck 3: 1.44%
             |     -> Luck 4: 1.67%
             |   -> otherwise 0.83%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 11.88%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 11.88%
             |     -> Bad Luck: 0.57%
             |     -> Luck 1: 1.07%
             |     -> Luck 2: 1.31%
             |     -> Luck 3: 1.54%
             |     -> Luck 4: 1.78%
             | Count: max(0; U[4; 16])
+            | Average:
+            |   -> 0.078
+            |     -> Data Conditions
+            |     -> luck: 10 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.11
+            |     -> Bad Luck: 0.053
+            |     -> Luck 1: 0.1
+            |     -> Luck 2: 0.12
+            |     -> Luck 3: 0.14
+            |     -> Luck 4: 0.17
+            |   -> otherwise 0.083
+            |     -> luck: 10 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.12
+            |     -> Bad Luck: 0.057
+            |     -> Luck 1: 0.11
+            |     -> Luck 2: 0.13
+            |     -> Luck 3: 0.15
+            |     -> Luck 4: 0.18
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 16
@@ -451,14 +502,14 @@ ali:loot_table
             | Chance:
             |   -> 0.65%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.26%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.26%
             |     -> Bad Luck: 0.45%
             |     -> Luck 1: 0.83%
             |     -> Luck 2: 1.02%
             |     -> Luck 3: 1.2%
             |     -> Luck 4: 1.39%
             |   -> otherwise 0.69%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.9%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.9%
             |     -> Bad Luck: 0.48%
             |     -> Luck 1: 0.89%
             |     -> Luck 2: 1.09%
@@ -481,14 +532,14 @@ ali:loot_table
             | Chance:
             |   -> 0.65%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.26%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.26%
             |     -> Bad Luck: 0.45%
             |     -> Luck 1: 0.83%
             |     -> Luck 2: 1.02%
             |     -> Luck 3: 1.2%
             |     -> Luck 4: 1.39%
             |   -> otherwise 0.69%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.9%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.9%
             |     -> Bad Luck: 0.48%
             |     -> Luck 1: 0.89%
             |     -> Luck 2: 1.09%
@@ -511,20 +562,36 @@ ali:loot_table
             | Chance:
             |   -> 0.65%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.26%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.26%
             |     -> Bad Luck: 0.45%
             |     -> Luck 1: 0.83%
             |     -> Luck 2: 1.02%
             |     -> Luck 3: 1.2%
             |     -> Luck 4: 1.39%
             |   -> otherwise 0.69%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.9%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.9%
             |     -> Bad Luck: 0.48%
             |     -> Luck 1: 0.89%
             |     -> Luck 2: 1.09%
             |     -> Luck 3: 1.29%
             |     -> Luck 4: 1.49%
             | Count: max(0; U[3; 8])
+            | Average:
+            |   -> 0.036
+            |     -> Data Conditions
+            |     -> luck: 5.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.093
+            |     -> Bad Luck: 0.024
+            |     -> Luck 1: 0.046
+            |     -> Luck 2: 0.056
+            |     -> Luck 3: 0.066
+            |     -> Luck 4: 0.076
+            |   -> otherwise 0.038
+            |     -> luck: 5.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.099
+            |     -> Bad Luck: 0.026
+            |     -> Luck 1: 0.049
+            |     -> Luck 2: 0.06
+            |     -> Luck 3: 0.071
+            |     -> Luck 4: 0.082
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 8
@@ -533,20 +600,36 @@ ali:loot_table
             | Chance:
             |   -> 0.65%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.26%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.26%
             |     -> Bad Luck: 0.45%
             |     -> Luck 1: 0.83%
             |     -> Luck 2: 1.02%
             |     -> Luck 3: 1.2%
             |     -> Luck 4: 1.39%
             |   -> otherwise 0.69%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.9%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.9%
             |     -> Bad Luck: 0.48%
             |     -> Luck 1: 0.89%
             |     -> Luck 2: 1.09%
             |     -> Luck 3: 1.29%
             |     -> Luck 4: 1.49%
             | Count: max(0; U[3; 8])
+            | Average:
+            |   -> 0.036
+            |     -> Data Conditions
+            |     -> luck: 5.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.093
+            |     -> Bad Luck: 0.024
+            |     -> Luck 1: 0.046
+            |     -> Luck 2: 0.056
+            |     -> Luck 3: 0.066
+            |     -> Luck 4: 0.076
+            |   -> otherwise 0.038
+            |     -> luck: 5.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.099
+            |     -> Bad Luck: 0.026
+            |     -> Luck 1: 0.049
+            |     -> Luck 2: 0.06
+            |     -> Luck 3: 0.071
+            |     -> Luck 4: 0.082
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 8
@@ -555,20 +638,36 @@ ali:loot_table
             | Chance:
             |   -> 0.65%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.26%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.26%
             |     -> Bad Luck: 0.45%
             |     -> Luck 1: 0.83%
             |     -> Luck 2: 1.02%
             |     -> Luck 3: 1.2%
             |     -> Luck 4: 1.39%
             |   -> otherwise 0.69%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.9%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.9%
             |     -> Bad Luck: 0.48%
             |     -> Luck 1: 0.89%
             |     -> Luck 2: 1.09%
             |     -> Luck 3: 1.29%
             |     -> Luck 4: 1.49%
             | Count: max(0; U[3; 8])
+            | Average:
+            |   -> 0.036
+            |     -> Data Conditions
+            |     -> luck: 5.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.093
+            |     -> Bad Luck: 0.024
+            |     -> Luck 1: 0.046
+            |     -> Luck 2: 0.056
+            |     -> Luck 3: 0.066
+            |     -> Luck 4: 0.076
+            |   -> otherwise 0.038
+            |     -> luck: 5.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.099
+            |     -> Bad Luck: 0.026
+            |     -> Luck 1: 0.049
+            |     -> Luck 2: 0.06
+            |     -> Luck 3: 0.071
+            |     -> Luck 4: 0.082
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 8
@@ -577,33 +676,56 @@ ali:loot_table
             | Chance:
             |   -> 0.65%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.26%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.26%
             |     -> Bad Luck: 0.45%
             |     -> Luck 1: 0.83%
             |     -> Luck 2: 1.02%
             |     -> Luck 3: 1.2%
             |     -> Luck 4: 1.39%
             |   -> otherwise 0.69%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 9.9%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 9.9%
             |     -> Bad Luck: 0.48%
             |     -> Luck 1: 0.89%
             |     -> Luck 2: 1.09%
             |     -> Luck 3: 1.29%
             |     -> Luck 4: 1.49%
             | Count: max(0; U[4; 12])
+            | Average:
+            |   -> 0.052
+            |     -> Data Conditions
+            |     -> luck: 8 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.093
+            |     -> Bad Luck: 0.036
+            |     -> Luck 1: 0.067
+            |     -> Luck 2: 0.081
+            |     -> Luck 3: 0.096
+            |     -> Luck 4: 0.11
+            |   -> otherwise 0.055
+            |     -> luck: 8 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.099
+            |     -> Bad Luck: 0.038
+            |     -> Luck 1: 0.071
+            |     -> Luck 2: 0.087
+            |     -> Luck 3: 0.1
+            |     -> Luck 4: 0.12
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 12
             |   -> Add: False
           ali:item supplementaries:bomb x2-5
             | Chance: 0.45%
-            |   -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 6.48%
+            |   -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 6.48%
             |   -> Bad Luck: 0.31%
             |   -> Luck 1: 0.58%
             |   -> Luck 2: 0.71%
             |   -> Luck 3: 0.84%
             |   -> Luck 4: 0.97%
             | Count: max(0; U[2; 5])
+            | Average: 0.016
+            |   -> luck: 3.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.065
+            |   -> Bad Luck: 0.011
+            |   -> Luck 1: 0.02
+            |   -> Luck 2: 0.025
+            |   -> Luck 3: 0.029
+            |   -> Luck 4: 0.034
             | ----- Predicates -----
             | Data Conditions
             | ----- Modifiers -----
@@ -614,20 +736,36 @@ ali:loot_table
             | Chance:
             |   -> 0.32%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 4.63%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 4.63%
             |     -> Bad Luck: 0.22%
             |     -> Luck 1: 0.42%
             |     -> Luck 2: 0.51%
             |     -> Luck 3: 0.6%
             |     -> Luck 4: 0.69%
             |   -> otherwise 0.35%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 4.95%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 4.95%
             |     -> Bad Luck: 0.24%
             |     -> Luck 1: 0.45%
             |     -> Luck 2: 0.54%
             |     -> Luck 3: 0.64%
             |     -> Luck 4: 0.74%
             | Count: max(0; U[1; 4])
+            | Average:
+            |   -> 0.0081
+            |     -> Data Conditions
+            |     -> luck: 2.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.046
+            |     -> Bad Luck: 0.0056
+            |     -> Luck 1: 0.01
+            |     -> Luck 2: 0.013
+            |     -> Luck 3: 0.015
+            |     -> Luck 4: 0.017
+            |   -> otherwise 0.0087
+            |     -> luck: 2.5 × max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 0.05
+            |     -> Bad Luck: 0.006
+            |     -> Luck 1: 0.011
+            |     -> Luck 2: 0.014
+            |     -> Luck 3: 0.016
+            |     -> Luck 4: 0.019
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -636,14 +774,14 @@ ali:loot_table
             | Chance:
             |   -> 0.32%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 4.63%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 4.63%
             |     -> Bad Luck: 0.22%
             |     -> Luck 1: 0.42%
             |     -> Luck 2: 0.51%
             |     -> Luck 3: 0.6%
             |     -> Luck 4: 0.69%
             |   -> otherwise 0.35%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 4.95%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 4.95%
             |     -> Bad Luck: 0.24%
             |     -> Luck 1: 0.45%
             |     -> Luck 2: 0.54%
@@ -654,14 +792,14 @@ ali:loot_table
             | Chance:
             |   -> 0.13%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 1.85%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 1.85%
             |     -> Bad Luck: 0.089%
             |     -> Luck 1: 0.17%
             |     -> Luck 2: 0.2%
             |     -> Luck 3: 0.24%
             |     -> Luck 4: 0.28%
             |   -> otherwise 0.14%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 1.98%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 1.98%
             |     -> Bad Luck: 0.095%
             |     -> Luck 1: 0.18%
             |     -> Luck 2: 0.22%
@@ -672,14 +810,14 @@ ali:loot_table
             | Chance:
             |   -> 0.13%
             |     -> Data Conditions
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 1.85%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 1.85%
             |     -> Bad Luck: 0.089%
             |     -> Luck 1: 0.17%
             |     -> Luck 2: 0.2%
             |     -> Luck 3: 0.24%
             |     -> Luck 4: 0.28%
             |   -> otherwise 0.14%
-            |     -> luck: max(0%; 700% + floor(200% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 1.98%
+            |     -> luck: max(0; 7 + floor(2 × luck)) ÷ (max(0; 7 + floor(2 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 1 + floor(5 × luck))) × 1.98%
             |     -> Bad Luck: 0.095%
             |     -> Luck 1: 0.18%
             |     -> Luck 2: 0.22%
@@ -690,7 +828,7 @@ ali:loot_table
       | Selects all entries
       | Quality: 5
       | Chance: 1%
-      |   -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck)))
+      |   -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck)))
       |   -> Bad Luck: 0%
       |   -> Luck 1: 6%
       |   -> Luck 2: 11%
@@ -705,20 +843,36 @@ ali:loot_table
             | Chance:
             |   -> 0.17%
             |     -> Data Conditions
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.67%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 16.67%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1%
             |     -> Luck 2: 1.83%
             |     -> Luck 3: 2.67%
             |     -> Luck 4: 3.5%
             |   -> otherwise 0.2%
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 20%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1.2%
             |     -> Luck 2: 2.2%
             |     -> Luck 3: 3.2%
             |     -> Luck 4: 4.2%
             | Count: max(0; U[10; 64])
+            | Average:
+            |   -> 0.062
+            |     -> Data Conditions
+            |     -> luck: 37 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.17
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.37
+            |     -> Luck 2: 0.68
+            |     -> Luck 3: 0.99
+            |     -> Luck 4: 1.29
+            |   -> otherwise 0.074
+            |     -> luck: 37 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.2
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.44
+            |     -> Luck 2: 0.81
+            |     -> Luck 3: 1.18
+            |     -> Luck 4: 1.55
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 10 to 64
@@ -727,20 +881,36 @@ ali:loot_table
             | Chance:
             |   -> 0.17%
             |     -> Data Conditions
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.67%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 16.67%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1%
             |     -> Luck 2: 1.83%
             |     -> Luck 3: 2.67%
             |     -> Luck 4: 3.5%
             |   -> otherwise 0.2%
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 20%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1.2%
             |     -> Luck 2: 2.2%
             |     -> Luck 3: 3.2%
             |     -> Luck 4: 4.2%
             | Count: max(0; U[5; 8])
+            | Average:
+            |   -> 0.011
+            |     -> Data Conditions
+            |     -> luck: 6.5 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.17
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.065
+            |     -> Luck 2: 0.12
+            |     -> Luck 3: 0.17
+            |     -> Luck 4: 0.23
+            |   -> otherwise 0.013
+            |     -> luck: 6.5 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.2
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.078
+            |     -> Luck 2: 0.14
+            |     -> Luck 3: 0.21
+            |     -> Luck 4: 0.27
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 5 to 8
@@ -749,20 +919,36 @@ ali:loot_table
             | Chance:
             |   -> 0.17%
             |     -> Data Conditions
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.67%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 16.67%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1%
             |     -> Luck 2: 1.83%
             |     -> Luck 3: 2.67%
             |     -> Luck 4: 3.5%
             |   -> otherwise 0.2%
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 20%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1.2%
             |     -> Luck 2: 2.2%
             |     -> Luck 3: 3.2%
             |     -> Luck 4: 4.2%
             | Count: max(0; U[1; 4])
+            | Average:
+            |   -> 0.0042
+            |     -> Data Conditions
+            |     -> luck: 2.5 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.17
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.025
+            |     -> Luck 2: 0.046
+            |     -> Luck 3: 0.067
+            |     -> Luck 4: 0.087
+            |   -> otherwise 0.005
+            |     -> luck: 2.5 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.2
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.03
+            |     -> Luck 2: 0.055
+            |     -> Luck 3: 0.08
+            |     -> Luck 4: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -771,27 +957,43 @@ ali:loot_table
             | Chance:
             |   -> 0.17%
             |     -> Data Conditions
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.67%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 16.67%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1%
             |     -> Luck 2: 1.83%
             |     -> Luck 3: 2.67%
             |     -> Luck 4: 3.5%
             |   -> otherwise 0.2%
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 20%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 20%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 1.2%
             |     -> Luck 2: 2.2%
             |     -> Luck 3: 3.2%
             |     -> Luck 4: 4.2%
             | Count: max(0; U[4; 12])
+            | Average:
+            |   -> 0.013
+            |     -> Data Conditions
+            |     -> luck: 8 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.17
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.08
+            |     -> Luck 2: 0.15
+            |     -> Luck 3: 0.21
+            |     -> Luck 4: 0.28
+            |   -> otherwise 0.016
+            |     -> luck: 8 × max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 0.2
+            |     -> Bad Luck: 0
+            |     -> Luck 1: 0.096
+            |     -> Luck 2: 0.18
+            |     -> Luck 3: 0.26
+            |     -> Luck 4: 0.34
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 4 to 12
             |   -> Add: False
           ali:item supplementaries:bomb_blue x1
             | Chance: 0.17%
-            |   -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 16.67%
+            |   -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 16.67%
             |   -> Bad Luck: 0%
             |   -> Luck 1: 1%
             |   -> Luck 2: 1.83%
@@ -804,14 +1006,14 @@ ali:loot_table
             | Chance:
             |   -> 0.083%
             |     -> Data Conditions
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 8.33%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 8.33%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 0.5%
             |     -> Luck 2: 0.92%
             |     -> Luck 3: 1.33%
             |     -> Luck 4: 1.75%
             |   -> otherwise 0.1%
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 10%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 10%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 0.6%
             |     -> Luck 2: 1.1%
@@ -834,14 +1036,14 @@ ali:loot_table
             | Chance:
             |   -> 0.083%
             |     -> Data Conditions
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 8.33%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 8.33%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 0.5%
             |     -> Luck 2: 0.92%
             |     -> Luck 3: 1.33%
             |     -> Luck 4: 1.75%
             |   -> otherwise 0.1%
-            |     -> luck: max(0%; 100% + floor(500% × luck)) ÷ (max(0%; 6000% + floor(−500% × luck)) + max(0%; 3200% + floor(−200% × luck)) + max(0%; 700% + floor(200% × luck)) + max(0%; 100% + floor(500% × luck))) × 10%
+            |     -> luck: max(0; 1 + floor(5 × luck)) ÷ (max(0; 1 + floor(5 × luck)) + max(0; 60 + floor(−5 × luck)) + max(0; 32 + floor(−2 × luck)) + max(0; 7 + floor(2 × luck))) × 10%
             |     -> Bad Luck: 0%
             |     -> Luck 1: 0.6%
             |     -> Luck 2: 1.1%

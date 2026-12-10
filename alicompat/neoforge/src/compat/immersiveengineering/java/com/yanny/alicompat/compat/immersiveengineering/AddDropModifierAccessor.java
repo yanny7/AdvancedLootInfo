@@ -2,7 +2,6 @@ package com.yanny.alicompat.compat.immersiveengineering;
 
 import blusunrize.immersiveengineering.common.util.loot.AddDropModifier;
 import com.yanny.aci.api.NumberExpr;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -36,7 +35,6 @@ public class AddDropModifierAccessor extends BaseAccessor<AddDropModifier> imple
         ItemStack stack = item.get();
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, conditionList,
-                (page, c) -> Collections.singletonList(new IOperation.AddOperation((itemStack) -> true,
-                        GlmNodeUtils.addedNode(utils, c, stack.copy(), 1, NumberExpr.constant(stack.getCount()))))));
+                (page, c) -> Collections.singletonList(GlmNodeUtils.addItem(utils, c, stack.copy(), 1, NumberExpr.constant(stack.getCount())))));
     }
 }

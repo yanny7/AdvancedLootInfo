@@ -18,13 +18,17 @@ ali:loot_table
         |         -> Enchantment: Silk Touch
         |         -> Level: ≥ 1
         | ----- Modifiers -----
-        | Double Drops:
+        | Double Drops
       ali:item aether:skyroot_stick x1-2
         | Chance: 2%
         |   -> Fortune I: 2.22%
         |   -> Fortune II: 2.5%
         |   -> Fortune III: 3.33%
         | Count: 1 to 2
+        | Average: 0.03
+        |   -> Fortune I: 0.033
+        |   -> Fortune II: 0.038
+        |   -> Fortune III: 0.05
         | ----- Modifiers -----
         | Explosion Decay
-        | Double Drops:
+        | Double Drops

@@ -12,5 +12,6 @@ ali:loot_table
         |   -> shears_dig
       ali:item undergarden:twistytwig x0-2
         | Count: 0 to 2
+        | Average: 1
         | ----- Modifiers -----
         | Explosion Decay

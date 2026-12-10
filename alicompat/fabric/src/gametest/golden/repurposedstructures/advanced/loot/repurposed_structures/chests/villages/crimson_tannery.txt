@@ -4,51 +4,71 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item minecraft:nether_wart x1-4
-      | Chance: 19.23%
+      | Chance: 67.01%
+      | Chance per roll: 19.23%
       | Count: max(0; U[1; 4])
+      | Average: 2.64
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:leather x2-6
-      | Chance: 11.54%
+      | Chance: 47.93%
+      | Chance per roll: 11.54%
       | Count: max(0; U[2; 6])
+      | Average: 2.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:porkchop x1-4
-      | Chance: 11.54%
+      | Chance: 47.93%
+      | Chance per roll: 11.54%
       | Count: max(0; U[1; 4])
+      | Average: 1.59
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:cooked_porkchop x1-4
-      | Chance: 11.54%
+      | Chance: 47.93%
+      | Chance per roll: 11.54%
       | Count: max(0; U[1; 4])
+      | Average: 1.59
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:saddle x1
-      | Chance: 11.54%
+      | Chance: 47.93%
+      | Chance per roll: 11.54%
       | Count: 1
+      | Average: 0.63
     ali:item minecraft:leather_chestplate x1
-      | Chance: 7.69%
+      | Chance: 35.01%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:leather_boots x1
-      | Chance: 7.69%
+      | Chance: 35.01%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:leather_helmet x1
-      | Chance: 7.69%
+      | Chance: 35.01%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:leather_leggings x1
-      | Chance: 7.69%
+      | Chance: 35.01%
+      | Chance per roll: 7.69%
       | Count: 1
+      | Average: 0.42
     ali:item minecraft:gold_ingot x1-4
-      | Chance: 3.85%
+      | Chance: 19.22%
+      | Chance per roll: 3.85%
       | Count: max(0; U[1; 4])
+      | Average: 0.53
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

@@ -43,6 +43,13 @@ ali:loot_table
         |         -> pickles: 4
         | Explosion Decay
       ali:item minecraft:sea_pickle x1-4
+        | Chance:
+        |   -> 0%
+        |     -> Match Tool:
+        |       -> Enchantments:
+        |         -> Enchantment: Auto Smelt
+        |         -> Level: ≥ 1
+        |   -> otherwise 100%
         | Count:
         |   -> 4
         |     -> Block State Property:
@@ -59,6 +66,28 @@ ali:loot_table
         |       -> Block: Sea Pickle
         |       -> Properties:
         |         -> pickles: 2
+        |   -> otherwise 1
+        | Average:
+        |   -> 0
+        |     -> Match Tool:
+        |       -> Enchantments:
+        |         -> Enchantment: Auto Smelt
+        |         -> Level: ≥ 1
+        |   -> otherwise 2
+        |     -> Block State Property:
+        |       -> Block: Sea Pickle
+        |       -> Properties:
+        |         -> pickles: 2
+        |   -> otherwise 3
+        |     -> Block State Property:
+        |       -> Block: Sea Pickle
+        |       -> Properties:
+        |         -> pickles: 3
+        |   -> otherwise 4
+        |     -> Block State Property:
+        |       -> Block: Sea Pickle
+        |       -> Properties:
+        |         -> pickles: 4
         |   -> otherwise 1
         | ----- Modifiers -----
         | Set Count:

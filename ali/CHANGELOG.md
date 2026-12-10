@@ -5,6 +5,7 @@
 - Fixed a loot category naming only unknown blocks or entities matching every block or entity
 - Fixed category icons and catalysts from other mods missing on Fabric
 - Fixed loot functions applied in reverse order
+- Fixed item counts ignoring the discard loot function
 - Fixed the looting limit capping drops killed without looting
 - Fixed mobs on loot pages keeping the previous world in memory on Fabric
 - Fixed auto-detected tooltips losing the names of nested values
@@ -14,8 +15,26 @@
 - Fixed LootJS replaced loot taking over the loot functions of the item it replaces
 - Fixed LootJS replaced loot always shown with a 100% drop chance
 - Fixed LootJS `addLoot` entries with a weight shown with a drop chance above 100%
+- Fixed LootJS `addSequenceLoot`, `addAlternativesLoot` and added tags splitting the drop chance between their items
+- Fixed value checks on a random number missing from the drop chance
 - Fixed drop chances in loot pools where some entries have conditions of their own
 - Fixed drop chances of items that drop only when an earlier item misses its random chance
+- Fixed drop chances in sequences, which stop at the first entry that fails
+- Fixed drop chances of entries in groups next to entries with a random chance
+- Fixed drop chances of entries whose conditions mix a random chance with other conditions
+- Fixed drop chances of entries behind an inverted or any-of random chance
+- Fixed counts above the max stack cut off where the game gives the full amount
+- Fixed drop chances in pools with a tag that drops one of its items
+- Fixed loot of a referenced loot table shown under conditions that contradict the reference
+- Fixed witch potion drops not naming the potion the witch holds
+- Fixed LootJS loot replaced or modified behind a random chance keeping its full drop chance
+- Drop chances that depend on random chances of many entries show an exact value instead of a range
+- Loot table references show their drop chance
+- Tags that drop one of their items show the chance of each item
+- Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
+- Drop chances include every roll of the loot pool and of referenced loot tables
+- Added the average number of items a drop gives per loot
+- Added the chance per roll to advanced tooltips
 
 ## [2.6.0]
 

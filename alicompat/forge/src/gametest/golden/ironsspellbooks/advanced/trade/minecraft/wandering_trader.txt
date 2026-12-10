@@ -714,7 +714,7 @@ ali:trade
       | Uses: 1
       | XP: 5
       | Price Multiplier: 0.5
-      ali:item minecraft:emerald x20-64
+      ali:item minecraft:emerald x20-76
       ali:item minecraft:air x0
       ali:item minecraft:bundle x1 {display:{Name:'{"translate":"item.irons_spellbooks.scroll_pouch"}'}}
         | Loot Table: irons_spellbooks:magic_items/scroll_pouch

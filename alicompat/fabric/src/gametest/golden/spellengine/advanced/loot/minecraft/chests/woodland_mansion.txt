@@ -4,26 +4,40 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:lead x1
-      | Chance: 18.69%
+      | Chance: 32.94%
+      | Chance per roll: 18.69%
       | Count: 1
+      | Average: 0.37
     ali:item minecraft:golden_apple x1
-      | Chance: 14.02%
+      | Chance: 25.51%
+      | Chance per roll: 14.02%
       | Count: 1
+      | Average: 0.28
     ali:item minecraft:music_disc_13 x1
-      | Chance: 14.02%
+      | Chance: 25.51%
+      | Chance per roll: 14.02%
       | Count: 1
+      | Average: 0.28
     ali:item minecraft:music_disc_cat x1
-      | Chance: 14.02%
+      | Chance: 25.51%
+      | Chance per roll: 14.02%
       | Count: 1
+      | Average: 0.28
     ali:item minecraft:diamond_hoe x1
-      | Chance: 14.02%
+      | Chance: 25.51%
+      | Chance per roll: 14.02%
       | Count: 1
+      | Average: 0.28
     ali:item minecraft:chainmail_chestplate x1
-      | Chance: 9.35%
+      | Chance: 17.55%
+      | Chance per roll: 9.35%
       | Count: 1
+      | Average: 0.19
     ali:item minecraft:enchanted_book x1
-      | Chance: 9.35%
+      | Chance: 17.55%
+      | Chance per roll: 9.35%
       | Count: 1
+      | Average: 0.19
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -31,79 +45,105 @@ ali:loot_table
       |   -> Only Compatible: True
       |   -> Include Additional Cost Component: False
     ali:item minecraft:diamond_chestplate x1
-      | Chance: 4.67%
+      | Chance: 9.06%
+      | Chance per roll: 4.67%
       | Count: 1
+      | Average: 0.093
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 1.87%
+      | Chance: 3.69%
+      | Chance per roll: 1.87%
       | Count: 1
+      | Average: 0.037
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:resin_clump x2-4
-      | Chance: 28.57%
+      | Chance: 53.77%
+      | Chance per roll: 28.57%
       | Count: max(0; U[2; 4])
+      | Average: 2.14
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:bread x1
-      | Chance: 11.43%
+      | Chance: 25.49%
+      | Chance per roll: 11.43%
       | Count: 1
+      | Average: 0.29
     ali:item minecraft:wheat x1-4
-      | Chance: 11.43%
+      | Chance: 25.49%
+      | Chance per roll: 11.43%
       | Count: max(0; U[1; 4])
+      | Average: 0.71
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:redstone x1-4
-      | Chance: 8.57%
+      | Chance: 19.67%
+      | Chance per roll: 8.57%
       | Count: max(0; U[1; 4])
+      | Average: 0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:coal x1-4
-      | Chance: 8.57%
+      | Chance: 19.67%
+      | Chance per roll: 8.57%
       | Count: max(0; U[1; 4])
+      | Average: 0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:iron_ingot x1-4
-      | Chance: 5.71%
+      | Chance: 13.49%
+      | Chance per roll: 5.71%
       | Count: max(0; U[1; 4])
+      | Average: 0.36
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:bucket x1
-      | Chance: 5.71%
+      | Chance: 13.49%
+      | Chance per roll: 5.71%
       | Count: 1
+      | Average: 0.14
     ali:item minecraft:melon_seeds x2-4
-      | Chance: 5.71%
+      | Chance: 13.49%
+      | Chance per roll: 5.71%
       | Count: max(0; U[2; 4])
+      | Average: 0.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:pumpkin_seeds x2-4
-      | Chance: 5.71%
+      | Chance: 13.49%
+      | Chance per roll: 5.71%
       | Count: max(0; U[2; 4])
+      | Average: 0.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:beetroot_seeds x2-4
-      | Chance: 5.71%
+      | Chance: 13.49%
+      | Chance per roll: 5.71%
       | Count: max(0; U[2; 4])
+      | Average: 0.43
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:gold_ingot x1-4
-      | Chance: 2.86%
+      | Chance: 6.94%
+      | Chance per roll: 2.86%
       | Count: max(0; U[1; 4])
+      | Average: 0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -112,29 +152,37 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:bone x1-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 8])
+      | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item minecraft:gunpowder x1-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 8])
+      | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item minecraft:rotten_flesh x1-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 8])
+      | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item minecraft:string x1-8
-      | Chance: 25%
+      | Chance: 57.81%
+      | Chance per roll: 25%
       | Count: max(0; U[1; 8])
+      | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -158,7 +206,20 @@ ali:loot_table
     |   -> Luck 3: 0 to 1
     |   -> Luck 4: 0 to 1
     ali:item spell_engine:spell_scroll x1
+      | Chance: 50%
+      |   -> Bad Luck: 0%
+      |   -> Luck 1: 50%
+      |   -> Luck 2: 50%
+      |   -> Luck 3: 50%
+      |   -> Luck 4: 50%
+      | Chance per roll: 100%
       | Count: 1
+      | Average: 0.5
+      |   -> Bad Luck: 0
+      |   -> Luck 1: 0.5
+      |   -> Luck 2: 0.5
+      |   -> Luck 3: 0.5
+      |   -> Luck 4: 0.5
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: U[1; 2)

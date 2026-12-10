@@ -4,7 +4,9 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1
     ali:item immersiveengineering:gunpart_barrel x0-1
+      | Chance: 33.33%
       | Count: max(0; U[0; 1])
+      | Average: 0.17
       | ----- Predicates -----
       | Killed by player
       | ----- Modifiers -----
@@ -13,7 +15,9 @@ ali:entity_loot_table
       |   -> Add: False
       | Revolver Perks
     ali:item immersiveengineering:gunpart_drum x0-1
+      | Chance: 33.33%
       | Count: max(0; U[0; 1])
+      | Average: 0.17
       | ----- Predicates -----
       | Killed by player
       | ----- Modifiers -----
@@ -22,7 +26,9 @@ ali:entity_loot_table
       |   -> Add: False
       | Revolver Perks
     ali:item immersiveengineering:gunpart_hammer x0-1
+      | Chance: 33.33%
       | Count: max(0; U[0; 1])
+      | Average: 0.17
       | ----- Predicates -----
       | Killed by player
       | ----- Modifiers -----

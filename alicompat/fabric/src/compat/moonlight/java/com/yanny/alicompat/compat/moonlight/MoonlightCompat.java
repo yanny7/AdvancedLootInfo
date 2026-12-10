@@ -23,9 +23,9 @@ public class MoonlightCompat implements IModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntry(registry, OptionalItemPoolEntry.class, OptionalItemPoolEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, OptionalItemPoolEntry.class, OptionalItemPoolEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, OptionalItemPoolEntry.class, OptionalItemPoolEntryAccessor.class);
-        PluginUtils.registerEntry(registry, ConfigItemPoolEntry.class, ConfigItemPoolEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, ConfigItemPoolEntry.class, ConfigItemPoolEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, ConfigItemPoolEntry.class, ConfigItemPoolEntryAccessor.class);
 
         PluginUtils.registerConditionTooltip(registry, OptionalPropertyCondition.class, OptionalPropertyConditionAccessor.class);

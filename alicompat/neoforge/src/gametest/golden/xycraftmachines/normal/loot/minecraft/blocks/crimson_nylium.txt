@@ -25,6 +25,13 @@ ali:loot_table
           |       -> xycraft_machines:auto_smelt
           | Survives Explosion
         ali:item minecraft:netherrack x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Components:
+          |         -> Expected Components:
+          |           -> xycraft_machines:auto_smelt
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

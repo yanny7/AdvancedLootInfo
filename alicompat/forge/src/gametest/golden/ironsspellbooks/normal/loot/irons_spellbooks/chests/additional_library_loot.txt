@@ -6,20 +6,23 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x2-15
       | Chance: 30%
       | Count: 2 to 15
+      | Average: 2.55
   ali:loot_pool
     | Selects random entry
     | Rolls: 3 to 5
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 92.71%
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0 to 1
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 92.71%
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0 to 1
@@ -37,6 +40,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 50%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -90,30 +94,35 @@ ali:loot_table
     | Rolls: 5
     ali:reference
       | Selects all entries
-      | Chance: 50%
+      | Chance: 96.88%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 24.39%
+            | Chance: 75.29%
             | Count: 1
+            | Average: 1.22
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 14.63%
+            | Chance: 54.67%
             | Count: 1
+            | Average: 0.73
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 7.32%
+            | Chance: 31.61%
             | Count: 1
+            | Average: 0.37
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 3.66%
+            | Chance: 17%
             | Count: 1
+            | Average: 0.18
     ali:empty
       | Drops nothing
-      | Chance: 50%
+      | Chance: 96.88%
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:ancient_knowledge_fragment x1-3
       | Chance: 80%
       | Count: 1 to 3
+      | Average: 1.6

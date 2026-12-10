@@ -15,6 +15,7 @@ ali:loot_table
         |       -> Level: ≥ 1
       ali:item minecraft:stick x3-5
         | Count: max(0; U[3; 5])
+        | Average: 4
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 3 to 5

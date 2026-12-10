@@ -142,6 +142,7 @@ Run all tests (JUnit 5 via `junit-platform-suite`, in `common` modules only — 
 ./gradlew :aci:common:test
 ./gradlew :ali:common:test
 ./gradlew :awi:common:test
+./gradlew :alicompat:common:test
 ```
 
 Run a single test class:

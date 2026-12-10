@@ -5,20 +5,23 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x0-15
       | Count: 0 to 15
+      | Average: 7.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 2
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 41.67%
       | Count: 1
+      | Average: 0.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.4 to 1
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 41.67%
       | Count: 1
+      | Average: 0.5
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.4 to 1
@@ -30,54 +33,65 @@ ali:loot_table
     | Rolls: 0 to 2
     ali:reference
       | Selects all entries
-      | Chance: 66.67%
+      | Chance: 51.85%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:evasion_elixir x1
-            | Chance: 13.33%
+            | Chance: 12.74%
             | Count: 1
+            | Average: 0.13
           ali:item irons_spellbooks:oakskin_elixir x1
-            | Chance: 13.33%
+            | Chance: 12.74%
             | Count: 1
+            | Average: 0.13
           ali:item irons_spellbooks:invisibility_elixir x1
-            | Chance: 13.33%
+            | Chance: 12.74%
             | Count: 1
+            | Average: 0.13
           ali:item irons_spellbooks:greater_evasion_elixir x1
-            | Chance: 6.67%
+            | Chance: 6.52%
             | Count: 1
+            | Average: 0.067
           ali:item irons_spellbooks:greater_oakskin_elixir x1
-            | Chance: 6.67%
+            | Chance: 6.52%
             | Count: 1
+            | Average: 0.067
           ali:item irons_spellbooks:greater_invisibility_elixir x1
-            | Chance: 6.67%
+            | Chance: 6.52%
             | Count: 1
+            | Average: 0.067
           ali:item irons_spellbooks:greater_healing_potion x1
-            | Chance: 6.67%
+            | Chance: 6.52%
             | Count: 1
+            | Average: 0.067
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_one"}}
-      | Chance: 8.33%
+      | Chance: 8.1%
       | Count: 1
+      | Average: 0.083
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Mana
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_two"}}
-      | Chance: 8.33%
+      | Chance: 8.1%
       | Count: 1
+      | Average: 0.083
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Mana
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_three"}}
-      | Chance: 8.33%
+      | Chance: 8.1%
       | Count: 1
+      | Average: 0.083
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Mana
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"irons_spellbooks:instant_mana_four"}}
-      | Chance: 8.33%
+      | Chance: 8.1%
       | Count: 1
+      | Average: 0.083
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Mana
@@ -92,6 +106,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 50%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -145,30 +160,35 @@ ali:loot_table
     | Rolls: 3
     ali:reference
       | Selects all entries
-      | Chance: 50%
+      | Chance: 87.5%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
-            | Chance: 24.39%
+            | Chance: 56.78%
             | Count: 1
+            | Average: 0.73
           ali:item irons_spellbooks:common_ink x1
-            | Chance: 14.63%
+            | Chance: 37.79%
             | Count: 1
+            | Average: 0.44
           ali:item irons_spellbooks:rare_ink x1
-            | Chance: 7.32%
+            | Chance: 20.38%
             | Count: 1
+            | Average: 0.22
           ali:item irons_spellbooks:epic_ink x1
-            | Chance: 3.66%
+            | Chance: 10.58%
             | Count: 1
+            | Average: 0.11
     ali:empty
       | Drops nothing
-      | Chance: 50%
+      | Chance: 87.5%
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:ancient_knowledge_fragment x0-3
       | Chance: 20%
       | Count: 0 to 3
+      | Average: 0.3

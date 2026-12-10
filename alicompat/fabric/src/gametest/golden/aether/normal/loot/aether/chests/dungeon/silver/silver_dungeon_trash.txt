@@ -4,38 +4,50 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 12
     ali:item aether:ambrosium_shard x1-3
-      | Chance: 23.08%
+      | Chance: 87.2%
       | Count: 1 to 3
+      | Average: 3.92
     ali:item aether:ambrosium_torch x2-8
-      | Chance: 19.23%
+      | Chance: 81.7%
       | Count: 2 to 8
+      | Average: 8.17
     ali:item minecraft:flint x1
-      | Chance: 11.54%
+      | Chance: 63.32%
       | Count: 1
+      | Average: 0.98
     ali:item minecraft:feather x1
-      | Chance: 7.69%
+      | Chance: 48.5%
       | Count: 1
+      | Average: 0.65
     ali:item minecraft:string x1
-      | Chance: 7.69%
+      | Chance: 48.5%
       | Count: 1
+      | Average: 0.65
     ali:item aether:zanite_gemstone x1
-      | Chance: 7.69%
+      | Chance: 48.5%
       | Count: 1
+      | Average: 0.65
     ali:item aether:pillar x1-3
-      | Chance: 3.85%
+      | Chance: 28.06%
       | Count: 1 to 3
+      | Average: 0.65
     ali:item aether:pillar_top x1-3
-      | Chance: 3.85%
+      | Chance: 28.06%
       | Count: 1 to 3
+      | Average: 0.65
     ali:item aether:angelic_stone x1
-      | Chance: 3.85%
+      | Chance: 28.06%
       | Count: 1
+      | Average: 0.33
     ali:item aether:light_angelic_stone x1
-      | Chance: 3.85%
+      | Chance: 28.06%
       | Count: 1
+      | Average: 0.33
     ali:item aether:holystone_sword x1
-      | Chance: 3.85%
+      | Chance: 28.06%
       | Count: 1
+      | Average: 0.33
     ali:item minecraft:name_tag x1
-      | Chance: 3.85%
+      | Chance: 28.06%
       | Count: 1
+      | Average: 0.33
