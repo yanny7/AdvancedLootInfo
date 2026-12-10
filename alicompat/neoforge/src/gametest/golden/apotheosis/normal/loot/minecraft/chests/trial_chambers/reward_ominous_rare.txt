@@ -6,6 +6,14 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:crossbow x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 8.97%
+        | Count: 1
+        | ----- Modifiers -----
+        | Enchant With Levels:
+        |   -> Levels: 5 to 20
+        |   -> Options:
+        |     -> Tag: minecraft:on_random_loot
+      ali:item minecraft:crossbow x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 4.83%
         | Count: 1
         | ----- Modifiers -----
@@ -15,16 +23,16 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:crossbow x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 13.79%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 6.72%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
-        |   -> Levels: 5 to 20
+        |   -> Levels: 10 to 20
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 3.62%
         | Count: 1
@@ -35,16 +43,16 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 10.34%
+    ali:modified
+      | Selects only first successful entry
+      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 6.72%
         | Count: 1
         | ----- Modifiers -----
         | Enchant With Levels:
         |   -> Levels: 10 to 20
         |   -> Options:
         |     -> Tag: minecraft:on_random_loot
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 3.62%
         | Count: 1
@@ -55,14 +63,6 @@ ali:loot_table
         |     -> Tag: minecraft:on_random_loot
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 10.34%
-        | Count: 1
-        | ----- Modifiers -----
-        | Enchant With Levels:
-        |   -> Levels: 10 to 20
-        |   -> Options:
-        |     -> Tag: minecraft:on_random_loot
     ali:item minecraft:emerald_block x1
       | Chance: 17.24%
       | Count: 1

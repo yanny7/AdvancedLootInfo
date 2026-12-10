@@ -4,17 +4,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:mushroom_stew x1
-      | Chance: 25%
+      | Chance: 56.64%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 0.75
     ali:item minecraft:beetroot_soup x1
-      | Chance: 25%
+      | Chance: 56.64%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 0.75
     ali:item minecraft:rabbit_stew x1
-      | Chance: 25%
+      | Chance: 56.64%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 0.75
     ali:item minecraft:suspicious_stew x1
-      | Chance: 25%
+      | Chance: 56.64%
+      | Chance per roll: 25%
       | Count: 1
+      | Average: 0.75
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Chilled
@@ -39,6 +47,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:bread x5-9
       | Count: max(0; U[5; 9])
+      | Average: 7
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 9
@@ -48,6 +57,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:cod x3-6
       | Count: max(0; U[3; 6])
+      | Average: 4.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6

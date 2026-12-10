@@ -6,36 +6,44 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
-        | Chance: 0.56%
+        | Chance: 2.59%
+        | Count: 1
+        | Average: 0.026
+      ali:item minecraft:iron_pickaxe x1 {Damage:0}
+        | Chance: 1.4%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_pickaxe x1 {Damage:0}
-        | Chance: 1.61%
-        | Count: 1
     ali:item minecraft:bread x1-3
-      | Chance: 24.19%
+      | Chance: 47.54%
       | Count: 1 to 3
+      | Average: 1.21
     ali:item minecraft:apple x1-3
-      | Chance: 24.19%
+      | Chance: 47.54%
       | Count: 1 to 3
+      | Average: 1.21
     ali:item minecraft:iron_ingot x1-5
-      | Chance: 16.13%
+      | Chance: 34.33%
       | Count: 1 to 5
+      | Average: 1.21
     ali:item minecraft:coal x3-8
-      | Chance: 16.13%
+      | Chance: 34.33%
       | Count: 3 to 8
+      | Average: 2.22
     ali:item minecraft:gold_ingot x1-3
-      | Chance: 8.06%
+      | Chance: 18.6%
       | Count: 1 to 3
+      | Average: 0.4
     ali:item minecraft:redstone x4-9
-      | Chance: 8.06%
+      | Chance: 18.6%
       | Count: 4 to 9
+      | Average: 1.31
     ali:item minecraft:enchanted_book x1
-      | Chance: 1.61%
+      | Chance: 3.97%
       | Count: 1
+      | Average: 0.04
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

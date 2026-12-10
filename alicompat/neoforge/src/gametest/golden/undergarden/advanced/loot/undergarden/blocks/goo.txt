@@ -15,6 +15,7 @@ ali:loot_table
         |       -> Level: ≥ 1
       ali:item undergarden:goo_ball x1-4
         | Count: max(0; U[1; 4])
+        | Average: 2.5
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1 to 4

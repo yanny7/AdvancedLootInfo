@@ -3,44 +3,50 @@ ali:loot_table
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
+    ali:item #minecraft:villager_plantable_seeds x2-3
+      | Chance: 46.15%
+      | Chance per item: 7.69%
+      | Count: max(0; U[2; 3])
+      | Average: 1.15
+      | ----- Modifiers -----
+      | Set Count:
+      |   -> Count: 2 to 3
+      |   -> Add: False
     ali:reference
       | Selects all entries
-      | Chance: 50%
+      | Chance: 30.77%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item #minecraft:flowers x1
-            | Chance: 50%
+            | Chance: 30.77%
+            | Chance per item: 1.18%
             | Count: 1
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
-    ali:item #minecraft:villager_plantable_seeds x2-3
-      | Chance: 12.5%
-      | Count: max(0; U[2; 3])
-      | ----- Modifiers -----
-      | Set Count:
-      |   -> Count: 2 to 3
-      |   -> Add: False
     ali:item minecraft:cocoa_beans x2-3
-      | Chance: 12.5%
+      | Chance: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 0.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:pumpkin_seeds x2-3
-      | Chance: 12.5%
+      | Chance: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 0.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:melon_seeds x2-3
-      | Chance: 12.5%
+      | Chance: 7.69%
       | Count: max(0; U[2; 3])
+      | Average: 0.19
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3

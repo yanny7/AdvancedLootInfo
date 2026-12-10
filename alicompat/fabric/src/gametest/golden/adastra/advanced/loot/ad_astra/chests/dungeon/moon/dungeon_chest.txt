@@ -4,77 +4,101 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item ad_astra:moon_sand x10-20
-      | Chance: 25%
+      | Chance: 76.88%
+      | Chance per roll: 25%
       | Count: max(0; U[10; 20])
+      | Average: 20.63
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 20
       |   -> Add: False
     ali:item minecraft:emerald x3-6
-      | Chance: 18.75%
+      | Chance: 66.04%
+      | Chance per roll: 18.75%
       | Count: max(0; U[3; 6])
+      | Average: 4.64
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item minecraft:ice x5-10
-      | Chance: 12.5%
+      | Chance: 50.76%
+      | Chance per roll: 12.5%
       | Count: max(0; U[5; 10])
+      | Average: 5.16
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
       |   -> Add: False
     ali:item ad_astra:cheese x1-3
-      | Chance: 6.25%
+      | Chance: 29.45%
+      | Chance per roll: 6.25%
       | Count: max(0; U[1; 3])
+      | Average: 0.69
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:raw_iron x8-12
-      | Chance: 6.25%
+      | Chance: 29.45%
+      | Chance per roll: 6.25%
       | Count: max(0; U[8; 12])
+      | Average: 3.44
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 12
       |   -> Add: False
     ali:item ad_astra:ice_shard x9-18
-      | Chance: 6.25%
+      | Chance: 29.45%
+      | Chance per roll: 6.25%
       | Count: max(0; U[9; 18])
+      | Average: 4.64
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 9 to 18
       |   -> Add: False
     ali:item minecraft:rotten_flesh x4-8
-      | Chance: 6.25%
+      | Chance: 29.45%
+      | Chance per roll: 6.25%
       | Count: max(0; U[4; 8])
+      | Average: 2.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:bone x3-6
-      | Chance: 6.25%
+      | Chance: 29.45%
+      | Chance per roll: 6.25%
       | Count: max(0; U[3; 6])
+      | Average: 1.55
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
       |   -> Add: False
     ali:item ad_astra:raw_desh x2-6
-      | Chance: 4.38%
+      | Chance: 21.58%
+      | Chance per roll: 4.38%
       | Count: max(0; U[2; 6])
+      | Average: 0.96
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
       |   -> Add: False
     ali:item minecraft:golden_apple x1
-      | Chance: 3.13%
+      | Chance: 15.9%
+      | Chance per roll: 3.13%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:enchanted_book x1
-      | Chance: 3.13%
+      | Chance: 15.9%
+      | Chance per roll: 3.13%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True
     ali:item ad_astra:space_painting x1
-      | Chance: 1.88%
+      | Chance: 9.84%
+      | Chance per roll: 1.88%
       | Count: 1
+      | Average: 0.1

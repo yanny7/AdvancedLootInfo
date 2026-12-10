@@ -17,6 +17,23 @@ ali:loot_table
       |     -> Block: Rope
       |     -> Properties:
       |       -> z: true
+      | Average:
+      |   -> 1
+      |     -> Block State Property:
+      |       -> Block: Rope
+      |       -> Properties:
+      |         -> x: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Rope
+      |       -> Properties:
+      |         -> y: true
+      |   -> otherwise 1
+      |     -> Block State Property:
+      |       -> Block: Rope
+      |       -> Properties:
+      |         -> z: true
+      |   -> otherwise 0
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

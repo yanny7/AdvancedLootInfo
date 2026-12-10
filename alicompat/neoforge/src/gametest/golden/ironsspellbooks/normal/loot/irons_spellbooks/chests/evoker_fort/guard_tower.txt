@@ -4,21 +4,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:crossbow x1
-      | Chance: 66.67%
+      | Chance: 83.95%
       | Count: 1
+      | Average: 1.33
     ali:item minecraft:iron_axe x1
-      | Chance: 33.33%
+      | Chance: 53.09%
       | Count: 1
+      | Average: 0.67
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:arrow x0-32
       | Count: 0 to 32
+      | Average: 16
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:torch x0-8
       | Count: 0 to 8
+      | Average: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

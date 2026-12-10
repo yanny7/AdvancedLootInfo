@@ -30,6 +30,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:gray_candle x1 {"minecraft:block_state":{candles:"1",lit:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -42,6 +43,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:gray_candle x1 {"minecraft:block_state":{candles:"2",lit:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:
@@ -54,6 +56,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:gray_candle x1 {"minecraft:block_state":{candles:"3",lit:"true"}}
       | Count: 1
+      | Average: 2
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:

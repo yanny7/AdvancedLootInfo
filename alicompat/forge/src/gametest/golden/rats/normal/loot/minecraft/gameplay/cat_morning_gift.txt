@@ -4,25 +4,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:rabbit_hide x1
-      | Chance: 16.13%
+      | Chance: 11.29%
       | Count: 1
     ali:item minecraft:rabbit_foot x1
-      | Chance: 16.13%
+      | Chance: 11.29%
       | Count: 1
     ali:item minecraft:chicken x1
-      | Chance: 16.13%
+      | Chance: 11.29%
       | Count: 1
     ali:item minecraft:feather x1
-      | Chance: 16.13%
+      | Chance: 11.29%
       | Count: 1
     ali:item minecraft:rotten_flesh x1
-      | Chance: 16.13%
+      | Chance: 11.29%
       | Count: 1
     ali:item minecraft:string x1
-      | Chance: 16.13%
+      | Chance: 11.29%
       | Count: 1
     ali:item minecraft:phantom_membrane x1
-      | Chance: 3.23%
+      | Chance: 2.26%
       | Count: 1
   ali:item rats:raw_rat x1
     | Chance: 15%

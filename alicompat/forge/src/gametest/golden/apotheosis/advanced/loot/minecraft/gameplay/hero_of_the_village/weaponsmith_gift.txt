@@ -6,17 +6,20 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_axe x1 {Damage:0}
-        | Chance: 11.67%
+        | Chance: 21.67%
         | Count: 1
-        | Affix Conversion:
-        |   -> Probability: 0.35
-        |   -> Min Rarity: apotheosis:common
-        |   -> Max Rarity: apotheosis:rare
       ali:item minecraft:stone_axe x1 {Damage:0}
-        | Chance: 33.33%
+        | Chance: 11.67%
         | Count: 1
+        | Affix Conversion:
+        |   -> Probability: 0.35
+        |   -> Min Rarity: apotheosis:common
+        |   -> Max Rarity: apotheosis:rare
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:golden_axe x1 {Damage:0}
+        | Chance: 21.67%
+        | Count: 1
       ali:item minecraft:golden_axe x1 {Damage:0}
         | Chance: 11.67%
         | Count: 1
@@ -24,11 +27,11 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:golden_axe x1 {Damage:0}
-        | Chance: 33.33%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:iron_axe x1 {Damage:0}
+        | Chance: 21.67%
+        | Count: 1
       ali:item minecraft:iron_axe x1 {Damage:0}
         | Chance: 11.67%
         | Count: 1
@@ -36,6 +39,3 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:iron_axe x1 {Damage:0}
-        | Chance: 33.33%
-        | Count: 1

@@ -6,17 +6,20 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_axe x1 {Damage:0}
+        | Chance: 16.25%
+        | Count: 1
+      ali:item minecraft:stone_axe x1 {Damage:0}
         | Chance: 8.75%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:stone_axe x1 {Damage:0}
-        | Chance: 25%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:wooden_axe x1 {Damage:0}
+        | Chance: 48.75%
+        | Count: 1
       ali:item minecraft:wooden_axe x1 {Damage:0}
         | Chance: 26.25%
         | Count: 1
@@ -24,26 +27,26 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:wooden_axe x1 {Damage:0}
-        | Chance: 75%
-        | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:stone_pickaxe x1 {Damage:0}
+        | Chance: 16.25%
+        | Count: 1
+      ali:item minecraft:stone_pickaxe x1 {Damage:0}
         | Chance: 8.75%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:stone_pickaxe x1 {Damage:0}
-        | Chance: 25%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:wooden_pickaxe x1 {Damage:0}
+        | Chance: 48.75%
+        | Count: 1
       ali:item minecraft:wooden_pickaxe x1 {Damage:0}
         | Chance: 26.25%
         | Count: 1
@@ -51,51 +54,60 @@ ali:loot_table
         |   -> Probability: 0.35
         |   -> Min Rarity: apotheosis:common
         |   -> Max Rarity: apotheosis:rare
-      ali:item minecraft:wooden_pickaxe x1 {Damage:0}
-        | Chance: 75%
-        | Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:apple x1-2
-      | Chance: 45.45%
+      | Chance: 83.77%
       | Count: 1 to 2
+      | Average: 2.05
     ali:item minecraft:bread x1-2
-      | Chance: 27.27%
+      | Chance: 61.53%
       | Count: 1 to 2
+      | Average: 1.23
     ali:item minecraft:salmon x1-2
-      | Chance: 27.27%
+      | Chance: 61.53%
       | Count: 1 to 2
+      | Average: 1.23
   ali:loot_pool
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:stick x1-12
-      | Chance: 24.39%
+      | Chance: 67.32%
       | Count: 1 to 12
+      | Average: 6.34
     ali:item minecraft:oak_planks x1-12
-      | Chance: 24.39%
+      | Chance: 67.32%
       | Count: 1 to 12
+      | Average: 6.34
     ali:item minecraft:oak_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:spruce_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:birch_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:jungle_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:acacia_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:dark_oak_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:mangrove_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
   ali:loot_pool
     | Random Affix Item:
     |   -> Selects random entry

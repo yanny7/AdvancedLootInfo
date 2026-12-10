@@ -4,113 +4,145 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4 to 6
     ali:item minecraft:white_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:light_gray_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:gray_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:black_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:red_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:orange_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:yellow_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:green_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:lime_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:blue_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:cyan_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:light_blue_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:purple_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:magenta_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:pink_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
       |   -> Add: False
     ali:item minecraft:brown_carpet x2-3
-      | Chance: 6.25%
+      | Chance: 27.48%
+      | Chance per roll: 6.25%
       | Count: max(0; U[2; 3])
+      | Average: 0.78
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -119,15 +151,19 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:string x8-17
-      | Chance: 50%
+      | Chance: 81.25%
+      | Chance per roll: 50%
       | Count: max(0; U[8; 17])
+      | Average: 15.63
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 17
       |   -> Add: False
     ali:item minecraft:gold_nugget x1-3
-      | Chance: 50%
+      | Chance: 81.25%
+      | Chance per roll: 50%
       | Count: max(0; U[1; 3])
+      | Average: 2.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3

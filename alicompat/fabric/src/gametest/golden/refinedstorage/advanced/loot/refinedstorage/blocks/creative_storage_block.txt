@@ -9,4 +9,4 @@ ali:loot_table
       | Copy Components:
       |   -> Source: Block Entity
       |   -> Include: minecraft:custom_name
-      | Copy Storage Id:
+      | Copy Storage Id

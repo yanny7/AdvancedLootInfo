@@ -4,14 +4,15 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:trapped_chest x1
-      | Count: 1
-      | ----- Predicates -----
-      | Survives Explosion
-      | Inverted:
-      |   -> All Of:
+      | Chance:
+      |   -> 0%
       |     -> Location Check:
       |       -> Location:
       |         -> Dimension: dimdungeons:dungeon_dimension
+      |   -> otherwise 100%
+      | Count: 1
+      | ----- Predicates -----
+      | Survives Explosion
       | ----- Modifiers -----
       | Copy Components:
       |   -> Source: minecraft:block_entity

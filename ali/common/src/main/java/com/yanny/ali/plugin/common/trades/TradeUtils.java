@@ -155,10 +155,7 @@ public class TradeUtils {
     }
     @NotNull
     public static IDataNode getSlotNode(IServerUtils utils, LootPoolEntryContainer entry) {
-        List<TooltipNode> conditions = new ArrayList<>();
-        NumberExpr sumWeight = NodeUtils.getTotalWeight(utils, List.of(entry), conditions);
-
-        return NodeUtils.getChildren(utils, List.of(entry), NumberExpr.constant(1), sumWeight, conditions, List.of(), List.of()).getFirst();
+        return NodeUtils.getEntryNode(utils, entry);
     }
 
     @NotNull

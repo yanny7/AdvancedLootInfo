@@ -4,23 +4,28 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:pumpkin_seeds x1-32
-      | Chance: 33.33%
+      | Chance: 80.25%
       | Count: 1 to 32
+      | Average: 22
     ali:item minecraft:pumpkin_pie x1-6
-      | Chance: 33.33%
+      | Chance: 80.25%
       | Count: 1 to 6
+      | Average: 4.67
     ali:item twilightforest:torchberries x1-16
-      | Chance: 33.33%
+      | Chance: 80.25%
       | Count: 1 to 16
+      | Average: 11.33
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:diamond x1-6
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1 to 6
+      | Average: 3.5
     ali:item twilightforest:moon_dial x1
-      | Chance: 50%
+      | Chance: 75%
       | Count: 1
+      | Average: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -30,6 +35,10 @@ ali:loot_table
       |     -> Uncrafting Table Enabled
       |   -> otherwise 50%
       | Count: 1 to 12
+      | Average:
+      |   -> 2.17
+      |     -> Uncrafting Table Enabled
+      |   -> otherwise 3.25
     ali:item minecraft:golden_apple x1
       | Chance:
       |   -> 33.33%

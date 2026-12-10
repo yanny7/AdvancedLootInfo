@@ -43,41 +43,60 @@ ali:entity_loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:prismarine_shard x1-4
-      | Chance: 50%
+      | Chance: 62.5%
+      | Chance per roll: 50%
       | Count: 1
       |   -> Looting LVL: 1 + round(LVL)
       |   -> Looting I: 2
       |   -> Looting II: 3
       |   -> Looting III: 4
+      | Average: 0.75
+      |   -> Looting LVL: 0.75 × (1 + round(LVL))
+      |   -> Looting I: 1.5
+      |   -> Looting II: 2.25
+      |   -> Looting III: 3
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
       |   -> Value: 1
     ali:item minecraft:copper_ingot x1-4
-      | Chance: 25%
+      | Chance: 34.38%
+      | Chance per roll: 25%
       | Count: 1
       |   -> Looting LVL: 1 + round(LVL)
       |   -> Looting I: 2
       |   -> Looting II: 3
       |   -> Looting III: 4
+      | Average: 0.38
+      |   -> Looting LVL: 0.38 × (1 + round(LVL))
+      |   -> Looting I: 0.75
+      |   -> Looting II: 1.13
+      |   -> Looting III: 1.5
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
       |   -> Value: 1
     ali:empty
       | Drops nothing
-      | Chance: 16.67%
+      | Chance: 23.61%
+      | Chance per roll: 16.67%
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
       |   -> Value: 1
     ali:item minecraft:prismarine_crystals x1-4
-      | Chance: 8.33%
+      | Chance: 12.15%
+      | Chance per roll: 8.33%
       | Count: 1
       |   -> Looting LVL: 1 + round(LVL)
       |   -> Looting I: 2
       |   -> Looting II: 3
       |   -> Looting III: 4
+      | Average: 0.12
+      |   -> Looting LVL: 0.12 × (1 + round(LVL))
+      |   -> Looting I: 0.25
+      |   -> Looting II: 0.37
+      |   -> Looting III: 0.5
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting

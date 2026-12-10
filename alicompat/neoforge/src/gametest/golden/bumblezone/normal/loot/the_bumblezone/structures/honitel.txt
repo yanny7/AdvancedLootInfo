@@ -4,303 +4,533 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 6
     ali:item the_bumblezone:bee_bread x1-2
-      | Chance: 15.29%
-      |   -> Bad Luck: 15.47%
-      |   -> Luck 1: 15.11%
-      |   -> Luck 2: 14.93%
-      |   -> Luck 3: 14.76%
-      |   -> Luck 4: 14.6%
+      | Chance: 50.78%
+      |   -> Bad Luck: 51.21%
+      |   -> Luck 1: 50.36%
+      |   -> Luck 2: 49.95%
+      |   -> Luck 3: 49.54%
+      |   -> Luck 4: 49.14%
       | Count: 1 to 2
+      | Average: 1
+      |   -> Bad Luck: 1.02
+      |   -> Luck 1: 0.99
+      |   -> Luck 2: 0.98
+      |   -> Luck 3: 0.97
+      |   -> Luck 4: 0.96
     ali:item minecraft:honeycomb x1-3
-      | Chance: 15.29%
-      |   -> Bad Luck: 15.47%
-      |   -> Luck 1: 15.11%
-      |   -> Luck 2: 14.93%
-      |   -> Luck 3: 14.76%
-      |   -> Luck 4: 14.6%
+      | Chance: 50.78%
+      |   -> Bad Luck: 51.21%
+      |   -> Luck 1: 50.36%
+      |   -> Luck 2: 49.95%
+      |   -> Luck 3: 49.54%
+      |   -> Luck 4: 49.14%
       | Count: 1 to 3
+      | Average: 1.34
+      |   -> Bad Luck: 1.35
+      |   -> Luck 1: 1.32
+      |   -> Luck 2: 1.31
+      |   -> Luck 3: 1.29
+      |   -> Luck 4: 1.28
     ali:item minecraft:cookie x1-3
-      | Chance: 13.52%
-      |   -> Bad Luck: 13.68%
-      |   -> Luck 1: 13.36%
-      |   -> Luck 2: 13.21%
-      |   -> Luck 3: 13.06%
-      |   -> Luck 4: 12.91%
+      | Chance: 46.36%
+      |   -> Bad Luck: 46.76%
+      |   -> Luck 1: 45.96%
+      |   -> Luck 2: 45.57%
+      |   -> Luck 3: 45.18%
+      |   -> Luck 4: 44.8%
       | Count: 1 to 3
+      | Average: 1.18
+      |   -> Bad Luck: 1.2
+      |   -> Luck 1: 1.17
+      |   -> Luck 2: 1.16
+      |   -> Luck 3: 1.15
+      |   -> Luck 4: 1.13
     ali:item the_bumblezone:bee_stinger x1-2
-      | Chance: 11.76%
-      |   -> Bad Luck: 11.9%
-      |   -> Luck 1: 11.62%
-      |   -> Luck 2: 11.49%
-      |   -> Luck 3: 11.36%
-      |   -> Luck 4: 11.23%
+      | Chance: 41.6%
+      |   -> Bad Luck: 41.98%
+      |   -> Luck 1: 41.23%
+      |   -> Luck 2: 40.86%
+      |   -> Luck 3: 40.5%
+      |   -> Luck 4: 40.15%
       | Count: 1 to 2
+      | Average: 0.77
+      |   -> Bad Luck: 0.78
+      |   -> Luck 1: 0.76
+      |   -> Luck 2: 0.76
+      |   -> Luck 3: 0.75
+      |   -> Luck 4: 0.74
     ali:item the_bumblezone:sticky_honey_residue x3-5
-      | Chance: 3.53%
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 14.49%
+      |   -> Bad Luck: 14.64%
+      |   -> Luck 1: 14.33%
+      |   -> Luck 2: 14.18%
+      |   -> Luck 3: 14.04%
+      |   -> Luck 4: 13.89%
       | Count: 3 to 5
+      | Average: 0.62
+      |   -> Bad Luck: 0.63
+      |   -> Luck 1: 0.61
+      |   -> Luck 2: 0.6
+      |   -> Luck 3: 0.6
+      |   -> Luck 4: 0.59
     ali:item the_bumblezone:sugar_water_bottle x1-3
-      | Chance: 3.53%
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 14.49%
+      |   -> Bad Luck: 14.64%
+      |   -> Luck 1: 14.33%
+      |   -> Luck 2: 14.18%
+      |   -> Luck 3: 14.04%
+      |   -> Luck 4: 13.89%
       | Count: 1 to 3
+      | Average: 0.31
+      |   -> Bad Luck: 0.31
+      |   -> Luck 1: 0.31
+      |   -> Luck 2: 0.3
+      |   -> Luck 3: 0.3
+      |   -> Luck 4: 0.3
     ali:item minecraft:beetroot_soup x1-2
-      | Chance: 3.53%
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 14.49%
+      |   -> Bad Luck: 14.64%
+      |   -> Luck 1: 14.33%
+      |   -> Luck 2: 14.18%
+      |   -> Luck 3: 14.04%
+      |   -> Luck 4: 13.89%
       | Count: 1 to 2
+      | Average: 0.23
+      |   -> Bad Luck: 0.23
+      |   -> Luck 1: 0.23
+      |   -> Luck 2: 0.23
+      |   -> Luck 3: 0.22
+      |   -> Luck 4: 0.22
     ali:item minecraft:pumpkin_pie x1-2
-      | Chance: 3.53%
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 14.49%
+      |   -> Bad Luck: 14.64%
+      |   -> Luck 1: 14.33%
+      |   -> Luck 2: 14.18%
+      |   -> Luck 3: 14.04%
+      |   -> Luck 4: 13.89%
       | Count: 1 to 2
+      | Average: 0.23
+      |   -> Bad Luck: 0.23
+      |   -> Luck 1: 0.23
+      |   -> Luck 2: 0.23
+      |   -> Luck 3: 0.22
+      |   -> Luck 4: 0.22
     ali:reference
       | Selects all entries
-      | Chance: 3.53%
-      |   -> Bad Luck: 3.57%
-      |   -> Luck 1: 3.49%
-      |   -> Luck 2: 3.45%
-      |   -> Luck 3: 3.41%
-      |   -> Luck 4: 3.37%
+      | Chance: 14.49%
+      |   -> Bad Luck: 14.64%
+      |   -> Luck 1: 14.33%
+      |   -> Luck 2: 14.18%
+      |   -> Luck 3: 14.04%
+      |   -> Luck 4: 13.89%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
           ali:item #minecraft:flowers x1
-            | Chance: 3.53%
-            |   -> Bad Luck: 3.57%
-            |   -> Luck 1: 3.49%
-            |   -> Luck 2: 3.45%
-            |   -> Luck 3: 3.41%
-            |   -> Luck 4: 3.37%
+            | Chance: 14.49%
+            |   -> Bad Luck: 14.64%
+            |   -> Luck 1: 14.33%
+            |   -> Luck 2: 14.18%
+            |   -> Luck 3: 14.04%
+            |   -> Luck 4: 13.89%
+            | Chance per item: 0.59%
+            |   -> Bad Luck: 0.6%
+            |   -> Luck 1: 0.59%
+            |   -> Luck 2: 0.58%
+            |   -> Luck 3: 0.57%
+            |   -> Luck 4: 0.57%
             | Count: 1
+            | Average: 0.15
+            |   -> Bad Luck: 0.16
+            |   -> Luck 1: 0.15
+            |   -> Luck 2: 0.15
+            |   -> Luck 3: 0.15
+            |   -> Luck 4: 0.15
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
     ali:item the_bumblezone:buzzing_briefcase x1
       | Quality: 20
-      | Chance: 2.94%
-      |   -> Bad Luck: 1.78%
-      |   -> Luck 1: 4.07%
-      |   -> Luck 2: 5.17%
-      |   -> Luck 3: 6.25%
-      |   -> Luck 4: 7.3%
+      | Chance: 12.2%
+      |   -> Bad Luck: 7.57%
+      |   -> Luck 1: 16.55%
+      |   -> Luck 2: 20.62%
+      |   -> Luck 3: 24.43%
+      |   -> Luck 4: 28.02%
       | Count: 1
+      | Average: 0.13
+      |   -> Bad Luck: 0.078
+      |   -> Luck 1: 0.18
+      |   -> Luck 2: 0.23
+      |   -> Luck 3: 0.27
+      |   -> Luck 4: 0.32
     ali:item minecraft:cake x1
-      | Chance: 2.65%
-      |   -> Bad Luck: 2.68%
-      |   -> Luck 1: 2.61%
-      |   -> Luck 2: 2.58%
-      |   -> Luck 3: 2.56%
-      |   -> Luck 4: 2.53%
+      | Chance: 11.04%
+      |   -> Bad Luck: 11.16%
+      |   -> Luck 1: 10.92%
+      |   -> Luck 2: 10.81%
+      |   -> Luck 3: 10.69%
+      |   -> Luck 4: 10.58%
       | Count: 1
+      | Average: 0.12
+      |   -> Bad Luck: 0.12
+      |   -> Luck 1: 0.11
+      |   -> Luck 2: 0.11
+      |   -> Luck 3: 0.11
+      |   -> Luck 4: 0.11
     ali:item the_bumblezone:bee_soup x1
-      | Chance: 1.76%
-      |   -> Bad Luck: 1.78%
-      |   -> Luck 1: 1.74%
-      |   -> Luck 2: 1.72%
-      |   -> Luck 3: 1.7%
-      |   -> Luck 4: 1.68%
+      | Chance: 7.48%
+      |   -> Bad Luck: 7.57%
+      |   -> Luck 1: 7.4%
+      |   -> Luck 2: 7.32%
+      |   -> Luck 3: 7.24%
+      |   -> Luck 4: 7.16%
       | Count: 1
+      | Average: 0.077
+      |   -> Bad Luck: 0.078
+      |   -> Luck 1: 0.076
+      |   -> Luck 2: 0.076
+      |   -> Luck 3: 0.075
+      |   -> Luck 4: 0.074
     ali:item minecraft:map x1
-      | Chance: 1.41%
-      |   -> Bad Luck: 1.43%
-      |   -> Luck 1: 1.39%
-      |   -> Luck 2: 1.38%
-      |   -> Luck 3: 1.36%
-      |   -> Luck 4: 1.35%
+      | Chance: 6.02%
+      |   -> Bad Luck: 6.09%
+      |   -> Luck 1: 5.96%
+      |   -> Luck 2: 5.89%
+      |   -> Luck 3: 5.83%
+      |   -> Luck 4: 5.77%
       | Count: 1
+      | Average: 0.062
+      |   -> Bad Luck: 0.063
+      |   -> Luck 1: 0.061
+      |   -> Luck 2: 0.06
+      |   -> Luck 3: 0.06
+      |   -> Luck 4: 0.059
     ali:item minecraft:saddle x1
-      | Chance: 1.41%
-      |   -> Bad Luck: 1.43%
-      |   -> Luck 1: 1.39%
-      |   -> Luck 2: 1.38%
-      |   -> Luck 3: 1.36%
-      |   -> Luck 4: 1.35%
+      | Chance: 6.02%
+      |   -> Bad Luck: 6.09%
+      |   -> Luck 1: 5.96%
+      |   -> Luck 2: 5.89%
+      |   -> Luck 3: 5.83%
+      |   -> Luck 4: 5.77%
       | Count: 1
+      | Average: 0.062
+      |   -> Bad Luck: 0.063
+      |   -> Luck 1: 0.061
+      |   -> Luck 2: 0.06
+      |   -> Luck 3: 0.06
+      |   -> Luck 4: 0.059
     ali:item minecraft:bowl x3-5
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 3 to 5
+      | Average: 0.18
+      |   -> Bad Luck: 0.18
+      |   -> Luck 1: 0.17
+      |   -> Luck 2: 0.17
+      |   -> Luck 3: 0.17
+      |   -> Luck 4: 0.17
     ali:item minecraft:spyglass x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:compass x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:clock x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:recovery_compass x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:writable_book x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:name_tag x1-2
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1 to 2
+      | Average: 0.066
+      |   -> Bad Luck: 0.066
+      |   -> Luck 1: 0.065
+      |   -> Luck 2: 0.064
+      |   -> Luck 3: 0.064
+      |   -> Luck 4: 0.063
     ali:item minecraft:map x1-2
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1 to 2
+      | Average: 0.066
+      |   -> Bad Luck: 0.066
+      |   -> Luck 1: 0.065
+      |   -> Luck 2: 0.064
+      |   -> Luck 3: 0.064
+      |   -> Luck 4: 0.063
     ali:item minecraft:shears x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:music_disc_13 x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:music_disc_blocks x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:daylight_detector x1-2
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1 to 2
+      | Average: 0.066
+      |   -> Bad Luck: 0.066
+      |   -> Luck 1: 0.065
+      |   -> Luck 2: 0.064
+      |   -> Luck 3: 0.064
+      |   -> Luck 4: 0.063
     ali:item minecraft:note_block x1-2
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1 to 2
+      | Average: 0.066
+      |   -> Bad Luck: 0.066
+      |   -> Luck 1: 0.065
+      |   -> Luck 2: 0.064
+      |   -> Luck 3: 0.064
+      |   -> Luck 4: 0.063
     ali:item minecraft:bell x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item minecraft:bookshelf x2-4
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 2 to 4
+      | Average: 0.13
+      |   -> Bad Luck: 0.13
+      |   -> Luck 1: 0.13
+      |   -> Luck 2: 0.13
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.13
     ali:item minecraft:brewing_stand x1
-      | Chance: 1%
-      |   -> Bad Luck: 1.01%
-      |   -> Luck 1: 0.99%
-      |   -> Luck 2: 0.98%
-      |   -> Luck 3: 0.97%
-      |   -> Luck 4: 0.95%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
       | Count: 1
-    ali:item minecraft:flower_banner_pattern x1
-      | Chance: 0.12%
-      |   -> Bad Luck: 0.12%
-      |   -> Luck 1: 0.12%
-      |   -> Luck 2: 0.11%
-      |   -> Luck 3: 0.11%
-      |   -> Luck 4: 0.11%
-      | Count: 1
-    ali:item #the_bumblezone:banner_patterns x1
-      | Chance: 0.12%
-      |   -> Bad Luck: 0.12%
-      |   -> Luck 1: 0.12%
-      |   -> Luck 2: 0.11%
-      |   -> Luck 3: 0.11%
-      |   -> Luck 4: 0.11%
-      | Count: 1
+      | Average: 0.044
+      |   -> Bad Luck: 0.044
+      |   -> Luck 1: 0.043
+      |   -> Luck 2: 0.043
+      |   -> Luck 3: 0.042
+      |   -> Luck 4: 0.042
     ali:item #minecraft:candles x2-5
-      | Chance: 0.059%
-      |   -> Bad Luck: 0.059%
-      |   -> Luck 1: 0.058%
-      |   -> Luck 2: 0.057%
-      |   -> Luck 3: 0.057%
-      |   -> Luck 4: 0.056%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
+      | Chance per item: 0.26%
+      |   -> Bad Luck: 0.26%
+      |   -> Luck 1: 0.25%
+      |   -> Luck 2: 0.25%
+      |   -> Luck 3: 0.25%
+      |   -> Luck 4: 0.25%
       | Count: 2 to 5
+      | Average: 0.15
+      |   -> Bad Luck: 0.16
+      |   -> Luck 1: 0.15
+      |   -> Luck 2: 0.15
+      |   -> Luck 3: 0.15
+      |   -> Luck 4: 0.15
     ali:item #the_bumblezone:super_candles x2-4
-      | Chance: 0.059%
-      |   -> Bad Luck: 0.059%
-      |   -> Luck 1: 0.058%
-      |   -> Luck 2: 0.057%
-      |   -> Luck 3: 0.057%
-      |   -> Luck 4: 0.056%
+      | Chance: 4.3%
+      |   -> Bad Luck: 4.35%
+      |   -> Luck 1: 4.25%
+      |   -> Luck 2: 4.2%
+      |   -> Luck 3: 4.16%
+      |   -> Luck 4: 4.11%
+      | Chance per item: 0.26%
+      |   -> Bad Luck: 0.26%
+      |   -> Luck 1: 0.25%
+      |   -> Luck 2: 0.25%
+      |   -> Luck 3: 0.25%
+      |   -> Luck 4: 0.25%
       | Count: 2 to 4
+      | Average: 0.13
+      |   -> Bad Luck: 0.13
+      |   -> Luck 1: 0.13
+      |   -> Luck 2: 0.13
+      |   -> Luck 3: 0.13
+      |   -> Luck 4: 0.13
+    ali:item #the_bumblezone:banner_patterns x1
+      | Chance: 4.05%
+      |   -> Bad Luck: 4.1%
+      |   -> Luck 1: 4.01%
+      |   -> Luck 2: 3.96%
+      |   -> Luck 3: 3.92%
+      |   -> Luck 4: 3.88%
+      | Chance per item: 0.51%
+      |   -> Bad Luck: 0.52%
+      |   -> Luck 1: 0.51%
+      |   -> Luck 2: 0.5%
+      |   -> Luck 3: 0.5%
+      |   -> Luck 4: 0.49%
+      | Count: 1
+      | Average: 0.041
+      |   -> Bad Luck: 0.042
+      |   -> Luck 1: 0.041
+      |   -> Luck 2: 0.04
+      |   -> Luck 3: 0.04
+      |   -> Luck 4: 0.039
+    ali:item minecraft:flower_banner_pattern x1
+      | Chance: 0.51%
+      |   -> Bad Luck: 0.52%
+      |   -> Luck 1: 0.51%
+      |   -> Luck 2: 0.5%
+      |   -> Luck 3: 0.5%
+      |   -> Luck 4: 0.49%
+      | Count: 1
+      | Average: 0.0052
+      |   -> Bad Luck: 0.0052
+      |   -> Luck 1: 0.0051
+      |   -> Luck 2: 0.005
+      |   -> Luck 3: 0.005
+      |   -> Luck 4: 0.0049
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item the_bumblezone:bee_stinger x1-4
       | Chance: 66.67%
       | Count: 1 to 4
+      | Average: 1.67
     ali:item minecraft:honeycomb x2-5
       | Chance: 33.33%
       | Count: 2 to 5
+      | Average: 1.17
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

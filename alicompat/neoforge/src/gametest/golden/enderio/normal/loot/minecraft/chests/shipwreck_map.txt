@@ -19,23 +19,29 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:paper x1-10
-      | Chance: 52.63%
+      | Chance: 89.37%
       | Count: 1 to 10
+      | Average: 8.68
     ali:item minecraft:feather x1-5
-      | Chance: 26.32%
+      | Chance: 59.99%
       | Count: 1 to 5
+      | Average: 2.37
     ali:item minecraft:book x1-5
-      | Chance: 13.16%
+      | Chance: 34.51%
       | Count: 1 to 5
+      | Average: 1.18
     ali:item minecraft:compass x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:map x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
     ali:item minecraft:clock x1
-      | Chance: 2.63%
+      | Chance: 7.69%
       | Count: 1
+      | Average: 0.079
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -45,6 +51,7 @@ ali:loot_table
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
       | Count: 2
+      | Average: 0.33
   ali:reference
     | Selects all entries
     | Any Of:
@@ -92,8 +99,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 3
         ali:item minecraft:ender_pearl x1
-          | Chance: 24.38%
+          | Chance: 41.31%
           | Count: 1
+          | Average: 0.49
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -135,8 +143,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 19.75%
+          | Chance: 34.56%
           | Count: 1 to 3
+          | Average: 0.79
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -178,8 +187,9 @@ ali:loot_table
           |   -> Loot Table Id:
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:loot_capacitor x1
-          | Chance: 11.25%
+          | Chance: 20.86%
           | Count: 1
+          | Average: 0.23
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

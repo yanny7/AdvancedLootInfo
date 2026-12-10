@@ -1,27 +1,31 @@
 package com.yanny.alicompat.compat.placebo;
 
+import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IServerUtils;
+import com.yanny.ali.api.LootCount;
+import com.yanny.ali.api.LootModel;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
-import com.yanny.ali.plugin.server.LootCount;
 import com.yanny.ali.plugin.server.TooltipUtils;
 import com.yanny.alicompat.accessor.BaseAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
-import com.yanny.alicompat.accessor.IEntry;
+import com.yanny.alicompat.accessor.IEntryExpander;
 import com.yanny.alicompat.accessor.IEntryTooltip;
 import dev.shadowsoffire.placebo.loot.StackLootEntry;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 
+import java.util.Arrays;
 import java.util.List;
 
-public class StackLootEntryAccessor extends BaseAccessor<StackLootEntry> implements IEntry, IEntryTooltip {
+public class StackLootEntryAccessor extends BaseAccessor<StackLootEntry> implements IEntryExpander, IEntryTooltip {
     @FieldAccessor
     private ItemStack stack;
 
@@ -36,15 +40,19 @@ public class StackLootEntryAccessor extends BaseAccessor<StackLootEntry> impleme
     }
 
     @Override
-    public IDataNode create(IServerUtils utils, NumberExpr chance, NumberExpr sumWeight, List<TooltipNode> chanceConditions, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
+    public LootModel expand(IServerUtils utils, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         List<LootItemCondition> allConditions = NodeUtils.getAllConditions(parent, conditions);
         List<LootItemFunction> allFunctions = NodeUtils.getAllFunctions(parent, functions);
-        LootCount itemChance = NodeUtils.getChance(utils, parent, chance, sumWeight, chanceConditions);
         ItemStack itemStack = TooltipUtils.getItemStack(utils, stack.copy(), allFunctions);
-        LootCount count = NodeUtils.getCount(utils, NumberExpr.uniformInt(min, max), allFunctions);
-        TooltipNode tooltip = TooltipUtils.getTooltip(utils, parent.quality, NodeUtils.getChance(utils, allConditions, itemChance), count, NodeUtils.getCountLimit(itemStack), allFunctions, allConditions).build();
 
-        return new ItemNode(NodeUtils.toFloat(itemChance.value()), count.value(), itemStack, tooltip, allFunctions, allConditions);
+        Either<ItemStack, TagKey<? extends ItemLike>> item = Either.left(itemStack);
+        LootCount count = NodeUtils.getCount(utils, item, NumberExpr.uniformInt(min, max), allFunctions);
+
+        return new LootModel.Leaf(NodeUtils.getProbability(utils, Arrays.asList(parent.conditions)), NodeUtils.getWeight(parent), 1, item, count, (chance) -> {
+            TooltipNode tooltip = TooltipUtils.getTooltip(utils, parent.quality, chance, count, allFunctions, allConditions).build();
+
+            return new ItemNode(NodeUtils.toFloat(chance.chance().value()), count.value(), itemStack, tooltip, allFunctions, allConditions);
+        });
     }
 
     @Override

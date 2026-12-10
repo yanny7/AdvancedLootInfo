@@ -4,47 +4,60 @@ ali:loot_table
     | Selects random entry
     | Rolls: 4
     ali:item twilightforest:maze_wafer x1-12
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 12
+      | Average: 5.2
     ali:item twilightforest:ice_bomb x1-4
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 4
+      | Average: 2
     ali:item twilightforest:firefly x1-5
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 5
+      | Average: 2.4
     ali:item minecraft:ice x1-4
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 4
+      | Average: 2
     ali:item minecraft:packed_ice x1-4
-      | Chance: 20%
+      | Chance: 59.04%
       | Count: 1 to 4
+      | Average: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:arctic_fur x1-6
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1 to 6
+      | Average: 0.88
     ali:item twilightforest:arctic_helmet x1 {Damage:0}
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:arctic_chestplate x1 {Damage:0}
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:arctic_leggings x1 {Damage:0}
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:arctic_boots x1 {Damage:0}
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:knightmetal_chestplate x1 {Damage:0}
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:knightmetal_sword x1 {Damage:0}
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
     ali:item twilightforest:charm_of_life_1 x1
-      | Chance: 12.5%
+      | Chance: 23.44%
       | Count: 1
+      | Average: 0.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

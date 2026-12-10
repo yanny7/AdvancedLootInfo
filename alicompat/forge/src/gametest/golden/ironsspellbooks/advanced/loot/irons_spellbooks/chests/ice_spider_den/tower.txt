@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:reference
       | Selects all entries
+      | Chance: 25%
       ali:loot_table
         | Selects all entries
         ali:loot_pool
@@ -105,8 +106,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item irons_spellbooks:scroll x1
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
       | Count: 1
+      | Average: 1
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: U[0; 0.5)
@@ -115,27 +118,34 @@ ali:loot_table
       |     -> Force: False
     ali:empty
       | Drops nothing
-      | Chance: 50%
+      | Chance: 75%
+      | Chance per roll: 50%
   ali:loot_pool
     | Selects random entry
     | Rolls: 6 to 12
     ali:item minecraft:snowball x1-2
-      | Chance: 33.33%
+      | Chance: 96.46%
+      | Chance per roll: 33.33%
       | Count: max(0; U[1; 2])
+      | Average: 4.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:ice x2-4
-      | Chance: 33.33%
+      | Chance: 96.46%
+      | Chance per roll: 33.33%
       | Count: max(0; U[2; 4])
+      | Average: 9
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:cobweb x2-4
-      | Chance: 33.33%
+      | Chance: 96.46%
+      | Chance per roll: 33.33%
       | Count: max(0; U[2; 4])
+      | Average: 9
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -145,6 +155,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x5-20
       | Count: max(0; U[5; 20])
+      | Average: 12.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 20

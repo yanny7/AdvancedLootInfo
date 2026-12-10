@@ -4,56 +4,72 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 10
     ali:item minecraft:emerald x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:quartz x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:iron_ingot x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:gold_nugget x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:cobweb x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 5 to 10
     ali:item minecraft:iron_ingot x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:iron_nugget x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:gold_nugget x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item minecraft:gold_ingot x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
     ali:item ad_astra:moon_sand x1
-      | Chance: 20%
+      | Chance: 79.85%
       | Count: 1
+      | Average: 1.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 5 to 10
     ali:item minecraft:diamond x1
-      | Chance: 16.67%
+      | Chance: 73.27%
       | Count: 1
+      | Average: 1.25
     ali:item minecraft:emerald x1
-      | Chance: 16.67%
+      | Chance: 73.27%
       | Count: 1
+      | Average: 1.25
     ali:item minecraft:gold_nugget x1
-      | Chance: 16.67%
+      | Chance: 73.27%
       | Count: 1
+      | Average: 1.25
     ali:item minecraft:redstone x1
-      | Chance: 16.67%
+      | Chance: 73.27%
       | Count: 1
+      | Average: 1.25
     ali:item minecraft:cobweb x1
-      | Chance: 16.67%
+      | Chance: 73.27%
       | Count: 1
+      | Average: 1.25
     ali:item minecraft:iron_ingot x1
-      | Chance: 16.67%
+      | Chance: 73.27%
       | Count: 1
+      | Average: 1.25

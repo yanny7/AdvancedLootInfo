@@ -2,7 +2,6 @@ package com.yanny.alicompat.compat.bumblezone;
 
 import com.telepathicgrunt.the_bumblezone.loot.NewLootInjectorApplier;
 import com.telepathicgrunt.the_bumblezone.loot.neoforge.BeeStingerLootApplier;
-import com.yanny.ali.api.IOperation;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
 import com.yanny.ali.plugin.glm.IPageLootModifier;
@@ -18,7 +17,6 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Arrays;
-import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 
@@ -36,8 +34,7 @@ public class BeeStingerLootApplierAccessor extends BaseAccessor<BeeStingerLootAp
         List<LootItemCondition> conditionList = Arrays.asList(conditions);
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, conditionList,
-                (page, c) -> Collections.singletonList(new IOperation.AddOperation((itemStack) -> true,
-                        GlmNodeUtils.referenceNode(utils, c, NewLootInjectorApplier.STINGER_DROP_LOOT_TABLE_RL)))));
+                (page, c) -> List.of(GlmNodeUtils.addTable(utils, c, NewLootInjectorApplier.STINGER_DROP_LOOT_TABLE_RL))));
     }
 
     @NotNull

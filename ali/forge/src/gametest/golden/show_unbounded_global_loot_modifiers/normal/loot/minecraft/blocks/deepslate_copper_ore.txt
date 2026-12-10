@@ -19,6 +19,10 @@ ali:loot_table
         |   -> Fortune II: 2 to 15  ~4 (19%)
         |   -> Fortune III: 2 to 20  ~4 (15%)
         |   [chart 0..3 2-5 base=true modes=[false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..8 2-10 base=false modes=[false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=0.6667,0.6667,1.0000,0.6667,0.3333,0.0000,0.3333,0.0000,0.3333,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..13 2-15 base=false modes=[false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=0.5000,0.5000,0.7500,0.5000,0.5000,0.0000,0.2500,0.2500,0.2500,0.0000,0.2500,0.0000,0.0000,0.2500,0.0000,0.0000,0.0000,0.0000,0.0000 | 0..18 2-20 base=false modes=[false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=0.4000,0.4000,0.6000,0.4000,0.4000,0.0000,0.4000,0.2000,0.2000,0.0000,0.4000,0.0000,0.0000,0.2000,0.2000,0.0000,0.0000,0.0000,0.2000]
+        | Average: 3.5
+        |   -> Fortune I: 4.67
+        |   -> Fortune II: 6.13
+        |   -> Fortune III: 7.7
         | ----- Modifiers -----
         | Explosion Decay
   ali:item minecraft:diamond x1

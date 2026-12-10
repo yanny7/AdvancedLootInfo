@@ -2,6 +2,7 @@ package com.yanny.ali.test;
 
 import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberExpr;
+import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.manager.AliServerRegistry;
 import com.yanny.ali.manager.PluginManager;
@@ -35,6 +36,7 @@ import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -197,12 +199,12 @@ public class ServerUtilsTest {
     }
 
     @Test
-    public void testFailingChanceModifierGivesOpaque() {
-        PluginManager.getInstance().serverRegistry.registerChanceModifier(BrokenCondition.class, (u, c, v, l) -> {
-            throw new IllegalStateException("broken modifier");
+    public void testFailingConditionProbabilityGivesAtom() {
+        PluginManager.getInstance().serverRegistry.registerConditionProbability(BrokenCondition.class, (u, c) -> {
+            throw new IllegalStateException("broken probability");
         });
 
-        assertEquals(NumberExpr.opaque("minecraft:unknown"), UTILS.applyChanceModifier(UTILS, new BrokenCondition(), NumberExpr.constant(1), new ArrayList<>()));
+        assertInstanceOf(Prob.Atom.class, UTILS.getConditionProbability(UTILS, new BrokenCondition()));
     }
 
     private record BrokenItemFunction() implements LootItemFunction {

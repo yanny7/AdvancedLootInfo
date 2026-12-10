@@ -180,92 +180,105 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:cooked_beef x1
-                        | Chance: 0.54%
+                        | Chance: 2.66%
                         | Count: 1
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:apple x1
-                        | Chance: 0.27%
+                        | Chance: 2.52%
                         | Count: 1
+                        | Average: 0.073
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:carrot x1
-                        | Chance: 0.22%
+                        | Chance: 2.4%
                         | Count: 1
+                        | Average: 0.059
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:sweet_berries x1
-                        | Chance: 0.22%
+                        | Chance: 2.4%
                         | Count: 1
+                        | Average: 0.059
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:cooked_cod x1
-                        | Chance: 0.22%
+                        | Chance: 2.4%
                         | Count: 1
+                        | Average: 0.059
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:cooked_mutton x1
-                        | Chance: 0.22%
+                        | Chance: 2.4%
                         | Count: 1
+                        | Average: 0.059
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:bread x1
-                        | Chance: 0.16%
+                        | Chance: 2.18%
                         | Count: 1
+                        | Average: 0.044
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:glow_berries x1
-                        | Chance: 0.16%
+                        | Chance: 2.18%
                         | Count: 1
+                        | Average: 0.044
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:honey_bottle x1
-                        | Chance: 0.16%
+                        | Chance: 2.18%
                         | Count: 1
+                        | Average: 0.044
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:baked_potato x1
-                        | Chance: 0.16%
+                        | Chance: 2.18%
                         | Count: 1
+                        | Average: 0.044
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:cookie x1
-                        | Chance: 0.11%
+                        | Chance: 1.8%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:pumpkin_pie x1
-                        | Chance: 0.11%
+                        | Chance: 1.8%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:rabbit_stew x1
-                        | Chance: 0.11%
+                        | Chance: 1.8%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
@@ -279,225 +292,257 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:white_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_concrete x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_terracotta x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
@@ -511,232 +556,265 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:tinted_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_stained_glass x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_stained_glass_pane x5-9
-                        | Chance: 0.081%
+                        | Chance: 1.5%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.15
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
@@ -750,92 +828,105 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:hopper x1
-                        | Chance: 0.43%
+                        | Chance: 2.64%
                         | Count: 1
+                        | Average: 0.12
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:redstone x1
-                        | Chance: 0.43%
+                        | Chance: 2.64%
                         | Count: 1
+                        | Average: 0.12
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:dropper x1
-                        | Chance: 0.32%
+                        | Chance: 2.58%
                         | Count: 1
+                        | Average: 0.086
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:redstone_torch x1
-                        | Chance: 0.21%
+                        | Chance: 2.39%
                         | Count: 1
+                        | Average: 0.058
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:repeater x1
-                        | Chance: 0.21%
+                        | Chance: 2.39%
                         | Count: 1
+                        | Average: 0.058
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:observer x1
-                        | Chance: 0.21%
+                        | Chance: 2.39%
                         | Count: 1
+                        | Average: 0.058
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:crafter x1
-                        | Chance: 0.21%
+                        | Chance: 2.39%
                         | Count: 1
+                        | Average: 0.058
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:piston x1
-                        | Chance: 0.11%
+                        | Chance: 1.78%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:sticky_piston x1
-                        | Chance: 0.11%
+                        | Chance: 1.78%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:comparator x1
-                        | Chance: 0.11%
+                        | Chance: 1.78%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:daylight_detector x1
-                        | Chance: 0.11%
+                        | Chance: 1.78%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:redstone_lamp x1
-                        | Chance: 0.11%
+                        | Chance: 1.78%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:item minecraft:note_block x1
-                        | Chance: 0.11%
+                        | Chance: 1.78%
                         | Count: 1
+                        | Average: 0.029
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
@@ -849,225 +940,257 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:white_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_wool x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:white_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:orange_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:magenta_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_blue_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:yellow_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:lime_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:pink_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:gray_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:light_gray_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:cyan_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:purple_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:blue_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:brown_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:green_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:red_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:black_banner x5-9
-                        | Chance: 0.083%
+                        | Chance: 1.54%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.16
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
@@ -1081,127 +1204,157 @@ ali:loot_table
                       | Selects random entry
                       | Rolls: 27
                       ali:item minecraft:brick x5-9
-                        | Chance: 0.67%
+                        | Chance: 2.67%
                         | Count: max(0; U[5; 9])
+                        | Average: 1.26
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:clay_ball x5-9
-                        | Chance: 0.44%
+                        | Chance: 2.65%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.84
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:clay x2-4
-                        | Chance: 0.44%
+                        | Chance: 2.65%
                         | Count: max(0; U[2; 4])
+                        | Average: 0.36
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 2 to 4
                         |   -> Add: False
                       ali:item minecraft:flower_pot x5-9
-                        | Chance: 0.44%
+                        | Chance: 2.65%
                         | Count: max(0; U[5; 9])
+                        | Average: 0.84
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 5 to 9
                         |   -> Add: False
                       ali:item minecraft:decorated_pot x2-4
-                        | Chance: 0.22%
+                        | Chance: 2.41%
                         | Count: max(0; U[2; 4])
+                        | Average: 0.18
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 2 to 4
                         |   -> Add: False
                       ali:item minecraft:furnace x1
-                        | Chance: 0.22%
+                        | Chance: 2.41%
                         | Count: 1
+                        | Average: 0.06
                         | ----- Modifiers -----
                         | Set Count:
                         |   -> Count: 1
                         |   -> Add: False
                       ali:reference
                         | Selects all entries
-                        | Chance: 0.22%
+                        | Chance: 2.41%
                         ali:loot_table
                           | Selects all entries
                           ali:loot_pool
                             | Selects random entry
                             | Rolls: 1
                             ali:item minecraft:angler_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:archer_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:arms_up_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:blade_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:brewer_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:burn_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:danger_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:explorer_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:flow_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:friend_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:guster_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:heart_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:heartbreak_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:howl_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:miner_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:mourner_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:prize_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:plenty_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:scrape_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:sheaf_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:shelter_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:skull_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
                             ali:item minecraft:snort_pottery_sherd x1
-                              | Chance: 0.0097%
+                              | Chance: 0.25%
                               | Count: 1
+                              | Average: 0.0026
           ali:item minecraft:golden_apple x1-2
             | Chance: 3.2%
             | Count: max(0; U[1; 2])
+            | Average: 0.048
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -1216,6 +1369,7 @@ ali:loot_table
           ali:item minecraft:emerald x12-24
             | Chance: 2.4%
             | Count: max(0; U[12; 24])
+            | Average: 0.43
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 12 to 24
@@ -1223,6 +1377,7 @@ ali:loot_table
           ali:item minecraft:lapis_block x3-5
             | Chance: 2.4%
             | Count: max(0; U[3; 5])
+            | Average: 0.096
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 5
@@ -1230,6 +1385,7 @@ ali:loot_table
           ali:item minecraft:honey_block x6-12
             | Chance: 2.4%
             | Count: max(0; U[6; 12])
+            | Average: 0.22
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 6 to 12
@@ -1237,6 +1393,7 @@ ali:loot_table
           ali:item minecraft:tnt x10-20
             | Chance: 2.4%
             | Count: max(0; U[10; 20])
+            | Average: 0.36
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 10 to 20
@@ -1244,6 +1401,7 @@ ali:loot_table
           ali:item minecraft:turtle_egg x1-2
             | Chance: 2.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -1251,6 +1409,7 @@ ali:loot_table
           ali:item minecraft:potion x1-2 {"minecraft:potion_contents":{potion:"minecraft:luck"}}
             | Chance: 2.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Luck
@@ -1260,6 +1419,7 @@ ali:loot_table
           ali:item minecraft:splash_potion x1-2 {"minecraft:potion_contents":{potion:"minecraft:strong_harming"}}
             | Chance: 2.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Harming
@@ -1269,6 +1429,7 @@ ali:loot_table
           ali:item minecraft:potion x1-2 {"minecraft:potion_contents":{potion:"minecraft:strong_leaping"}}
             | Chance: 2.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Leaping
@@ -1278,6 +1439,7 @@ ali:loot_table
           ali:item minecraft:potion x1-2 {"minecraft:potion_contents":{potion:"minecraft:long_regeneration"}}
             | Chance: 2.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Regeneration
@@ -1287,6 +1449,7 @@ ali:loot_table
           ali:item minecraft:potion x1-2 {"minecraft:potion_contents":{potion:"minecraft:invisibility"}}
             | Chance: 2.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.036
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Invisibility
@@ -1296,6 +1459,7 @@ ali:loot_table
           ali:item minecraft:firework_rocket x24-40
             | Chance: 2.4%
             | Count: max(0; U[24; 40])
+            | Average: 0.77
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 24 to 40
@@ -1303,6 +1467,7 @@ ali:loot_table
           ali:item minecraft:dragon_breath x3-6
             | Chance: 2.4%
             | Count: max(0; U[3; 6])
+            | Average: 0.11
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 6
@@ -1310,6 +1475,7 @@ ali:loot_table
           ali:item minecraft:ender_pearl x6-10
             | Chance: 2.4%
             | Count: max(0; U[6; 10])
+            | Average: 0.19
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 6 to 10
@@ -1644,6 +1810,7 @@ ali:loot_table
           ali:item minecraft:ancient_debris x1-3
             | Chance: 0.6%
             | Count: max(0; U[1; 3])
+            | Average: 0.012
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
@@ -1665,6 +1832,7 @@ ali:loot_table
           ali:item minecraft:ghast_tear x3-6
             | Chance: 0.6%
             | Count: max(0; U[3; 6])
+            | Average: 0.027
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 3 to 6
@@ -1750,6 +1918,7 @@ ali:loot_table
           ali:item minecraft:diamond_block x1-2
             | Chance: 0.4%
             | Count: max(0; U[1; 2])
+            | Average: 0.006
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2

@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:arrow x2-7
       | Count: max(0; U[2; 7])
+      | Average: 6.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
@@ -57,8 +58,9 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 3
         ali:item enderio:wood_gear x1
-          | Chance: 33.47%
+          | Chance: 53.25%
           | Count: 1
+          | Average: 0.67
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -102,8 +104,9 @@ ali:loot_table
           | Random Chance:
           |   -> Probability: 0.5
         ali:item minecraft:ender_pearl x1
-          | Chance: 17.97%
+          | Chance: 31.82%
           | Count: 1
+          | Average: 0.36
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -151,8 +154,9 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item enderio:dark_steel_ingot x1-3
-          | Chance: 14.62%
+          | Chance: 26.49%
           | Count: max(0; U[1; 3])
+          | Average: 0.58
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -200,8 +204,9 @@ ali:loot_table
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item enderio:loot_capacitor x1
-          | Chance: 8.39%
+          | Chance: 15.86%
           | Count: 1
+          | Average: 0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -248,8 +253,9 @@ ali:loot_table
           | Set Loot Capacitor:
           |   -> Range: U[1; 4)
         ali:item enderio:dark_steel_sword x1 {Damage:0}
-          | Chance: 5.48%
+          | Chance: 10.56%
           | Count: 1
+          | Average: 0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

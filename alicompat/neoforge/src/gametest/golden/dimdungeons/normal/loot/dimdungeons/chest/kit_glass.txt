@@ -4,101 +4,134 @@ ali:loot_table
     | Selects random entry
     | Rolls: 27
     ali:item minecraft:tinted_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:white_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:orange_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:magenta_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:light_blue_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:yellow_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:lime_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:pink_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:gray_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:light_gray_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:cyan_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:purple_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:blue_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:brown_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:green_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:red_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:black_stained_glass x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:white_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:orange_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:magenta_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:light_blue_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:yellow_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:lime_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:pink_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:gray_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:light_gray_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:cyan_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:purple_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:blue_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:brown_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:green_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:red_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73
     ali:item minecraft:black_stained_glass_pane x5-9
-      | Chance: 3.03%
+      | Chance: 56.43%
       | Count: 5 to 9
+      | Average: 5.73

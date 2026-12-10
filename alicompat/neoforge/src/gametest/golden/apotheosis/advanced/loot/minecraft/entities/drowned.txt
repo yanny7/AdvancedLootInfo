@@ -10,6 +10,11 @@ ali:entity_loot_table
       |   -> Looting II: 0 to 4  ~2 (33%)
       |   -> Looting III: 0 to 5  ~2 to 3 (28%)
       |   [chart 0..2 0-2 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false, false] heights=0.2500,0.7500,1.0000,0.7500,0.2500,0.0000 | 0..5 0-5 base=false modes=[false, false, true, true, false, false] heights=0.1667,0.5000,0.8333,0.8333,0.5000,0.1667]
+      | Average: 1
+      |   -> Looting LVL: 1 + LVL × 0.5
+      |   -> Looting I: 1.5
+      |   -> Looting II: 2
+      |   -> Looting III: 2.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 2
@@ -40,6 +45,15 @@ ali:entity_loot_table
     | Rolls: 1
     ali:alternatives
       | Selects only first successful entry
+      ali:item minecraft:nautilus_shell x1
+        | Count: 1
+        | ----- Predicates -----
+        | Entity Properties:
+        |   -> Target: This Entity
+        |   -> Predicate:
+        |     -> Entity Equipment:
+        |       -> Main Hand:
+        |         -> Item: Nautilus Shell
       ali:item minecraft:trident x1
         | Chance: 8.5%
         |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
@@ -98,15 +112,6 @@ ali:entity_loot_table
         | Set Damage:
         |   -> Damage: U[0%; 100%)
         |   -> Add: False
-      ali:item minecraft:nautilus_shell x1
-        | Count: 1
-        | ----- Predicates -----
-        | Entity Properties:
-        |   -> Target: This Entity
-        |   -> Predicate:
-        |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Nautilus Shell
   ali:item apotheosis:gem x1
     | Chance: 4%
     | Count: 1

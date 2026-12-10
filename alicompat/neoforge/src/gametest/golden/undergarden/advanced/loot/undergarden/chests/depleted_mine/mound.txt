@@ -17,50 +17,64 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 3
     ali:item minecraft:torch x1-16
-      | Chance: 25.64%
+      | Chance: 51.8%
+      | Chance per roll: 25.64%
       | Count: max(0; U[1; 16])
+      | Average: 5.45
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
       |   -> Add: False
     ali:item undergarden:smogstem_planks x4-16
-      | Chance: 25.64%
+      | Chance: 51.8%
+      | Chance per roll: 25.64%
       | Count: max(0; U[4; 16])
+      | Average: 6.41
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 16
       |   -> Add: False
     ali:item minecraft:coal x1-8
-      | Chance: 12.82%
+      | Chance: 28.87%
+      | Chance per roll: 12.82%
       | Count: max(0; U[1; 8])
+      | Average: 1.44
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
       |   -> Add: False
     ali:item undergarden:raw_cloggrum x1-16
-      | Chance: 12.82%
+      | Chance: 28.87%
+      | Chance per roll: 12.82%
       | Count: max(0; U[1; 16])
+      | Average: 2.72
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
       |   -> Add: False
     ali:item undergarden:raw_froststeel x1-16
-      | Chance: 12.82%
+      | Chance: 28.87%
+      | Chance per roll: 12.82%
       | Count: max(0; U[1; 16])
+      | Average: 2.72
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
       |   -> Add: False
     ali:item undergarden:regalium_crystal x1-4
-      | Chance: 5.13%
+      | Chance: 12.3%
+      | Chance per roll: 5.13%
       | Count: max(0; U[1; 4])
+      | Average: 0.32
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item undergarden:utheric_cluster x1-4
-      | Chance: 5.13%
+      | Chance: 12.3%
+      | Chance per roll: 5.13%
       | Count: max(0; U[1; 4])
+      | Average: 0.32
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

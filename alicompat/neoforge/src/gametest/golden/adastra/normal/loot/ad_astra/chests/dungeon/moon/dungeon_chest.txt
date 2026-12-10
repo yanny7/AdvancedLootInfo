@@ -4,41 +4,53 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3 to 8
     ali:item ad_astra:moon_sand x10-20
-      | Chance: 25%
+      | Chance: 76.88%
       | Count: 10 to 20
+      | Average: 20.63
     ali:item minecraft:emerald x3-6
-      | Chance: 18.75%
+      | Chance: 66.04%
       | Count: 3 to 6
+      | Average: 4.64
     ali:item minecraft:ice x5-10
-      | Chance: 12.5%
+      | Chance: 50.76%
       | Count: 5 to 10
+      | Average: 5.16
     ali:item ad_astra:cheese x1-3
-      | Chance: 6.25%
+      | Chance: 29.45%
       | Count: 1 to 3
+      | Average: 0.69
     ali:item minecraft:raw_iron x8-12
-      | Chance: 6.25%
+      | Chance: 29.45%
       | Count: 8 to 12
+      | Average: 3.44
     ali:item ad_astra:ice_shard x9-18
-      | Chance: 6.25%
+      | Chance: 29.45%
       | Count: 9 to 18
+      | Average: 4.64
     ali:item minecraft:rotten_flesh x4-8
-      | Chance: 6.25%
+      | Chance: 29.45%
       | Count: 4 to 8
+      | Average: 2.06
     ali:item minecraft:bone x3-6
-      | Chance: 6.25%
+      | Chance: 29.45%
       | Count: 3 to 6
+      | Average: 1.55
     ali:item ad_astra:raw_desh x2-6
-      | Chance: 4.38%
+      | Chance: 21.58%
       | Count: 2 to 6
+      | Average: 0.96
     ali:item minecraft:golden_apple x1
-      | Chance: 3.13%
+      | Chance: 15.9%
       | Count: 1
+      | Average: 0.17
     ali:item minecraft:enchanted_book x1
-      | Chance: 3.13%
+      | Chance: 15.9%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True
     ali:item ad_astra:space_painting x1
-      | Chance: 1.88%
+      | Chance: 9.84%
       | Count: 1
+      | Average: 0.1

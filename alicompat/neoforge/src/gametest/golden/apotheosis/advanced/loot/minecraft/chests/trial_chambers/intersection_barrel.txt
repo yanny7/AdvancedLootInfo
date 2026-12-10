@@ -6,8 +6,10 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 1.06%
+        | Chance: 3.89%
+        | Chance per roll: 1.97%
         | Count: 1
+        | Average: 0.039
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -19,10 +21,9 @@ ali:loot_table
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 3.03%
+        | Chance: 2.11%
+        | Chance per roll: 1.06%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -35,11 +36,15 @@ ali:loot_table
         |   -> Enchantments:
         |     -> Tag: minecraft:on_random_loot
         |   -> Only Compatible: True
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:diamond_pickaxe x1
-        | Chance: 1.06%
+        | Chance: 3.89%
+        | Chance per roll: 1.97%
         | Count: 1
+        | Average: 0.039
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -47,22 +52,9 @@ ali:loot_table
         | Set Damage:
         |   -> Damage: U[15%; 80%)
         |   -> Add: False
-        | Affix Conversion:
-        |   -> Probability: 0.35
       ali:item minecraft:diamond_pickaxe x1
-        | Chance: 3.03%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Count:
-        |   -> Count: 1
-        |   -> Add: False
-        | Set Damage:
-        |   -> Damage: U[15%; 80%)
-        |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:golden_axe x1
-        | Chance: 4.24%
+        | Chance: 2.11%
+        | Chance per roll: 1.06%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -73,9 +65,13 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:golden_axe x1
-        | Chance: 12.12%
+        | Chance: 14.95%
+        | Chance per roll: 7.88%
         | Count: 1
+        | Average: 0.16
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -83,10 +79,9 @@ ali:loot_table
         | Set Damage:
         |   -> Damage: U[15%; 80%)
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
-      ali:item minecraft:golden_pickaxe x1
-        | Chance: 4.24%
+      ali:item minecraft:golden_axe x1
+        | Chance: 8.25%
+        | Chance per roll: 4.24%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -97,8 +92,23 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:golden_pickaxe x1
-        | Chance: 12.12%
+        | Chance: 14.95%
+        | Chance per roll: 7.88%
+        | Count: 1
+        | Average: 0.16
+        | ----- Modifiers -----
+        | Set Count:
+        |   -> Count: 1
+        |   -> Add: False
+        | Set Damage:
+        |   -> Damage: U[15%; 80%)
+        |   -> Add: False
+      ali:item minecraft:golden_pickaxe x1
+        | Chance: 8.25%
+        | Chance per roll: 4.24%
         | Count: 1
         | ----- Modifiers -----
         | Set Count:
@@ -107,30 +117,40 @@ ali:loot_table
         | Set Damage:
         |   -> Damage: U[15%; 80%)
         |   -> Add: False
+        | Affix Conversion:
+        |   -> Probability: 0.35
     ali:item minecraft:bamboo_planks x5-15
-      | Chance: 30.3%
+      | Chance: 49.29%
+      | Chance per roll: 30.3%
       | Count: max(0; U[5; 15])
+      | Average: 6.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 15
       |   -> Add: False
     ali:item minecraft:baked_potato x6-10
-      | Chance: 30.3%
+      | Chance: 49.29%
+      | Chance per roll: 30.3%
       | Count: max(0; U[6; 10])
+      | Average: 4.85
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 10
       |   -> Add: False
     ali:item minecraft:diamond x1-3
-      | Chance: 3.03%
+      | Chance: 5.94%
+      | Chance per roll: 3.03%
       | Count: max(0; U[1; 3])
+      | Average: 0.12
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
     ali:item minecraft:compass x1
-      | Chance: 3.03%
+      | Chance: 5.94%
+      | Chance per roll: 3.03%
       | Count: 1
+      | Average: 0.061
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -139,8 +159,10 @@ ali:loot_table
       |   -> Damage: U[15%; 80%)
       |   -> Add: False
     ali:item minecraft:bucket x1-2
-      | Chance: 3.03%
+      | Chance: 5.94%
+      | Chance per roll: 3.03%
       | Count: max(0; U[1; 2])
+      | Average: 0.091
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

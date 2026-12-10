@@ -16,7 +16,7 @@ public class PlaceboCompat implements IModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntry(registry, StackLootEntry.class, StackLootEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, StackLootEntry.class, StackLootEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, StackLootEntry.class, StackLootEntryAccessor.class);
 
         PluginUtils.registerItemListing(registry, BasicWandererTrade.class, BasicWandererTradeAccessor.class);

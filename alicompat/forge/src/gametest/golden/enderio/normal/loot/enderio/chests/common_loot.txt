@@ -4,23 +4,28 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item enderio:wood_gear x1
-      | Chance: 33.47%
+      | Chance: 53.25%
       | Count: 1
+      | Average: 0.67
     ali:item minecraft:ender_pearl x1
-      | Chance: 17.97%
+      | Chance: 31.82%
       | Count: 1
+      | Average: 0.36
     ali:item enderio:dark_steel_ingot x1-3
-      | Chance: 14.62%
+      | Chance: 26.49%
       | Count: 1 to 3
+      | Average: 0.58
     ali:item enderio:loot_capacitor x1
-      | Chance: 8.39%
+      | Chance: 15.86%
       | Count: 1
+      | Average: 0.17
       | ----- Modifiers -----
       | Set Loot Capacitor:
       |   -> Range: 1 to 4
     ali:item enderio:dark_steel_sword x1 {Damage:0}
-      | Chance: 5.48%
+      | Chance: 10.56%
       | Count: 1
+      | Average: 0.11
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 100% to 200000%

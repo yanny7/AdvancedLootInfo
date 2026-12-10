@@ -11,15 +11,19 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:string x1-4
-      | Chance: 50%
+      | Chance: 85.42%
+      | Chance per roll: 50%
       | Count: max(0; U[1; 4])
+      | Average: 3.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
       |   -> Add: False
     ali:item minecraft:cobweb x1-2
-      | Chance: 50%
+      | Chance: 85.42%
+      | Chance per roll: 50%
       | Count: max(0; U[1; 2])
+      | Average: 2.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

@@ -13,6 +13,7 @@ import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.ITradeNode;
 import com.yanny.ali.api.ListNode;
 import com.yanny.ali.language.Lang;
+import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.ItemNode;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.resources.Identifier;
@@ -74,7 +75,7 @@ public class ItemsToItemsNode extends ListNode implements ITradeNode {
                             float priceMultiplier,
                             TooltipNode condition) {
         this(utils,
-                getChildren(input1, input1Count, input1Condition),
+                getChildren(input1, NodeUtils.stackLimit(input1Count, NodeUtils.getCountLimit(input1)), input1Condition),
                 getChildren(input2, input2Count, input2Condition),
                 getChildren(output, outputCount, outputCondition),
                 maxUses,

@@ -22,95 +22,107 @@ ali:loot_table
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:apple x1-2
-      | Chance: 45.45%
+      | Chance: 83.77%
       | Count: 1 to 2
+      | Average: 2.05
     ali:item minecraft:bread x1-2
-      | Chance: 27.27%
+      | Chance: 61.53%
       | Count: 1 to 2
+      | Average: 1.23
     ali:item minecraft:salmon x1-2
-      | Chance: 27.27%
+      | Chance: 61.53%
       | Count: 1 to 2
+      | Average: 1.23
   ali:loot_pool
     | Selects random entry
     | Rolls: 4
     ali:item minecraft:stick x1-12
-      | Chance: 24.39%
+      | Chance: 67.32%
       | Count: 1 to 12
+      | Average: 6.34
     ali:item minecraft:oak_planks x1-12
-      | Chance: 24.39%
+      | Chance: 67.32%
       | Count: 1 to 12
+      | Average: 6.34
     ali:item minecraft:oak_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:spruce_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:birch_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:jungle_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:acacia_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:dark_oak_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
+      | Average: 0.59
     ali:item minecraft:mangrove_log x1-3
-      | Chance: 7.32%
+      | Chance: 26.21%
       | Count: 1 to 3
-  ali:item relics:leafy_mantle x1 {"relics:data":{abilities:{abilities:{camouflage:{lock:{breaks:5},points:0,stats:{absorption:{initialQuality:10},cooldown:{initialQuality:9},heal:{initialQuality:3}}},revival:{lock:{breaks:0},points:0,stats:{damage:{initialQuality:7},heal:{initialQuality:9},paralysis:{initialQuality:9},radius:{initialQuality:10}}}},synergies:{}},leveling:{},statistic:{}}}
+      | Average: 0.59
+  ali:item relics:leafy_mantle x1 {"relics:data":{abilities:{abilities:{camouflage:{lock:{breaks:5},points:0,stats:{absorption:{initialQuality:5},cooldown:{initialQuality:2},heal:{initialQuality:4}}},revival:{lock:{breaks:0},points:0,stats:{damage:{initialQuality:8},heal:{initialQuality:9},paralysis:{initialQuality:10},radius:{initialQuality:3}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 2%
     | Count: 1
-  ali:item relics:leafy_mantle x1 {"relics:data":{abilities:{abilities:{camouflage:{lock:{breaks:5},points:0,stats:{absorption:{initialQuality:6},cooldown:{initialQuality:6},heal:{initialQuality:3}}},revival:{lock:{breaks:0},points:0,stats:{damage:{initialQuality:5},heal:{initialQuality:1},paralysis:{initialQuality:9},radius:{initialQuality:9}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:leafy_mantle x1 {"relics:data":{abilities:{abilities:{camouflage:{lock:{breaks:5},points:0,stats:{absorption:{initialQuality:1},cooldown:{initialQuality:7},heal:{}}},revival:{lock:{breaks:0},points:0,stats:{damage:{initialQuality:10},heal:{initialQuality:1},paralysis:{initialQuality:8},radius:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 2%
     | Count: 1
-  ali:item relics:springy_boot x1 {"relics:data":{abilities:{abilities:{bounce:{lock:{breaks:5},points:0,stats:{damage:{initialQuality:7},damage_modifier:{initialQuality:8},power:{initialQuality:10},radius:{initialQuality:1},stun:{initialQuality:8}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:springy_boot x1 {"relics:data":{abilities:{abilities:{bounce:{lock:{breaks:5},points:0,stats:{damage:{initialQuality:7},damage_modifier:{initialQuality:2},power:{initialQuality:3},radius:{initialQuality:3},stun:{initialQuality:5}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 2%
     | Count: 1
-  ali:item relics:jellyfish_necklace x1 {"relics:data":{abilities:{abilities:{regeneration:{lock:{breaks:5},points:0,stats:{max_health:{initialQuality:8},regeneration:{initialQuality:4}}},shock:{lock:{breaks:5},points:0,stats:{bounces:{initialQuality:5},cooldown:{initialQuality:8},damage:{initialQuality:2},damage_modifier:{initialQuality:4},distance:{initialQuality:8},duration:{initialQuality:5},knockback:{initialQuality:5},paralysis:{initialQuality:3},radius:{initialQuality:9},rings:{initialQuality:3}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:jellyfish_necklace x1 {"relics:data":{abilities:{abilities:{regeneration:{lock:{breaks:5},points:0,stats:{max_health:{initialQuality:1},regeneration:{initialQuality:9}}},shock:{lock:{breaks:5},points:0,stats:{bounces:{initialQuality:6},cooldown:{initialQuality:3},damage:{initialQuality:1},damage_modifier:{initialQuality:1},distance:{initialQuality:5},duration:{initialQuality:9},knockback:{initialQuality:3},paralysis:{initialQuality:10},radius:{initialQuality:9},rings:{}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 2%
     | Count: 1
-  ali:item relics:cut_glass_boot x1 {"relics:data":{abilities:{abilities:{glass:{lock:{breaks:5},points:0,stats:{capacity:{initialQuality:3},max_fluids:{initialQuality:5},speed:{initialQuality:6}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:cut_glass_boot x1 {"relics:data":{abilities:{abilities:{glass:{lock:{breaks:5},points:0,stats:{capacity:{},max_fluids:{},speed:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 2%
     | Count: 1
-  ali:item relics:rider_flute x1 {"relics:data":{abilities:{abilities:{stable:{lock:{breaks:5},points:0,stats:{heal:{initialQuality:2},max_slots:{initialQuality:4},resistance:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:rider_flute x1 {"relics:data":{abilities:{abilities:{stable:{lock:{breaks:5},points:0,stats:{heal:{initialQuality:7},max_slots:{initialQuality:7},resistance:{initialQuality:6}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 2%
     | Count: 1
-  ali:item relics:kinetic_belt x1 {"relics:data":{abilities:{abilities:{gliding:{lock:{breaks:5},points:0,stats:{damage:{initialQuality:3},efficiency:{initialQuality:9},resistance:{initialQuality:2}}},slots:{lock:{breaks:5},points:0,stats:{amount:{initialQuality:9}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:kinetic_belt x1 {"relics:data":{abilities:{abilities:{gliding:{lock:{breaks:5},points:0,stats:{damage:{initialQuality:7},efficiency:{initialQuality:2},resistance:{initialQuality:1}}},slots:{lock:{breaks:5},points:0,stats:{amount:{initialQuality:6}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:reflective_necklace x1 {"relics:data":{abilities:{abilities:{reflection:{lock:{breaks:5},points:0,stats:{bounces:{initialQuality:1},chance:{initialQuality:10},damage:{initialQuality:1},lifetime:{initialQuality:6},piercings:{},stun:{initialQuality:8}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:reflective_necklace x1 {"relics:data":{abilities:{abilities:{reflection:{lock:{breaks:5},points:0,stats:{bounces:{initialQuality:8},chance:{initialQuality:8},damage:{initialQuality:1},lifetime:{initialQuality:9},piercings:{initialQuality:3},stun:{initialQuality:10}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:midnight_mantle x1 {"relics:data":{abilities:{abilities:{constellation:{lock:{breaks:0},points:0,stats:{constellation_radius:{initialQuality:8},explosion_damage:{initialQuality:2},explosion_radius:{initialQuality:2},star_chance:{initialQuality:8},star_lifetime:{initialQuality:2},stun_duration:{initialQuality:7},tremor_duration:{initialQuality:8}}},invisibility:{lock:{breaks:0},points:0,stats:{brightness:{initialQuality:3},cooldown:{initialQuality:4},damage:{initialQuality:8}}},phase:{lock:{breaks:5},points:0,stats:{attack_damage:{initialQuality:4},attack_speed:{initialQuality:6},duration:{initialQuality:5},health_regeneration:{initialQuality:9},max_health:{initialQuality:3},modifier:{initialQuality:10}}},starfall:{lock:{breaks:0},points:0,stats:{bounce_chance:{initialQuality:2},chance:{initialQuality:10},damage:{initialQuality:10},radius:{initialQuality:7},stun:{initialQuality:10}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:midnight_mantle x1 {"relics:data":{abilities:{abilities:{constellation:{lock:{breaks:0},points:0,stats:{constellation_radius:{initialQuality:1},explosion_damage:{},explosion_radius:{initialQuality:8},star_chance:{initialQuality:9},star_lifetime:{},stun_duration:{initialQuality:6},tremor_duration:{initialQuality:3}}},invisibility:{lock:{breaks:0},points:0,stats:{brightness:{initialQuality:1},cooldown:{initialQuality:4},damage:{initialQuality:1}}},phase:{lock:{breaks:5},points:0,stats:{attack_damage:{initialQuality:6},attack_speed:{initialQuality:2},duration:{initialQuality:7},health_regeneration:{initialQuality:7},max_health:{initialQuality:1},modifier:{initialQuality:1}}},starfall:{lock:{breaks:0},points:0,stats:{bounce_chance:{initialQuality:7},chance:{},damage:{initialQuality:8},radius:{initialQuality:8},stun:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:roller_skate x1 {"relics:data":{abilities:{abilities:{skating:{lock:{breaks:5},points:0,stats:{damage:{initialQuality:7},ignite:{initialQuality:4},resistance:{initialQuality:6},speed:{initialQuality:4},step_height:{initialQuality:3}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:roller_skate x1 {"relics:data":{abilities:{abilities:{skating:{lock:{breaks:5},points:0,stats:{damage:{initialQuality:3},ignite:{initialQuality:7},resistance:{initialQuality:5},speed:{initialQuality:9},step_height:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:chorus_staff x1 {"relics:data":{abilities:{abilities:{blink:{lock:{breaks:5},points:0,stats:{cooldown:{initialQuality:2},distance:{initialQuality:1},max_charge:{initialQuality:4}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:chorus_staff x1 {"relics:data":{abilities:{abilities:{blink:{lock:{breaks:5},points:0,stats:{cooldown:{initialQuality:9},distance:{initialQuality:2},max_charge:{initialQuality:8}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:clot_of_time x1 {"relics:data":{abilities:{abilities:{rewind:{lock:{breaks:5},points:0,stats:{time:{initialQuality:7}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:clot_of_time x1 {"relics:data":{abilities:{abilities:{rewind:{lock:{breaks:5},points:0,stats:{time:{initialQuality:5}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:ring_of_the_seven_deadly_sins x1 {"relics:data":{abilities:{abilities:{envy:{lock:{breaks:5},points:0,stats:{incoming_damage_multiplier:{initialQuality:9},outgoing_damage_multiplier:{initialQuality:5}}},gluttony:{lock:{breaks:5},points:0,stats:{early_multiplier:{initialQuality:6},late_multiplier:{}}},greed:{lock:{breaks:5},points:0,stats:{chance:{initialQuality:2},looting:{initialQuality:1},luck:{initialQuality:1}}},lust:{lock:{breaks:5},points:0,stats:{amount:{initialQuality:2},time:{initialQuality:2}}},pride:{lock:{breaks:5},points:0,stats:{multiplier:{initialQuality:4}}},sloth:{lock:{breaks:5},points:0,stats:{speed:{initialQuality:9},time:{initialQuality:3}}},wrath:{lock:{breaks:5},points:0,stats:{early_multiplier:{initialQuality:5},late_multiplier:{initialQuality:5},window:{initialQuality:7}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:ring_of_the_seven_deadly_sins x1 {"relics:data":{abilities:{abilities:{envy:{lock:{breaks:5},points:0,stats:{incoming_damage_multiplier:{initialQuality:2},outgoing_damage_multiplier:{initialQuality:8}}},gluttony:{lock:{breaks:5},points:0,stats:{early_multiplier:{initialQuality:10},late_multiplier:{initialQuality:9}}},greed:{lock:{breaks:5},points:0,stats:{chance:{initialQuality:6},looting:{initialQuality:2},luck:{initialQuality:8}}},lust:{lock:{breaks:5},points:0,stats:{amount:{initialQuality:4},time:{initialQuality:5}}},pride:{lock:{breaks:5},points:0,stats:{multiplier:{initialQuality:9}}},sloth:{lock:{breaks:5},points:0,stats:{speed:{initialQuality:4},time:{initialQuality:10}}},wrath:{lock:{breaks:5},points:0,stats:{early_multiplier:{},late_multiplier:{initialQuality:6},window:{initialQuality:7}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:sphere_of_self_sacrifice x1 {"relics:data":{abilities:{abilities:{sacrifice:{lock:{breaks:5},points:0,stats:{resistance:{initialQuality:1},stacks:{initialQuality:7}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:sphere_of_self_sacrifice x1 {"relics:data":{abilities:{abilities:{sacrifice:{lock:{breaks:5},points:0,stats:{resistance:{initialQuality:9},stacks:{initialQuality:4}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:experience_disperser x1 {"relics:data":{abilities:{abilities:{dispersion:{lock:{breaks:5},points:0,stats:{distribution_ratio:{initialQuality:10},player_xp_ratio:{},same_item_bonus:{initialQuality:7}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:experience_disperser x1 {"relics:data":{abilities:{abilities:{dispersion:{lock:{breaks:5},points:0,stats:{distribution_ratio:{initialQuality:6},player_xp_ratio:{initialQuality:10},same_item_bonus:{initialQuality:9}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:glitchy_mantle x1 {"relics:data":{abilities:{abilities:{distortion:{lock:{breaks:5},points:0,stats:{miss_chance:{initialQuality:8}}},glitch:{lock:{breaks:0},points:0,stats:{fall_damage:{initialQuality:9},phase_time:{initialQuality:10},stability_time:{initialQuality:1}}},illusion:{lock:{breaks:0},points:0,stats:{duration:{initialQuality:10},echo_radius:{initialQuality:9},interval:{initialQuality:6},stun:{initialQuality:5},stun_radius:{initialQuality:10}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:glitchy_mantle x1 {"relics:data":{abilities:{abilities:{distortion:{lock:{breaks:5},points:0,stats:{miss_chance:{initialQuality:1}}},glitch:{lock:{breaks:0},points:0,stats:{fall_damage:{initialQuality:7},phase_time:{initialQuality:8},stability_time:{initialQuality:4}}},illusion:{lock:{breaks:0},points:0,stats:{duration:{initialQuality:8},echo_radius:{initialQuality:6},interval:{initialQuality:5},stun:{initialQuality:10},stun_radius:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:ghostly_mantle x1 {"relics:data":{abilities:{abilities:{fog:{lock:{breaks:5},points:0,stats:{air_loss:{initialQuality:5},duration:{initialQuality:5},radius:{initialQuality:8},suffocation_damage:{initialQuality:8},tremor:{initialQuality:2}}},gaze:{lock:{breaks:0},points:0,stats:{charges:{initialQuality:9},damage:{initialQuality:2},range:{initialQuality:10},weakness:{initialQuality:7}}},spectral_escape:{lock:{breaks:0},points:0,stats:{cooldown:{initialQuality:7},damage:{initialQuality:3},duration:{initialQuality:1}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:ghostly_mantle x1 {"relics:data":{abilities:{abilities:{fog:{lock:{breaks:5},points:0,stats:{air_loss:{initialQuality:5},duration:{initialQuality:4},radius:{},suffocation_damage:{},tremor:{initialQuality:1}}},gaze:{lock:{breaks:0},points:0,stats:{charges:{initialQuality:10},damage:{initialQuality:2},range:{initialQuality:3},weakness:{}}},spectral_escape:{lock:{breaks:0},points:0,stats:{cooldown:{initialQuality:4},damage:{initialQuality:3},duration:{initialQuality:7}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1
-  ali:item relics:shield_of_retaliation x1 {"relics:data":{abilities:{abilities:{retaliation:{lock:{breaks:5},points:0,stats:{cooldown:{initialQuality:3},extension:{initialQuality:9},miss_damage:{initialQuality:5},miss_duration:{initialQuality:3},projectile_damage:{initialQuality:9},stun:{initialQuality:6},stun_radius:{initialQuality:1},window:{initialQuality:8}}}},synergies:{}},leveling:{},statistic:{}}}
+  ali:item relics:shield_of_retaliation x1 {"relics:data":{abilities:{abilities:{retaliation:{lock:{breaks:5},points:0,stats:{cooldown:{initialQuality:8},extension:{initialQuality:6},miss_damage:{initialQuality:3},miss_duration:{},projectile_damage:{},stun:{initialQuality:4},stun_radius:{initialQuality:2},window:{initialQuality:6}}}},synergies:{}},leveling:{},statistic:{}}}
     | Chance: 0.67%
     | Count: 1

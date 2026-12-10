@@ -21,6 +21,28 @@ ali:loot_table
                 ali:modified
                   | Selects only first successful entry
                   ali:item minecraft:chainmail_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
+                    | Chance: 18.57%
+                    | Count: 1
+                    | ----- Predicates -----
+                    | Random Chance:
+                    |   -> Chance: 0.5
+                    | ----- Modifiers -----
+                    | Set Components:
+                    |   -> Components:
+                    |     -> minecraft:trim
+                    |       -> Material: Copper Material
+                    |       -> Pattern: Bolt Armor Trim
+                    |       -> Show In Tooltip: True
+                    | Set Enchantments:
+                    |   -> Enchantments:
+                    |     -> Fire Protection
+                    |       -> Levels: 4
+                    |     -> Projectile Protection
+                    |       -> Levels: 4
+                    |     -> Protection
+                    |       -> Levels: 4
+                    |   -> Add: False
+                  ali:item minecraft:chainmail_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
                     | Chance: 10%
                     | Count: 1
                     | ----- Predicates -----
@@ -44,34 +66,34 @@ ali:loot_table
                     |   -> Add: False
                     | Affix Conversion:
                     |   -> Probability: 0.35
-                  ali:item minecraft:chainmail_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
-                    | Chance: 28.57%
-                    | Count: 1
-                    | ----- Predicates -----
-                    | Random Chance:
-                    |   -> Chance: 0.5
-                    | ----- Modifiers -----
-                    | Set Components:
-                    |   -> Components:
-                    |     -> minecraft:trim
-                    |       -> Material: Copper Material
-                    |       -> Pattern: Bolt Armor Trim
-                    |       -> Show In Tooltip: True
-                    | Set Enchantments:
-                    |   -> Enchantments:
-                    |     -> Fire Protection
-                    |       -> Levels: 4
-                    |     -> Projectile Protection
-                    |       -> Levels: 4
-                    |     -> Protection
-                    |       -> Levels: 4
-                    |   -> Add: False
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
                   ali:item minecraft:chainmail_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
+                    | Chance: 18.57%
+                    | Count: 1
+                    | ----- Predicates -----
+                    | Random Chance:
+                    |   -> Chance: 0.5
+                    | ----- Modifiers -----
+                    | Set Components:
+                    |   -> Components:
+                    |     -> minecraft:trim
+                    |       -> Material: Copper Material
+                    |       -> Pattern: Bolt Armor Trim
+                    |       -> Show In Tooltip: True
+                    | Set Enchantments:
+                    |   -> Enchantments:
+                    |     -> Fire Protection
+                    |       -> Levels: 4
+                    |     -> Projectile Protection
+                    |       -> Levels: 4
+                    |     -> Protection
+                    |       -> Levels: 4
+                    |   -> Add: False
+                  ali:item minecraft:chainmail_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
                     | Chance: 10%
                     | Count: 1
                     | ----- Predicates -----
@@ -95,28 +117,6 @@ ali:loot_table
                     |   -> Add: False
                     | Affix Conversion:
                     |   -> Probability: 0.35
-                  ali:item minecraft:chainmail_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:bolt"}}
-                    | Chance: 28.57%
-                    | Count: 1
-                    | ----- Predicates -----
-                    | Random Chance:
-                    |   -> Chance: 0.5
-                    | ----- Modifiers -----
-                    | Set Components:
-                    |   -> Components:
-                    |     -> minecraft:trim
-                    |       -> Material: Copper Material
-                    |       -> Pattern: Bolt Armor Trim
-                    |       -> Show In Tooltip: True
-                    | Set Enchantments:
-                    |   -> Enchantments:
-                    |     -> Fire Protection
-                    |       -> Levels: 4
-                    |     -> Projectile Protection
-                    |       -> Levels: 4
-                    |     -> Protection
-                    |       -> Levels: 4
-                    |   -> Add: False
           ali:reference
             | Selects all entries
             | Chance: 28.57%
@@ -128,6 +128,28 @@ ali:loot_table
                 ali:modified
                   | Selects only first successful entry
                   ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
+                    | Chance: 9.29%
+                    | Count: 1
+                    | ----- Predicates -----
+                    | Random Chance:
+                    |   -> Chance: 0.5
+                    | ----- Modifiers -----
+                    | Set Components:
+                    |   -> Components:
+                    |     -> minecraft:trim
+                    |       -> Material: Copper Material
+                    |       -> Pattern: Flow Armor Trim
+                    |       -> Show In Tooltip: True
+                    | Set Enchantments:
+                    |   -> Enchantments:
+                    |     -> Fire Protection
+                    |       -> Levels: 4
+                    |     -> Projectile Protection
+                    |       -> Levels: 4
+                    |     -> Protection
+                    |       -> Levels: 4
+                    |   -> Add: False
+                  ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
                     | Chance: 5%
                     | Count: 1
                     | ----- Predicates -----
@@ -151,34 +173,34 @@ ali:loot_table
                     |   -> Add: False
                     | Affix Conversion:
                     |   -> Probability: 0.35
-                  ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
-                    | Chance: 14.29%
-                    | Count: 1
-                    | ----- Predicates -----
-                    | Random Chance:
-                    |   -> Chance: 0.5
-                    | ----- Modifiers -----
-                    | Set Components:
-                    |   -> Components:
-                    |     -> minecraft:trim
-                    |       -> Material: Copper Material
-                    |       -> Pattern: Flow Armor Trim
-                    |       -> Show In Tooltip: True
-                    | Set Enchantments:
-                    |   -> Enchantments:
-                    |     -> Fire Protection
-                    |       -> Levels: 4
-                    |     -> Projectile Protection
-                    |       -> Levels: 4
-                    |     -> Protection
-                    |       -> Levels: 4
-                    |   -> Add: False
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
                   ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
+                    | Chance: 9.29%
+                    | Count: 1
+                    | ----- Predicates -----
+                    | Random Chance:
+                    |   -> Chance: 0.5
+                    | ----- Modifiers -----
+                    | Set Components:
+                    |   -> Components:
+                    |     -> minecraft:trim
+                    |       -> Material: Copper Material
+                    |       -> Pattern: Flow Armor Trim
+                    |       -> Show In Tooltip: True
+                    | Set Enchantments:
+                    |   -> Enchantments:
+                    |     -> Fire Protection
+                    |       -> Levels: 4
+                    |     -> Projectile Protection
+                    |       -> Levels: 4
+                    |     -> Protection
+                    |       -> Levels: 4
+                    |   -> Add: False
+                  ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
                     | Chance: 5%
                     | Count: 1
                     | ----- Predicates -----
@@ -202,28 +224,6 @@ ali:loot_table
                     |   -> Add: False
                     | Affix Conversion:
                     |   -> Probability: 0.35
-                  ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
-                    | Chance: 14.29%
-                    | Count: 1
-                    | ----- Predicates -----
-                    | Random Chance:
-                    |   -> Chance: 0.5
-                    | ----- Modifiers -----
-                    | Set Components:
-                    |   -> Components:
-                    |     -> minecraft:trim
-                    |       -> Material: Copper Material
-                    |       -> Pattern: Flow Armor Trim
-                    |       -> Show In Tooltip: True
-                    | Set Enchantments:
-                    |   -> Enchantments:
-                    |     -> Fire Protection
-                    |       -> Levels: 4
-                    |     -> Projectile Protection
-                    |       -> Levels: 4
-                    |     -> Protection
-                    |       -> Levels: 4
-                    |   -> Add: False
           ali:reference
             | Selects all entries
             | Chance: 14.29%
@@ -235,6 +235,28 @@ ali:loot_table
                 ali:modified
                   | Selects only first successful entry
                   ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
+                    | Chance: 4.64%
+                    | Count: 1
+                    | ----- Predicates -----
+                    | Random Chance:
+                    |   -> Chance: 0.5
+                    | ----- Modifiers -----
+                    | Set Components:
+                    |   -> Components:
+                    |     -> minecraft:trim
+                    |       -> Material: Copper Material
+                    |       -> Pattern: Flow Armor Trim
+                    |       -> Show In Tooltip: True
+                    | Set Enchantments:
+                    |   -> Enchantments:
+                    |     -> Fire Protection
+                    |       -> Levels: 4
+                    |     -> Projectile Protection
+                    |       -> Levels: 4
+                    |     -> Protection
+                    |       -> Levels: 4
+                    |   -> Add: False
+                  ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
                     | Chance: 2.5%
                     | Count: 1
                     | ----- Predicates -----
@@ -258,34 +280,34 @@ ali:loot_table
                     |   -> Add: False
                     | Affix Conversion:
                     |   -> Probability: 0.35
-                  ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
-                    | Chance: 7.14%
-                    | Count: 1
-                    | ----- Predicates -----
-                    | Random Chance:
-                    |   -> Chance: 0.5
-                    | ----- Modifiers -----
-                    | Set Components:
-                    |   -> Components:
-                    |     -> minecraft:trim
-                    |       -> Material: Copper Material
-                    |       -> Pattern: Flow Armor Trim
-                    |       -> Show In Tooltip: True
-                    | Set Enchantments:
-                    |   -> Enchantments:
-                    |     -> Fire Protection
-                    |       -> Levels: 4
-                    |     -> Projectile Protection
-                    |       -> Levels: 4
-                    |     -> Protection
-                    |       -> Levels: 4
-                    |   -> Add: False
               ali:loot_pool
                 | Selects random entry
                 | Rolls: 1
                 ali:modified
                   | Selects only first successful entry
                   ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
+                    | Chance: 4.64%
+                    | Count: 1
+                    | ----- Predicates -----
+                    | Random Chance:
+                    |   -> Chance: 0.5
+                    | ----- Modifiers -----
+                    | Set Components:
+                    |   -> Components:
+                    |     -> minecraft:trim
+                    |       -> Material: Copper Material
+                    |       -> Pattern: Flow Armor Trim
+                    |       -> Show In Tooltip: True
+                    | Set Enchantments:
+                    |   -> Enchantments:
+                    |     -> Fire Protection
+                    |       -> Levels: 4
+                    |     -> Projectile Protection
+                    |       -> Levels: 4
+                    |     -> Protection
+                    |       -> Levels: 4
+                    |   -> Add: False
+                  ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
                     | Chance: 2.5%
                     | Count: 1
                     | ----- Predicates -----
@@ -309,43 +331,30 @@ ali:loot_table
                     |   -> Add: False
                     | Affix Conversion:
                     |   -> Probability: 0.35
-                  ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b,"minecraft:trim":{material:"minecraft:copper",pattern:"minecraft:flow"}}
-                    | Chance: 7.14%
-                    | Count: 1
-                    | ----- Predicates -----
-                    | Random Chance:
-                    |   -> Chance: 0.5
-                    | ----- Modifiers -----
-                    | Set Components:
-                    |   -> Components:
-                    |     -> minecraft:trim
-                    |       -> Material: Copper Material
-                    |       -> Pattern: Flow Armor Trim
-                    |       -> Show In Tooltip: True
-                    | Set Enchantments:
-                    |   -> Enchantments:
-                    |     -> Fire Protection
-                    |       -> Levels: 4
-                    |     -> Projectile Protection
-                    |       -> Levels: 4
-                    |     -> Protection
-                    |       -> Levels: 4
-                    |   -> Add: False
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1
+        | Chance: 37.14%
+        | Count: 1
+      ali:item minecraft:iron_sword x1
         | Chance: 20%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_sword x1
-        | Chance: 57.14%
-        | Count: 1
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
+        | Chance: 9.29%
+        | Count: 1
+        | ----- Modifiers -----
+        | Set Enchantments:
+        |   -> Enchantments:
+        |     -> Sharpness
+        |       -> Levels: 1
+        |   -> Add: False
       ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 5%
         | Count: 1
@@ -357,17 +366,17 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
+    ali:modified
+      | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 14.29%
+        | Chance: 9.29%
         | Count: 1
         | ----- Modifiers -----
         | Set Enchantments:
         |   -> Enchantments:
-        |     -> Sharpness
+        |     -> Knockback
         |       -> Levels: 1
         |   -> Add: False
-    ali:modified
-      | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 5%
         | Count: 1
@@ -379,22 +388,13 @@ ali:loot_table
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-        | Chance: 14.29%
-        | Count: 1
-        | ----- Modifiers -----
-        | Set Enchantments:
-        |   -> Enchantments:
-        |     -> Knockback
-        |       -> Levels: 1
-        |   -> Add: False
     ali:modified
       | Selects only first successful entry
+      ali:item minecraft:diamond_sword x1
+        | Chance: 9.29%
+        | Count: 1
       ali:item minecraft:diamond_sword x1
         | Chance: 5%
         | Count: 1
         | Affix Conversion:
         |   -> Probability: 0.35
-      ali:item minecraft:diamond_sword x1
-        | Chance: 14.29%
-        | Count: 1

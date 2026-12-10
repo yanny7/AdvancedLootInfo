@@ -5,6 +5,7 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:arrow x2-7
       | Count: 2 to 7
+      | Average: 6.75
   ali:empty
     | Chance: 35%
     | Count: 1

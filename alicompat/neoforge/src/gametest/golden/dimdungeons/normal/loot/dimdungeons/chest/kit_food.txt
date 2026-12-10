@@ -4,41 +4,54 @@ ali:loot_table
     | Selects random entry
     | Rolls: 27
     ali:item minecraft:cooked_beef x1
-      | Chance: 20.41%
+      | Chance: 99.79%
       | Count: 1
+      | Average: 5.51
     ali:item minecraft:apple x1
-      | Chance: 10.2%
+      | Chance: 94.53%
       | Count: 1
+      | Average: 2.76
     ali:item minecraft:carrot x1
-      | Chance: 8.16%
+      | Chance: 89.97%
       | Count: 1
+      | Average: 2.2
     ali:item minecraft:sweet_berries x1
-      | Chance: 8.16%
+      | Chance: 89.97%
       | Count: 1
+      | Average: 2.2
     ali:item minecraft:cooked_cod x1
-      | Chance: 8.16%
+      | Chance: 89.97%
       | Count: 1
+      | Average: 2.2
     ali:item minecraft:cooked_mutton x1
-      | Chance: 8.16%
+      | Chance: 89.97%
       | Count: 1
+      | Average: 2.2
     ali:item minecraft:bread x1
-      | Chance: 6.12%
+      | Chance: 81.84%
       | Count: 1
+      | Average: 1.65
     ali:item minecraft:glow_berries x1
-      | Chance: 6.12%
+      | Chance: 81.84%
       | Count: 1
+      | Average: 1.65
     ali:item minecraft:honey_bottle x1
-      | Chance: 6.12%
+      | Chance: 81.84%
       | Count: 1
+      | Average: 1.65
     ali:item minecraft:baked_potato x1
-      | Chance: 6.12%
+      | Chance: 81.84%
       | Count: 1
+      | Average: 1.65
     ali:item minecraft:cookie x1
-      | Chance: 4.08%
+      | Chance: 67.54%
       | Count: 1
+      | Average: 1.1
     ali:item minecraft:pumpkin_pie x1
-      | Chance: 4.08%
+      | Chance: 67.54%
       | Count: 1
+      | Average: 1.1
     ali:item minecraft:rabbit_stew x1
-      | Chance: 4.08%
+      | Chance: 67.54%
       | Count: 1
+      | Average: 1.1

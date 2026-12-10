@@ -4,59 +4,77 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5 to 6
     ali:item minecraft:sculk x5-8
-      | Chance: 9.09%
+      | Chance: 40.73%
       | Count: 5 to 8
+      | Average: 3.25
     ali:item deeperdarker:sculk_bone x2-6
-      | Chance: 8.87%
+      | Chance: 39.93%
       | Count: 2 to 6
+      | Average: 1.95
     ali:item minecraft:echo_shard x5-9
-      | Chance: 8.87%
+      | Chance: 39.93%
       | Count: 5 to 9
+      | Average: 3.41
     ali:item deeperdarker:grime_brick x7-13
-      | Chance: 8.2%
+      | Chance: 37.49%
       | Count: 7 to 13
+      | Average: 4.51
     ali:item deeperdarker:grime_ball x8-18
-      | Chance: 7.54%
+      | Chance: 34.97%
       | Count: 8 to 18
+      | Average: 5.39
     ali:item minecraft:tnt x4-9
-      | Chance: 6.65%
+      | Chance: 31.48%
       | Count: 4 to 9
+      | Average: 2.38
     ali:item minecraft:flint x1-6
-      | Chance: 6.65%
+      | Chance: 31.48%
       | Count: 1 to 6
+      | Average: 1.28
     ali:item minecraft:iron_ingot x4-10
-      | Chance: 5.99%
+      | Chance: 28.76%
       | Count: 4 to 10
+      | Average: 2.3
     ali:item minecraft:quartz x5-13
-      | Chance: 4.88%
+      | Chance: 24.02%
       | Count: 5 to 13
+      | Average: 2.41
     ali:item minecraft:redstone x3-12
-      | Chance: 3.99%
+      | Chance: 20.05%
       | Count: 3 to 12
+      | Average: 1.65
     ali:item minecraft:disc_fragment_5 x1-3
-      | Chance: 3.77%
+      | Chance: 19.03%
       | Count: 1 to 3
+      | Average: 0.41
     ali:item minecraft:lapis_lazuli x7-19
-      | Chance: 3.77%
+      | Chance: 19.03%
       | Count: 7 to 19
+      | Average: 2.7
     ali:item minecraft:diamond x4-8
-      | Chance: 3.77%
+      | Chance: 19.03%
       | Count: 4 to 8
+      | Average: 1.24
     ali:item minecraft:emerald x3-9
-      | Chance: 3.33%
+      | Chance: 16.96%
       | Count: 3 to 9
+      | Average: 1.1
     ali:item deeperdarker:crystallized_amber x1-3
-      | Chance: 3.33%
+      | Chance: 16.96%
       | Count: 1 to 3
+      | Average: 0.37
     ali:item minecraft:sculk_sensor x1-3
-      | Chance: 2.66%
+      | Chance: 13.78%
       | Count: 1 to 3
+      | Average: 0.29
     ali:item minecraft:sculk_catalyst x1-2
-      | Chance: 2.66%
+      | Chance: 13.78%
       | Count: 1 to 2
+      | Average: 0.22
     ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 1.11%
+      | Chance: 5.95%
       | Count: 1
+      | Average: 0.061
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 40
@@ -66,8 +84,9 @@ ali:loot_table
       |   -> Damage: 50% to 90%
       |   -> Add: False
     ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 1.11%
+      | Chance: 5.95%
       | Count: 1
+      | Average: 0.061
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 40
@@ -77,8 +96,9 @@ ali:loot_table
       |   -> Damage: 30% to 60%
       |   -> Add: False
     ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 0.89%
+      | Chance: 4.78%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 50
@@ -88,8 +108,9 @@ ali:loot_table
       |   -> Damage: 40% to 70%
       |   -> Add: False
     ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 0.89%
+      | Chance: 4.78%
       | Count: 1
+      | Average: 0.049
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 50
@@ -99,16 +120,18 @@ ali:loot_table
       |   -> Damage: 80% to 100%
       |   -> Add: False
     ali:item minecraft:enchanted_book x1-2
-      | Chance: 0.67%
+      | Chance: 3.6%
       | Count: 1 to 2
+      | Average: 0.055
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
       |     -> Tag: minecraft:on_random_loot
       |   -> Only Compatible: True
     ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 0.44%
+      | Chance: 2.41%
       | Count: 1
+      | Average: 0.024
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 40 to 50
@@ -118,8 +141,9 @@ ali:loot_table
       |   -> Damage: 60% to 90%
       |   -> Add: False
     ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
-      | Chance: 0.44%
+      | Chance: 2.41%
       | Count: 1
+      | Average: 0.024
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 40 to 50
@@ -129,8 +153,9 @@ ali:loot_table
       |   -> Damage: 60% to 80%
       |   -> Add: False
     ali:item minecraft:enchanted_golden_apple x1
-      | Chance: 0.22%
+      | Chance: 1.21%
       | Count: 1
+      | Average: 0.012
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 50
@@ -140,8 +165,9 @@ ali:loot_table
       |   -> Damage: 50% to 90%
       |   -> Add: False
     ali:item deeperdarker:warden_carapace x1
-      | Chance: 0.22%
+      | Chance: 1.21%
       | Count: 1
+      | Average: 0.012
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30 to 50

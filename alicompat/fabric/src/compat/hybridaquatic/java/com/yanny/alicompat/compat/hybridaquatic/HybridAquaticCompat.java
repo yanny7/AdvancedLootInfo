@@ -15,7 +15,7 @@ public class HybridAquaticCompat implements IModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntry(registry, MessageInABottleItemEntry.class, MessageInABottleItemEntryAccessor::new);
+        PluginUtils.registerEntryExpander(registry, MessageInABottleItemEntry.class, MessageInABottleItemEntryAccessor::new);
         PluginUtils.registerEntryTooltip(registry, MessageInABottleItemEntry.class, MessageInABottleItemEntryAccessor::new);
     }
 }

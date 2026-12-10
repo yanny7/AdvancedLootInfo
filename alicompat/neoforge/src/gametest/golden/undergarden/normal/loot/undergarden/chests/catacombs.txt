@@ -4,20 +4,25 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2 to 5
     ali:item undergarden:cloggrum_nugget x1-8
-      | Chance: 25%
+      | Chance: 61.55%
       | Count: 1 to 8
+      | Average: 3.94
     ali:item undergarden:froststeel_nugget x1-8
-      | Chance: 25%
+      | Chance: 61.55%
       | Count: 1 to 8
+      | Average: 3.94
     ali:item undergarden:slop_bowl x1-8
-      | Chance: 25%
+      | Chance: 61.55%
       | Count: 1 to 8
+      | Average: 3.94
     ali:item undergarden:utheric_shard x1-4
-      | Chance: 12.5%
+      | Chance: 36.63%
       | Count: 1 to 4
+      | Average: 1.09
     ali:item undergarden:regalium_crystal x1-4
-      | Chance: 12.5%
+      | Chance: 36.63%
       | Count: 1 to 4
+      | Average: 1.09
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

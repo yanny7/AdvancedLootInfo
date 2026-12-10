@@ -14,12 +14,25 @@ ali:loot_table
       ali:modified
         | Selects only first successful entry
         ali:item twilightforest:giant_cobblestone x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Giant Pick Used:
           |   -> This Entity
           | Survives Explosion
         ali:item minecraft:cobblestone x1
+          | Chance:
+          |   -> 0%
+          |     -> Match Tool:
+          |       -> Item: Fiery Pickaxe
+          |   -> otherwise 0%
+          |     -> Giant Pick Used:
+          |       -> This Entity
+          |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
           | Survives Explosion

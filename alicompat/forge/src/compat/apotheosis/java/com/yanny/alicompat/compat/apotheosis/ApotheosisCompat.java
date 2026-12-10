@@ -36,9 +36,9 @@ public class ApotheosisCompat implements IGlmModCompat {
 
     @Override
     public void registerServer(IServerRegistry registry) {
-        PluginUtils.registerEntry(registry, AffixLootPoolEntry.class, AffixLootPoolEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, AffixLootPoolEntry.class, AffixLootPoolEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, AffixLootPoolEntry.class, AffixLootPoolEntryAccessor.class);
-        PluginUtils.registerEntry(registry, GemLootPoolEntry.class, GemLootPoolEntryAccessor.class);
+        PluginUtils.registerEntryExpander(registry, GemLootPoolEntry.class, GemLootPoolEntryAccessor.class);
         PluginUtils.registerEntryTooltip(registry, GemLootPoolEntry.class, GemLootPoolEntryAccessor.class);
 
         PluginUtils.registerIngredientTooltip(registry, AffixItemIngredient.class, AffixItemIngredientAccessor.class);
