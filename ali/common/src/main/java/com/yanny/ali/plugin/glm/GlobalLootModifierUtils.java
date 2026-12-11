@@ -200,7 +200,9 @@ public class GlobalLootModifierUtils {
         if (condition.predicate().isEmpty()) {
             return Verdict.yes(true);
         } else if (utils.getParamState(page, condition.entityTarget().getParam()) == ParamState.DISALLOWED) {
-            return Verdict.NO;
+            // the targeted entity cannot occur on this page kind, so the condition is undecidable here rather than
+            // failed; reporting NO would let InvertedLootItemCondition turn it into a match on every such page
+            return Verdict.UNKNOWN;
         } else if (condition.entityTarget() != LootContext.EntityTarget.THIS || page.entityTypes().isEmpty()) {
             return Verdict.UNKNOWN;
         }
@@ -220,7 +222,8 @@ public class GlobalLootModifierUtils {
 
     @Nullable
     public static Verdict testDamageSource(IServerUtils utils, DamageSourceCondition ignoredCondition, LootPage page) {
-        return utils.getParamState(page, LootContextParams.DAMAGE_SOURCE) == ParamState.DISALLOWED ? Verdict.NO : null;
+        // undecidable where no damage source can occur, for the same reason as in testEntityProperty
+        return utils.getParamState(page, LootContextParams.DAMAGE_SOURCE) == ParamState.DISALLOWED ? Verdict.UNKNOWN : null;
     }
 
     @NotNull

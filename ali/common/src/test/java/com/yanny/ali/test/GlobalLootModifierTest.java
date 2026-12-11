@@ -114,11 +114,11 @@ public class GlobalLootModifierTest {
     }
 
     @Test
-    public void entityConditionOnKillerIsUndecidedWhereTheKillerIsAllowed() {
+    public void entityConditionOnKillerIsUndecidedOffEntityPages() {
         LootItemCondition condition = entity(LootContext.EntityTarget.ATTACKER, EntityPredicate.Builder.entity().entityType(EntityTypePredicate.of(EntityType.ZOMBIE)));
 
         assertEquals(Verdict.UNKNOWN, verdict(entityPage(EntityType.SKELETON), condition));
-        assertEquals(Verdict.NO, verdict(blockPage(Blocks.STONE), condition));
+        assertEquals(Verdict.UNKNOWN, verdict(blockPage(Blocks.STONE), condition));
     }
 
     @Test
@@ -281,10 +281,10 @@ public class GlobalLootModifierTest {
     }
 
     @Test
-    public void damageSourceIsExcludedWhereNoDamageSourceIsAllowed() {
+    public void damageSourceIsUndecidedWhereNoDamageSourceIsAllowed() {
         LootItemCondition condition = DamageSourceCondition.hasDamageSource(DamageSourcePredicate.Builder.damageType()).build();
 
-        assertEquals(Verdict.NO, verdict(page(DUNGEON, LootContextParamSets.CHEST), condition));
+        assertEquals(Verdict.UNKNOWN, verdict(page(DUNGEON, LootContextParamSets.CHEST), condition));
         assertEquals(Verdict.UNKNOWN, verdict(entityPage(EntityType.ZOMBIE), condition));
     }
 
@@ -513,7 +513,7 @@ public class GlobalLootModifierTest {
 
         assertEquals(Match.YES, match(entityPage(EntityType.PIG), (Object[]) conditions));
         assertEquals(Match.NO, match(entityPage(EntityType.COW), (Object[]) conditions));
-        assertEquals(Match.NO, match(blockPage(Blocks.STONE), (Object[]) conditions));
+        assertEquals(Match.UNKNOWN, match(blockPage(Blocks.STONE), (Object[]) conditions));
         assertEquals(Match.UNKNOWN, match(page(DUNGEON, LootContextParamSets.ALL_PARAMS), (Object[]) conditions));
         assertEquals(List.of("LootItemEntityPropertyCondition", "LootItemEntityPropertyCondition", "LootItemRandomChanceWithEnchantedBonusCondition"),
                 retained(entityPage(EntityType.PIG), conditions));
@@ -529,8 +529,22 @@ public class GlobalLootModifierTest {
 
         assertEquals(Match.YES, match(entityPage(EntityType.ZOMBIE), (Object[]) conditions));
         assertEquals(Match.NO, match(entityPage(EntityType.SKELETON), (Object[]) conditions));
-        assertEquals(Match.NO, match(page(DUNGEON, LootContextParamSets.CHEST), (Object[]) conditions));
-        assertEquals(Match.NO, match(blockPage(Blocks.STONE), (Object[]) conditions));
+        assertEquals(Match.UNKNOWN, match(page(DUNGEON, LootContextParamSets.CHEST), (Object[]) conditions));
+        assertEquals(Match.UNKNOWN, match(blockPage(Blocks.STONE), (Object[]) conditions));
+    }
+
+    @Test
+    public void knifelessScavengingDropStaysOffNonEntityPages() {
+        LootItemCondition notKnife = inverted(entity(LootContext.EntityTarget.ATTACKER, EntityPredicate.Builder.entity()
+                .equipment(EntityEquipmentPredicate.Builder.equipment().mainhand(ItemPredicate.Builder.item().of(Items.IRON_SWORD)))));
+        LootItemCondition onFire = entity(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity()
+                .flags(EntityFlagsPredicate.Builder.flags().setOnFire(false)));
+        LootItemCondition[] conditions = {notKnife, onFire, entity(EntityType.BAT)};
+
+        assertEquals(Match.YES, match(entityPage(EntityType.BAT), (Object[]) conditions));
+        assertEquals(Match.NO, match(entityPage(EntityType.COW), (Object[]) conditions));
+        assertEquals(Match.UNKNOWN, match(page(DUNGEON, LootContextParamSets.CHEST), (Object[]) conditions));
+        assertEquals(Match.UNKNOWN, match(blockPage(Blocks.STONE), (Object[]) conditions));
     }
 
     @NotNull
