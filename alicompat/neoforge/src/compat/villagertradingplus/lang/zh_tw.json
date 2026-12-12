@@ -1,4 +1,6 @@
 {
   "alicompat.villagertradingplus.property.value.cost_scale": "花費倍率：%s",
+  "alicompat.villagertradingplus.property.value.price_multiplier": "價格倍率：%s",
+  "alicompat.villagertradingplus.property.value.price_multiplier_scale": "價格倍率縮放：%s",
   "alicompat.villagertradingplus.type.function.random_potion": "隨機藥水"
 }

@@ -4,6 +4,8 @@
   "alicompat.villagerconfig.property.branch.include": "包含：",
   "alicompat.villagerconfig.property.value.max_level": "最大等級：%s",
   "alicompat.villagerconfig.property.value.min_level": "最小等級：%s",
+  "alicompat.villagerconfig.property.value.price_multiplier": "價格倍率：%s",
+  "alicompat.villagerconfig.property.value.reward_experience": "獎勵經驗值：%s",
   "alicompat.villagerconfig.type.function.enchant_randomly": "隨機附魔：",
   "alicompat.villagerconfig.type.function.set_dye": "設定染料："
 }
