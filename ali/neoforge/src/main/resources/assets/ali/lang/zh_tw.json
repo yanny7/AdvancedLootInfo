@@ -553,7 +553,7 @@
   "ali.type.condition.all_of": "符合全部條件：",
   "ali.type.condition.any_of": "符合任一條件：",
   "ali.type.condition.block_entity": "方塊實體：",
-  "ali.type.condition.can_item_perform_ability": "物品能否執行能力：%s",
+  "ali.type.condition.can_item_perform_ability": "物品能否執行能力：",
   "ali.type.condition.damage_source_properties": "傷害來源屬性：",
   "ali.type.condition.enchantment_active_check": "附魔啟用檢查：",
   "ali.type.condition.entity_properties": "實體屬性：",

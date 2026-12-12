@@ -1,0 +1,45 @@
+{
+  "type": "ali:gametest_add_item",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:entity_properties",
+          "entity": "attacker",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "items": [
+                  "minecraft:iron_sword"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:flags": {
+            "is_on_fire": false
+          }
+        }
+      },
+      {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:entity_type": "minecraft:bat"
+        }
+      },
+      {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    ]
+  },
+  "item": "minecraft:phantom_membrane"
+}
