@@ -1,6 +1,5 @@
 package com.yanny.ali.test;
 
-import com.mojang.brigadier.StringReader;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.server.TooltipUtils;
@@ -56,7 +55,7 @@ public class IntProviderTest {
 
     @Test
     public void testStorage() throws CommandSyntaxException {
-        StoredNumberAccess access = new StoredNumberAccess(Identifier.withDefaultNamespace("test"), new NbtPathArgument().parse(new StringReader("value")));
+        StoredNumberAccess access = new StoredNumberAccess(Identifier.withDefaultNamespace("test"), NbtPathArgument.NbtPath.of("value"));
 
         assertValue(Holder.direct(new StorageValue(access, ContextIntProviders.exactly(1))), "Value:", "  -> any (storage \"value\" (minecraft:test))", "    -> Storage Value Exists", "  -> otherwise 1");
     }

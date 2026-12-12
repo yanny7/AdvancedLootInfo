@@ -143,6 +143,37 @@ public class FeatureTooltipTest {
     }
 
     @Test
+    public void testCrevasseTooltip() {
+        assertTooltip(FEATURES.get("crevasse"), List.of(
+                "Crevasse:",
+                "  -> Max Width: 4",
+                "  -> Max Length: 12",
+                "  -> Min Footprint: 6",
+                "  -> Cursor Surface Search Range: 16",
+                "  -> Column Surface Search Range: 8",
+                "  -> Twistiness: 2.5",
+                "  -> Tapering: 0.5",
+                "  -> Turn Factor: 0.25",
+                "  -> Carve Depth:",
+                "    -> 3 to 6",
+                "  -> Fill Depth:",
+                "    -> 2",
+                "  -> Surface Block:",
+                "    -> Simple:",
+                "      -> State:",
+                "        -> Block: Snow Block",
+                "  -> Fill Block:",
+                "    -> Simple:",
+                "      -> State:",
+                "        -> Block: Packed Ice",
+                "  -> Carvable Blocks:",
+                "    -> Replaceable:",
+                "  -> Acceptable Barrier:",
+                "    -> Solid:"
+        ));
+    }
+
+    @Test
     public void testDeltaFeatureTooltip() {
         assertTooltip(FEATURES.get("delta_feature"), List.of(
                 "Delta Feature:",
@@ -448,9 +479,11 @@ public class FeatureTooltipTest {
     }
 
     @Test
-    public void testLargeDripstoneTooltip() {
-        assertTooltip(FEATURES.get("large_dripstone"), List.of(
-                "Large Dripstone:",
+    public void testLargeSpeleothemTooltip() {
+        assertTooltip(FEATURES.get("large_speleothem"), List.of(
+                "Large Speleothem:",
+                "  -> Base Block:",
+                "    -> Block: Dripstone Block",
                 "  -> Replaceable Blocks:",
                 "    -> Tag: minecraft:wool",
                 "  -> Search Range: 30",
@@ -803,7 +836,11 @@ public class FeatureTooltipTest {
                 "    -> 0.3",
                 "  -> Chance At Max Center Distance: 0.1",
                 "  -> Max Edge Distance For Chance: 4",
-                "  -> Max Center Distance For Height Bias: 5"
+                "  -> Max Center Distance For Height Bias: 5",
+                "  -> Placement Options:",
+                "    -> Placement Mode: Ceiling Only",
+                "    -> Base Block Transformer: Set Attached",
+                "    -> Allow Water Placement: True"
         ));
     }
 
@@ -827,7 +864,8 @@ public class FeatureTooltipTest {
                 "  -> State:",
                 "    -> Fluid: minecraft:water",
                 "    -> Properties:",
-                "      -> falling: true",
+                "      -> level: 8",
+                "      -> source: true",
                 "  -> Requires Block Below: True",
                 "  -> Rock Count: 4",
                 "  -> Hole Count: 1",
@@ -896,6 +934,8 @@ public class FeatureTooltipTest {
                 "      -> Base Height: 4",
                 "      -> Height Rand A: 2",
                 "      -> Height Rand B: 0",
+                "      -> Trunk Width:",
+                "        -> 1",
                 "  -> Foliage Provider:",
                 "    -> Simple:",
                 "      -> State:",

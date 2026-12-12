@@ -12,6 +12,10 @@ awi:biome minecraft:ice_spikes
     | Category: Monster
     | Weight: 10
     | Group size: 1 to 4
+  spawn minecraft:frostbite
+    | Category: Monster
+    | Weight: 25
+    | Group size: 4
   spawn minecraft:glow_squid
     | Category: Underground Water Creature
     | Weight: 10

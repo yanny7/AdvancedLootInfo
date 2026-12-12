@@ -91,6 +91,15 @@ public class FeatureCollectorUtils {
     }
 
     @NotNull
+    public static List<Either<Block, TagKey<Block>>> collectCrevasse(IServerUtils utils, CrevasseFeature feature) {
+        List<Either<Block, TagKey<Block>>> blocks = new ArrayList<>(collectSubFeatures(utils, feature));
+
+        blocks.addAll(wrap(BlockStateProviderCollectorUtils.collectHolder(utils, feature.surfaceBlock())));
+        blocks.addAll(wrap(BlockStateProviderCollectorUtils.collectHolder(utils, feature.fillBlock())));
+        return blocks;
+    }
+
+    @NotNull
     public static List<Either<Block, TagKey<Block>>> collectDelta(IServerUtils utils, DeltaFeature feature) {
         List<Either<Block, TagKey<Block>>> blocks = new ArrayList<>(collectSubFeatures(utils, feature));
 
@@ -195,6 +204,14 @@ public class FeatureCollectorUtils {
 
         blocks.addAll(wrap(BlockStateProviderCollectorUtils.collectHolder(utils, feature.fluid())));
         blocks.addAll(wrap(BlockStateProviderCollectorUtils.collectHolder(utils, feature.barrier())));
+        return blocks;
+    }
+
+    @NotNull
+    public static List<Either<Block, TagKey<Block>>> collectLargeSpeleothem(IServerUtils utils, LargeSpeleothemFeature feature) {
+        List<Either<Block, TagKey<Block>>> blocks = new ArrayList<>(collectSubFeatures(utils, feature));
+
+        blocks.add(Either.left(feature.baseBlock().getBlock()));
         return blocks;
     }
 

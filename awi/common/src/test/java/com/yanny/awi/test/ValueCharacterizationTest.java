@@ -15,7 +15,7 @@ import static com.yanny.awi.test.TooltipTestSuite.UTILS;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class ValueCharacterizationTest {
-    private static final ColumnContext CTX = new ColumnContext(-64, 384);
+    private static final ColumnContext CTX = new ColumnContext(-64, 384, 63);
 
     @Test
     public void testClampedUniformInt() {

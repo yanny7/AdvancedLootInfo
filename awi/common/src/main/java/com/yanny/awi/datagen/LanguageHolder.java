@@ -9,6 +9,8 @@ import net.minecraft.core.Direction;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.levelgen.feature.SpeleothemClusterFeature;
+import net.minecraft.world.level.levelgen.feature.SpeleothemUtils;
 import net.minecraft.world.level.levelgen.placement.CaveSurface;
 import org.slf4j.Logger;
 
@@ -64,6 +66,13 @@ public class LanguageHolder {
 
         put(CaveSurface.CEILING, "Ceiling");
         put(CaveSurface.FLOOR, "Floor");
+
+        put(SpeleothemClusterFeature.PlacementMode.FLOOR_AND_CEILING, "Floor And Ceiling");
+        put(SpeleothemClusterFeature.PlacementMode.FLOOR_ONLY, "Floor Only");
+        put(SpeleothemClusterFeature.PlacementMode.CEILING_ONLY, "Ceiling Only");
+
+        put(SpeleothemUtils.BaseBlockTransformer.NONE, "None");
+        put(SpeleothemUtils.BaseBlockTransformer.SET_ATTACHED, "Set Attached");
 
         put(GenerationStep.Decoration.RAW_GENERATION, "Raw Generation");
         put(GenerationStep.Decoration.LAKES, "Lakes");

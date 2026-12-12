@@ -735,7 +735,7 @@ public class GlobalLootModifierTest {
         return Stream.of(conditions).map((c) -> (LootItemCondition.Builder) () -> c).toArray(LootItemCondition.Builder[]::new);
     }
 
-    private record TableIdCondition(Identifier id) implements LootItemCondition {
+    private record TableIdCondition(Identifier id) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -748,7 +748,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record ModCondition() implements LootItemCondition {
+    private record ModCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -761,7 +761,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record LevelCondition() implements LootItemCondition {
+    private record LevelCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -774,7 +774,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record HasParamCondition() implements LootItemCondition {
+    private record HasParamCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -791,7 +791,7 @@ public class GlobalLootModifierTest {
 
     private record PatternModifier(Pattern pattern) {}
 
-    private record HasContextSetCondition(ContextKeySet set) implements LootItemCondition {
+    private record HasContextSetCondition(ContextKeySet set) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -810,7 +810,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record DirectUpgradeCondition() implements LootItemCondition {
+    private record DirectUpgradeCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -825,7 +825,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record NamedBlockEntityCondition() implements LootItemCondition {
+    private record NamedBlockEntityCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -838,7 +838,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record KilledByRealPlayerCondition() implements LootItemCondition {
+    private record KilledByRealPlayerCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -851,7 +851,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record ConfigChanceCondition(float chance) implements LootItemCondition {
+    private record ConfigChanceCondition(float chance) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -864,7 +864,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record ConfigValueCondition(boolean value) implements LootItemCondition {
+    private record ConfigValueCondition(boolean value) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -877,7 +877,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record StrictBlockStateCondition(Block block) implements LootItemCondition {
+    private record StrictBlockStateCondition(Block block) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -890,7 +890,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record SwallowingCondition() implements LootItemCondition {
+    private record SwallowingCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -907,7 +907,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record LuckCondition() implements LootItemCondition {
+    private record LuckCondition() implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -920,7 +920,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record TablePatternCondition(Pattern pattern) implements LootItemCondition {
+    private record TablePatternCondition(Pattern pattern) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -934,7 +934,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record ExtensionTableIdCondition(Identifier id) implements LootItemCondition {
+    private record ExtensionTableIdCondition(Identifier id) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {
@@ -947,7 +947,7 @@ public class GlobalLootModifierTest {
         }
     }
 
-    private record BlockSetCondition(Set<Block> blocks) implements LootItemCondition {
+    private record BlockSetCondition(Set<Block> blocks) implements MockCondition {
         @NotNull
         @Override
         public MapCodec<? extends LootItemCondition> codec() {

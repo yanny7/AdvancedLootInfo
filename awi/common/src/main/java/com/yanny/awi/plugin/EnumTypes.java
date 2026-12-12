@@ -6,6 +6,8 @@ import net.minecraft.core.Direction;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.Heightmap;
+import net.minecraft.world.level.levelgen.feature.SpeleothemClusterFeature;
+import net.minecraft.world.level.levelgen.feature.SpeleothemUtils;
 import net.minecraft.world.level.levelgen.placement.CaveSurface;
 import org.jetbrains.annotations.NotNull;
 
@@ -21,6 +23,8 @@ public class EnumTypes {
         TRANSLATED_ENUMS.put(CaveSurface.class, "cave_surface");
         TRANSLATED_ENUMS.put(GenerationStep.Decoration.class, "decoration_step");
         TRANSLATED_ENUMS.put(Rotation.class, "rotation");
+        TRANSLATED_ENUMS.put(SpeleothemClusterFeature.PlacementMode.class, "speleothem_placement_mode");
+        TRANSLATED_ENUMS.put(SpeleothemUtils.BaseBlockTransformer.class, "base_block_transformer");
     }
 
     @NotNull

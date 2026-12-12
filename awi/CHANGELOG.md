@@ -4,6 +4,7 @@
 - Block count ranges on slots stay sharp at every GUI scale
 - Fixed wrong attempts per chunk of features with several count modifiers
 - Fixed feature height shown from the first height modifier instead of the last
+- Fixed deepslate missing or incomplete in biomes with layered rock
 - Fixed the minimum recipe viewer version not being checked
 - Updated Traditional Chinese translation (Andy2088-TW)
 

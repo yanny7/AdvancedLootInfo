@@ -8,6 +8,7 @@ import com.yanny.ali.Utils;
 import com.yanny.ali.api.IServerUtils;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.predicates.DataComponentPredicate;
+import net.minecraft.core.dispenser.DispenseBehavior;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.sounds.SoundEvent;
@@ -151,6 +152,11 @@ public class RegistriesTooltipUtils {
     @NotNull
     public static TooltipBuilder getBlockTransformerTooltip(IServerUtils utils, BlockTransformer value) {
         return getRegistryTooltip(utils, Registries.BLOCK_TRANSFORMER, value);
+    }
+
+    @NotNull
+    public static TooltipBuilder getDispenseBehaviorTypeTooltip(IServerUtils utils, DispenseBehavior value) {
+        return getBuiltInRegistryTooltip(utils, BuiltInRegistries.DISPENSE_BEHAVIOR_TYPE, value.codec(), utils.getConfiguration().showInGameNames);
     }
 
     @NotNull

@@ -26,7 +26,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.RegistryFriendlyByteBuf;
@@ -217,7 +217,7 @@ public class GenericUtils {
     }
 
     public static void renderUnknownSpawnEgg(GuiGraphicsExtractor guiGraphics, int x, int y) {
-        guiGraphics.blit(RenderPipelines.GUI_TEXTURED, WidgetUtils.TEXTURE_LOC, x, y, 30, 0, SPAWN_SLOT_SIZE, SPAWN_SLOT_SIZE, 256, 256);
+        guiGraphics.blit(GuiPipeline.TEXTURED, WidgetUtils.TEXTURE_LOC, x, y, 30, 0, SPAWN_SLOT_SIZE, SPAWN_SLOT_SIZE, 256, 256);
     }
 
     public record SpawnSlot(EntityType<?> type, @Nullable Item egg, TooltipNode conditions, int x, int y) {

@@ -22,6 +22,7 @@ import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.tags.TagLoader;
 import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.util.StringDecomposer;
+import net.minecraft.util.Unit;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.function.Executable;
@@ -224,7 +225,7 @@ public class TestUtils {
             public FormattedCharSequence getVisualOrder(FormattedText formattedText) {
                 return (charSink) ->
                         formattedText.visit((style, text) ->
-                                StringDecomposer.iterateFormatted(text, style, charSink) ? Optional.empty() : FormattedText.STOP_ITERATION, Style.EMPTY).isPresent();
+                                StringDecomposer.iterateFormatted(text, style, charSink) ? Optional.empty() : FormattedText.STOP_ITERATION, Unit.INSTANCE, Style.EMPTY).isPresent();
             }
         };
 
@@ -235,7 +236,7 @@ public class TestUtils {
     private static String componentToString(Component component, BiFunction<Style, String, String> formatter) {
         StringBuilder builder = new StringBuilder();
 
-        component.visit((style, text) -> {
+        component.visitUnbounded((style, text) -> {
             if (style.isEmpty()) {
                 builder.append(text);
             } else {

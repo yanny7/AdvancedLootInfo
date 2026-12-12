@@ -170,7 +170,7 @@ public class GenericTooltipTest {
         assertTooltip(ValueTooltipUtils.getStatePropertiesPredicateTooltip(UTILS, StatePropertiesPredicate.Builder.properties()
                 .hasProperty(BlockStateProperties.FACING, Direction.EAST)
                 .hasProperty(BlockStateProperties.LEVEL, 3)
-                .build().orElseThrow()
+                .build()
         ).build(Lang.Branch.PROPERTIES), List.of(
                 "Properties:",
                 "  -> facing: east",
@@ -433,7 +433,7 @@ public class GenericTooltipTest {
     public void testFluidPredicateTooltip() {
         assertTooltip(ValueTooltipUtils.getFluidPredicateTooltip(UTILS, FluidPredicate.Builder.fluid()
                 .of(Fluids.WATER)
-                .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(BlockStateProperties.FACING, Direction.EAST).build().orElseThrow())
+                .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(BlockStateProperties.FACING, Direction.EAST).build())
                 .build()
         ).build(Lang.Branch.FLUID_PREDICATE), List.of(
                 "Fluid Predicate:",

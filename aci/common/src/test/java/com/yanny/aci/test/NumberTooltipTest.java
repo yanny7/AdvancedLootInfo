@@ -24,6 +24,7 @@ import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.util.StringDecomposer;
+import net.minecraft.util.Unit;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
@@ -359,7 +360,7 @@ public class NumberTooltipTest {
         @NotNull
         @Override
         public FormattedCharSequence getVisualOrder(FormattedText text) {
-            return (sink) -> text.visit((style, s) -> StringDecomposer.iterateFormatted(s, style, sink) ? Optional.empty() : FormattedText.STOP_ITERATION, Style.EMPTY).isPresent();
+            return (sink) -> text.visit((style, s) -> StringDecomposer.iterateFormatted(s, style, sink) ? Optional.empty() : FormattedText.STOP_ITERATION, Unit.INSTANCE, Style.EMPTY).isPresent();
         }
     }
 }

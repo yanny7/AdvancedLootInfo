@@ -52,7 +52,7 @@ public class BaseLayoutBandsTest {
         List<Executable> checks = new ArrayList<>();
 
         for (long seed : SEEDS) {
-            BlockState[] palette = randomState(seed).surfaceSystem().clayBands;
+            BlockState[] palette = randomState(seed).materialSystem().clayBands;
 
             for (ResourceKey<Biome> biome : BIOMES) {
                 String name = "seed=%d %s".formatted(seed, biome.identifier());
@@ -138,7 +138,7 @@ public class BaseLayoutBandsTest {
     }
 
     private static RandomState randomState(long seed) {
-        return RandomState.create(BaseLayoutTestUtils.registryAccess().lookupOrThrow(Registries.NOISE), seed,
+        return RandomState.createForTesting(BaseLayoutTestUtils.registryAccess().lookupOrThrow(Registries.NOISE), seed,
                 generator().generatorSettings().value());
     }
 }

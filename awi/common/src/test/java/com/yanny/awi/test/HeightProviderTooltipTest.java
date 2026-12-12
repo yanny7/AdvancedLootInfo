@@ -26,6 +26,10 @@ public class HeightProviderTooltipTest {
                 "Constant:",
                 "  -> Below Top: 2"
         ));
+        assertTooltip(HeightProviderTooltipUtils.getConstantHeightTooltip(UTILS, ConstantHeight.of(VerticalAnchor.relativeToSeaLevel(-4))).build(), List.of(
+                "Constant:",
+                "  -> Relative To Sea Level: -4"
+        ));
     }
 
     @Test

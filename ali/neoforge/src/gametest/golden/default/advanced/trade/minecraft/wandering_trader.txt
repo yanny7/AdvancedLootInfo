@@ -576,6 +576,12 @@ ali:trade
       | XP: 1
       ali:item minecraft:emerald x1
       ali:item minecraft:air x0
+      ali:item minecraft:icicle x2
+    ali:items_to_items
+      | Uses: 5
+      | XP: 1
+      ali:item minecraft:emerald x1
+      ali:item minecraft:air x0
       ali:item minecraft:rooted_dirt x2
     ali:items_to_items
       | Uses: 5
@@ -625,3 +631,9 @@ ali:trade
       ali:item minecraft:emerald x1
       ali:item minecraft:air x0
       ali:item minecraft:shelf_mushroom x3
+    ali:items_to_items
+      | Uses: 5
+      | XP: 1
+      ali:item minecraft:emerald x2
+      ali:item minecraft:air x0
+      ali:item minecraft:ice_crystal x1

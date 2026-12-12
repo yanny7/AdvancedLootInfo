@@ -23,8 +23,8 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.screens.inventory.InventoryScreen;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
+import net.minecraft.client.gui.screens.social.EntityPortraitWidget;
 import net.minecraft.core.Holder;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -41,7 +41,6 @@ import net.minecraft.world.entity.ai.village.poi.PoiType;
 import net.minecraft.world.entity.npc.villager.VillagerProfession;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -77,7 +76,7 @@ public class GenericUtils {
         if (entity instanceof LivingEntity livingEntity) {
             guiGraphics.pose().pushMatrix();
             guiGraphics.blit(
-                    RenderPipelines.GUI_TEXTURED,
+                    GuiPipeline.TEXTURED,
                     TEXTURE_LOC,
                     bounds.x(),
                     bounds.y(),
@@ -93,8 +92,6 @@ public class GenericUtils {
 
             if (!BROKEN_ENTITY_RENDERERS.contains(entity.getType())) {
                 try {
-                    float screenMouseX = (float) (Minecraft.getInstance().mouseHandler.xpos() / Minecraft.getInstance().getWindow().getGuiScale());
-                    float screenMouseY = (float) (Minecraft.getInstance().mouseHandler.ypos() / Minecraft.getInstance().getWindow().getGuiScale());
                     EntityDimensions dimensions = entity.getType().getDimensions();
                     renderEntityInInventoryFollowsMouse(
                             guiGraphics,
@@ -104,8 +101,8 @@ public class GenericUtils {
                             bounds.bottom() - 1,
                             (int) (Math.min(20 / dimensions.height(), 20 / dimensions.width())),
                             0.0625F,
-                            mouseX + screenMouseX - bounds.x(),
-                            mouseY+ screenMouseY,
+                            mouseX + guiGraphics.mouseX() - bounds.x(),
+                            mouseY + guiGraphics.mouseY(),
                             livingEntity
                     );
                 } catch (Throwable e) {
@@ -120,7 +117,7 @@ public class GenericUtils {
 
     public static void renderSpawnInfoIcon(IDataNode node, Rect bounds, GuiGraphicsExtractor guiGraphics) {
         if (hasSpawnInfo(node)) {
-            guiGraphics.blit(RenderPipelines.GUI_TEXTURED, TEXTURE_LOC, bounds.right() - SPAWN_INFO_SIZE - 1, bounds.y() + 1, 120, 0, SPAWN_INFO_SIZE, SPAWN_INFO_SIZE, 256, 256);
+            guiGraphics.blit(GuiPipeline.TEXTURED, TEXTURE_LOC, bounds.right() - SPAWN_INFO_SIZE - 1, bounds.y() + 1, 120, 0, SPAWN_INFO_SIZE, SPAWN_INFO_SIZE, 256, 256);
         }
     }
 
@@ -231,7 +228,7 @@ public class GenericUtils {
         int $$23 = Math.round(size / entityScale);
         int x = (int) guiGraphics.pose().m20();
         int y = (int) guiGraphics.pose().m21();
-        InventoryScreen.extractEntityInInventoryFollowsMouse(guiGraphics, left + x, top + y, right + x, bottom + y, $$23, $$22, mouseX, mouseY, entity);
+        EntityPortraitWidget.extractEntityInInventoryFollowsMouse(guiGraphics, left + x, top + y, right + x, bottom + y, $$23, $$22, entity);
 
         entity.yBodyRot = yBodyRot;
         entity.setYRot(entityYRot);

@@ -15,7 +15,7 @@ ali:trade
       ali:item minecraft:air x0
       ali:item minecraft:iron_axe x1
     ali:items_to_items
-      | Uses: 12
+      | Uses: 3
       | XP: 1
       ali:item minecraft:emerald x2
       ali:item minecraft:air x0

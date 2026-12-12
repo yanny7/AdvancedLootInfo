@@ -1,6 +1,6 @@
 # ali/neoforge/CLAUDE.md
 
-Guidance for `ali/neoforge` (`com.yanny.ali.neoforge`) — ALI's NeoForge loader entry point. On this `26.3` branch NeoForge is the reference loader implementation: it is the only Forge-family module in the build (`forge_enabled=false`, and `ali/forge` is unported — see `ali/forge/CLAUDE.md`). See `ali/CLAUDE.md` for the mod logic this glues into, and `aci/CLAUDE.md`'s "platform" section for the `ICorePlatformHelper`/`Services` abstraction being implemented here. See also `ali/fabric/CLAUDE.md` — the loader modules implement the same contract independently, with no shared glue base class, so a change to one commonly needs a mirrored change to the other. `awi/neoforge/CLAUDE.md` is this module with the loot domain removed; it documents the NeoForge-specific mechanics (payload registration, access transformers, mixin-config declaration) that both modules share.
+Guidance for `ali/neoforge` (`com.yanny.ali.neoforge`) — ALI's NeoForge loader entry point. On this branch NeoForge is the reference loader implementation: it is the only Forge-family module in the build (`forge_enabled=false`, and `ali/forge` is unported — see `ali/forge/CLAUDE.md`). See `ali/CLAUDE.md` for the mod logic this glues into, and `aci/CLAUDE.md`'s "platform" section for the `ICorePlatformHelper`/`Services` abstraction being implemented here. See also `ali/fabric/CLAUDE.md` — the loader modules implement the same contract independently, with no shared glue base class, so a change to one commonly needs a mirrored change to the other. `awi/neoforge/CLAUDE.md` is this module with the loot domain removed; it documents the NeoForge-specific mechanics (payload registration, access transformers, mixin-config declaration) that both modules share.
 
 ## Entry point
 
@@ -37,7 +37,7 @@ Per-target-mod compatibility is **not** here — it ships in the separate ALICom
 
 ## Build specifics
 
-`build.gradle` keeps only the LootJS/KubeJS/Rhino coordinates (`compileOnly`); target-mod coordinates live in the repo-root `gradle.properties` as `<slug>_<loader>_dep` and are consumed by `alicompat/<loader>`, which is therefore **where third-party compat code is actually compiled** and the first place a mod-version bump breaks the build. Viewers: `neoforge_jei_enabled`/`neoforge_rei_enabled=true` but `neoforge_emi_enabled=false`, so only `runAliNeoforgeJeiClient`/`runAliNeoforgeReiClient` exist. Datagen output lives in `src/main/generated` (lang + the `fake_loot` entity JSONs from `FakeLootProvider`); `src/main/resources/assets/ali/lang/{es_ar,zh_cn}.json` are the hand-maintained translations shipped per loader module.
+`build.gradle` keeps only the LootJS/KubeJS/Rhino coordinates (`compileOnly`); target-mod coordinates live in the repo-root `gradle.properties` as `<slug>_<loader>_dep` and are consumed by `alicompat/<loader>`, which is therefore **where third-party compat code is actually compiled** and the first place a mod-version bump breaks the build. Viewers: `neoforge_jei_enabled=true` but `neoforge_emi_enabled`/`neoforge_rei_enabled=false`, so only `runAliNeoforgeJeiClient` exists. Datagen output lives in `src/main/generated` (lang + the `fake_loot` entity JSONs from `FakeLootProvider`); `src/main/resources/assets/ali/lang/{es_ar,zh_cn}.json` are the hand-maintained translations shipped per loader module.
 
 ## Gametest
 

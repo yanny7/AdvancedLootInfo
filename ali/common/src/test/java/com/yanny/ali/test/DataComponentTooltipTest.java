@@ -219,12 +219,14 @@ public class DataComponentTooltipTest {
     @Test
     public void testTooltipDisplayTooltip() {
         assertTooltip(DataComponentTooltipUtils.getTooltipDisplayTooltip(UTILS, new TooltipDisplay(
+                false,
                 true,
                 new ReferenceLinkedOpenHashSet<>(List.of(
                         DataComponents.DAMAGE,
                         DataComponents.MAX_STACK_SIZE
                 ))
         )).build(), List.of(
+                "Split Lines: False",
                 "Hide Tooltip: True",
                 "Hidden Components:",
                 "  -> minecraft:damage",
@@ -260,7 +262,7 @@ public class DataComponentTooltipTest {
         assertTooltip(DataComponentTooltipUtils.getConsumableTooltip(UTILS, new Consumable(
                 5,
                 ItemUseAnimation.DRINK,
-                Holder.direct(SoundEvents.ALLAY_HURT),
+                Optional.of(Holder.direct(SoundEvents.ALLAY_HURT)),
                 true,
                 List.of(
                         new TeleportRandomlyConsumeEffect(20, true),
@@ -369,7 +371,7 @@ public class DataComponentTooltipTest {
     public void testEquipableTooltip() {
         assertTooltip(DataComponentTooltipUtils.getEquipableTooltip(UTILS, new Equippable(
                 EquipmentSlot.LEGS,
-                Holder.direct(SoundEvents.ANVIL_FALL),
+                Optional.of(Holder.direct(SoundEvents.ANVIL_LAND)),
                 Optional.of(ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.withDefaultNamespace("anvil"))),
                 Optional.of(Identifier.withDefaultNamespace("camera")),
                 Optional.of(HolderSet.direct(Holder.direct(EntityTypes.ALLAY), Holder.direct(EntityTypes.ARMADILLO))),
@@ -378,10 +380,10 @@ public class DataComponentTooltipTest {
                 false,
                 true,
                 false,
-                SoundEvents.ARMOR_EQUIP_TURTLE
+                Optional.of(SoundEvents.ARMOR_EQUIP_TURTLE)
         )).build(), List.of(
                 "Slot: Legs",
-                "Equip Sound: minecraft:block.anvil.fall",
+                "Equip Sound: minecraft:block.anvil.land",
                 "Asset ID: minecraft:anvil",
                 "Camera Overlay: minecraft:camera",
                 "Allowed Entities:",
@@ -873,7 +875,7 @@ public class DataComponentTooltipTest {
 
     @Test
     public void testHolderTooltip() {
-        assertTooltip(DataComponentTooltipUtils.getHolderTooltip(UTILS, Holder.direct(SoundEvents.BASALT_BREAK)).build(), List.of("Value: minecraft:block.basalt.break"));
+        assertTooltip(DataComponentTooltipUtils.getHolderTooltip(UTILS, Holder.direct(SoundEvents.ANVIL_DESTROY)).build(), List.of("Value: minecraft:block.anvil.destroy"));
     }
 
     @Test

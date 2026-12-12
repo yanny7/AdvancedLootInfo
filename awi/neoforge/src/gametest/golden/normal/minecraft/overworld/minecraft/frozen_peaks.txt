@@ -12,6 +12,10 @@ awi:biome minecraft:frozen_peaks
     | Category: Monster
     | Weight: 10
     | Group size: 1 to 4
+  spawn minecraft:frostbite
+    | Category: Monster
+    | Weight: 25
+    | Group size: 4
   spawn minecraft:glow_squid
     | Category: Underground Water Creature
     | Weight: 10
@@ -36,6 +40,10 @@ awi:biome minecraft:frozen_peaks
   spawn minecraft:spider
     | Category: Monster
     | Weight: 100
+    | Group size: 4
+  spawn minecraft:stray
+    | Category: Monster
+    | Weight: 95
     | Group size: 4
   spawn minecraft:witch
     | Category: Monster

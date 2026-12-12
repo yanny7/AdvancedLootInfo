@@ -36,7 +36,7 @@ public class BandlandsLayout implements ISurfaceRuleHandler {
 
     @NotNull
     public static BandlandsLayout create(RandomState randomState) {
-        return new BandlandsLayout(randomState.surfaceSystem().clayBands, randomState.getOrCreateNoise(Noises.CLAY_BANDS_OFFSET));
+        return new BandlandsLayout(randomState.materialSystem().clayBands, randomState.getOrCreateNoise(Noises.CLAY_BANDS_OFFSET));
     }
 
     @NotNull

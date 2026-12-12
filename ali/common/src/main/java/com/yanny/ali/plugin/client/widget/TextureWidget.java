@@ -9,8 +9,7 @@ import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.plugin.client.TooltipUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.network.chat.Component;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
@@ -68,6 +67,6 @@ public class TextureWidget implements IWidget {
 
     @Override
     public void render(GuiGraphicsExtractor draw, int mouseX, int mouseY) {
-        draw.blit(RenderPipelines.GUI_TEXTURED, texture, rect.getX(), rect.getY(), u, v, rect.getWidth(), rect.getHeight(), textureWidth, textureHeight);
+        draw.blit(GuiPipeline.TEXTURED, texture, rect.getX(), rect.getY(), u, v, rect.getWidth(), rect.getHeight(), textureWidth, textureHeight);
     }
 }

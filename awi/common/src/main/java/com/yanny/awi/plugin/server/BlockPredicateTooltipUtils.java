@@ -30,6 +30,7 @@ public class BlockPredicateTooltipUtils {
         return array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.fluids).build(Lang.Branch.FLUIDS));
             b.add(utils.getValueTooltip(utils, predicate.offset).build(Lang.Value.OFFSET));
+            b.add(utils.getValueTooltip(utils, predicate.statePredicate).build(Lang.Branch.PROPERTIES));
         }, Lang.BlockPredicate.MATCHING_FLUIDS);
     }
 
@@ -47,6 +48,11 @@ public class BlockPredicateTooltipUtils {
             b.add(HeightProviderTooltipUtils.getVerticalAnchorTooltip(utils, predicate.minInclusive()).build(Lang.Branch.MIN));
             b.add(HeightProviderTooltipUtils.getVerticalAnchorTooltip(utils, predicate.maxInclusive()).build(Lang.Branch.MAX));
         }, Lang.BlockPredicate.HEIGHT_RANGE);
+    }
+
+    @NotNull
+    public static TooltipBuilder getBelowHeightmapPredicateTooltip(IServerUtils utils, BelowHeightmapPredicate predicate) {
+        return array((b) -> b.add(utils.getValueTooltip(utils, predicate.heightmap()).build(Lang.Value.HEIGHTMAP)), Lang.BlockPredicate.BELOW_HEIGHTMAP);
     }
 
     @NotNull

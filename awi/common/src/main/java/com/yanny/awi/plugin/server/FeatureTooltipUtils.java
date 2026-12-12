@@ -63,6 +63,26 @@ public class FeatureTooltipUtils {
     }
 
     @NotNull
+    public static TooltipBuilder getCrevasseTooltip(IServerUtils utils, CrevasseFeature feature) {
+        return array((b) -> {
+            b.add(utils.getValueTooltip(utils, feature.maxWidth()).build(Lang.Value.MAX_WIDTH));
+            b.add(utils.getValueTooltip(utils, feature.maxLength()).build(Lang.Value.MAX_LENGTH));
+            b.add(utils.getValueTooltip(utils, feature.minFootprint()).build(Lang.Value.MIN_FOOTPRINT));
+            b.add(utils.getValueTooltip(utils, feature.cursorSurfaceSearchRange()).build(Lang.Value.CURSOR_SURFACE_SEARCH_RANGE));
+            b.add(utils.getValueTooltip(utils, feature.columnSurfaceSearchRange()).build(Lang.Value.COLUMN_SURFACE_SEARCH_RANGE));
+            b.add(utils.getValueTooltip(utils, feature.twistiness()).build(Lang.Value.TWISTINESS));
+            b.add(utils.getValueTooltip(utils, feature.tapering()).build(Lang.Value.TAPERING));
+            b.add(utils.getValueTooltip(utils, feature.turnFactor()).build(Lang.Value.TURN_FACTOR));
+            b.add(utils.getValueTooltip(utils, feature.carveDepth()).build(Lang.Branch.CARVE_DEPTH));
+            b.add(utils.getValueTooltip(utils, feature.fillDepth()).build(Lang.Branch.FILL_DEPTH));
+            b.add(utils.getValueTooltip(utils, feature.surfaceBlock()).build(Lang.Branch.SURFACE_BLOCK));
+            b.add(utils.getValueTooltip(utils, feature.fillBlock()).build(Lang.Branch.FILL_BLOCK));
+            b.add(utils.getValueTooltip(utils, feature.carvableBlocks()).build(Lang.Branch.CARVABLE_BLOCKS));
+            b.add(utils.getValueTooltip(utils, feature.acceptableBarrier()).build(Lang.Branch.ACCEPTABLE_BARRIER));
+        }, Lang.Feature.CREVASSE);
+    }
+
+    @NotNull
     public static TooltipBuilder getDeltaTooltip(IServerUtils utils, DeltaFeature feature) {
         return array((b) -> {
             b.add(utils.getValueTooltip(utils, feature.contents()).build(Lang.Branch.CONTENTS));
@@ -206,8 +226,9 @@ public class FeatureTooltipUtils {
     }
 
     @NotNull
-    public static TooltipBuilder getLargeDripstoneTooltip(IServerUtils utils, LargeDripstoneFeature feature) {
+    public static TooltipBuilder getLargeSpeleothemTooltip(IServerUtils utils, LargeSpeleothemFeature feature) {
         return array((b) -> {
+            b.add(utils.getValueTooltip(utils, feature.baseBlock()).build(Lang.Branch.BASE_BLOCK));
             b.add(utils.getValueTooltip(utils, feature.replaceableBlocks()).build(Lang.Branch.REPLACEABLE_BLOCKS));
             b.add(utils.getValueTooltip(utils, feature.floorToCeilingSearchRange()).build(Lang.Value.SEARCH_RANGE));
             b.add(utils.getValueTooltip(utils, feature.columnRadius()).build(Lang.Branch.COLUMN_RADIUS));
@@ -218,7 +239,7 @@ public class FeatureTooltipUtils {
             b.add(utils.getValueTooltip(utils, feature.windSpeed()).build(Lang.Branch.WIND_SPEED));
             b.add(utils.getValueTooltip(utils, feature.minRadiusForWind()).build(Lang.Value.MIN_RADIUS_FOR_WIND));
             b.add(utils.getValueTooltip(utils, feature.minBluntnessForWind()).build(Lang.Value.MIN_BLUNTNESS_FOR_WIND));
-        }, Lang.Feature.LARGE_DRIPSTONE);
+        }, Lang.Feature.LARGE_SPELEOTHEM);
     }
 
     @NotNull
@@ -402,6 +423,7 @@ public class FeatureTooltipUtils {
             b.add(utils.getValueTooltip(utils, feature.chanceOfSpeleothemAtMaxDistanceFromCenter()).build(Lang.Value.CHANCE_OF_SPELEOTHEM_AT_MAX_DISTANCE_FROM_CENTER));
             b.add(utils.getValueTooltip(utils, feature.maxDistanceFromEdgeAffectingChanceOfSpeleothem()).build(Lang.Value.MAX_DISTANCE_FROM_EDGE_AFFECTING_CHANCE_OF_SPELEOTHEM));
             b.add(utils.getValueTooltip(utils, feature.maxDistanceFromCenterAffectingHeightBias()).build(Lang.Value.MAX_DISTANCE_FROM_CENTER_AFFECTING_HEIGHT_BIAS));
+            b.add(utils.getValueTooltip(utils, feature.placementOptions()).build(Lang.Branch.PLACEMENT_OPTIONS));
         }, Lang.Feature.SPELEOTHEM_CLUSTER);
     }
 

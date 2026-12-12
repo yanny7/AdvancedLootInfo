@@ -43,14 +43,14 @@ public class LevelStemNode extends ListNode {
     public LevelStemNode(IServerUtils utils, LevelStem levelStem, Map<Holder<Biome>, NodeUtils.LayerHolder> baseLayouts,
                          WorldgenNodeCache nodeCache, @Nullable SpawnInfo spawnInfo) {
         ChunkGenerator generator = levelStem.generator();
-        ColumnContext columnContext = new ColumnContext(generator.getMinY(), generator.getGenDepth());
+        ColumnContext columnContext = new ColumnContext(generator.getMinY(), generator.getGenDepth(), generator.getSeaLevel());
         Block defaultBlock = Blocks.AIR;
         Fluid defaultFluid = Fluids.EMPTY;
         int seaLevel = generator.getSeaLevel();
 
         if (generator instanceof NoiseBasedChunkGenerator g) {
             NoiseGeneratorSettings settings = g.generatorSettings().value();
-            defaultBlock = settings.defaultBlock().getBlock();
+            defaultBlock = NodeUtils.getDefaultBlock(settings.materialRule().value()).getBlock();
             defaultFluid = settings.defaultFluid().getFluidState().getType();
         }
 
@@ -108,7 +108,7 @@ public class LevelStemNode extends ListNode {
 
     private TooltipNode buildTooltip(IServerUtils utils, Fluid defaultFluid, int seaLevel) {
         return TooltipBuilder.array((b) -> {
-            if (!defaultFluid.isSame(Fluids.EMPTY)) {
+            if (defaultFluid != Fluids.EMPTY) {
                 b.add(utils.getValueTooltip(utils, seaLevel).build(Lang.Value.SEA_LEVEL));
             }
         }).build();

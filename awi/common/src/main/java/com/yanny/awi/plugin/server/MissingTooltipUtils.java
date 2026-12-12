@@ -48,7 +48,8 @@ public class MissingTooltipUtils {
 
     @NotNull
     public static AutoDetected getMissingRuleTestTooltip(IServerUtils utils, RuleTest test) {
-        return serialized(utils, BuiltInRegistries.RULE_TEST, test.getType(), test.getType().codec(), test, "rule test");
+        TooltipBuilder header = getBuiltInRegistryTooltip(utils, BuiltInRegistries.RULE_TEST_TYPE, test.codec());
+        return serialized(utils, header, BuiltInRegistries.RULE_TEST_TYPE, test.codec(), test.codec(), test, "rule test");
     }
 
     @NotNull

@@ -26,7 +26,7 @@ NeoForge does not read access wideners, so the jar ships `META-INF/accesstransfo
 
 ## Viewer wiring
 
-JEI and REI are enabled for NeoForge on this branch (`neoforge_jei_enabled`/`neoforge_rei_enabled=true`) but EMI is not (`neoforge_emi_enabled=false`), so `runAwiNeoforgeJeiClient`/`runAwiNeoforgeReiClient` exist and there is no EMI run task. JEI (`@JeiPlugin`) is discovered by annotation from the shadowed common module; REI needs `compatibility.ReiCompatibilityWrapper`, a `@REIPluginClient`-annotated subclass of `awi/common-rei`'s `ReiCompatibility`, because that annotation is loader-specific and cannot live in `awi/common-rei` (mirrors `ali/neoforge`). EMI would be annotation-discovered (`@EmiEntrypoint`) if re-enabled.
+Only JEI is enabled for NeoForge on this branch (`neoforge_jei_enabled=true`, `neoforge_rei_enabled`/`neoforge_emi_enabled=false`), so `runAwiNeoforgeJeiClient` is the only run task. JEI (`@JeiPlugin`) is discovered by annotation from the shadowed common module; REI needs `compatibility.ReiCompatibilityWrapper`, a `@REIPluginClient`-annotated subclass of `awi/common-rei`'s `ReiCompatibility`, because that annotation is loader-specific and cannot live in `awi/common-rei` (mirrors `ali/neoforge`). EMI would be annotation-discovered (`@EmiEntrypoint`) if re-enabled.
 
 ## Gametest
 

@@ -33,13 +33,12 @@ public class BaseTerrainNode extends ListNode {
     public BaseTerrainNode(IServerUtils utils, Set<BlockInfo> baseBlocks, Block defaultBlock, Fluid defaultFluid) {
         Set<Block> detectedBlocks = baseBlocks.stream().map(BlockInfo::block).collect(Collectors.toSet());
 
-        // The surface rule never places the generator's default block/fluid, so the scan cannot observe them — add them
-        // explicitly, otherwise the bulk of the terrain would be missing from the list.
+        // The scan skips the default block and fluid, without them the bulk of the terrain would be missing.
         if (!defaultBlock.defaultBlockState().isAir() && !detectedBlocks.contains(defaultBlock)) {
             addChildren(new BlockNode(utils, defaultBlock, keyOnly(Lang.BaseTerrain.DEFAULT_BLOCK).build()));
         }
 
-        if (!defaultFluid.isSame(Fluids.EMPTY)) {
+        if (defaultFluid != Fluids.EMPTY) {
             Block fluidBlock = defaultFluid.defaultFluidState().createLegacyBlock().getBlock();
 
             if (!detectedBlocks.contains(fluidBlock)) {

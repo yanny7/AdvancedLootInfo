@@ -12,7 +12,6 @@ import net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecoratorTy
 import net.minecraft.world.level.levelgen.feature.trunkplacers.TrunkPlacerType;
 import net.minecraft.world.level.levelgen.heightproviders.HeightProviderType;
 import net.minecraft.world.level.levelgen.structure.templatesystem.PosRuleTestType;
-import net.minecraft.world.level.levelgen.structure.templatesystem.RuleTestType;
 import net.minecraft.world.level.levelgen.structure.templatesystem.rule.blockentity.RuleBlockEntityModifierType;
 import net.minecraft.world.level.material.Fluid;
 import org.jetbrains.annotations.NotNull;
@@ -28,11 +27,6 @@ public class RegistriesTooltipUtils {
     @NotNull
     public static TooltipBuilder getFluidTooltip(IServerUtils utils, Fluid fluid) {
         return getBuiltInRegistryTooltip(utils, BuiltInRegistries.FLUID, fluid, utils.getConfiguration().showInGameNames);
-    }
-
-    @NotNull
-    public static TooltipBuilder getRuleTestTypeTooltip(IServerUtils utils, RuleTestType<?> type) {
-        return getBuiltInRegistryTooltip(utils, BuiltInRegistries.RULE_TEST, type, utils.getConfiguration().showInGameNames);
     }
 
     @NotNull

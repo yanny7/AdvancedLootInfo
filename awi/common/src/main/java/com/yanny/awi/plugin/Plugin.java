@@ -11,6 +11,7 @@ import com.yanny.awi.plugin.common.nodes.*;
 import com.yanny.awi.plugin.server.*;
 import com.yanny.awi.plugin.server.summary.HeightConverterUtils;
 import com.yanny.awi.plugin.server.summary.PlacementPropagatorUtils;
+import net.minecraft.advancements.predicates.StatePropertiesPredicate;
 import net.minecraft.util.random.Weighted;
 import net.minecraft.util.random.WeightedList;
 import net.minecraft.util.valueproviders.*;
@@ -116,10 +117,12 @@ public class Plugin implements IPlugin {
         registry.registerValueTooltip(PosRuleTest.class, ValueTooltipUtils::getPosRuleTestTooltip);
         registry.registerValueTooltip(RuleBlockEntityModifier.class, ValueTooltipUtils::getRuleBlockEntityModifierTooltip);
         registry.registerValueTooltip(TemplateFeature.TemplateEntry.class, ValueTooltipUtils::getTemplateEntryTooltip);
+        registry.registerValueTooltip(SpeleothemClusterFeature.PlacementOptions.class, ValueTooltipUtils::getSpeleothemPlacementOptionsTooltip);
+        registry.registerValueTooltip(StatePropertiesPredicate.class, ValueTooltipUtils::getStatePropertiesPredicateTooltip);
+        registry.registerValueTooltip(StatePropertiesPredicate.PropertyMatcher.class, ValueTooltipUtils::getPropertyMatcherTooltip);
 
         registry.registerValueTooltip(Block.class, RegistriesTooltipUtils::getBlockTooltip);
         registry.registerValueTooltip(Fluid.class, RegistriesTooltipUtils::getFluidTooltip);
-        registry.registerValueTooltip(RuleTestType.class, RegistriesTooltipUtils::getRuleTestTypeTooltip);
         registry.registerValueTooltip(HeightProviderType.class, RegistriesTooltipUtils::getHeightProviderTooltip);
         registry.registerValueTooltip(BlockPredicateType.class, RegistriesTooltipUtils::getBlockPredicateTooltip);
         registry.registerValueTooltip(TreeDecoratorType.class, RegistriesTooltipUtils::getTreeDecoratorTooltip);
@@ -139,6 +142,7 @@ public class Plugin implements IPlugin {
         registry.registerFeatureTooltip(ChorusPlantFeature.CODEC, FeatureTooltipUtils::getChorusPlantTooltip);
         registry.registerFeatureTooltip(CoralClawFeature.CODEC, FeatureTooltipUtils::getCoralClawTooltip);
         registry.registerFeatureTooltip(CoralTreeFeature.CODEC, FeatureTooltipUtils::getCoralTreeTooltip);
+        registry.registerFeatureTooltip(CrevasseFeature.CODEC, FeatureTooltipUtils::getCrevasseTooltip);
         registry.registerFeatureTooltip(DeltaFeature.CODEC, FeatureTooltipUtils::getDeltaTooltip);
         registry.registerFeatureTooltip(DiskFeature.CODEC, FeatureTooltipUtils::getDiskTooltip);
         registry.registerFeatureTooltip(EndGatewayFeature.CODEC, FeatureTooltipUtils::getEndGatewayTooltip);
@@ -156,7 +160,7 @@ public class Plugin implements IPlugin {
         registry.registerFeatureTooltip(HugeRedMushroomFeature.CODEC, FeatureTooltipUtils::getHugeRedMushroomTooltip);
         registry.registerFeatureTooltip(IcebergFeature.CODEC, FeatureTooltipUtils::getIcebergTooltip);
         registry.registerFeatureTooltip(LakeFeature.CODEC, FeatureTooltipUtils::getLakeTooltip);
-        registry.registerFeatureTooltip(LargeDripstoneFeature.CODEC, FeatureTooltipUtils::getLargeDripstoneTooltip);
+        registry.registerFeatureTooltip(LargeSpeleothemFeature.CODEC, FeatureTooltipUtils::getLargeSpeleothemTooltip);
         registry.registerFeatureTooltip(MonsterRoomFeature.CODEC, FeatureTooltipUtils::getMonsterRoomTooltip);
         registry.registerFeatureTooltip(MultifaceGrowthFeature.CODEC, FeatureTooltipUtils::getMultifaceGrowthTooltip);
         registry.registerFeatureTooltip(ReplaceBlobsFeature.CODEC, FeatureTooltipUtils::getNetherrackReplaceBlobsTooltip);
@@ -223,6 +227,7 @@ public class Plugin implements IPlugin {
         registry.registerBlockPredicateTooltip(MatchingBiomesPredicate.class, BlockPredicateTooltipUtils::getMatchingBiomesPredicateTooltip);
         registry.registerBlockPredicateTooltip(HeightRangePredicate.class, BlockPredicateTooltipUtils::getHeightRangePredicateTooltip);
         registry.registerBlockPredicateTooltip(VolumeMatchPredicate.class, BlockPredicateTooltipUtils::getVolumeMatchPredicateTooltip);
+        registry.registerBlockPredicateTooltip(BelowHeightmapPredicate.class, BlockPredicateTooltipUtils::getBelowHeightmapPredicateTooltip);
 
         registry.registerPlacementModifierTooltip(BiomeFilter.class, PlacementModifierTooltipUtils::getBiomeFilterTooltip);
         registry.registerPlacementModifierTooltip(BlockPredicateFilter.class, PlacementModifierTooltipUtils::getBlockPredicateFilterTooltip);
@@ -271,6 +276,7 @@ public class Plugin implements IPlugin {
         registry.registerFeatureBlockCollector(ChorusPlantFeature.CODEC, FeatureCollectorUtils::collectSubFeatures);
         registry.registerFeatureBlockCollector(CoralClawFeature.CODEC, FeatureCollectorUtils::collectCoralClaw);
         registry.registerFeatureBlockCollector(CoralTreeFeature.CODEC, FeatureCollectorUtils::collectCoralTree);
+        registry.registerFeatureBlockCollector(CrevasseFeature.CODEC, FeatureCollectorUtils::collectCrevasse);
         registry.registerFeatureBlockCollector(DeltaFeature.CODEC, FeatureCollectorUtils::collectDelta);
         registry.registerFeatureBlockCollector(DiskFeature.CODEC, FeatureCollectorUtils::collectDisk);
         registry.registerFeatureBlockCollector(EndGatewayFeature.CODEC, FeatureCollectorUtils::collectSubFeatures);
@@ -288,7 +294,7 @@ public class Plugin implements IPlugin {
         registry.registerFeatureBlockCollector(HugeRedMushroomFeature.CODEC, FeatureCollectorUtils::collectHugeRedMushroom);
         registry.registerFeatureBlockCollector(IcebergFeature.CODEC, FeatureCollectorUtils::collectIceberg);
         registry.registerFeatureBlockCollector(LakeFeature.CODEC, FeatureCollectorUtils::collectLake);
-        registry.registerFeatureBlockCollector(LargeDripstoneFeature.CODEC, FeatureCollectorUtils::collectSubFeatures);
+        registry.registerFeatureBlockCollector(LargeSpeleothemFeature.CODEC, FeatureCollectorUtils::collectLargeSpeleothem);
         registry.registerFeatureBlockCollector(MonsterRoomFeature.CODEC, FeatureCollectorUtils::collectSubFeatures);
         registry.registerFeatureBlockCollector(MultifaceGrowthFeature.CODEC, FeatureCollectorUtils::collectMultifaceGrowth);
         registry.registerFeatureBlockCollector(ReplaceBlobsFeature.CODEC, FeatureCollectorUtils::collectNetherrackReplaceBlobs);

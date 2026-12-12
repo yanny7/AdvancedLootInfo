@@ -14,6 +14,7 @@ import com.yanny.awi.plugin.server.summary.PlacementContribution;
 import com.yanny.awi.plugin.server.summary.PlacementSummary;
 import com.yanny.awi.plugin.server.summary.PlacementSummaryUtils;
 import net.minecraft.core.BlockPos;
+import net.minecraft.util.InclusiveRange;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.random.WeightedList;
 import net.minecraft.util.valueproviders.*;
@@ -34,7 +35,7 @@ import static com.yanny.awi.test.TooltipTestSuite.UTILS;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class PlacementSummaryTest {
-    private static final ColumnContext CTX = new ColumnContext(-64, 384);
+    private static final ColumnContext CTX = new ColumnContext(-64, 384, 63);
 
     @Test
     public void testIntProviderConverters() {
@@ -280,6 +281,12 @@ public class PlacementSummaryTest {
 
         @NotNull
         @Override
+        public InclusiveRange<Integer> modifyXzDomain(InclusiveRange<Integer> inputDomain) {
+            return inputDomain;
+        }
+
+        @NotNull
+        @Override
         public MapCodec<? extends PlacementModifier> codec() {
             return CountPlacement.CODEC;
         }
@@ -297,6 +304,12 @@ public class PlacementSummaryTest {
         @Override
         public void modify(PlacementContext context, RandomSource random, BlockPos origin, Consumer<BlockPos> output) {
             output.accept(origin);
+        }
+
+        @NotNull
+        @Override
+        public InclusiveRange<Integer> modifyXzDomain(InclusiveRange<Integer> inputDomain) {
+            return inputDomain;
         }
 
         @NotNull

@@ -9,9 +9,11 @@ import com.yanny.alicompat.accessor.ClassAccessor;
 import com.yanny.alicompat.accessor.FieldAccessor;
 import com.yanny.alicompat.accessor.IConditionProbability;
 import net.minecraft.world.level.storage.loot.LootContext;
+import net.minecraft.world.level.storage.loot.ValidationContext;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 
 public record TestCondition(float chance) implements LootItemCondition {
     @NotNull
@@ -25,6 +27,16 @@ public record TestCondition(float chance) implements LootItemCondition {
         return false;
     }
 
+    @Nullable
+    @Override
+    public Boolean constantValue(ConstantConditionEvaluationContext context) {
+        return null;
+    }
+
+    @Override
+    public void validate(ValidationContext context) {
+    }
+
     public record Named(float chance) implements LootItemCondition {
         @NotNull
         @Override
@@ -35,6 +47,16 @@ public record TestCondition(float chance) implements LootItemCondition {
         @Override
         public boolean test(LootContext context) {
             return false;
+        }
+
+        @Nullable
+        @Override
+        public Boolean constantValue(ConstantConditionEvaluationContext context) {
+            return null;
+        }
+
+        @Override
+        public void validate(ValidationContext context) {
         }
     }
 
@@ -48,6 +70,16 @@ public record TestCondition(float chance) implements LootItemCondition {
         @Override
         public boolean test(LootContext context) {
             return false;
+        }
+
+        @Nullable
+        @Override
+        public Boolean constantValue(ConstantConditionEvaluationContext context) {
+            return null;
+        }
+
+        @Override
+        public void validate(ValidationContext context) {
         }
     }
 

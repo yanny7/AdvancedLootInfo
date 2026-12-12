@@ -1,5 +1,6 @@
 package com.yanny.awi.plugin.server;
 
+import com.yanny.aci.language.ITooltipKey;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.awi.api.IServerUtils;
 import com.yanny.awi.language.Lang;
@@ -57,11 +58,13 @@ public class HeightProviderTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getVerticalAnchorTooltip(IServerUtils utils, VerticalAnchor anchor) {
-        return switch (anchor) {
-            case VerticalAnchor.Absolute(int y) -> array((b) -> b.add(utils.getValueTooltip(utils, y).build(Lang.Value.ABSOLUTE_Y)));
-            case VerticalAnchor.AboveBottom(int offset) -> array((b) -> b.add(utils.getValueTooltip(utils, offset).build(Lang.Value.ABOVE_BOTTOM)));
-            case VerticalAnchor.BelowTop(int offset) -> array((b) -> b.add(utils.getValueTooltip(utils, offset).build(Lang.Value.BELOW_TOP)));
-            default -> array((b) -> b.add(utils.getValueTooltip(utils, anchor.toString())));
+        ITooltipKey key = switch (anchor.type()) {
+            case ABSOLUTE -> Lang.Value.ABSOLUTE_Y;
+            case ABOVE_BOTTOM -> Lang.Value.ABOVE_BOTTOM;
+            case BELOW_TOP -> Lang.Value.BELOW_TOP;
+            case RELATIVE_TO_SEA_LEVEL -> Lang.Value.RELATIVE_TO_SEA_LEVEL;
         };
+
+        return array((b) -> b.add(utils.getValueTooltip(utils, anchor.offset()).build(key)));
     }
 }

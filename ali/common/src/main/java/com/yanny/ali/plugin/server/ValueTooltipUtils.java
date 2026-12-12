@@ -17,6 +17,7 @@ import net.minecraft.core.GlobalPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.*;
 import net.minecraft.core.component.predicates.*;
+import net.minecraft.core.dispenser.DispenseBehaviorIds;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.resources.Identifier;
@@ -251,6 +252,7 @@ public class ValueTooltipUtils {
             b.add(utils.getValueTooltip(utils, predicate.legs()).build(Lang.Branch.LEGS));
             b.add(utils.getValueTooltip(utils, predicate.feet()).build(Lang.Branch.FEET));
             b.add(utils.getValueTooltip(utils, predicate.body()).build(Lang.Branch.BODY));
+            b.add(utils.getValueTooltip(utils, predicate.saddle()).build(Lang.Branch.SADDLE));
             b.add(utils.getValueTooltip(utils, predicate.mainhand()).build(Lang.Branch.MAINHAND));
             b.add(utils.getValueTooltip(utils, predicate.offhand()).build(Lang.Branch.OFFHAND));
         });
@@ -574,7 +576,7 @@ public class ValueTooltipUtils {
     public static TooltipBuilder getDataComponentMapTooltip(IServerUtils utils, DataComponentMap map) {
         if (!map.isEmpty()) {
             return TooltipBuilder.array((b) -> map.stream()
-                    .filter((typedDataComponent) -> !Objects.equals(DataComponents.COMMON_ITEM_COMPONENTS.get(typedDataComponent.type()), typedDataComponent.value()))
+                    .filter((typedDataComponent) -> !isDefaultComponent(typedDataComponent))
                     .sorted(Comparator.comparing((v) -> Objects.requireNonNull(BuiltInRegistries.DATA_COMPONENT_TYPE.getKey(v.type())).toString()))
                     .forEach((action) -> {
                         TooltipBuilder t = utils.getValueTooltip(utils, action.type());
@@ -586,6 +588,14 @@ public class ValueTooltipUtils {
         }
 
         return TooltipBuilder.empty();
+    }
+
+    private static boolean isDefaultComponent(TypedDataComponent<?> component) {
+        if (component.value() instanceof Holder<?> holder && holder.unwrapKey().filter(DispenseBehaviorIds.DEFAULT::equals).isPresent()) {
+            return true;
+        }
+
+        return Objects.equals(DataComponents.COMMON_ITEM_COMPONENTS.get(component.type()), component.value());
     }
 
     @NotNull

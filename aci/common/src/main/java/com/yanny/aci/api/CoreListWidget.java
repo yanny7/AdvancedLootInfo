@@ -1,11 +1,10 @@
 package com.yanny.aci.api;
 
 import com.mojang.math.Divisor;
-import it.unimi.dsi.fastutil.ints.IntIterator;
 import com.yanny.aci.tooltip.TooltipLine;
+import it.unimi.dsi.fastutil.ints.IntIterator;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.network.chat.Component;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
@@ -106,7 +105,7 @@ public abstract class CoreListWidget<
 
         if (height > 0) {
             // The trunk region is vertically uniform, so a single stretched blit is pixel-identical to tiling it.
-            guiGraphics.blit(RenderPipelines.GUI_TEXTURED, getTexture(), bounds.getX() + groupWidgetWidth / 2, top, 0, 0, 2, height, 2, 1, 256, 256);
+            guiGraphics.blit(GuiPipeline.TEXTURED, getTexture(), bounds.getX() + groupWidgetWidth / 2, top, 0, 0, 2, height, 2, 1, 256, 256);
         }
 
         lastDirection = null;
@@ -139,7 +138,7 @@ public abstract class CoreListWidget<
     }
 
     public static void blit(GuiGraphicsExtractor guiGraphics, Identifier pAtlasLocation, int pX, int pY, int pWidth, int pHeight, float pUOffset, float pVOffset, int pUWidth, int pVHeight) {
-        guiGraphics.blit(RenderPipelines.GUI_TEXTURED, pAtlasLocation, pX, pY, pUOffset, pVOffset, pWidth, pHeight, pUWidth, pVHeight, 256, 256);
+        guiGraphics.blit(GuiPipeline.TEXTURED, pAtlasLocation, pX, pY, pUOffset, pVOffset, pWidth, pHeight, pUWidth, pVHeight, 256, 256);
     }
 
     public static void blit(GuiGraphicsExtractor guiGraphics, Identifier pAtlasLocation, int pX, int pY, float pUOffset, float pVOffset, int pWidth, int pHeight) {

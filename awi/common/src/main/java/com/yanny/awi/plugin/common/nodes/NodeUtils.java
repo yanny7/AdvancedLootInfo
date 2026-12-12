@@ -5,25 +5,27 @@ import com.yanny.aci.api.NumberInterval;
 import com.yanny.awi.Utils;
 import com.yanny.awi.api.BlockInfo;
 import com.yanny.awi.api.ISurfaceRuleHandler;
-import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.LevelHeightAccessor;
 import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.biome.BiomeResolver;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator;
 import net.minecraft.world.level.levelgen.NoiseGeneratorSettings;
 import net.minecraft.world.level.levelgen.RandomState;
-import net.minecraft.world.level.levelgen.WorldGenerationContext;
 import net.minecraft.world.level.levelgen.densityfunction.DensitySamplerSet;
 import net.minecraft.world.level.levelgen.densityfunction.DensityVolume;
 import net.minecraft.world.level.levelgen.densityfunction.SamplerContext;
 import net.minecraft.world.level.levelgen.material.MaterialRuleContext;
 import net.minecraft.world.level.levelgen.material.MaterialSystem;
+import net.minecraft.world.level.levelgen.material.rule.BlockRule;
 import net.minecraft.world.level.levelgen.material.rule.MaterialRule;
 import net.minecraft.world.level.levelgen.material.rule.RuleEvaluator;
+import net.minecraft.world.level.levelgen.material.rule.SequenceRule;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
@@ -97,6 +99,16 @@ public class NodeUtils {
         public static final ScanOptions DEFAULT = new ScanOptions(ScanSettings.DEFAULT, false);
     }
 
+    @NotNull
+    public static BlockState getDefaultBlock(MaterialRule rule) {
+        return switch (rule) {
+            case MaterialRule.HolderHolder(Holder<MaterialRule> holder) -> getDefaultBlock(holder.value());
+            case SequenceRule(List<MaterialRule> sequence) when !sequence.isEmpty() -> getDefaultBlock(sequence.getLast());
+            case BlockRule(BlockState resultState) -> resultState;
+            default -> Blocks.AIR.defaultBlockState();
+        };
+    }
+
     public static class DimensionContext {
         private final HolderLookup.Provider codecLookup;
         private final MaterialRule masterMaterialRule;
@@ -143,20 +155,19 @@ public class NodeUtils {
             this.minBuildHeight = heightAccessor.getMinY();
             this.maxBuildHeight = heightAccessor.getMaxY();
             this.seaLevel = noiseGenerator.getSeaLevel();
-            this.defaultBlock = settings.defaultBlock();
+            this.defaultBlock = getDefaultBlock(masterMaterialRule);
             this.defaultFluid = settings.defaultFluid();
 
-            WorldGenerationContext genContext = new WorldGenerationContext(noiseGenerator, heightAccessor);
             DensityVolume volume = new DensityVolume(1, 1, 1, 0, 0, 0);
             DensitySamplerSet samplers = randomState.samplersWithContext(SamplerContext.EMPTY_UNCACHED);
 
             this.context = new MaterialRuleContext(
-                    randomState.surfaceSystem(), randomState, volume, samplers,
-                    biomeWrapper, genContext, null
+                    randomState.materialSystem(), randomState, volume, samplers,
+                    biomeWrapper, null
             );
             this.freshContext = () -> new MaterialRuleContext(
-                    new MaterialSystem(randomState, settings.defaultBlock(), settings.seaLevel(), settings.noiseRouter().chunkSurfaceLevel(), randomState.random),
-                    randomState, volume, samplers, biomeWrapper, genContext, null
+                    new MaterialSystem(randomState, settings.seaLevel(), settings.noiseRouter().chunkSurfaceLevel(), randomState.random),
+                    randomState, volume, samplers, biomeWrapper, null
             );
             this.compiledRule = this.masterMaterialRule.compile(this.context);
         }
@@ -206,11 +217,11 @@ public class NodeUtils {
             return handlers;
         }
 
-        private static class BiomeHolderWrapper implements Function<BlockPos, Holder<Biome>> {
+        private static class BiomeHolderWrapper implements BiomeResolver {
             public Holder<Biome> currentBiome;
 
             @Override
-            public Holder<Biome> apply(BlockPos blockPos) {
+            public Holder<Biome> getBiome(int x, int y, int z) {
                 return currentBiome;
             }
         }

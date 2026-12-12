@@ -379,6 +379,7 @@ public class Plugin implements IPlugin {
         registry.registerDataComponentTypeTooltip(DataComponents.POT_DECORATIONS, DataComponentTooltipUtils::getPotDecorationsTooltip);
         registry.registerDataComponentTypeTooltip(DataComponents.PROVIDES_POTTERY_PATTERN, DataComponentTooltipUtils::getHolderTooltip);
         registry.registerDataComponentTypeTooltip(DataComponents.BLOCK_TRANSFORMER, DataComponentTooltipUtils::getHolderTooltip);
+        registry.registerDataComponentTypeTooltip(DataComponents.DISPENSE_BEHAVIOR, DataComponentTooltipUtils::getDispenseBehaviorTooltip);
         registry.registerDataComponentTypeTooltip(DataComponents.COOKING_FUEL, DataComponentTooltipUtils::getCookingFuelTooltip);
         registry.registerDataComponentTypeTooltip(DataComponents.BREWING_FUEL, DataComponentTooltipUtils::getBrewingFuelTooltip);
         registry.registerDataComponentTypeTooltip(DataComponents.COMPOSTABLE, DataComponentTooltipUtils::getCompostableTooltip);

@@ -5,6 +5,7 @@ import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.language.Lang;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
+import net.minecraft.core.dispenser.DispenseBehavior;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
@@ -108,6 +109,7 @@ public class DataComponentTooltipUtils {
     @NotNull
     public static TooltipBuilder getTooltipDisplayTooltip(IServerUtils utils, TooltipDisplay value) {
         return TooltipBuilder.array((b) -> {
+            b.add(utils.getValueTooltip(utils, value.splitLines()).build(Lang.Value.SPLIT_LINES));
             b.add(utils.getValueTooltip(utils, value.hideTooltip()).build(Lang.Value.HIDE_TOOLTIP));
             b.add(utils.getValueTooltip(utils, value.hiddenComponents()).build(Lang.Branch.HIDDEN_COMPONENTS));
         });
@@ -487,6 +489,14 @@ public class DataComponentTooltipUtils {
     @NotNull
     public static TooltipBuilder getHolderTooltip(IServerUtils utils, Holder<?> value) {
         return utils.getValueTooltip(utils, value).key(Lang.Value.VALUE);
+    }
+
+    @NotNull
+    public static TooltipBuilder getDispenseBehaviorTooltip(IServerUtils utils, Holder<List<DispenseBehavior>> value) {
+        return value.unwrapKey()
+                .map((key) -> utils.getValueTooltip(utils, key).key(Lang.Value.VALUE))
+                .orElseGet(() -> TooltipBuilder.array((b) ->
+                        value.value().forEach((behavior) -> b.add(RegistriesTooltipUtils.getDispenseBehaviorTypeTooltip(utils, behavior).build()))).key(Lang.Branch.VALUES));
     }
 
     @Unmodifiable

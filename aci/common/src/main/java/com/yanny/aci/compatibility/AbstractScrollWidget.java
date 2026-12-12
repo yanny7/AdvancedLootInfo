@@ -10,6 +10,7 @@ import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.joml.Matrix3x2fStack;
+import org.lwjgl.sdl.SDLMouse;
 
 public abstract class AbstractScrollWidget {
     protected static final int SCROLLBAR_PADDING = 2;
@@ -161,7 +162,7 @@ public abstract class AbstractScrollWidget {
     /** Whether the raw (unscrolled) mouse is over the content viewport rather than over one of the scrollbars. */
     public boolean isMouseOverContent(double mouseX, double mouseY) {
         // A held drag keeps firing after the cursor leaves the bar, and the widget it lands on must not claim the mouse.
-        if ((dragOriginX >= 0 || dragOriginY >= 0) && Minecraft.getInstance().mouseHandler.isLeftPressed()) {
+        if ((dragOriginX >= 0 || dragOriginY >= 0) && (SDLMouse.SDL_GetMouseState(null, null) & SDLMouse.SDL_BUTTON_LMASK) != 0) {
             return false;
         }
 
@@ -251,14 +252,14 @@ public abstract class AbstractScrollWidget {
         int minY = verticalScrollRect.y();
         int maxY = verticalScrollRect.y() + verticalScrollRect.height() - markerArea.height();
 
-        scrollOffsetY = Mth.clamp((float) ((topY - minY) / (float) (maxY - minY)), 0.0F, 1.0F);
+        scrollOffsetY = Math.clamp((float) ((topY - minY) / (float) (maxY - minY)), 0.0F, 1.0F);
     }
 
     private void moveHorizontalScrollbarTo(Rect markerArea, double leftX) {
         int minX = horizontalScrollRect.x();
         int maxX = horizontalScrollRect.x() + horizontalScrollRect.width() - markerArea.width();
 
-        scrollOffsetX = Mth.clamp((float) ((leftX - minX) / (float) (maxX - minX)), 0.0F, 1.0F);
+        scrollOffsetX = Math.clamp((float) ((leftX - minX) / (float) (maxX - minX)), 0.0F, 1.0F);
     }
 
     private void drawContents(GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY) {
@@ -292,7 +293,7 @@ public abstract class AbstractScrollWidget {
             return 0.0F;
         }
 
-        return Mth.clamp(scrollOffset - (float) (scrollDelta * SCROLL_RATE / hiddenAmount), 0.0F, 1.0F);
+        return Math.clamp(scrollOffset - (float) (scrollDelta * SCROLL_RATE / hiddenAmount), 0.0F, 1.0F);
     }
 
     public static int getScrollbarExtraWidth() {

@@ -11,7 +11,10 @@ import static com.yanny.aci.tooltip.TooltipBuilder.array;
 public class TrunkPlacerTooltipUtils {
     @NotNull
     public static TooltipBuilder getStraightTrunkPlacerTooltip(IServerUtils utils, StraightTrunkPlacer placer) {
-        return array((b) -> addBaseTrunkPlacerTooltip(utils, b, placer), Lang.TrunkPlacer.STRAIGHT_TRUNK);
+        return array((b) -> {
+            addBaseTrunkPlacerTooltip(utils, b, placer);
+            b.add(utils.getValueTooltip(utils, placer.trunkWidth).build(Lang.Branch.TRUNK_WIDTH));
+        }, Lang.TrunkPlacer.STRAIGHT_TRUNK);
     }
 
     @NotNull

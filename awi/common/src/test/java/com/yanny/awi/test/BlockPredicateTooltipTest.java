@@ -1,12 +1,16 @@
 package com.yanny.awi.test;
 
 import com.yanny.awi.plugin.server.BlockPredicateTooltipUtils;
+import net.minecraft.advancements.predicates.StatePropertiesPredicate;
 import net.minecraft.core.Direction;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.Vec3i;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.levelgen.blockpredicates.*;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.levelgen.VerticalAnchor;
@@ -46,6 +50,24 @@ public class BlockPredicateTooltipTest {
                 "  -> Fluids:",
                 "    -> minecraft:water",
                 "    -> minecraft:lava"
+        ));
+        assertTooltip(BlockPredicateTooltipUtils.getMatchingFluidsPredicateTooltip(UTILS, new MatchingFluidsPredicate(
+                Vec3i.ZERO,
+                HolderSet.direct(Fluids.WATER.builtInRegistryHolder()),
+                StatePropertiesPredicate.Builder.properties().hasProperty(BlockStateProperties.LEVEL_FLOWING, 8).build()
+        )).build(), List.of(
+                "Matching Fluids:",
+                "  -> Fluid: minecraft:water",
+                "  -> Properties:",
+                "    -> level: 8"
+        ));
+    }
+
+    @Test
+    public void testBelowHeightmapPredicateTooltip() {
+        assertTooltip(BlockPredicateTooltipUtils.getBelowHeightmapPredicateTooltip(UTILS, new BelowHeightmapPredicate(Heightmap.Types.OCEAN_FLOOR_WG)).build(), List.of(
+                "Below Heightmap:",
+                "  -> Heightmap: Solid Ground, Ignores Water"
         ));
     }
 

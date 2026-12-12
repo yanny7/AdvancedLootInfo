@@ -47,7 +47,7 @@ awi:biome minecraft:basalt_deltas
     awi:block minecraft:bedrock
       | Absolute Y: 0 to 4, 123 to 127
     awi:block minecraft:blackstone
-      | Depth Below Surface: 0 to 4
+      | Depth Below Surface: 0 to 5
     awi:block minecraft:gravel
       | Depth Below Surface: 0 to 4
       | At Y: 26 to 33
@@ -112,7 +112,7 @@ awi:biome minecraft:basalt_deltas
       |                             -> Min:
       |                               -> Above Bottom: 0
       |                             -> Max:
-      |                               -> 0 relative to sea level
+      |                               -> Relative To Sea Level: 0
       |                 -> Cannot Place On:
       |                   -> Tag: minecraft:cannot_place_basalt_pillar_on
       |                 -> Cluster Reach:
@@ -149,7 +149,7 @@ awi:biome minecraft:basalt_deltas
       |                             -> Min:
       |                               -> Above Bottom: 0
       |                             -> Max:
-      |                               -> 0 relative to sea level
+      |                               -> Relative To Sea Level: 0
       |                 -> Cannot Place On:
       |                   -> Tag: minecraft:cannot_place_basalt_pillar_on
       |                 -> Cluster Reach:
@@ -201,7 +201,7 @@ awi:biome minecraft:basalt_deltas
       |                             -> Min:
       |                               -> Above Bottom: 0
       |                             -> Max:
-      |                               -> 0 relative to sea level
+      |                               -> Relative To Sea Level: 0
       |                 -> Cannot Place On:
       |                   -> Tag: minecraft:cannot_place_basalt_pillar_on
       |                 -> Cluster Reach:
@@ -238,7 +238,7 @@ awi:biome minecraft:basalt_deltas
       |                             -> Min:
       |                               -> Above Bottom: 0
       |                             -> Max:
-      |                               -> 0 relative to sea level
+      |                               -> Relative To Sea Level: 0
       |                 -> Cannot Place On:
       |                   -> Tag: minecraft:cannot_place_basalt_pillar_on
       |                 -> Cluster Reach:
@@ -309,7 +309,8 @@ awi:biome minecraft:basalt_deltas
       |     -> State:
       |       -> Fluid: minecraft:lava
       |       -> Properties:
-      |         -> falling: true
+      |         -> level: 8
+      |         -> source: true
       |     -> Requires Block Below: True
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -615,7 +616,8 @@ awi:biome minecraft:basalt_deltas
       |     -> State:
       |       -> Fluid: minecraft:lava
       |       -> Properties:
-      |         -> falling: true
+      |         -> level: 8
+      |         -> source: true
       |     -> Requires Block Below: False
       |     -> Rock Count: 5
       |     -> Hole Count: 0

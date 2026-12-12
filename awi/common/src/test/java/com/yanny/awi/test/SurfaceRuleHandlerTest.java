@@ -82,7 +82,7 @@ public class SurfaceRuleHandlerTest {
 
     private static Set<BlockInfo> scan(Map<Identifier, Function<ISurfaceRuleHandler.Context, ISurfaceRuleHandler>> factories) {
         NoiseBasedChunkGenerator generator = (NoiseBasedChunkGenerator) BaseLayoutTestUtils.levelStems().getValueOrThrow(LevelStem.OVERWORLD).generator();
-        RandomState randomState = RandomState.create(BaseLayoutTestUtils.registryAccess().lookupOrThrow(Registries.NOISE), SEED,
+        RandomState randomState = RandomState.createForTesting(BaseLayoutTestUtils.registryAccess().lookupOrThrow(Registries.NOISE), SEED,
                 generator.generatorSettings().value());
         NodeUtils.DimensionContext context = new NodeUtils.DimensionContext(BaseLayoutTestUtils.lookup(), generator, randomState, factories);
         Holder<Biome> biome = BaseLayoutTestUtils.lookup().lookupOrThrow(Registries.BIOME).getOrThrow(Biomes.BADLANDS);

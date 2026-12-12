@@ -1,7 +1,5 @@
 package com.yanny.ali.plugin.client;
 
-import com.mojang.blaze3d.vertex.VertexConsumer;
-import com.mojang.math.Divisor;
 import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.RelativeRect;
 import com.yanny.aci.api.WidgetDirection;
@@ -13,12 +11,8 @@ import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.plugin.client.widget.TextureWidget;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-import net.minecraft.util.Mth;
 import org.jetbrains.annotations.NotNull;
-import org.joml.Matrix4f;
 
 import java.util.List;
 

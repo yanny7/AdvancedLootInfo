@@ -73,6 +73,9 @@ public class FeatureInstances {
         features.put("chorus_plant", new ChorusPlantFeature());
         features.put("coral_claw", new CoralClawFeature(PLACED_FEATURE));
         features.put("coral_tree", new CoralTreeFeature(PLACED_FEATURE));
+        features.put("crevasse", new CrevasseFeature(
+                4, 12, 6, 16, 8, 2.5f, 0.5f, 0.25f, UniformInt.of(3, 6), ConstantInt.of(2),
+                BlockStateProvider.holderOf(Blocks.SNOW_BLOCK), BlockStateProvider.holderOf(Blocks.PACKED_ICE), BlockPredicate.replaceable(), BlockPredicate.solid()));
         features.put("delta_feature", new DeltaFeature(
                 Blocks.LAVA.defaultBlockState(), Blocks.MAGMA_BLOCK.defaultBlockState(), ConstantInt.of(4), UniformInt.of(1, 2)));
         features.put("disk", new DiskFeature(
@@ -123,8 +126,8 @@ public class FeatureInstances {
         features.put("lake", new LakeFeature(
                 BlockStateProvider.holderOf(Blocks.WATER), BlockStateProvider.holderOf(Blocks.STONE),
                 BlockPredicate.solid(), BlockPredicate.solid(), BlockPredicate.solid()));
-        features.put("large_dripstone", new LargeDripstoneFeature(
-                WOOL, 30, ConstantInt.of(2), ConstantFloat.of(0.4f), 0.2f,
+        features.put("large_speleothem", new LargeSpeleothemFeature(
+                Blocks.DRIPSTONE_BLOCK.defaultBlockState(), WOOL, 30, ConstantInt.of(2), ConstantFloat.of(0.4f), 0.2f,
                 ConstantFloat.of(0.1f), ConstantFloat.of(0.2f), ConstantFloat.of(0.3f), 3, 0.4f));
         features.put("monster_room", new MonsterRoomFeature());
         features.put("multiface_growth", new MultifaceGrowthFeature(
@@ -163,7 +166,9 @@ public class FeatureInstances {
         features.put("speleothem_cluster", new SpeleothemClusterFeature(
                 Blocks.DRIPSTONE_BLOCK.defaultBlockState(), Blocks.POINTED_DRIPSTONE.defaultBlockState(), WOOL,
                 12, UniformInt.of(3, 6), UniformInt.of(2, 8), 1, 3, ConstantInt.of(1),
-                ConstantFloat.of(0.4f), ConstantFloat.of(0.3f), 0.1f, 4, 5));
+                ConstantFloat.of(0.4f), ConstantFloat.of(0.3f), 0.1f, 4, 5,
+                new SpeleothemClusterFeature.PlacementOptions(
+                        SpeleothemClusterFeature.PlacementMode.CEILING_ONLY, SpeleothemUtils.BaseBlockTransformer.SET_ATTACHED, true)));
         features.put("spike", new SpikeFeature(
                 Blocks.OBSIDIAN.defaultBlockState(), BlockPredicate.solid(), BlockPredicate.solid()));
         features.put("spring_feature", new SpringFeature(

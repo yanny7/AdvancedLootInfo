@@ -5,6 +5,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.awi.api.IServerUtils;
 import com.yanny.awi.language.Lang;
+import net.minecraft.advancements.predicates.StatePropertiesPredicate;
 import net.minecraft.util.random.Weighted;
 import net.minecraft.util.random.WeightedList;
 import net.minecraft.util.valueproviders.FloatProvider;
@@ -18,6 +19,7 @@ import net.minecraft.world.level.levelgen.feature.BlockColumnFeature;
 import net.minecraft.world.level.levelgen.feature.BlockReplacement;
 import net.minecraft.world.level.levelgen.feature.EndSpikeFeature;
 import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.feature.SpeleothemClusterFeature;
 import net.minecraft.world.level.levelgen.feature.TemplateFeature;
 import net.minecraft.world.level.levelgen.feature.WeightedPlacedFeature;
 import net.minecraft.world.level.levelgen.feature.featuresize.FeatureSize;
@@ -39,6 +41,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public class ValueTooltipUtils {
     @NotNull
@@ -300,5 +303,45 @@ public class ValueTooltipUtils {
             b.add(utils.getValueTooltip(utils, value.template()).build(Lang.Value.TEMPLATE));
             b.add(utils.getValueTooltip(utils, value.rotations()).build(Lang.Branch.ROTATIONS));
         });
+    }
+
+    @NotNull
+    public static TooltipBuilder getSpeleothemPlacementOptionsTooltip(IServerUtils utils, SpeleothemClusterFeature.PlacementOptions value) {
+        return TooltipBuilder.array((b) -> {
+            b.add(utils.getValueTooltip(utils, value.placementMode()).build(Lang.Value.PLACEMENT_MODE));
+            b.add(utils.getValueTooltip(utils, value.baseBlockTransformer()).build(Lang.Value.BASE_BLOCK_TRANSFORMER));
+            b.add(utils.getValueTooltip(utils, value.allowWaterPlacement()).build(Lang.Value.ALLOW_WATER_PLACEMENT));
+        });
+    }
+
+    @NotNull
+    public static TooltipBuilder getStatePropertiesPredicateTooltip(IServerUtils utils, StatePropertiesPredicate value) {
+        return utils.getValueTooltip(utils, value.properties());
+    }
+
+    @NotNull
+    public static TooltipBuilder getPropertyMatcherTooltip(IServerUtils ignoredUtils, StatePropertiesPredicate.PropertyMatcher propertyMatcher) {
+        String name = propertyMatcher.name();
+
+        if (propertyMatcher.valueMatcher() instanceof StatePropertiesPredicate.ExactMatcher(String value)) {
+            return TooltipBuilder.keyValue(name, value);
+        }
+        if (propertyMatcher.valueMatcher() instanceof StatePropertiesPredicate.RangedMatcher(Optional<String> minValue, Optional<String> maxValue)) {
+            if (minValue.isPresent()) {
+                if (maxValue.isPresent()) {
+                    return TooltipBuilder.value(name, minValue.get(), maxValue.get()).key(Lang.Value.RANGED_BOTH);
+                } else {
+                    return TooltipBuilder.value(name, minValue.get()).key(Lang.Value.RANGED_GTE);
+                }
+            } else {
+                if (maxValue.isPresent()) {
+                    return TooltipBuilder.value(name, maxValue.get()).key(Lang.Value.RANGED_LTE);
+                } else {
+                    return TooltipBuilder.value(name).key(Lang.Value.RANGED_ANY);
+                }
+            }
+        }
+
+        return TooltipBuilder.empty();
     }
 }

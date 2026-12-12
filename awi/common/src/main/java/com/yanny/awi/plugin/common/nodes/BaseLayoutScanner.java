@@ -10,10 +10,12 @@ import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.level.LevelHeightAccessor;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.dimension.LevelStem;
 import net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator;
 import net.minecraft.world.level.levelgen.NoiseGeneratorSettings;
+import net.minecraft.world.level.levelgen.NoiseSettings;
 import net.minecraft.world.level.levelgen.RandomState;
 import net.minecraft.world.level.levelgen.material.rule.MaterialRule;
 import org.jetbrains.annotations.NotNull;
@@ -246,10 +248,12 @@ public class BaseLayoutScanner {
         NodeUtils.DimensionContext get(Task task, RegistryAccess registryAccess, HolderLookup.Provider codecLookup, long seed,
                                        Map<Identifier, Function<ISurfaceRuleHandler.Context, ISurfaceRuleHandler>> handlerFactories) {
             if (context == null || !task.dimension().equals(dimension)) {
-                RandomState randomState = RandomState.create(
+                NoiseSettings noiseSettings = task.generator().generatorSettings().value().noiseSettings();
+                RandomState randomState = RandomState.createForGenerator(
                         registryAccess.lookupOrThrow(Registries.NOISE),
                         seed,
-                        task.generator().generatorSettings().value()
+                        task.generator(),
+                        LevelHeightAccessor.create(noiseSettings.minY(), noiseSettings.height())
                 );
 
                 dimension = task.dimension();

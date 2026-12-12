@@ -586,44 +586,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Coal Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Coal Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Coal Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Coal Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 17
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -649,44 +636,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Coal Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Coal Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Coal Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Coal Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 17
       |     -> Discard Chance On Air Exposure: 0.5
       | Placement:
@@ -713,44 +687,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Iron Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Iron Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Iron Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Iron Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 9
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -777,44 +738,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Iron Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Iron Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Iron Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Iron Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 9
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -840,44 +788,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Iron Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Iron Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Iron Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Iron Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 4
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -903,44 +838,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Gold Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Gold Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Gold Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Gold Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 9
       |     -> Discard Chance On Air Exposure: 0.5
       | Placement:
@@ -966,44 +888,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Gold Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Gold Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Gold Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Gold Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 9
       |     -> Discard Chance On Air Exposure: 0.5
       | Placement:
@@ -1030,46 +939,37 @@ awi:biome minecraft:badlands
       |           -> Properties:
       |             -> lit: false
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Redstone Ore
       |           -> Properties:
       |             -> lit: false
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Redstone Ore
+      |           -> Properties:
+      |             -> lit: false
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Redstone Ore
+      |           -> Properties:
+      |             -> lit: false
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 8
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -1097,46 +997,37 @@ awi:biome minecraft:badlands
       |           -> Properties:
       |             -> lit: false
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Redstone Ore
       |           -> Properties:
       |             -> lit: false
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Redstone Ore
+      |           -> Properties:
+      |             -> lit: false
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Redstone Ore
+      |           -> Properties:
+      |             -> lit: false
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 8
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -1163,44 +1054,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Diamond Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Diamond Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Diamond Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Diamond Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 4
       |     -> Discard Chance On Air Exposure: 0.5
       | Placement:
@@ -1226,44 +1104,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Diamond Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Diamond Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Diamond Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Diamond Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 8
       |     -> Discard Chance On Air Exposure: 0.5
       | Placement:
@@ -1289,44 +1154,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Diamond Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Diamond Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Diamond Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Diamond Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 12
       |     -> Discard Chance On Air Exposure: 0.7
       | Placement:
@@ -1352,44 +1204,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Diamond Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Diamond Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Diamond Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Diamond Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 8
       |     -> Discard Chance On Air Exposure: 1.0
       | Placement:
@@ -1416,44 +1255,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Lapis Lazuli Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Lapis Lazuli Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Lapis Lazuli Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Lapis Lazuli Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 7
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -1479,44 +1305,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Lapis Lazuli Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Lapis Lazuli Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Lapis Lazuli Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Lapis Lazuli Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 7
       |     -> Discard Chance On Air Exposure: 1.0
       | Placement:
@@ -1542,44 +1355,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Copper Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Copper Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Copper Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Copper Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 10
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -1627,44 +1427,31 @@ awi:biome minecraft:badlands
       |         -> State:
       |           -> Block: Gold Ore
       |         -> Target:
-      |           -> Any Of:
-      |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: 0
-      |                     -> Max: 2031
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:stone_ore_replaceables
+      |           -> Tag Match:
+      |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Gold Ore
       |         -> Target:
-      |           -> Any Of:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:deepslate_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Gold Ore
+      |         -> Target:
+      |           -> All Of:
       |             -> Rules:
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Height Match:
-      |                     -> Min: -2032
-      |                     -> Max: 8
-      |               -> All Of:
-      |                 -> Rules:
-      |                   -> Not:
-      |                     -> Rule:
-      |                       -> Tag Match:
-      |                         -> Tag: minecraft:height_specific_ore_replaceables
-      |                   -> Tag Match:
-      |                     -> Tag: minecraft:deepslate_ore_replaceables
+      |               -> Height Match:
+      |                 -> Min: 4
+      |                 -> Max: 2031
+      |               -> Tag Match:
+      |                 -> Tag: minecraft:height_specific_ore_replaceables
+      |       -> Entry:
+      |         -> State:
+      |           -> Block: Deepslate Gold Ore
+      |         -> Target:
+      |           -> Tag Match:
+      |             -> Tag: minecraft:height_specific_ore_replaceables
       |     -> Size: 9
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
@@ -1715,6 +1502,8 @@ awi:biome minecraft:badlands
       |   -> Block Predicate Filter:
       |     -> Matching Fluids:
       |       -> Fluid: minecraft:water
+      |       -> Properties:
+      |         -> source: true
       awi:block minecraft:sand
     awi:placed_feature minecraft:disk_clay
       | Height: Solid Ground, Ignores Water
@@ -1737,6 +1526,8 @@ awi:biome minecraft:badlands
       |   -> Block Predicate Filter:
       |     -> Matching Fluids:
       |       -> Fluid: minecraft:water
+      |       -> Properties:
+      |         -> source: true
       awi:block minecraft:clay
     awi:placed_feature minecraft:disk_gravel
       | Height: Solid Ground, Ignores Water
@@ -1759,6 +1550,8 @@ awi:biome minecraft:badlands
       |   -> Block Predicate Filter:
       |     -> Matching Fluids:
       |       -> Fluid: minecraft:water
+      |       -> Properties:
+      |         -> source: true
       awi:block minecraft:gravel
   awi:generation_step 8
     | Generation Step: Fluid Springs
@@ -1770,7 +1563,8 @@ awi:biome minecraft:badlands
       |     -> State:
       |       -> Fluid: minecraft:water
       |       -> Properties:
-      |         -> falling: true
+      |         -> level: 8
+      |         -> source: true
       |     -> Requires Block Below: True
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -1806,7 +1600,8 @@ awi:biome minecraft:badlands
       |     -> State:
       |       -> Fluid: minecraft:lava
       |       -> Properties:
-      |         -> falling: true
+      |         -> level: 8
+      |         -> source: true
       |     -> Requires Block Below: True
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -2005,8 +1800,17 @@ awi:biome minecraft:badlands
       |       -> trapezoid(−7; 7; 0)  ~0 (13%)
       |         [chart 0..14 −7-7 base=true modes=[false, false, false, false, false, false, false, true, false, false, false, false, false, false, false] heights=0.1250,0.2500,0.3750,0.5000,0.6250,0.7500,0.8750,1.0000,0.8750,0.7500,0.6250,0.5000,0.3750,0.2500,0.1250]
       |   -> Block Predicate Filter:
-      |     -> Matching Block Tag:
-      |       -> Tag: minecraft:air
+      |     -> All Of:
+      |       -> Predicates:
+      |         -> Matching Block Tag:
+      |           -> Tag: minecraft:air
+      |         -> Any Of:
+      |           -> Predicates:
+      |             -> Below Heightmap:
+      |               -> Heightmap: Ground or Water Surface
+      |             -> Matching Block Tag:
+      |               -> Tag: minecraft:overrides_mushroom_light_requirement
+      |               -> Offset: [0,-1,0]
       awi:block minecraft:brown_mushroom
     awi:placed_feature minecraft:red_mushroom_normal
       | Attempts Per Chunk: 96
@@ -2038,8 +1842,17 @@ awi:biome minecraft:badlands
       |       -> trapezoid(−7; 7; 0)  ~0 (13%)
       |         [chart 0..14 −7-7 base=true modes=[false, false, false, false, false, false, false, true, false, false, false, false, false, false, false] heights=0.1250,0.2500,0.3750,0.5000,0.6250,0.7500,0.8750,1.0000,0.8750,0.7500,0.6250,0.5000,0.3750,0.2500,0.1250]
       |   -> Block Predicate Filter:
-      |     -> Matching Block Tag:
-      |       -> Tag: minecraft:air
+      |     -> All Of:
+      |       -> Predicates:
+      |         -> Matching Block Tag:
+      |           -> Tag: minecraft:air
+      |         -> Any Of:
+      |           -> Predicates:
+      |             -> Below Heightmap:
+      |               -> Heightmap: Ground or Water Surface
+      |             -> Matching Block Tag:
+      |               -> Tag: minecraft:overrides_mushroom_light_requirement
+      |               -> Offset: [0,-1,0]
       awi:block minecraft:red_mushroom
     awi:placed_feature minecraft:patch_sugar_cane_badlands
       | Attempts Per Chunk: 20
@@ -2091,24 +1904,16 @@ awi:biome minecraft:badlands
       |         -> Any Of:
       |           -> Predicates:
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [1,-1,0]
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [-1,-1,0]
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [0,-1,1]
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [0,-1,-1]
       awi:block minecraft:sugar_cane
     awi:placed_feature minecraft:patch_pumpkin
@@ -2236,24 +2041,16 @@ awi:biome minecraft:badlands
       |         -> Any Of:
       |           -> Predicates:
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [1,-1,0]
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [-1,-1,0]
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [0,-1,1]
       |             -> Matching Fluids:
-      |               -> Fluids:
-      |                 -> minecraft:water
-      |                 -> minecraft:flowing_water
+      |               -> Fluid: minecraft:water
       |               -> Offset: [0,-1,-1]
       |   -> Count Placement:
       |     -> Count:

@@ -8,7 +8,6 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
 import net.minecraft.network.chat.Style;
 import net.minecraft.util.FormattedCharSequence;
-import net.minecraft.util.Mth;
 import net.minecraft.world.inventory.tooltip.TooltipComponent;
 import org.jetbrains.annotations.NotNull;
 
@@ -36,7 +35,7 @@ public class ScrollableTooltip implements TooltipComponent, ClientTooltipCompone
     private static final long ACTIVE_MILLIS = 100;
 
     private static List<ClientTooltipComponent> renderedComponents = List.of();
-    private static boolean extraSpaceAfterFirstLine = false;
+    private static boolean extraSpace = false;
     private static List<TooltipLine> activeLines = List.of();
     private static int offset = 0;
     private static int overflow = 0;
@@ -52,7 +51,7 @@ public class ScrollableTooltip implements TooltipComponent, ClientTooltipCompone
 
     public static void setRenderedComponents(List<ClientTooltipComponent> components, boolean extraSpace) {
         renderedComponents = components;
-        extraSpaceAfterFirstLine = extraSpace;
+        ScrollableTooltip.extraSpace = extraSpace;
     }
 
     public static boolean onMouseScrolled(double scrollDeltaY) {
@@ -60,9 +59,9 @@ public class ScrollableTooltip implements TooltipComponent, ClientTooltipCompone
             return false;
         }
 
-        int step = Mth.clamp(visibleLines / SCROLL_STEP_DIVISOR, 1, SCROLL_LINES);
+        int step = Math.clamp(visibleLines / SCROLL_STEP_DIVISOR, 1, SCROLL_LINES);
 
-        offset = Mth.clamp(offset - (int) Math.signum(scrollDeltaY) * step, 0, overflow);
+        offset = Math.clamp(offset - (int) Math.signum(scrollDeltaY) * step, 0, overflow);
         return true;
     }
 
@@ -339,7 +338,7 @@ public class ScrollableTooltip implements TooltipComponent, ClientTooltipCompone
             }
         }
 
-        return extraSpaceAfterFirstLine && renderedComponents.size() > 1 ? height + TITLE_GAP : height;
+        return extraSpace ? height + TITLE_GAP : height;
     }
 
     private record Panel(int x, int row, int width) {

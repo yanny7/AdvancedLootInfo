@@ -28,13 +28,13 @@ awi/neoforge/CLAUDE.md         — AWI's NeoForge loader glue (references ali/ne
 alicompat/CLAUDE.md            — ALICompat mod: ALI compatibility for mods that ship no ALI plugin of their own
 ```
 
-On this `master` branch `forge_enabled`, `emi_enabled` and `lootjs_enabled` are all `false`, so `ali/forge`, `awi/forge`, `ali/common-emi`, `awi/common-emi` and `ali/common-lootjs` are **not part of the build** (see "Module layout" below). Their sources and docs are still in the tree; the Forge ones in particular have *not* been ported and would not compile as-is. `rei_enabled` is `true`: `ali/common-rei`/`awi/common-rei` build on Fabric and NeoForge (`forge_rei_enabled` stays `false`, so Forge still gets neither).
+On this `master` branch `forge_enabled`, `emi_enabled`, `rei_enabled` and `lootjs_enabled` are all `false`, so `ali/forge`, `awi/forge`, `ali/common-emi`, `awi/common-emi`, `ali/common-rei`, `awi/common-rei` and `ali/common-lootjs` are **not part of the build** (see "Module layout" below). Their sources and docs are still in the tree; the Forge ones in particular have *not* been ported and would not compile as-is. JEI is the only viewer built, on Fabric and NeoForge.
 
 Cross-cutting mechanisms are documented **once**, in whichever doc owns them, and referenced (not restated) everywhere else: the tooltip tree system lives in `aci/CLAUDE.md`; the recipe-viewer integration pattern lives in `ali/common-emi/CLAUDE.md`; the networking pattern lives in `ali/CLAUDE.md` (AWI's is a byte-for-byte structural mirror, documented as a diff in `awi/CLAUDE.md`). When editing one of these, check whether the change belongs in the canonical doc or a per-instance one before writing anything.
 
 ## Repo/branch layout
 
-This is a single mod (source: `https://github.com/yanny7/AdvancedLootInfo`) developed across multiple Minecraft versions in parallel, one version per git branch (`1.19.2`, `1.20.1`, `1.21.1`, `1.21.11`, `26.1.2`, `26.2`, `master` for the latest/in-development version, plus archived `archive/<version>` branches). Branches are typically worked on as separate checkouts, one per Minecraft version — read `minecraft_version` in the repo-root `gradle.properties` to know which version the current checkout is (this one, `ali_master/`, is the `master` branch, currently Minecraft `26.3`).
+This is a single mod (source: `https://github.com/yanny7/AdvancedLootInfo`) developed across multiple Minecraft versions in parallel, one version per git branch (`1.19.2`, `1.20.1`, `1.21.1`, `1.21.11`, `26.1.2`, `26.2`, `26.3`, `master` for the latest/in-development version, plus archived `archive/<version>` branches). Branches are typically worked on as separate checkouts, one per Minecraft version — read `minecraft_version` in the repo-root `gradle.properties` to know which version the current checkout is (this one, `ali_master/`, is the `master` branch, currently Minecraft `26.4`).
 
 The mod's architecture, package layout, and plugin model described across this doc tree are identical across all these branches — they should stay accurate regardless of which version branch they're read from. What legitimately differs per branch:
 - Which loaders are available/enabled (see Module layout below): Fabric on every branch, Forge from `1.19.2` on, NeoForge from `1.21.1` on (Forge support has been getting phased out on newer branches in favor of NeoForge). On this `master` branch, ALI, AWI, ACI and ALICompat ship `fabric`+`neoforge` only.
@@ -125,15 +125,11 @@ Build/work on a single mod or module:
 Run the game (client) with a given loader/viewer combination — generated per-platform tasks follow the pattern `run<Ali|Awi><Fabric|Forge|NeoForge><Emi|Jei|Rei>Client`:
 ```
 ./gradlew runAliFabricJeiClient
-./gradlew runAliFabricReiClient
 ./gradlew runAliNeoforgeJeiClient
-./gradlew runAliNeoforgeReiClient
 ./gradlew runAwiFabricJeiClient
-./gradlew runAwiFabricReiClient
 ./gradlew runAwiNeoforgeJeiClient
-./gradlew runAwiNeoforgeReiClient
 ```
-(Only combinations enabled via `gradle.properties` flags on the current branch are registered as tasks. On this branch that is exactly the eight above: JEI and REI are enabled (`emi_enabled=false`), on Fabric and NeoForge; no `run*Forge*` or `run*Emi*` task exists.)
+(Only combinations enabled via `gradle.properties` flags on the current branch are registered as tasks. On this branch that is exactly the four above: only JEI is enabled (`emi_enabled=false`, `rei_enabled=false`), on Fabric and NeoForge; no `run*Forge*`, `run*Emi*` or `run*Rei*` task exists.)
 
 A client started for a check runs in the background through the task the generated one wraps, which opens the `New World` save in `<mod>/<loader>/run/saves` by itself on Minecraft 1.20 and later: `./gradlew :ali:fabric:runClient -Precipe_viewer=jei --args="--quickPlaySingleplayer 'New World'"`. The game never exits on its own, so stop it as soon as the log line the check needs appears: kill the JVM whose `/proc/<pid>/cwd` is `<mod>/<loader>/run`, never `pkill -f` (it matches the shell) or "the newest java" (it may be the IDE or the Gradle daemon).
 

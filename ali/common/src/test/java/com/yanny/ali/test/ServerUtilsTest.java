@@ -1,11 +1,7 @@
 package com.yanny.ali.test;
 
-import net.minecraft.core.Holder;
-import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
-import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProviders;
 import com.mojang.datafixers.util.Either;
 import com.mojang.serialization.MapCodec;
-import com.yanny.aci.language.CoreLang;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.ali.api.Prob;
 import com.yanny.ali.language.Lang;
@@ -13,6 +9,7 @@ import com.yanny.ali.manager.AliServerRegistry;
 import com.yanny.ali.manager.PluginManager;
 import com.yanny.ali.plugin.server.LootConditionTypes;
 import com.yanny.ali.plugin.server.LootFunctionTypes;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.Item;
@@ -28,20 +25,18 @@ import net.minecraft.world.level.storage.loot.functions.SetItemDamageFunction;
 import net.minecraft.world.level.storage.loot.functions.SetStewEffectFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
+import net.minecraft.world.level.storage.loot.providers.number.floats.ContextFloatProviders;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProvider;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import org.jetbrains.annotations.NotNull;
 import org.junit.jupiter.api.Test;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import static com.yanny.ali.test.TooltipTestSuite.UTILS;
 import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertInstanceOf;
-import static org.junit.jupiter.api.Assertions.assertSame;
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import static com.yanny.ali.test.TooltipTestSuite.UTILS;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class ServerUtilsTest {
     @Test
@@ -165,7 +160,7 @@ public class ServerUtilsTest {
         assertInstanceOf(Prob.Atom.class, UTILS.getConditionProbability(UTILS, new BrokenCondition()));
     }
 
-    private record BrokenItemFunction() implements LootItemFunction {
+    private record BrokenItemFunction() implements MockFunction {
         @Override
         public ItemStack apply(ItemStack itemStack, LootContext lootContext) {
             return itemStack;
@@ -178,7 +173,7 @@ public class ServerUtilsTest {
         }
     }
 
-    private record BrokenWrapperCondition() implements LootItemCondition {
+    private record BrokenWrapperCondition() implements MockCondition {
         @Override
         public boolean test(LootContext lootContext) {
             return true;
@@ -191,7 +186,7 @@ public class ServerUtilsTest {
         }
     }
 
-    private record BrokenFunction() implements LootItemFunction {
+    private record BrokenFunction() implements MockFunction {
         @Override
         public ItemStack apply(ItemStack itemStack, LootContext lootContext) {
             return itemStack;
@@ -204,7 +199,7 @@ public class ServerUtilsTest {
         }
     }
 
-    private record BrokenCondition() implements LootItemCondition {
+    private record BrokenCondition() implements MockCondition {
         @Override
         public boolean test(LootContext lootContext) {
             return true;
@@ -217,7 +212,7 @@ public class ServerUtilsTest {
         }
     }
 
-    private record UnknownFunction(Item item, Holder<ContextIntProvider> value) implements LootItemFunction {
+    private record UnknownFunction(Item item, Holder<ContextIntProvider> value) implements MockFunction {
         @Override
         public ItemStack apply(ItemStack itemStack, LootContext lootContext) {
             return itemStack;
@@ -230,7 +225,7 @@ public class ServerUtilsTest {
         }
     }
 
-    private record UnknownCondition(boolean valid) implements LootItemCondition {
+    private record UnknownCondition(boolean valid) implements MockCondition {
         @Override
         public boolean test(LootContext lootContext) {
             return true;
@@ -256,7 +251,7 @@ public class ServerUtilsTest {
             Boolean state,
             LootItemFunction function,
             LootItemCondition condition
-    ) implements LootItemCondition {
+    ) implements MockCondition {
         @Override
         public boolean test(LootContext lootContext) {
             return true;

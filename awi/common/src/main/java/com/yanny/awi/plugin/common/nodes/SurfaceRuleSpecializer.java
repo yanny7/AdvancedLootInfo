@@ -47,7 +47,7 @@ import java.util.*;
  * A rule that does not always place would shadow every rule after it as a ghost, so it becomes a marker that never fires
  * instead; pruning alone tells whether it applies to a biome, and its handler is given the whole height of the dimension.
  * Every {@code minecraft:noise_threshold} and {@code minecraft:hole} gate is replaced by a coin that is true for about
- * half of all blocks.
+ * half of all blocks; the gates of one sequence divide a single coin, so each of them and the rules after them get a share.
  * <p>
  * Any failure falls back to the rule with its ghosts (or to the original rule, if replacing failed), and a dimension
  * whose first biome prunes nothing turns pruning off for itself.
@@ -455,6 +455,10 @@ public class SurfaceRuleSpecializer {
 
         @NotNull
         JsonElement apply(JsonElement element, Position position) {
+            if (element.isJsonArray() && position == Position.RULE) {
+                return applySequence(element.getAsJsonArray());
+            }
+
             if (element.isJsonArray()) {
                 JsonArray copy = new JsonArray();
 
@@ -485,8 +489,8 @@ public class SurfaceRuleSpecializer {
                 }
             }
 
-            if (NOISE_THRESHOLD.equals(type) || HOLE.equals(type)) {
-                return coin();
+            if (isGate(object)) {
+                return coin(coins++, 0, 1);
             }
 
             JsonObject copy = new JsonObject();
@@ -496,6 +500,40 @@ public class SurfaceRuleSpecializer {
             }
 
             return copy;
+        }
+
+        @NotNull
+        private JsonArray applySequence(JsonArray sequence) {
+            JsonArray copy = new JsonArray();
+            int gates = (int) sequence.asList().stream().filter(Rewrite::isGated).count();
+            // One random_name for all: vanilla's randoms of different names are correlated and may never all fail.
+            int name = gates > 0 ? coins++ : -1;
+            int index = 0;
+
+            for (JsonElement child : sequence) {
+                if (isGated(child)) {
+                    JsonObject gated = child.getAsJsonObject().deepCopy();
+
+                    gated.add(IF_TRUE_FIELD, coin(name, index++, gates));
+                    gated.add(THEN_RUN_FIELD, apply(gated.get(THEN_RUN_FIELD), Position.RULE));
+                    copy.add(gated);
+                } else {
+                    copy.add(apply(child, Position.RULE));
+                }
+            }
+
+            return copy;
+        }
+
+        private static boolean isGated(JsonElement rule) {
+            return rule.isJsonObject() && CONDITION.equals(typeOf(rule.getAsJsonObject()))
+                    && rule.getAsJsonObject().get(IF_TRUE_FIELD) instanceof JsonObject condition && isGate(condition);
+        }
+
+        private static boolean isGate(JsonObject condition) {
+            String type = typeOf(condition);
+
+            return NOISE_THRESHOLD.equals(type) || HOLE.equals(type);
         }
 
         @NotNull
@@ -598,13 +636,14 @@ public class SurfaceRuleSpecializer {
 
         // Never a constant true: an always-open gate shadows its sequence siblings and every not(gate) branch.
         @NotNull
-        private JsonObject coin() {
+        private static JsonObject coin(int name, int index, int count) {
             JsonObject coin = new JsonObject();
+            double chance = count > 1 ? 0.25 + 0.5 * index / (count - 1) : 0.5;
 
             coin.addProperty(TYPE, VERTICAL_GRADIENT);
-            coin.addProperty("random_name", Utils.modLoc("coin_" + coins++).toString());
-            coin.add("true_at_and_below", anchor(-COIN_ANCHOR));
-            coin.add("false_at_and_above", anchor(COIN_ANCHOR));
+            coin.addProperty("random_name", Utils.modLoc("coin_" + name).toString());
+            coin.add("true_at_and_below", anchor((int) (-COIN_ANCHOR * Math.min(1, (1 - chance) / chance))));
+            coin.add("false_at_and_above", anchor((int) (COIN_ANCHOR * Math.min(1, chance / (1 - chance)))));
 
             return coin;
         }

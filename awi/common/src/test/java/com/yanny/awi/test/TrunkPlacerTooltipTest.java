@@ -17,11 +17,13 @@ import static com.yanny.aci.test.utils.TestUtils.assertTooltip;
 public class TrunkPlacerTooltipTest {
     @Test
     public void testStraightTrunkPlacerTooltip() {
-        assertTooltip(TrunkPlacerTooltipUtils.getStraightTrunkPlacerTooltip(UTILS, new StraightTrunkPlacer(5, 2, 1)).build(), List.of(
+        assertTooltip(TrunkPlacerTooltipUtils.getStraightTrunkPlacerTooltip(UTILS, new StraightTrunkPlacer(5, 2, 1, ConstantInt.of(2))).build(), List.of(
                 "Straight Trunk:",
                 "  -> Base Height: 5",
                 "  -> Height Rand A: 2",
-                "  -> Height Rand B: 1"
+                "  -> Height Rand B: 1",
+                "  -> Trunk Width:",
+                "    -> 2"
         ));
     }
 
