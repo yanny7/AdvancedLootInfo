@@ -1,0 +1,18 @@
+ali:entity_loot_table
+  | Selects all entries
+  ali:item minecraft:phantom_membrane x1
+    | Chance: 50%
+    | Count: 1
+    | ----- Predicates -----
+    | Inverted:
+    |   -> Entity Properties:
+    |     -> Target: Attacker
+    |     -> Predicate:
+    |       -> Equipment:
+    |         -> Main Hand:
+    |           -> Item: Iron Sword
+    | Entity Properties:
+    |   -> Target: This Entity
+    |   -> Predicate:
+    |     -> Flags:
+    |       -> Is On Fire: False

@@ -2,9 +2,15 @@ package com.yanny.ali.plugin.glm;
 
 import org.jetbrains.annotations.NotNull;
 
-public record Verdict(Match match, boolean explained) {
+public record Verdict(Match match, boolean explained, boolean weak) {
     public static final Verdict NO = new Verdict(Match.NO, false);
+    public static final Verdict WEAK_NO = new Verdict(Match.NO, false, true);
     public static final Verdict UNKNOWN = new Verdict(Match.UNKNOWN, false);
+    public static final Verdict WEAK_YES = new Verdict(Match.YES, false, true);
+
+    public Verdict(Match match, boolean explained) {
+        this(match, explained, false);
+    }
 
     @NotNull
     public static Verdict yes(boolean explained) {
