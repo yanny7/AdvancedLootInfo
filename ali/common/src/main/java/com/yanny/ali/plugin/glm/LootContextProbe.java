@@ -22,14 +22,19 @@ final class LootContextProbe {
     @NotNull
     static Verdict probe(IServerUtils utils, LootItemCondition condition, LootPage page, List<ILootContextPreparer> preparers, HolderGetter.Provider lootData) {
         try {
+            ParamMap params = new ParamMap(page);
             //noinspection DataFlowIssue
-            LootContext context = new LootContext(new LootParams(null, new ContextMap(new ParamMap(page)), Map.of(), 0F), TrapRandom.INSTANCE, lootData);
+            LootContext context = new LootContext(new LootParams(null, new ContextMap(params), Map.of(), 0F), TrapRandom.INSTANCE, lootData);
 
             for (ILootContextPreparer preparer : preparers) {
                 preparer.prepare(utils, context, page);
             }
 
-            return condition.test(context) ? Verdict.yes(true) : Verdict.NO;
+            if (condition.test(context)) {
+                return Verdict.yes(true);
+            }
+
+            return params.disallowedRead ? Verdict.WEAK_NO : Verdict.NO;
         } catch (Throwable e) {
             return Verdict.UNKNOWN;
         }
@@ -45,6 +50,7 @@ final class LootContextProbe {
 
     private static final class ParamMap extends AbstractMap<ContextKey<?>, Object> {
         private final LootPage page;
+        private boolean disallowedRead;
 
         private ParamMap(LootPage page) {
             this.page = page;
@@ -53,7 +59,10 @@ final class LootContextProbe {
         @Override
         public boolean containsKey(Object key) {
             return switch (GlobalLootModifierUtils.getParamState(page, (ContextKey<?>) key)) {
-                case DISALLOWED -> false;
+                case DISALLOWED -> {
+                    disallowedRead = true;
+                    yield false;
+                }
                 case REQUIRED -> true;
                 case OPTIONAL, GENERIC -> throw TRAP;
             };
@@ -62,6 +71,7 @@ final class LootContextProbe {
         @Override
         public Object get(Object key) {
             if (GlobalLootModifierUtils.getParamState(page, (ContextKey<?>) key) == ParamState.DISALLOWED) {
+                disallowedRead = true;
                 return null;
             }
 
