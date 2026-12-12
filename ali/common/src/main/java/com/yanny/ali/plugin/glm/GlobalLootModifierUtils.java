@@ -68,6 +68,7 @@ public class GlobalLootModifierUtils {
                 boolean[] explained = new boolean[conditions.size()];
                 int explainedCount = 0;
                 Match result = Match.UNKNOWN;
+                boolean weak = true;
 
                 for (int i = 0; i < order.length; i++) {
                     int index = order[i];
@@ -79,6 +80,7 @@ public class GlobalLootModifierUtils {
                         return PageMatch.NO;
                     } else if (verdict.match() == Match.YES) {
                         result = Match.YES;
+                        weak &= verdict.weak();
                     }
 
                     if (index >= conditionOffset && verdict.explained()) {
@@ -87,7 +89,7 @@ public class GlobalLootModifierUtils {
                     }
                 }
 
-                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount));
+                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount), result == Match.YES && weak);
             }
 
             @NotNull
@@ -168,7 +170,7 @@ public class GlobalLootModifierUtils {
         long matching = page.blocks().stream().filter(matcher).count();
 
         if (matching == 0) {
-            return Verdict.NO;
+            return page.blocks().isEmpty() ? Verdict.WEAK_NO : Verdict.NO;
         }
 
         return Verdict.yes(explained && matching == page.blocks().size());
@@ -179,7 +181,7 @@ public class GlobalLootModifierUtils {
         long matching = page.entityTypes().stream().filter(matcher).count();
 
         if (matching == 0) {
-            return Verdict.NO;
+            return page.entityTypes().isEmpty() ? Verdict.WEAK_NO : Verdict.NO;
         }
 
         return Verdict.yes(explained && matching == page.entityTypes().size());
@@ -206,7 +208,7 @@ public class GlobalLootModifierUtils {
         if (predicate == EntityPredicate.ANY) {
             return Verdict.yes(true);
         } else if (utils.getParamState(page, condition.entityTarget.getParam()) == ParamState.DISALLOWED) {
-            return Verdict.NO;
+            return Verdict.WEAK_NO;
         } else if (condition.entityTarget != LootContext.EntityTarget.THIS || page.entityTypes().isEmpty()) {
             return Verdict.UNKNOWN;
         }
@@ -230,7 +232,7 @@ public class GlobalLootModifierUtils {
 
     @Nullable
     public static Verdict testDamageSource(IServerUtils utils, DamageSourceCondition ignoredCondition, LootPage page) {
-        return utils.getParamState(page, LootContextParams.DAMAGE_SOURCE) == ParamState.DISALLOWED ? Verdict.NO : null;
+        return utils.getParamState(page, LootContextParams.DAMAGE_SOURCE) == ParamState.DISALLOWED ? Verdict.WEAK_NO : null;
     }
 
     @NotNull
@@ -279,48 +281,62 @@ public class GlobalLootModifierUtils {
     @NotNull
     private static Verdict testAllOf(IServerUtils utils, LootItemCondition[] terms, LootPage page) {
         boolean allYes = true;
+        boolean anyNo = false;
         boolean explained = true;
+        boolean weak = true;
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
 
-            if (verdict.match() == Match.NO) {
+            if (verdict.match() == Match.NO && !verdict.weak()) {
                 return Verdict.NO;
             }
 
             allYes &= verdict.match() == Match.YES;
+            anyNo |= verdict.match() == Match.NO;
             explained &= verdict.explained();
+            weak &= verdict.weak();
         }
 
-        return allYes ? Verdict.yes(explained) : Verdict.UNKNOWN;
+        if (anyNo) {
+            return Verdict.WEAK_NO;
+        }
+
+        return allYes ? new Verdict(Match.YES, explained, weak) : Verdict.UNKNOWN;
     }
 
     @NotNull
     private static Verdict testAnyOf(IServerUtils utils, LootItemCondition[] terms, LootPage page) {
         boolean anyYes = false;
+        boolean anyWeak = false;
         boolean allNo = true;
+        boolean anyWeakNo = false;
         boolean explained = true;
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
 
             anyYes |= verdict.match() == Match.YES;
+            anyWeak |= verdict.match() == Match.YES && verdict.weak();
             allNo &= verdict.match() == Match.NO;
+            anyWeakNo |= verdict.match() == Match.NO && verdict.weak();
             explained &= verdict.explained();
         }
 
         if (anyYes) {
-            return Verdict.yes(explained);
+            return new Verdict(Match.YES, explained, anyWeak);
+        } else if (allNo) {
+            return anyWeakNo ? Verdict.WEAK_NO : Verdict.NO;
         }
 
-        return allNo ? Verdict.NO : Verdict.UNKNOWN;
+        return Verdict.UNKNOWN;
     }
 
     @NotNull
     private static Verdict invert(Verdict verdict) {
         return switch (verdict.match()) {
             case YES -> verdict.explained() ? Verdict.NO : Verdict.UNKNOWN;
-            case NO -> Verdict.yes(false);
+            case NO -> verdict.weak() ? Verdict.UNKNOWN : Verdict.WEAK_YES;
             case UNKNOWN -> Verdict.UNKNOWN;
         };
     }
@@ -328,6 +344,7 @@ public class GlobalLootModifierUtils {
     @NotNull
     private static Verdict combineParts(List<Verdict> parts) {
         boolean anyYes = false;
+        boolean weak = true;
         boolean explained = true;
 
         for (Verdict part : parts) {
@@ -336,10 +353,13 @@ public class GlobalLootModifierUtils {
             }
 
             anyYes |= part.match() == Match.YES;
+            weak &= part.match() != Match.YES || part.weak();
             explained &= part.explained();
         }
 
-        if (anyYes || parts.isEmpty()) {
+        if (anyYes) {
+            return new Verdict(Match.YES, explained, weak);
+        } else if (parts.isEmpty()) {
             return Verdict.yes(explained);
         }
 
