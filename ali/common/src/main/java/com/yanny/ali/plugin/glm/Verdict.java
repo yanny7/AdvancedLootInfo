@@ -4,6 +4,7 @@ import org.jetbrains.annotations.NotNull;
 
 public record Verdict(Match match, boolean explained, boolean weak) {
     public static final Verdict NO = new Verdict(Match.NO, false);
+    public static final Verdict WEAK_NO = new Verdict(Match.NO, false, true);
     public static final Verdict UNKNOWN = new Verdict(Match.UNKNOWN, false);
     public static final Verdict WEAK_YES = new Verdict(Match.YES, false, true);
 

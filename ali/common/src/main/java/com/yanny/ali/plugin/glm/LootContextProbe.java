@@ -25,13 +25,19 @@ final class LootContextProbe {
             //noinspection DataFlowIssue
             LootContext context = new LootContext(TrapRandom.INSTANCE, 0F, null, (id) -> LootTable.EMPTY, predicates, Map.of(), Map.of());
 
-            context.params = new ParamMap(page);
+            ParamMap params = new ParamMap(page);
+
+            context.params = params;
 
             for (ILootContextPreparer preparer : preparers) {
                 preparer.prepare(utils, context, page);
             }
 
-            return condition.test(context) ? Verdict.yes(true) : Verdict.NO;
+            if (condition.test(context)) {
+                return Verdict.yes(true);
+            }
+
+            return params.disallowedRead ? Verdict.WEAK_NO : Verdict.NO;
         } catch (Throwable e) {
             return Verdict.UNKNOWN;
         }
@@ -47,6 +53,7 @@ final class LootContextProbe {
 
     private static final class ParamMap extends AbstractMap<LootContextParam<?>, Object> {
         private final LootPage page;
+        private boolean disallowedRead;
 
         private ParamMap(LootPage page) {
             this.page = page;
@@ -55,7 +62,10 @@ final class LootContextProbe {
         @Override
         public boolean containsKey(Object key) {
             return switch (GlobalLootModifierUtils.getParamState(page, (LootContextParam<?>) key)) {
-                case DISALLOWED -> false;
+                case DISALLOWED -> {
+                    disallowedRead = true;
+                    yield false;
+                }
                 case REQUIRED -> true;
                 case OPTIONAL, GENERIC -> throw TRAP;
             };
@@ -64,6 +74,7 @@ final class LootContextProbe {
         @Override
         public Object get(Object key) {
             if (GlobalLootModifierUtils.getParamState(page, (LootContextParam<?>) key) == ParamState.DISALLOWED) {
+                disallowedRead = true;
                 return null;
             }
 
