@@ -84,7 +84,7 @@ public class RatsCompat implements IGlmModCompat {
     @NotNull
     private static Verdict testRatKilledAndHasUpgrade(IServerUtils utils, RatKilledAndHasUpgradeCondition ignoredCond, LootPage page) {
         if (utils.getParamState(page, LootContextParams.KILLER_ENTITY) == ParamState.DISALLOWED) {
-            return Verdict.NO;
+            return Verdict.WEAK_NO;
         }
 
         return Verdict.yes(false);

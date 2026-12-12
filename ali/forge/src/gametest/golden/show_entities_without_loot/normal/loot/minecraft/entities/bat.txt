@@ -1,1 +1,0 @@
-ali:entity_loot_table
