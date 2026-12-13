@@ -3,9 +3,9 @@ package com.yanny.awi.rei.compatibility.rei;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.compatibility.GuiGraphics;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.awi.compatibility.GenericUtils;
+import com.yanny.awi.plugin.client.TooltipUtils;
 import me.shedaniel.math.Point;
 import me.shedaniel.math.Rectangle;
 import me.shedaniel.rei.api.client.gui.AbstractRenderer;
@@ -65,7 +65,7 @@ public class ReiBiomeCategory extends ReiBaseCategory<ReiBiomeDisplay> {
                         GenericUtils.renderUnknownSpawnEgg(new GuiGraphics(pose), b.x, b.y);
                     }
                 }));
-                innerWidgets.add(Widgets.createTooltip((point) -> slotBounds.contains(point) ? Tooltip.from(Tooltip.entry(new ScrollableTooltip(slot.getTooltip()))) : null));
+                innerWidgets.add(Widgets.createTooltip((point) -> slotBounds.contains(point) ? Tooltip.from(Tooltip.entry(TooltipUtils.createTooltip(slot.getTooltip()))) : null));
             }
         }
 
@@ -97,6 +97,6 @@ public class ReiBiomeCategory extends ReiBaseCategory<ReiBiomeDisplay> {
     private static Tooltip addConditions(Tooltip tooltip, GenericUtils.SpawnSlot slot) {
         List<TooltipLine> conditions = slot.getConditions();
 
-        return conditions.isEmpty() ? tooltip : tooltip.add(new ScrollableTooltip(conditions));
+        return conditions.isEmpty() ? tooltip : tooltip.add(TooltipUtils.createTooltip(conditions));
     }
 }

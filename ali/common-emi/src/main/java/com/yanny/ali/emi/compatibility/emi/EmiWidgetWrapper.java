@@ -4,8 +4,8 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.RelativeRect;
 import com.yanny.aci.compatibility.GuiGraphics;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
+import com.yanny.ali.plugin.client.TooltipUtils;
 import dev.emi.emi.api.widget.Bounds;
 import dev.emi.emi.api.widget.Widget;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
@@ -38,6 +38,6 @@ public class EmiWidgetWrapper extends Widget {
     public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
         List<TooltipLine> lines = widget.getTooltipLines(mouseX, mouseY);
 
-        return lines.isEmpty() ? List.of() : List.of(new ScrollableTooltip(lines));
+        return lines.isEmpty() ? List.of() : List.of(TooltipUtils.createTooltip(lines));
     }
 }

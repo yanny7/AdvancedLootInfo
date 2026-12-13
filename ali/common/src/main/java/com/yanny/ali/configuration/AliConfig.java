@@ -52,6 +52,7 @@ public class AliConfig implements ICoreConfig {
     public boolean showUnboundedGlobalLootModifiers = false;
     public boolean showEntitiesWithoutLoot = false;
     public boolean showCharts = true;
+    public boolean disableTooltipScrolling = false;
 
     public AliConfig() {
         blockCategories = new ArrayList<>();

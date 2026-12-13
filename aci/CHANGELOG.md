@@ -1,6 +1,7 @@
 ## []
 
 - Fixed long tooltips running off the screen edge on Minecraft 1.19.2
+- Fixed long tooltips not scrolling with mods that restyle tooltips
 - Numbers below 1 show two significant digits instead of rounding to 0
 - Added `mean` and `probability` to number distributions
 - Added `ratio` number function

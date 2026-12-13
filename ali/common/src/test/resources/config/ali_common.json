@@ -150,5 +150,6 @@
   "hideDefaultBlockLoot": true,
   "showUnboundedGlobalLootModifiers": false,
   "showEntitiesWithoutLoot": false,
-  "showCharts": true
+  "showCharts": true,
+  "disableTooltipScrolling": false
 }

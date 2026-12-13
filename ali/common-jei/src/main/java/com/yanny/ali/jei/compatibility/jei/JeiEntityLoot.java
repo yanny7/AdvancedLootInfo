@@ -6,7 +6,6 @@ import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.api.RelativeRect;
 import com.yanny.aci.compatibility.GuiGraphics;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IWidgetUtils;
@@ -16,6 +15,7 @@ import com.yanny.ali.compatibility.common.GenericUtils;
 import com.yanny.ali.configuration.LootCategory;
 import com.yanny.ali.manager.PluginManager;
 import com.yanny.ali.platform.Services;
+import com.yanny.ali.plugin.client.TooltipUtils;
 import com.yanny.ali.plugin.client.widget.LootTableWidget;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
@@ -90,10 +90,10 @@ public class JeiEntityLoot extends JeiBaseLoot<EntityLootType, EntityType<?>> {
                     List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(recipe.entry());
 
                     if (!spawnTooltip.isEmpty()) {
-                        tooltip.add(new ScrollableTooltip(spawnTooltip));
+                        tooltip.add(TooltipUtils.createTooltip(spawnTooltip));
                     }
                 } else if (nameRect.contains((int) mouseX, (int) mouseY)) {
-                    tooltip.add(new ScrollableTooltip(GenericUtils.getEntityNameTooltip(recipe.entityType())));
+                    tooltip.add(TooltipUtils.createTooltip(GenericUtils.getEntityNameTooltip(recipe.entityType())));
                 }
             }
 

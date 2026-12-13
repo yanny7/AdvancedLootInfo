@@ -1,5 +1,6 @@
 ## []
 
+- Added `disableTooltipScrolling` configuration to turn off tooltip scrolling
 - Added a block generation page for every block
 - Block count ranges on slots stay sharp at every GUI scale
 - Fixed wrong attempts per chunk of features with several count modifiers
