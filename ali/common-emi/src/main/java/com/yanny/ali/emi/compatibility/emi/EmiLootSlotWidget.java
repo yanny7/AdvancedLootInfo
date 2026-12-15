@@ -3,7 +3,6 @@ package com.yanny.ali.emi.compatibility.emi;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.compatibility.ScaledText;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.aci.tooltip.CoreTooltipUtils;
 import com.yanny.aci.tooltip.TooltipLine;
@@ -45,7 +44,7 @@ public class EmiLootSlotWidget extends SlotWidget {
         List<TooltipLine> lines = CoreTooltipUtils.toLines(getOption().entry.getTooltip(), 0, Minecraft.getInstance().options.advancedItemTooltips, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions());
 
         if (!lines.isEmpty()) {
-            list.add(new ScrollableTooltip(lines));
+            list.add(TooltipUtils.createTooltip(lines));
         }
 
         super.addSlotTooltip(list);

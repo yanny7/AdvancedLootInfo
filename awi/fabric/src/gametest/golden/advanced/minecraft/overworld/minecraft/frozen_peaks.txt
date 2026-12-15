@@ -61,7 +61,7 @@ awi:biome minecraft:frozen_peaks
       | Absolute Y: −63 to 7
     awi:block minecraft:dirt
       | Depth Below Surface: 0 to 4 (Underwater)
-      | At Y: 49 to 62
+      | At Y: 50 to 62
     awi:block minecraft:ice
       | Depth Below Surface: 0 to 4
     awi:block minecraft:packed_ice

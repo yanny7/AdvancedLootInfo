@@ -47,7 +47,7 @@ awi:biome minecraft:basalt_deltas
     awi:block minecraft:bedrock
       | Absolute Y: 0 to 4, 123 to 127
     awi:block minecraft:blackstone
-      | Depth Below Surface: 0 to 4
+      | Depth Below Surface: 0 to 5
     awi:block minecraft:gravel
       | Depth Below Surface: 0 to 4
       | At Y: 26 to 33
