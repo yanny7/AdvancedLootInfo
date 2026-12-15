@@ -144,8 +144,8 @@ def read_changelog(filename: str):
                     else:
                         break
 
-                if found_first_version_header and len(stripped_line) > 0:
-                    changelog_content.append(line.strip())
+                if found_first_version_header and (stripped_line or changelog_content):
+                    changelog_content.append(stripped_line)
 
     except FileNotFoundError:
         print(f"Error: File '{filename}' not found.")
@@ -153,6 +153,9 @@ def read_changelog(filename: str):
     except Exception as e:
         print(f"Error while reading file: {e}")
         return []
+
+    while changelog_content and not changelog_content[-1]:
+        changelog_content.pop()
 
     return changelog_content
 
