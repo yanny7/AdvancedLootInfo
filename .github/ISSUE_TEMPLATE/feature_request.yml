@@ -29,6 +29,7 @@ body:
       description: Version you are playing on. Pick "All versions" if the request is not tied to one.
       options:
         - All versions
+        - "26.4"
         - "26.3"
         - "26.2"
         - "26.1.2"
