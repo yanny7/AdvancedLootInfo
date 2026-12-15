@@ -1,4 +1,4 @@
-## []
+## [1.7.0]
 
 - Fixed long tooltips not scrolling with mods that restyle tooltips
 - Numbers below 1 show two significant digits instead of rounding to 0
