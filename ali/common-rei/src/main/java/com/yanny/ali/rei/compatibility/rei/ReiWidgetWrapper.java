@@ -2,8 +2,8 @@ package com.yanny.ali.rei.compatibility.rei;
 
 import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.RelativeRect;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
+import com.yanny.ali.plugin.client.TooltipUtils;
 import me.shedaniel.math.Point;
 import me.shedaniel.math.Rectangle;
 import me.shedaniel.rei.api.client.gui.widgets.Tooltip;
@@ -39,7 +39,7 @@ public class ReiWidgetWrapper extends WidgetWithBounds {
         if (point.x >= bounds.getMinX() && point.x <= bounds.getMaxX() && point.y >= bounds.getMinY()) {
             List<TooltipLine> lines = widget.getTooltipLines(point.getX() - bounds.getX(), point.getY() - bounds.getY());
 
-            return lines.isEmpty() ? null : Tooltip.from(Tooltip.entry(new ScrollableTooltip(lines)));
+            return lines.isEmpty() ? null : Tooltip.from(Tooltip.entry(TooltipUtils.createTooltip(lines)));
         } else {
             return null;
         }

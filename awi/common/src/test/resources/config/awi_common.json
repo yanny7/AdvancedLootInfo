@@ -22,6 +22,7 @@
   "logMoreStatistics": false,
   "showInGameNames": true,
   "showCharts": true,
+  "disableTooltipScrolling": false,
   "showConfigConditionalBlocks": false,
   "dimensions": [],
   "dimensionIcons": {}
