@@ -1,4 +1,4 @@
-## []
+## [1.4.1]
 
 - Fixed drop chances of loot that other mods remove, replace or change behind a random chance
 - Loot tables that other mods add show their drop chance

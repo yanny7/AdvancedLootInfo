@@ -1,4 +1,4 @@
-## []
+## [1.4.0]
 
 - Added `disableTooltipScrolling` configuration to turn off tooltip scrolling
 - Added a block generation page for every block
