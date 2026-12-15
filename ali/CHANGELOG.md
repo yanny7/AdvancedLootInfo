@@ -1,42 +1,57 @@
-## []
+## [3.0.0]
 
+- Added the average number of items dropped
+- Drop chances include every roll of the loot pool and of referenced loot tables
+- Drop chances that depend on random chances of many entries show an exact value instead of a range
+- Added the chance per roll to advanced tooltips
 - Added `disableTooltipScrolling` configuration to turn off tooltip scrolling
-- Item count ranges on slots stay sharp at every GUI scale
-- Fixed too wide page titles not cut to fit the page
-- Fixed a loot category listing only unknown blocks or entities taking in every block or entity
-- Fixed category icons and catalysts from other mods missing on Fabric
-- Fixed loot functions applied in reverse order
-- Fixed item counts ignoring the discard loot function
+
+### Drop chances and counts
+
+- Loot table references show their drop chance
+- Tags that drop one of their items show the chance of each item
+- Fixed conditions that check a random number missing from the drop chance
+- Fixed drop chances in loot pools where some entries have conditions of their own
+- Fixed drop chances of entries whose conditions mix a random chance with other conditions
+- Fixed drop chances of entries behind an inverted or any-of random chance
+- Fixed drop chances of entries in groups next to entries with a random chance
+- Fixed drop chances of items that drop only when an earlier item misses its random chance
+- Fixed drop chances of sequence entries ignoring that an earlier entry can fail
+- Fixed drop chances in pools with a tag that drops one of its items
 - Fixed the looting limit capping drops of mobs killed without looting
-- Fixed mobs on loot pages keeping the previous world in memory on Fabric
-- Fixed auto-detected tooltips losing the names of nested values
-- Fixed auto-detected global loot modifiers listing conditions the page already fulfils
+- Fixed counts larger than a stack cut off at the stack size
+- Fixed item counts ignoring the discard loot function
+
+### Loot tables and global loot modifiers
+
+- Fixed loot functions applied in reverse order
+- Fixed loot of a referenced loot table shown under conditions that contradict the reference
 - Fixed global loot modifiers with an inverted condition appearing on every loot table
-- Fixed the minimum recipe viewer version not being checked
+- Fixed auto-detected global loot modifiers listing conditions the page already fulfils
+- Fixed witch potion drops not naming the potion the witch holds
+
+### LootJS
+
 - Fixed LootJS loot functions missing from counts and from loot the modifier leaves unchanged
 - Fixed LootJS replaced loot taking over the loot functions of the item it replaces
 - Fixed LootJS replaced loot always shown with a 100% drop chance
 - Fixed LootJS `addLoot` entries with a weight shown with a drop chance above 100%
 - Fixed LootJS `addSequenceLoot`, `addAlternativesLoot` and added tags splitting the drop chance between their items
-- Fixed conditions that check a random number missing from the drop chance
-- Fixed drop chances in loot pools where some entries have conditions of their own
-- Fixed drop chances of items that drop only when an earlier item misses its random chance
-- Fixed drop chances of sequence entries ignoring that an earlier entry can fail
-- Fixed drop chances of entries in groups next to entries with a random chance
-- Fixed drop chances of entries whose conditions mix a random chance with other conditions
-- Fixed drop chances of entries behind an inverted or any-of random chance
-- Fixed counts larger than a stack cut off at the stack size
-- Fixed drop chances in pools with a tag that drops one of its items
-- Fixed loot of a referenced loot table shown under conditions that contradict the reference
-- Fixed witch potion drops not naming the potion the witch holds
 - Fixed LootJS loot replaced or modified behind a random chance keeping its full drop chance
-- Drop chances that depend on random chances of many entries show an exact value instead of a range
-- Loot table references show their drop chance
-- Tags that drop one of their items show the chance of each item
+
+### Categories and configuration
+
+- Fixed a loot category listing only unknown blocks or entities taking in every block or entity
+- Fixed category icons and catalysts from other mods missing on Fabric
+
+### Interface and other
+
+- Item count ranges on slots stay sharp at every GUI scale
+- Fixed too wide page titles not cut to fit the page
+- Fixed auto-detected tooltips losing the names of nested values
+- Fixed mobs on loot pages keeping the previous world in memory on Fabric
+- Fixed the minimum recipe viewer version not being checked
 - Plugin API describes loot entries, conditions and loot modifiers as a drop chance model instead of building their nodes
-- Drop chances include every roll of the loot pool and of referenced loot tables
-- Added the average number of items dropped
-- Added the chance per roll to advanced tooltips
 - Updated Traditional Chinese translation (Andy2088-TW)
 
 ## [2.6.0]
