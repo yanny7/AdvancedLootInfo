@@ -1,13 +1,13 @@
 package com.yanny.ali.rei.compatibility.rei;
 
 import com.yanny.aci.api.Rect;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.ali.compatibility.common.EntityStorage;
 import com.yanny.ali.compatibility.common.GenericUtils;
 import com.yanny.ali.configuration.LootCategory;
 import com.yanny.ali.manager.PluginManager;
 import com.yanny.ali.platform.Services;
+import com.yanny.ali.plugin.client.TooltipUtils;
 import me.shedaniel.math.Point;
 import me.shedaniel.math.Rectangle;
 import me.shedaniel.rei.api.client.gui.Renderer;
@@ -72,12 +72,12 @@ public class ReiEntityCategory extends ReiBaseCategory<ReiEntityDisplay, EntityT
                 graphics.pose().popMatrix();
             }
         }));
-        innerWidgets.add(Widgets.createTooltip((point) -> entityBounds.contains(point) && !spawnTooltip.isEmpty() ? Tooltip.from(Tooltip.entry(new ScrollableTooltip(spawnTooltip))) : null));
+        innerWidgets.add(Widgets.createTooltip((point) -> entityBounds.contains(point) && !spawnTooltip.isEmpty() ? Tooltip.from(Tooltip.entry(TooltipUtils.createTooltip(spawnTooltip))) : null));
         Rect nameRect = GenericUtils.getCenteredTextRect(display.getEntityType().getDescription(), innerBounds.getCenterX(), 0);
         Rectangle nameBounds = new Rectangle(nameRect.x(), nameRect.y(), nameRect.width(), nameRect.height());
 
         innerWidgets.add(Widgets.createLabel(new Point(innerBounds.getCenterX(), 0), display.getEntityType().getDescription()).centered().noShadow().color(0xFF000000));
-        innerWidgets.add(Widgets.createTooltip((point) -> nameBounds.contains(point) ? Tooltip.from(Tooltip.entry(new ScrollableTooltip(GenericUtils.getEntityNameTooltip(display.getEntityType())))) : null));
+        innerWidgets.add(Widgets.createTooltip((point) -> nameBounds.contains(point) ? Tooltip.from(Tooltip.entry(TooltipUtils.createTooltip(GenericUtils.getEntityNameTooltip(display.getEntityType())))) : null));
         fullBounds.move(bounds.getCenterX() - fullBounds.width / 2, bounds.y + PADDING);
         widgets.add(Widgets.createCategoryBase(fullBounds));
         widgets.add(Widgets.withTranslate(

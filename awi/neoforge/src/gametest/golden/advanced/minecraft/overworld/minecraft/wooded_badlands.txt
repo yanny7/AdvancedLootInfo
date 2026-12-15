@@ -85,7 +85,7 @@ awi:biome minecraft:wooded_badlands
       | Absolute Y: −63 to 7
     awi:block minecraft:grass_block
       | Depth Below Surface: 0 (On Land)
-      | At Y: 98 to 319
+      | At Y: 99 to 319
     awi:block minecraft:gravel
       | Depth Below Surface: 0 (Underwater)
     awi:block minecraft:light_gray_terracotta

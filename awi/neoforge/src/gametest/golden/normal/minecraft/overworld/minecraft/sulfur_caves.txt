@@ -51,7 +51,7 @@ awi:biome minecraft:sulfur_caves
     awi:block minecraft:cinnabar
       | Absolute Y: −63 to 319
     awi:block minecraft:deepslate
-      | Absolute Y: −62 to 6
+      | Absolute Y: −63 to 4
     awi:block minecraft:gravel
       | Depth Below Surface: 0 (Underwater)
     awi:block minecraft:sulfur

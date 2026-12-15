@@ -4,11 +4,11 @@ import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.api.RelativeRect;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.awi.api.IDataNode;
 import com.yanny.awi.api.IWidgetUtils;
 import com.yanny.awi.compatibility.GenericUtils;
+import com.yanny.awi.plugin.client.TooltipUtils;
 import com.yanny.awi.plugin.client.widget.BiomeWidget;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
@@ -87,7 +87,7 @@ public class JeiBiomeLoot extends JeiBaseLoot {
                     @Override
                     public void getTooltip(ITooltipBuilder tooltip, double mouseX, double mouseY) {
                         if (rect.contains((int) mouseX, (int) mouseY)) {
-                            tooltip.add(new ScrollableTooltip(slot.getTooltip()));
+                            tooltip.add(TooltipUtils.createTooltip(slot.getTooltip()));
                         }
                     }
 
@@ -117,7 +117,7 @@ public class JeiBiomeLoot extends JeiBaseLoot {
         List<TooltipLine> conditions = slot.getConditions();
 
         if (!conditions.isEmpty()) {
-            tooltip.add(new ScrollableTooltip(conditions));
+            tooltip.add(TooltipUtils.createTooltip(conditions));
         }
     }
 }
