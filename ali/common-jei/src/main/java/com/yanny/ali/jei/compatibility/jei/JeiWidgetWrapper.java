@@ -3,8 +3,8 @@ package com.yanny.ali.jei.compatibility.jei;
 import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.api.RelativeRect;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
+import com.yanny.ali.plugin.client.TooltipUtils;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.widgets.IRecipeWidget;
 import net.minecraft.client.gui.GuiGraphics;
@@ -34,7 +34,7 @@ public class JeiWidgetWrapper implements IRecipeWidget {
         List<TooltipLine> components = widget.getTooltipLines((int) mouseX, (int) mouseY);
 
         if (!components.isEmpty()) {
-            tooltip.add(new ScrollableTooltip(components));
+            tooltip.add(TooltipUtils.createTooltip(components));
         }
     }
 

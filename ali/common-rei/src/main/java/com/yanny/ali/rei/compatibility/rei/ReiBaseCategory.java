@@ -4,7 +4,6 @@ import com.mojang.datafixers.util.Either;
 import com.yanny.aci.api.NumberInterval;
 import com.yanny.aci.api.RelativeRect;
 import com.yanny.aci.compatibility.AbstractScrollWidget;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.compatibility.ScaledText;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.aci.tooltip.CoreTooltipUtils;
@@ -198,7 +197,7 @@ public abstract class ReiBaseCategory<T extends ReiBaseDisplay, U> implements Di
     private static Tooltip addLootTooltip(Tooltip tooltip, IDataNode entry) {
         List<TooltipLine> lines = CoreTooltipUtils.toLines(entry.getTooltip(), 0, Minecraft.getInstance().options.advancedItemTooltips, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions());
 
-        return lines.isEmpty() ? tooltip : tooltip.add(new ScrollableTooltip(lines));
+        return lines.isEmpty() ? tooltip : tooltip.add(TooltipUtils.createTooltip(lines));
     }
 
     private static List<EntryStack<ItemStack>> tagStacks(TagKey<? extends ItemLike> tag, IItemNode node) {

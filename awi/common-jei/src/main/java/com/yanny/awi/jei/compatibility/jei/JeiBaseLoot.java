@@ -5,7 +5,6 @@ import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.api.RelativeRect;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.CoreTooltipUtils;
 import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.aci.tooltip.TooltipNodePalette;
@@ -97,7 +96,7 @@ public abstract class JeiBaseLoot implements IRecipeCategory<RecipeHolder> {
                         List<TooltipLine> lines = CoreTooltipUtils.toLines(h.entry().getTooltip(), 0, Minecraft.getInstance().options.advancedItemTooltips, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions());
 
                         if (!lines.isEmpty()) {
-                            tooltipBuilder.add(new ScrollableTooltip(lines));
+                            tooltipBuilder.add(TooltipUtils.createTooltip(lines));
                         }
                     });
 
