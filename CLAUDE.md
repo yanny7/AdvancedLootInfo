@@ -279,6 +279,13 @@ The user-facing documentation is the project's GitHub wiki — a separate reposi
 
 `scripts/upload.py` pushes built jars to Modrinth and CurseForge; it reads mod metadata from `gradle.properties`. Treat running it as a release action, not something to invoke incidentally. ACI is published as its own project and must go out **before** ALI/AWI, which declare it as a required dependency. ALICompat is not published from this branch, so `upload.py` and its generated run configurations cover ACI, ALI and AWI only.
 
+Files are uploaded as beta. `scripts/promote.py` switches the already published beta files of a mod version to release on both sites once the version has been out for at least 3 days without a serious bug — a major rework for at least one weekend. One run covers the files of every Minecraft version and all four mods, ACI first, with versions taken from `gradle.properties` unless `--version` names one for a single mod. It lists the files and changes nothing until `yes` is typed; like `upload.py`, it is a release action. It reads the same environment variables as `upload.py`:
+```
+python3 scripts/promote.py --dry-run
+python3 scripts/promote.py --mod-id aci --target curseforge --minecraft-version 26.4
+python3 scripts/promote.py --mod-id ali --version 3.0.0
+```
+
 Before a release, list what is queued for removal:
 
 ```
