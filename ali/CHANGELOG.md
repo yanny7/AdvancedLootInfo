@@ -1,4 +1,4 @@
-## []
+## [3.0.0]
 
 - Added the average number of items dropped
 - Drop chances include every roll of the loot pool and of referenced loot tables

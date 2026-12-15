@@ -1,4 +1,4 @@
-## []
+## [1.7.0]
 
 - Fixed long tooltips running off the screen edge on Minecraft 1.19.2
 - Fixed long tooltips not scrolling with mods that restyle tooltips
