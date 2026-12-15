@@ -1,5 +1,6 @@
 ## []
 
+- Added `disableTooltipScrolling` configuration to turn off tooltip scrolling
 - Item count ranges on slots stay sharp at every GUI scale
 - Fixed too wide page titles not cut to fit the page
 - Fixed a loot category listing only unknown blocks or entities taking in every block or entity

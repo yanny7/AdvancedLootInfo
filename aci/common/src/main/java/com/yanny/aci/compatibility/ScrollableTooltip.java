@@ -16,7 +16,7 @@ import java.util.List;
 
 public class ScrollableTooltip implements TooltipComponent, ClientTooltipComponent {
     private static final int LINE_HEIGHT = TooltipLine.LINE_HEIGHT;
-    private static final int SCREEN_MARGIN = 10;
+    private static final int SCREEN_MARGIN = 24;
     private static final int WINDOW_MARGIN = 8;
     private static final int TITLE_GAP = 2;
     private static final int SCROLL_LINES = 3;
@@ -43,10 +43,12 @@ public class ScrollableTooltip implements TooltipComponent, ClientTooltipCompone
     private static long lastRender = 0;
 
     private final List<TooltipLine> lines;
+    private final boolean scrollable;
     private Layout layout;
 
-    public ScrollableTooltip(List<TooltipLine> lines) {
+    public ScrollableTooltip(List<TooltipLine> lines, boolean scrollable) {
         this.lines = lines;
+        this.scrollable = scrollable;
     }
 
     public static void setRenderedComponents(List<ClientTooltipComponent> components, boolean extraSpace) {
@@ -324,6 +326,10 @@ public class ScrollableTooltip implements TooltipComponent, ClientTooltipCompone
     }
 
     private int getCapacity(Font font) {
+        if (!scrollable) {
+            return Integer.MAX_VALUE;
+        }
+
         int screenHeight = Minecraft.getInstance().getWindow().getGuiScaledHeight();
 
         return Math.max(1, (screenHeight - SCREEN_MARGIN - getOtherComponentsHeight(font)) / LINE_HEIGHT);

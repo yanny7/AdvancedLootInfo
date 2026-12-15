@@ -75,20 +75,23 @@ public class AliConfig implements ICoreConfig {
         })
     );
 
-    private static final MapCodec<Pair<SpawnInfoFilter, Boolean>> EXTRA_CODEC = RecordCodecBuilder.mapCodec((instance) ->
+    private static final MapCodec<Extra> EXTRA_CODEC = RecordCodecBuilder.mapCodec((instance) ->
         instance.group(
-                field(SpawnInfoFilter.codec(Utils.MOD_ID), "spawnInfo", SpawnInfoFilter::new).forGetter(Pair::getFirst),
-                field(Codec.BOOL, "showCharts", () -> true).forGetter(Pair::getSecond)
-        ).apply(instance, Pair::of)
+                field(SpawnInfoFilter.codec(Utils.MOD_ID), "spawnInfo", SpawnInfoFilter::new).forGetter(Extra::spawnInfo),
+                field(Codec.BOOL, "showCharts", () -> true).forGetter(Extra::showCharts),
+                field(Codec.BOOL, "disableTooltipScrolling", () -> false).forGetter(Extra::disableTooltipScrolling)
+        ).apply(instance, Extra::new)
     );
 
     public static final Codec<AliConfig> CODEC = Codec.mapPair(BASE_CODEC, EXTRA_CODEC).xmap((pair) -> {
         AliConfig config = pair.getFirst();
+        Extra extra = pair.getSecond();
 
-        config.spawnInfo = pair.getSecond().getFirst();
-        config.showCharts = pair.getSecond().getSecond();
+        config.spawnInfo = extra.spawnInfo;
+        config.showCharts = extra.showCharts;
+        config.disableTooltipScrolling = extra.disableTooltipScrolling;
         return config;
-    }, (config) -> Pair.of(config, Pair.of(config.spawnInfo, config.showCharts))).codec();
+    }, (config) -> Pair.of(config, new Extra(config.spawnInfo, config.showCharts, config.disableTooltipScrolling))).codec();
 
     public int configVersion = 0;
 
@@ -118,6 +121,7 @@ public class AliConfig implements ICoreConfig {
     public boolean showUnboundedGlobalLootModifiers = false;
     public boolean showEntitiesWithoutLoot = false;
     public boolean showCharts = true;
+    public boolean disableTooltipScrolling = false;
 
     public AliConfig() {
         blockCategories = new ArrayList<>(defaultBlockCategories());
@@ -226,4 +230,6 @@ public class AliConfig implements ICoreConfig {
     private static List<Ingredient> of(Item... items) {
         return Arrays.stream(items).map(Ingredient::of).toList();
     }
+
+    private record Extra(SpawnInfoFilter spawnInfo, boolean showCharts, boolean disableTooltipScrolling) {}
 }
