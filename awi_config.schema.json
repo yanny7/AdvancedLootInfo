@@ -91,6 +91,11 @@
       "description": "Client-side. If true, a small chart of the distribution is drawn under numbers that have a most likely value.",
       "default": true
     },
+    "disableTooltipScrolling": {
+      "type": "boolean",
+      "description": "Client-side. If true, a tooltip taller than the screen is not cut to fit and gets no scrollbar, leaving scrolling to other mods.",
+      "default": false
+    },
     "showConfigConditionalBlocks": {
       "type": "boolean",
       "description": "If true, shows blocks that a feature's code only places depending on the configuration it was given. Those blocks are wrong for some configurations, so they are hidden by default.",

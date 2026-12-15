@@ -22,18 +22,20 @@ public class AwiConfig implements ICoreConfig {
                 ConfigCodecs.field(Utils.MOD_ID, Codec.BOOL, "logMoreStatistics", () -> false).forGetter((c) -> c.logMoreStatistics),
                 ConfigCodecs.field(Utils.MOD_ID, Codec.BOOL, "showInGameNames", () -> true).forGetter((c) -> c.showInGameNames),
                 ConfigCodecs.field(Utils.MOD_ID, Codec.BOOL, "showCharts", () -> true).forGetter((c) -> c.showCharts),
+                ConfigCodecs.field(Utils.MOD_ID, Codec.BOOL, "disableTooltipScrolling", () -> false).forGetter((c) -> c.disableTooltipScrolling),
                 ConfigCodecs.field(Utils.MOD_ID, Codec.BOOL, "showConfigConditionalBlocks", () -> false).forGetter((c) -> c.showConfigConditionalBlocks),
                 ConfigCodecs.field(Utils.MOD_ID, TooltipColors.codec(Utils.MOD_ID), "tooltipColors", TooltipColors::new).forGetter((c) -> c.tooltipColors),
                 ConfigCodecs.field(Utils.MOD_ID, SpawnInfoFilter.codec(Utils.MOD_ID), "spawnInfo", SpawnInfoFilter::new).forGetter((c) -> c.spawnInfo),
                 ConfigCodecs.field(Utils.MOD_ID, ConfigCodecs.lenientList(Utils.MOD_ID, Codec.STRING, "dimensions"), "dimensions", ArrayList::new).forGetter((c) -> c.dimensions),
                 ConfigCodecs.field(Utils.MOD_ID, Codec.unboundedMap(Codec.STRING, Codec.STRING), "dimensionIcons", HashMap::new).forGetter((c) -> c.dimensionIcons)
-        ).apply(instance, (version, log, show, showCharts, showConfigConditional, colors, spawnInfo, dimensions, dimensionIcons) -> {
+        ).apply(instance, (version, log, show, showCharts, disableScrolling, showConfigConditional, colors, spawnInfo, dimensions, dimensionIcons) -> {
             AwiConfig config = new AwiConfig();
 
             config.configVersion = version;
             config.logMoreStatistics = log;
             config.showInGameNames = show;
             config.showCharts = showCharts;
+            config.disableTooltipScrolling = disableScrolling;
             config.showConfigConditionalBlocks = showConfigConditional;
             config.tooltipColors = colors;
             config.spawnInfo = spawnInfo;
@@ -51,6 +53,7 @@ public class AwiConfig implements ICoreConfig {
     public boolean logMoreStatistics = false;
     public boolean showInGameNames = true;
     public boolean showCharts = true;
+    public boolean disableTooltipScrolling = false;
 
     /**
      * Whether to display blocks that a feature's {@code place()} bytecode only reaches through a test on the

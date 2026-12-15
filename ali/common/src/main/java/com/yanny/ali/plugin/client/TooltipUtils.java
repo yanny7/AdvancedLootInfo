@@ -1,8 +1,10 @@
 package com.yanny.ali.plugin.client;
 
 import com.yanny.aci.api.NumberInterval;
+import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.number.NumberFormatter;
 import com.yanny.aci.tooltip.NumberOptions;
+import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.aci.tooltip.TooltipStyle;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.IDataNode;
@@ -35,6 +37,13 @@ public class TooltipUtils {
         }
 
         return NumberOptions.client(registry.getConfiguration().showCharts);
+    }
+
+    @NotNull
+    public static ScrollableTooltip createTooltip(List<TooltipLine> lines) {
+        AliClientRegistry registry = PluginManager.getInstance().clientRegistry;
+
+        return new ScrollableTooltip(lines, registry == null || !registry.getConfiguration().disableTooltipScrolling);
     }
 
     @NotNull

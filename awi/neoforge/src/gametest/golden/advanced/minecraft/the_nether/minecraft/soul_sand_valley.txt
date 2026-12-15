@@ -53,8 +53,8 @@ awi:biome minecraft:soul_sand_valley
     awi:block minecraft:bedrock
       | Absolute Y: 0 to 4, 123 to 127
     awi:block minecraft:gravel
-      | Depth Below Surface: 0 to 4
-      | At Y: 25 to 33
+      | Depth Below Surface: 0 to 5
+      | At Y: 24 to 33
     awi:block minecraft:soul_sand
       | Absolute Y: 1 to 121
     awi:block minecraft:soul_soil

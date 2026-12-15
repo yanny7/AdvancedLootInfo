@@ -53,10 +53,7 @@ awi:biome minecraft:sulfur_caves
     awi:block minecraft:copper_ore
       | Absolute Y: 0 to 49
     awi:block minecraft:deepslate
-      | Absolute Y:
-      |   −61 to −59, −57, −55, −53 to −51,
-      |   −46 to −34, −31, −27, −25, −23, −21,
-      |   −17 to 6
+      | Absolute Y: −63 to 7
     awi:block minecraft:deepslate_iron_ore
       | Absolute Y: −60 to −9
     awi:block minecraft:granite
@@ -68,7 +65,7 @@ awi:biome minecraft:sulfur_caves
     awi:block minecraft:raw_iron_block
       | Absolute Y: −60 to −9
     awi:block minecraft:sulfur
-      | Absolute Y: −63 to 319
+      | Absolute Y: −62 to 319
     awi:block minecraft:tuff
       | Absolute Y: −60 to −9
   awi:generation_step 1

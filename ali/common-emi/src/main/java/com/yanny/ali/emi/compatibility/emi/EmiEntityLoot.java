@@ -3,7 +3,6 @@ package com.yanny.ali.emi.compatibility.emi;
 import com.yanny.aci.api.IWidget;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.api.RelativeRect;
-import com.yanny.aci.compatibility.ScrollableTooltip;
 import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IWidgetUtils;
@@ -11,6 +10,7 @@ import com.yanny.ali.compatibility.common.EntityStorage;
 import com.yanny.ali.compatibility.common.GenericUtils;
 import com.yanny.ali.manager.PluginManager;
 import com.yanny.ali.platform.Services;
+import com.yanny.ali.plugin.client.TooltipUtils;
 import com.yanny.ali.plugin.client.widget.LootTableWidget;
 import dev.emi.emi.api.recipe.EmiRecipeCategory;
 import dev.emi.emi.api.stack.EmiStack;
@@ -86,13 +86,13 @@ public class EmiEntityLoot extends EmiBaseLoot {
                 public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
                     List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(lootTable);
 
-                    return spawnTooltip.isEmpty() ? List.of() : List.of(new ScrollableTooltip(spawnTooltip));
+                    return spawnTooltip.isEmpty() ? List.of() : List.of(TooltipUtils.createTooltip(spawnTooltip));
                 }
             });
             widgets.add(new TextWidget(entityType.getDescription().getVisualOrderText(), (widgetHolder.getWidth() - length) / 2, 0, 0, false) {
                 @Override
                 public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
-                    return List.of(new ScrollableTooltip(GenericUtils.getEntityNameTooltip(entityType)));
+                    return List.of(TooltipUtils.createTooltip(GenericUtils.getEntityNameTooltip(entityType)));
                 }
             });
         }

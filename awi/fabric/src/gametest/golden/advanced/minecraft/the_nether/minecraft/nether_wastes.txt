@@ -57,10 +57,10 @@ awi:biome minecraft:nether_wastes
       | Absolute Y: 0 to 4, 123 to 127
     awi:block minecraft:gravel
       | Depth Below Surface: 0
-      | At Y: 31 to 33
+      | At Y: 31 to 32
     awi:block minecraft:soul_sand
       | Depth Below Surface: 0 to 4
-      | At Y: 25 to 33
+      | At Y: 26 to 33
   awi:generation_step 7
     | Generation Step: Underground Decoration
     awi:placed_feature minecraft:spring_open
