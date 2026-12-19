@@ -239,7 +239,13 @@ public final class FeatureBytecodeScanner {
         reachedGuarded.clear();
         reachedUnguarded.clear();
 
-        return walk(cl, featureClass, root);
+        ScanResult result = walk(cl, featureClass, root);
+
+        if (result.methodLimitReached()) {
+            LOGGER.warn("Bytecode scan of {} hit its limit of {} methods or {} nested helpers, some of its blocks may be missing", featureClass.getName(), MAX_METHODS, MAX_NESTED_RESOLUTIONS);
+        }
+
+        return result;
     }
 
     private ScanResult walk(ClassLoader cl, Class<?> featureClass, MethodRef root) {
@@ -291,7 +297,7 @@ public final class FeatureBytecodeScanner {
         }
 
         // Only a still-pending, not-yet-visited method means the budget actually cut the walk short.
-        boolean truncated = worklist.stream().anyMatch((pending) -> !visited.contains(pending.key()));
+        boolean truncated = worklist.stream().anyMatch((pending) -> !visited.contains(pending.key())) || cuts.contains(BUDGET_CUT);
 
         Set<Block> blocks = new HashSet<>(unguarded.blocks());
         Set<TagKey<Block>> tags = new HashSet<>(unguarded.tags());
