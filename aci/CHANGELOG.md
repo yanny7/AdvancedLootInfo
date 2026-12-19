@@ -1,3 +1,7 @@
+## []
+
+- Fixed a config file that cannot be read being replaced with the defaults
+
 ## [1.7.0]
 
 - Fixed long tooltips running off the screen edge on Minecraft 1.19.2
