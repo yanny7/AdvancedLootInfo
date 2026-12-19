@@ -7,6 +7,7 @@
 - Fixed blocks missing from features that override a method of another feature
 - EMI pages are as wide as in JEI and REI
 - Fixed blocks missing from features that reach them through deeply nested helper methods
+- Fabric refuses EMI and REI versions older than the supported ones
 
 ## [1.4.0]
 

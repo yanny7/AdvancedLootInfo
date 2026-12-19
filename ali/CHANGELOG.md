@@ -10,6 +10,7 @@
 - EMI pages are as wide as in JEI and REI
 - Looting bonus shown only in advanced tooltips
 - Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
+- Fabric refuses EMI and REI versions older than the supported ones
 
 ## [3.0.0]
 
