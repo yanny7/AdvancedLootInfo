@@ -3,6 +3,7 @@
 - Fixed a failed worldgen scan crashing the server
 - Fixed EMI key binds not working on block slots
 - Fixed one broken biome leaving REI without the rest
+- Fixed features listing blocks they only test for
 
 ## [1.4.0]
 

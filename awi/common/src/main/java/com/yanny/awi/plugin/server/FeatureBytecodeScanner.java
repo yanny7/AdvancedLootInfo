@@ -2,9 +2,11 @@ package com.yanny.awi.plugin.server;
 
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.awi.Utils;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelWriter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -93,6 +95,8 @@ public final class FeatureBytecodeScanner {
     private static final String PLACE_NAME;
     private static final String PLACE_DESC;
 
+    private static final Set<String> SINKS = new HashSet<>();
+
     static {
         Method place = null;
 
@@ -106,6 +110,28 @@ public final class FeatureBytecodeScanner {
 
         PLACE_NAME = place != null ? place.getName() : null;
         PLACE_DESC = place != null ? Type.getMethodDescriptor(place) : null;
+
+        for (Method m : LevelWriter.class.getDeclaredMethods()) {
+            if (takes(m, BlockState.class)) {
+                SINKS.add(m.getName() + Type.getMethodDescriptor(m));
+            }
+        }
+
+        for (Method m : Level.class.getDeclaredMethods()) {
+            if (Arrays.equals(m.getParameterTypes(), new Class<?>[]{BlockPos.class, BlockState.class}) && m.getReturnType() == boolean.class) {
+                SINKS.add(m.getName() + Type.getMethodDescriptor(m));
+            }
+        }
+
+        for (Method m : Feature.class.getDeclaredMethods()) {
+            if (takes(m, BlockState.class) && takes(m, LevelWriter.class)) {
+                SINKS.add(m.getName() + Type.getMethodDescriptor(m));
+            }
+        }
+    }
+
+    private static boolean takes(Method method, Class<?> type) {
+        return Arrays.stream(method.getParameterTypes()).anyMatch(type::isAssignableFrom);
     }
 
     /** Callee method key -> parameter position -> what its call sites were seen passing in. One scan's worth. */
@@ -314,21 +340,21 @@ public final class FeatureBytecodeScanner {
                 continue;
             }
 
+            MethodRef callee = new MethodRef(call.owner, call.name, call.desc);
+
             // Transitive follow into feature/block/level-gen code and the mod's own package.
-            if (shouldRecurse(call.owner)) {
-                markReached(new MethodRef(call.owner, call.name, call.desc), siteGuarded, siteUnguarded, worklist, visited);
-                bindArguments(cl, call, frame, frames, method, worklist, visited);
-                recordFunctionalArguments(call, frame, worklist, visited);
-                recordConfigTaint(cl, call, frame, frames, method, worklist, visited);
+            if (shouldRecurse(callee.owner)) {
+                markReached(callee, siteGuarded, siteUnguarded, worklist, visited);
+                bindArguments(cl, callee, call, frame, frames, method, worklist, visited);
+                recordFunctionalArguments(callee, call, frame, worklist, visited);
+                recordConfigTaint(cl, callee, call, frame, frames, method, worklist, visited);
             }
 
             // Not gated on shouldRecurse: the call handing a lambda its values is usually a JDK one (Optional#ifPresent).
             bindLambdaParameters(cl, call, frame, frames, method, worklist, visited);
             bindFunctionalCandidates(cl, call, frame, frames, method, worklist, visited);
 
-            Class<?> callOwner = loadClass(cl, call.owner);
-
-            if (callOwner == null || !(LevelWriter.class.isAssignableFrom(callOwner) || Feature.class.isAssignableFrom(callOwner))) {
+            if (!isSink(cl, call)) {
                 continue;
             }
 
@@ -360,6 +386,22 @@ public final class FeatureBytecodeScanner {
         }
     }
 
+    private boolean isSink(ClassLoader cl, MethodInsnNode call) {
+        Class<?> owner = loadClass(cl, call.owner);
+
+        if (owner == null || !(LevelWriter.class.isAssignableFrom(owner) || Feature.class.isAssignableFrom(owner))) {
+            return false;
+        }
+
+        if (SINKS.contains(call.name + call.desc)) {
+            return true;
+        }
+
+        return Feature.class.isAssignableFrom(owner) && !shouldRecurse(call.owner) && Arrays.stream(Type.getArgumentTypes(call.desc))
+                .map((type) -> loadClass(cl, type.getInternalName()))
+                .anyMatch((type) -> type != null && LevelWriter.class.isAssignableFrom(type));
+    }
+
     /** Whether an instruction only runs when a config-dependent test passed, locally or on the way into this method. */
     private boolean isConfigGuarded(AbstractInsnNode insn) {
         return currentConfigGuarded.contains(insn) || currentEnteredGuarded;
@@ -386,7 +428,7 @@ public final class FeatureBytecodeScanner {
      * flows into a sink. A callee already analyzed without them is dropped from {@code visited} and re-queued; the
      * candidate sets only ever grow, so that terminates.
      */
-    private void bindArguments(ClassLoader cl, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
+    private void bindArguments(ClassLoader cl, MethodRef callee, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
                                MethodNode method, Deque<MethodRef> worklist, Set<String> visited) {
         Type[] args = Type.getArgumentTypes(call.desc);
 
@@ -405,7 +447,7 @@ public final class FeatureBytecodeScanner {
                 continue;
             }
 
-            recordCandidates(new MethodRef(call.owner, call.name, call.desc), i, resolved, worklist, visited);
+            recordCandidates(callee, i, resolved, worklist, visited);
         }
     }
 
@@ -455,10 +497,9 @@ public final class FeatureBytecodeScanner {
      * for a lambda that gets its values from inside the callee rather than from the receiver
      * {@link #bindLambdaParameters} looks at. Re-queued on growth, like {@link #recordCandidates}.
      */
-    private void recordFunctionalArguments(MethodInsnNode call, Frame<SourceValue> frame, Deque<MethodRef> worklist,
+    private void recordFunctionalArguments(MethodRef callee, MethodInsnNode call, Frame<SourceValue> frame, Deque<MethodRef> worklist,
                                            Set<String> visited) {
         Type[] args = Type.getArgumentTypes(call.desc);
-        MethodRef callee = new MethodRef(call.owner, call.name, call.desc);
 
         for (int i = 0; i < args.length; i++) {
             SourceValue value = argValue(frame, call, i);
@@ -711,7 +752,7 @@ public final class FeatureBytecodeScanner {
                     }
                 }
 
-                resolveReturnValue(cl, call, out, depth);
+                resolveReturnValue(cl, new MethodRef(call.owner, call.name, call.desc), call, out, depth);
             }
         }
     }
@@ -722,10 +763,10 @@ public final class FeatureBytecodeScanner {
      * ({@code ProtoChunk#getBlockState} returns {@code VOID_AIR}), which a feature copying a state back into the world
      * would otherwise report.
      */
-    private void resolveReturnValue(ClassLoader cl, MethodInsnNode call, Candidates out, int depth) {
+    private void resolveReturnValue(ClassLoader cl, MethodRef callee, MethodInsnNode call, Candidates out, int depth) {
         Class<?> callOwner = loadClass(cl, call.owner);
 
-        if (!shouldRecurse(call.owner) || callOwner == null || BlockGetter.class.isAssignableFrom(callOwner)) {
+        if (!shouldRecurse(callee.owner) || callOwner == null || BlockGetter.class.isAssignableFrom(callOwner)) {
             return;
         }
 
@@ -733,7 +774,7 @@ public final class FeatureBytecodeScanner {
         Class<?> returnClass = returnType.getSort() == Type.OBJECT ? loadClass(cl, returnType.getInternalName()) : null;
 
         if (returnClass != null && carriesBlocks(returnClass)) {
-            out.addAll(returnedCandidates(cl, new MethodRef(call.owner, call.name, call.desc), depth));
+            out.addAll(returnedCandidates(cl, callee, depth));
         }
     }
 
@@ -1169,10 +1210,9 @@ public final class FeatureBytecodeScanner {
      * ({@link #isConfigSelectiveTest}), not merely config-derived. Leaving anything else unrecognized keeps the block
      * reported unconditionally, which is the safe direction.
      */
-    private void recordConfigTaint(ClassLoader cl, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
+    private void recordConfigTaint(ClassLoader cl, MethodRef callee, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
                                    MethodNode method, Deque<MethodRef> worklist, Set<String> visited) {
         Type[] args = Type.getArgumentTypes(call.desc);
-        MethodRef callee = new MethodRef(call.owner, call.name, call.desc);
 
         for (int i = 0; i < args.length; i++) {
             if (!Type.BOOLEAN_TYPE.equals(args[i])
