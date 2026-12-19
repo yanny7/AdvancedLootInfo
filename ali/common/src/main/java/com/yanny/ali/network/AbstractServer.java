@@ -68,6 +68,10 @@ public abstract class AbstractServer {
         return Collections.unmodifiableList(chunks);
     }
 
+    public final void clearLootData() {
+        chunks.clear();
+    }
+
     public final void readLootTables(LootTables manager) {
         AliServerRegistry serverRegistry = PluginManager.getInstance().serverRegistry;
 
@@ -75,6 +79,8 @@ public abstract class AbstractServer {
 
         try {
             readLootTables(manager, serverRegistry);
+        } catch (Throwable e) {
+            LOGGER.error("Failed to read loot info, keeping the data of the last successful scan", e);
         } finally {
             fakeLootDataManager.clearLootTables();
             serverRegistry.clearCaches();
@@ -122,8 +128,6 @@ public abstract class AbstractServer {
         Map<LootTable, LootModel.Table> models = new IdentityHashMap<>();
         Set<ResourceLocation> referencedLootTables = collectReferencedLootTables(serverRegistry, lootTables, fakeLootTables, models);
 
-        chunks.clear();
-
         long collectionStart = System.currentTimeMillis();
 
         collectBlockPages(config, unprocessedLootTables, blockLootModifiers, lootTableLootModifiers, unboundedLootModifiers, pages);
@@ -167,13 +171,16 @@ public abstract class AbstractServer {
 
         ByteBuf rawBuf = Unpooled.buffer();
         FriendlyByteBuf buf = new FriendlyByteBuf(rawBuf);
+        List<LootDataChunkMessage> newChunks = new ArrayList<>();
 
         // storing and compressing data
         serverRegistry.getTooltipCache().encode(serverRegistry, buf);
         writeLootData(serverRegistry, buf, lootNodes);
         NetworkUtils.writeMapData(Utils.MOD_ID, serverRegistry, buf, tradeNodes);
 
-        NetworkUtils.compressAndStoreData(Utils.MOD_ID, rawBuf, (i, data) -> chunks.add(new LootDataChunkMessage(i, data)));
+        NetworkUtils.compressAndStoreData(Utils.MOD_ID, rawBuf, (i, data) -> newChunks.add(new LootDataChunkMessage(i, data)));
+        chunks.clear();
+        chunks.addAll(newChunks);
 
         serverRegistry.printRuntimeInfo(config.logMoreStatistics);
     }

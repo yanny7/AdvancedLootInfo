@@ -1,6 +1,7 @@
 ## []
 
 - Fixed one invalid loot category resetting the whole configuration to defaults
+- Fixed a failed loot scan crashing the server or leaving recipe viewers empty
 
 ## [3.0.0]
 
