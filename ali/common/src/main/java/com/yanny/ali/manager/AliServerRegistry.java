@@ -537,6 +537,12 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     @Nullable
     @Override
     public LootTable getLootTable(ResourceLocation resourceLocation) {
+        return lootTableMap.get(resourceLocation);
+    }
+
+    @Nullable
+    @Override
+    public LootTable getReferencedLootTable(ResourceLocation resourceLocation) {
         hitMap.compute(resourceLocation, (k, v) -> v == null ? 1 : v + 1);
         return lootTableMap.get(resourceLocation);
     }

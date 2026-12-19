@@ -297,6 +297,11 @@ public class TooltipTestSuite {
                 return PluginManager.getInstance().serverRegistry.getLootTable(location);
             }
 
+            @Override
+            public LootTable getReferencedLootTable(ResourceLocation location) {
+                return PluginManager.getInstance().serverRegistry.getReferencedLootTable(location);
+            }
+
             @NotNull
             @Override
             public AliConfig getConfiguration() {

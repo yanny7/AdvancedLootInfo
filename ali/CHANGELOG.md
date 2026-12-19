@@ -11,6 +11,8 @@
 - Looting bonus shown only in advanced tooltips
 - Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
 - Fabric refuses EMI and REI versions older than the supported ones
+- Reading a loot table through the plugin API no longer hides its page
+- Added a plugin API call for reading a loot table the plugin rolls itself
 
 ## [3.0.0]
 

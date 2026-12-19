@@ -107,7 +107,7 @@ public class WanderingTrades {
 
     @NotNull
     private static NumberExpr totalRolls(IServerUtils utils, ResourceLocation lootTable) {
-        LootTable table = utils.getLootTable(lootTable);
+        LootTable table = utils.getReferencedLootTable(lootTable);
         NumberExpr rolls = NumberExpr.constant(0);
 
         if (table != null) {

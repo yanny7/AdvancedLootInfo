@@ -73,7 +73,7 @@ public class HAGlobalLootModifierAccessor extends BaseAccessor<HAGlobalLootModif
 
     @NotNull
     private static IDataNode getTableNode(IServerUtils utils, List<LootItemCondition> conditions, ResourceLocation table, float chance) {
-        LootTable lootTable = utils.getLootTable(table);
+        LootTable lootTable = utils.getReferencedLootTable(table);
         TooltipBuilder tooltip = TooltipBuilder.array((b) -> {
             b.add(TooltipBuilder.keyOnly(Lang.Group.ALL));
             b.add(TooltipUtils.getChanceTooltip(NodeUtils.getChance(utils, conditions, chance)));
