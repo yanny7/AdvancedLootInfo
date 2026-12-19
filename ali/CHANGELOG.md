@@ -13,6 +13,7 @@
 - Fabric refuses EMI and REI versions older than the supported ones
 - Reading a loot table through the plugin API no longer hides its page
 - Added a plugin API call for reading a loot table the plugin rolls itself
+- Fixed global loot modifiers of some mods shown on no page or on every page
 
 ## [3.0.0]
 

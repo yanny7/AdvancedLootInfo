@@ -2,6 +2,7 @@ package com.yanny.ali.plugin.glm;
 
 import com.yanny.ali.api.IServerUtils;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.levelgen.PositionalRandomFactory;
 import net.minecraft.world.level.storage.loot.LootContext;
@@ -22,8 +23,7 @@ final class LootContextProbe {
     @NotNull
     static Verdict probe(IServerUtils utils, LootItemCondition condition, LootPage page, List<ILootContextPreparer> preparers, Function<ResourceLocation, LootItemCondition> predicates) {
         try {
-            //noinspection DataFlowIssue
-            LootContext context = new LootContext(TrapRandom.INSTANCE, 0F, null, (id) -> LootTable.EMPTY, predicates, Map.of(), Map.of());
+            ProbeContext context = new ProbeContext(predicates);
 
             ParamMap params = new ParamMap(page);
 
@@ -33,7 +33,13 @@ final class LootContextProbe {
                 preparer.prepare(utils, context, page);
             }
 
-            if (condition.test(context)) {
+            boolean result = condition.test(context);
+
+            if (context.levelRead) {
+                return Verdict.UNKNOWN;
+            }
+
+            if (result) {
                 return Verdict.yes(true);
             }
 
@@ -48,6 +54,21 @@ final class LootContextProbe {
     private static final class Trap extends Error {
         private Trap() {
             super(null, null, false, false);
+        }
+    }
+
+    private static final class ProbeContext extends LootContext {
+        private boolean levelRead;
+
+        private ProbeContext(Function<ResourceLocation, LootItemCondition> predicates) {
+            //noinspection DataFlowIssue
+            super(TrapRandom.INSTANCE, 0F, null, (id) -> LootTable.EMPTY, predicates, Map.of(), Map.of());
+        }
+
+        @Override
+        public ServerLevel getLevel() {
+            levelRead = true;
+            return super.getLevel();
         }
     }
 
