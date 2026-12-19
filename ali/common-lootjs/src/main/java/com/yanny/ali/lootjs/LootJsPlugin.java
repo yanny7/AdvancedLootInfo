@@ -55,7 +55,7 @@ public class LootJsPlugin implements IPlugin {
                         LOGGER.error("Skipping unexpected modification type {}", lootModification.getClass().getCanonicalName());
                     }
                 } catch (Throwable e) {
-                    LOGGER.error("Failed to process loot modification {}: {}", ((MixinAbstractLootModification) lootModification).getName(), e.getMessage(), e);
+                    LOGGER.error("Failed to process loot modification {}: {}", lootModification instanceof MixinAbstractLootModification named ? named.getName() : lootModification.getClass().getName(), e.getMessage(), e);
                 }
             } else {
                 LOGGER.error("Unexpected action type {}", action.getClass().getCanonicalName());
