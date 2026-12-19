@@ -345,12 +345,16 @@ public abstract class AbstractServer {
         for (EntityLootTableResolver.EntityPage entityPage : resolver.resolveAll(candidates)) {
             ResourceLocation location = entityPage.id();
 
-            if (entityPage.types().stream().allMatch((t) -> config.disabledEntities.stream().anyMatch((f) -> f.equals(Registry.ENTITY_TYPE.getKey(t))))) {
+            List<EntityType<?>> enabledTypes = entityPage.types().stream()
+                    .filter((t) -> !config.disabledEntities.contains(Registry.ENTITY_TYPE.getKey(t)))
+                    .toList();
+
+            if (enabledTypes.isEmpty()) {
                 disabledLootTables.add(location); // remove the table, otherwise it will end up in gameplay category
                 continue;
             }
 
-            List<EntityType<?>> entityTypes = entityPage.types().stream()
+            List<EntityType<?>> entityTypes = enabledTypes.stream()
                     .filter((t) -> config.entityCategories.stream().filter((f) -> f.validate(t)).findFirst().map((f) -> !f.isHidden()).orElse(false))
                     .toList();
             LootTable lootTable = lootTables.remove(location);
