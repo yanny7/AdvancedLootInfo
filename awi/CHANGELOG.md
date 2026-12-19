@@ -4,6 +4,7 @@
 - Fixed EMI key binds not working on block slots
 - Fixed one broken biome leaving REI without the rest
 - Fixed features listing blocks they only test for
+- Fixed blocks missing from features that override a method of another feature
 
 ## [1.4.0]
 

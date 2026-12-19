@@ -185,7 +185,7 @@
     "tags": []
   },
   "minecraft:flower": {
-    "visitedMethods": 38,
+    "visitedMethods": 37,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -346,7 +346,7 @@
     "tags": []
   },
   "minecraft:no_bonemeal_flower": {
-    "visitedMethods": 38,
+    "visitedMethods": 37,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -377,21 +377,21 @@
     "tags": []
   },
   "minecraft:random_boolean_selector": {
-    "visitedMethods": 19,
+    "visitedMethods": 18,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:random_patch": {
-    "visitedMethods": 38,
+    "visitedMethods": 37,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:random_selector": {
-    "visitedMethods": 20,
+    "visitedMethods": 19,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -405,7 +405,7 @@
     "tags": []
   },
   "minecraft:root_system": {
-    "visitedMethods": 76,
+    "visitedMethods": 75,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -459,7 +459,7 @@
     "tags": []
   },
   "minecraft:simple_random_selector": {
-    "visitedMethods": 19,
+    "visitedMethods": 18,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -499,7 +499,7 @@
     "tags": []
   },
   "minecraft:vegetation_patch": {
-    "visitedMethods": 74,
+    "visitedMethods": 73,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -525,9 +525,11 @@
     "tags": []
   },
   "minecraft:waterlogged_vegetation_patch": {
-    "visitedMethods": 74,
+    "visitedMethods": 84,
     "methodLimitReached": false,
-    "blocks": [],
+    "blocks": [
+      "minecraft:water"
+    ],
     "configConditionalBlocks": [],
     "tags": []
   },
