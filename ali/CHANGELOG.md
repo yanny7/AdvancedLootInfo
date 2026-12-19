@@ -9,6 +9,7 @@
 - Fixed auto-detected tooltips missing when one of their fields cannot be read
 - EMI pages are as wide as in JEI and REI
 - Looting bonus shown only in advanced tooltips
+- Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
 
 ## [3.0.0]
 

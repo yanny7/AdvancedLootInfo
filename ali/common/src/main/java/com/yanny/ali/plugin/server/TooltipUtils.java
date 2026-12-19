@@ -228,7 +228,7 @@ public class TooltipUtils {
 
     @NotNull
     public static ItemStack applyEnchantRandomlyItemStackModifier(IServerUtils ignoredUtils, EnchantRandomlyFunction function, ItemStack itemStack) {
-        if (itemStack.isEnchantable() && function.predicates.length == 0) {
+        if (function.predicates.length == 0) {
             boolean isBook = itemStack.is(Items.BOOK);
             ItemStack finalItemStack = itemStack;
             List<Enchantment> enchantments = function.enchantments;
@@ -249,7 +249,7 @@ public class TooltipUtils {
 
     @NotNull
     public static ItemStack applyEnchantWithLevelsItemStackModifier(IServerUtils ignoredUtils, EnchantWithLevelsFunction function, ItemStack itemStack) {
-        if (itemStack.isEnchantable() && function.predicates.length == 0) {
+        if (function.predicates.length == 0) {
             if (itemStack.is(Items.BOOK)) {
                 itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
             }
