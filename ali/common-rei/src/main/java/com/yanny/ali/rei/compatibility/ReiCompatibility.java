@@ -220,7 +220,14 @@ public class ReiCompatibility implements REIClientPlugin {
     private static <D extends ReiBaseDisplay, T, U> void registerFiller(DisplayRegistry registry, Map<Holder<D, T, U>, List<T>> categories, Function<List<T>, Predicate<Object>> predicate) {
         for (Map.Entry<Holder<D, T, U>, List<T>> entry : categories.entrySet()) {
             registry.registerFiller(predicate.apply(entry.getValue()), entry.getKey().filler());
-            entry.getValue().forEach(registry::add);
+
+            for (T type : entry.getValue()) {
+                try {
+                    registry.add(type);
+                } catch (Throwable e) {
+                    LOGGER.error("Failed to add REI display in category {}", entry.getKey().identifier(), e);
+                }
+            }
         }
     }
 

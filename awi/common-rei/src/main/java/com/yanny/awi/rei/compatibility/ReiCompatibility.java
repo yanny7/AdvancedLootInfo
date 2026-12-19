@@ -157,7 +157,14 @@ public class ReiCompatibility implements REIClientPlugin {
     private static void registerFiller(DisplayRegistry registry, Map<Holder, List<RecipeHolder>> categories, Function<List<RecipeHolder>, Predicate<Object>> predicate) {
         for (Map.Entry<Holder, List<RecipeHolder>> entry : categories.entrySet()) {
             registry.registerFiller(predicate.apply(entry.getValue()), entry.getKey().filler());
-            entry.getValue().forEach(registry::add);
+
+            for (RecipeHolder holder : entry.getValue()) {
+                try {
+                    registry.add(holder);
+                } catch (Throwable e) {
+                    LOGGER.error("Failed to add REI display in category {}", entry.getKey().identifier(), e);
+                }
+            }
         }
     }
 

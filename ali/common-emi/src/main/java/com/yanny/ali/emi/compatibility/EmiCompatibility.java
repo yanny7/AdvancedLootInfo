@@ -106,7 +106,12 @@ public class EmiCompatibility implements EmiPlugin {
         }
 
         if (category != null) {
-            registry.addRecipe(supplier.apply(category.getValue()));
+            try {
+                registry.addRecipe(supplier.apply(category.getValue()));
+            } catch (Throwable e) {
+                LOGGER.error("Failed to add EMI recipe for {} in category {}", object, category.getKey().getKey(), e);
+                return;
+            }
 
             if (!category.getKey().getCatalysts().isEmpty()) {
                 for (Ingredient catalyst : category.getKey().getCatalysts()) {
