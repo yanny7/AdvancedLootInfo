@@ -3,6 +3,7 @@
 - Fixed one invalid loot category resetting the whole configuration to defaults
 - Fixed a failed loot scan crashing the server or leaving recipe viewers empty
 - Fixed disabled entities shown on loot tables they share with other entities
+- Fixed EMI key binds not working on loot and trade slots
 
 ## [3.0.0]
 

@@ -1,6 +1,7 @@
 ## []
 
 - Fixed a failed worldgen scan crashing the server
+- Fixed EMI key binds not working on block slots
 
 ## [1.4.0]
 

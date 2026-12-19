@@ -18,6 +18,8 @@ public class EmiScrollWidget extends Widget implements IMouseEvents {
     private final AbstractScrollWidget scrollWidget;
     private final List<Widget> widgets;
     private final Bounds bounds;
+    private int lastMouseX;
+    private int lastMouseY;
 
     public EmiScrollWidget(Rect rect, int contentWidth, int contentHeight, List<Widget> widgets) {
         this.widgets = widgets;
@@ -79,6 +81,22 @@ public class EmiScrollWidget extends Widget implements IMouseEvents {
     }
 
     @Override
+    public boolean keyPressed(int keyCode, int scanCode, int modifiers) {
+        if (scrollWidget.isMouseOverContent(lastMouseX, lastMouseY)) {
+            int contentX = (int) (lastMouseX + scrollWidget.getScrollAmountX());
+            int contentY = (int) (lastMouseY + scrollWidget.getScrollAmountY());
+
+            for (Widget widget : widgets) {
+                if (widget.getBounds().contains(contentX, contentY) && widget.keyPressed(keyCode, scanCode, modifiers)) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+    @Override
     public Bounds getBounds() {
         return bounds;
     }
@@ -86,6 +104,9 @@ public class EmiScrollWidget extends Widget implements IMouseEvents {
     @Override
     public void render(PoseStack pose, int mouseX, int mouseY, float delta) {
         GuiGraphics draw = new GuiGraphics(pose);
+
+        lastMouseX = mouseX;
+        lastMouseY = mouseY;
         scrollWidget.render(draw, mouseX, mouseY);
     }
 
