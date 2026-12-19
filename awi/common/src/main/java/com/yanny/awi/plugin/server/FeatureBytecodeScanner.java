@@ -354,9 +354,10 @@ public final class FeatureBytecodeScanner {
             }
 
             MethodRef callee = callee(cl, call, frame, method);
+            boolean sink = isSink(cl, call);
 
             // Transitive follow into feature/block/level-gen code and the mod's own package.
-            if (shouldRecurse(callee.owner)) {
+            if (!sink && shouldRecurse(callee.owner)) {
                 markReached(callee, siteGuarded, siteUnguarded, worklist, visited);
                 bindArguments(cl, callee, call, frame, frames, method, worklist, visited);
                 recordFunctionalArguments(callee, call, frame, worklist, visited);
@@ -367,7 +368,7 @@ public final class FeatureBytecodeScanner {
             bindLambdaParameters(cl, call, frame, frames, method, worklist, visited);
             bindFunctionalCandidates(cl, call, frame, frames, method, worklist, visited);
 
-            if (!isSink(cl, call)) {
+            if (!sink) {
                 continue;
             }
 
@@ -1529,6 +1530,7 @@ public final class FeatureBytecodeScanner {
     /** Resolves a method reference to the class that actually declares it, walking up the superclass chain. */
     private static Declaration declaration(ClassLoader cl, String internalName, String name, String desc) {
         ClassNode owner = classNode(cl, internalName);
+        Deque<String> interfaces = new ArrayDeque<>();
 
         while (owner != null) {
             MethodNode method = findMethod(owner, name, desc);
@@ -1537,10 +1539,37 @@ public final class FeatureBytecodeScanner {
                 return new Declaration(owner, method);
             }
 
+            interfaces.addAll(owner.interfaces);
             owner = owner.superName != null ? classNode(cl, owner.superName) : null;
         }
 
-        return null;
+        Set<String> seen = new HashSet<>();
+        Declaration abstractDeclaration = null;
+
+        while (!interfaces.isEmpty()) {
+            String itfName = interfaces.poll();
+            ClassNode itf = seen.add(itfName) ? classNode(cl, itfName) : null;
+
+            if (itf == null) {
+                continue;
+            }
+
+            MethodNode method = findMethod(itf, name, desc);
+
+            if (method != null && (method.access & Opcodes.ACC_STATIC) == 0) {
+                if ((method.access & Opcodes.ACC_ABSTRACT) == 0) {
+                    return new Declaration(itf, method);
+                }
+
+                if (abstractDeclaration == null) {
+                    abstractDeclaration = new Declaration(itf, method);
+                }
+            }
+
+            interfaces.addAll(itf.interfaces);
+        }
+
+        return abstractDeclaration;
     }
 
     private static boolean isSubclass(ClassLoader cl, Class<?> type, String internalName) {
