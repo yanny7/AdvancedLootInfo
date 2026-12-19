@@ -546,7 +546,7 @@ public final class FeatureBytecodeScanner {
         Type[] implArgs = Type.getArgumentTypes(handle.getDesc());
         int index = functional.firstFunctionalParameter() + argIndex;
 
-        if (index >= implArgs.length) {
+        if (index < 0 || index >= implArgs.length) {
             return;
         }
 
@@ -574,7 +574,7 @@ public final class FeatureBytecodeScanner {
             }
 
             Type[] implArgs = Type.getArgumentTypes(handle.getDesc());
-            int first = new Functional(handle, captured).firstFunctionalParameter();
+            int first = Math.max(new Functional(handle, captured).firstFunctionalParameter(), 0);
 
             for (int i = first; i < implArgs.length; i++) {
                 Class<?> type = loadClass(cl, implArgs[i].getInternalName());
@@ -1498,13 +1498,11 @@ public final class FeatureBytecodeScanner {
      * parameters of the implementation method from the ones the functional interface supplies.
      */
     private record Functional(Handle handle, int captured) {
-        /**
-         * Index of the implementation method's first parameter that comes from the functional interface. A non-static
-         * implementation takes its receiver from the first captured value, so it consumes one capture without spending
-         * a parameter.
-         */
+        /** First parameter the interface supplies; -1 for an unbound reference, whose receiver is that argument. */
         int firstFunctionalParameter() {
-            return Math.max(captured - (handle.getTag() == Opcodes.H_INVOKESTATIC ? 0 : 1), 0);
+            boolean hasReceiver = handle.getTag() != Opcodes.H_INVOKESTATIC && handle.getTag() != Opcodes.H_NEWINVOKESPECIAL;
+
+            return hasReceiver ? captured - 1 : captured;
         }
     }
 
