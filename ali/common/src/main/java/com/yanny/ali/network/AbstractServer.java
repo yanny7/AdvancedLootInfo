@@ -98,8 +98,10 @@ public abstract class AbstractServer {
         Map<ResourceLocation, IDataNode> lootNodes;
         Map<ResourceLocation, LootTable> unprocessedLootTables = new HashMap<>(lootTables);
         Map<ResourceLocation, LootTable> fakeLootTables = new HashMap<>(fakeLootDataManager.getLootTables());
-        List<ILootModifier<?>> lootModifiers = serverRegistry.getLootModifiers();
-        List<IPageLootModifier> pageLootModifiers = serverRegistry.getPageLootModifiers();
+        List<ILootModifier<?>> lootModifiers = serverRegistry.buildLootModifiers();
+        List<IPageLootModifier> pageLootModifiers = serverRegistry.buildPageLootModifiers();
+
+        LOGGER.info("Collected {} loot modifiers", lootModifiers.size() + pageLootModifiers.size());
         Map<ILootModifier.IType<?>, List<ILootModifier<?>>> groupedTypes = lootModifiers.stream().collect(Collectors.groupingBy(ILootModifier::getType));
         List<ILootModifier<?>> blockLootModifiers = groupedTypes.getOrDefault(ILootModifier.IType.BLOCK, Collections.emptyList());
         List<ILootModifier<?>> entityLootModifiers = groupedTypes.getOrDefault(ILootModifier.IType.ENTITY, Collections.emptyList());
