@@ -8,15 +8,20 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParseException;
 import com.google.gson.JsonSerializationContext;
 import com.google.gson.JsonSerializer;
+import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.configuration.CoreConfigUtils;
 import com.yanny.ali.Utils;
 import com.yanny.ali.platform.Services;
 import net.minecraft.util.GsonHelper;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+import org.slf4j.Logger;
 
 import java.lang.reflect.Type;
 
 public class ConfigUtils {
+    private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
+
     @NotNull
     public static AliConfig readConfiguration() {
         return CoreConfigUtils.readConfiguration(Services.getPlatform().getConfiguration(), Utils.MOD_ID, Utils.COMMON_CONFIG_NAME,
@@ -24,9 +29,25 @@ public class ConfigUtils {
     }
 
     private static class LootCategoryAdapter implements JsonSerializer<LootCategory<?>>, JsonDeserializer<LootCategory<?>> {
-        @NotNull
+        @Nullable
         @Override
-        public LootCategory<?> deserialize(JsonElement json, Type typeOfT, JsonDeserializationContext context) throws JsonParseException {
+        public LootCategory<?> deserialize(JsonElement json, Type typeOfT, JsonDeserializationContext context) {
+            try {
+                LootCategory<?> category = parse(json);
+
+                if (typeOfT instanceof Class<?> expected && !expected.isInstance(category)) {
+                    throw new JsonParseException(String.format("Category type %s does not belong in this list", category.getType()));
+                }
+
+                return category;
+            } catch (RuntimeException e) {
+                LOGGER.warn("Ignoring invalid category {}: {}", json, e.getMessage());
+                return null;
+            }
+        }
+
+        @NotNull
+        private static LootCategory<?> parse(JsonElement json) {
             JsonObject jsonObject = json.getAsJsonObject();
             LootCategory.Type type = LootCategory.Type.valueOf(GsonHelper.getAsString(jsonObject, "type"));
 

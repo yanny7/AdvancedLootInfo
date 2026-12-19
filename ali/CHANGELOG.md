@@ -1,3 +1,7 @@
+## []
+
+- Fixed one invalid loot category resetting the whole configuration to defaults
+
 ## [3.0.0]
 
 - Added the average number of items dropped

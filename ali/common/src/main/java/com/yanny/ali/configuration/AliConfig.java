@@ -19,6 +19,7 @@ import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.regex.Pattern;
 
 public class AliConfig implements ICoreConfig {
@@ -139,6 +140,11 @@ public class AliConfig implements ICoreConfig {
         if (spawnInfo == null) {
             spawnInfo = defaults.spawnInfo;
         }
+
+        blockCategories.removeIf(Objects::isNull);
+        entityCategories.removeIf(Objects::isNull);
+        gameplayCategories.removeIf(Objects::isNull);
+        tradeCategories.removeIf(Objects::isNull);
     }
 
     @NotNull

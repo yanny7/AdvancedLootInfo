@@ -43,7 +43,7 @@ public abstract class LootCategory<T> {
 
     public LootCategory(LootCategory.Type type, JsonObject jsonObject) {
         this.type = type;
-        key = ResourceLocation.tryParse(GsonHelper.getAsString(jsonObject, "key"));
+        key = new ResourceLocation(GsonHelper.getAsString(jsonObject, "key"));
         iconId = new ResourceLocation(GsonHelper.getAsString(jsonObject, "icon"));
         hide = GsonHelper.getAsBoolean(jsonObject, "hide");
         catalystJson = new ArrayList<>();
