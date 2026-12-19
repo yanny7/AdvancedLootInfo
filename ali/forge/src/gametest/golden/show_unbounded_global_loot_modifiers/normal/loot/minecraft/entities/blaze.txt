@@ -15,9 +15,6 @@ ali:entity_loot_table
       |   -> Looting III: 2
       | ----- Predicates -----
       | Killed by player
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

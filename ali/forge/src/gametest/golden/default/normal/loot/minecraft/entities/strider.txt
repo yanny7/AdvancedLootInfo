@@ -13,6 +13,3 @@ ali:entity_loot_table
       |   -> Looting I: 4
       |   -> Looting II: 4.5
       |   -> Looting III: 5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

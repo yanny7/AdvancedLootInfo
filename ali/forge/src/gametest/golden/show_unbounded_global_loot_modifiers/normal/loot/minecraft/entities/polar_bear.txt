@@ -22,8 +22,6 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:salmon x0-5
       | Chance: 25%
       | Count: 0 to 2
@@ -43,8 +41,6 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

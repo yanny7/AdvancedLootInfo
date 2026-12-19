@@ -23,9 +23,6 @@ ali:entity_loot_table
       |   -> Damage Source Properties:
       |     -> Source Entity:
       |       -> Entity Type: Frog
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:slime_ball x1
       | Count: 1
       | ----- Predicates -----

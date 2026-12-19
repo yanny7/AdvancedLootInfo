@@ -13,9 +13,6 @@ ali:entity_loot_table
       |   -> Looting I: 4
       |   -> Looting II: 4.5
       |   -> Looting III: 5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

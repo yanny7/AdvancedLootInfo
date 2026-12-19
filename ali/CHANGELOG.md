@@ -8,6 +8,7 @@
 - Fixed items with attribute modifiers changing after every reload
 - Fixed auto-detected tooltips missing when one of their fields cannot be read
 - EMI pages are as wide as in JEI and REI
+- Looting bonus shown only in advanced tooltips
 
 ## [3.0.0]
 
