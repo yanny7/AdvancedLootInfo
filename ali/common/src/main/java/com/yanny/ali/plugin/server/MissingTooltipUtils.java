@@ -30,6 +30,9 @@ import static com.yanny.ali.plugin.server.RegistriesTooltipUtils.*;
 
 public class MissingTooltipUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
+    private static final Gson ENTRY_GSON = Deserializers.createLootTableSerializer().create();
+    private static final Gson FUNCTION_GSON = Deserializers.createFunctionSerializer().create();
+    private static final Gson CONDITION_GSON = Deserializers.createConditionSerializer().create();
     private static final List<String> INGREDIENT_TYPE_KEYS = List.of("type", "fabric:type");
 
     @NotNull
@@ -37,8 +40,7 @@ public class MissingTooltipUtils {
         TooltipBuilder tooltip = getEntryTypeTooltip(utils, entry.getType()).add(CoreTooltipUtils.getClassTooltip(entry.getClass()));
 
         try {
-            Gson lootGson = Deserializers.createLootTableSerializer().create();
-            JsonElement jsonElement = lootGson.toJsonTree(entry);
+            JsonElement jsonElement = ENTRY_GSON.toJsonTree(entry);
 
             tooltip.add(TooltipUtils.getJsonTooltip(utils, jsonElement));
         } catch (Throwable e) {
@@ -57,8 +59,7 @@ public class MissingTooltipUtils {
         TooltipBuilder tooltip = getFunctionTypeTooltip(utils, function.getType()).add(CoreTooltipUtils.getClassTooltip(function.getClass()));
 
         try {
-            Gson lootGson = Deserializers.createFunctionSerializer().create();
-            JsonElement jsonElement = lootGson.toJsonTree(function);
+            JsonElement jsonElement = FUNCTION_GSON.toJsonTree(function);
 
             tooltip.add(TooltipUtils.getJsonTooltip(utils, jsonElement));
         } catch (Throwable e) {
@@ -77,8 +78,7 @@ public class MissingTooltipUtils {
         TooltipBuilder tooltip = getConditionTypeTooltip(utils, condition.getType()).add(CoreTooltipUtils.getClassTooltip(condition.getClass()));
 
         try {
-            Gson lootGson = Deserializers.createConditionSerializer().create();
-            JsonElement jsonElement = lootGson.toJsonTree(condition);
+            JsonElement jsonElement = CONDITION_GSON.toJsonTree(condition);
 
             tooltip.add(TooltipUtils.getJsonTooltip(utils, jsonElement));
         } catch (Throwable e) {
