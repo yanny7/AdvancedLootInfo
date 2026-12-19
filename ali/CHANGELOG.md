@@ -6,6 +6,7 @@
 - Fixed EMI key binds not working on loot and trade slots
 - Fixed one broken loot table leaving EMI and REI without the rest
 - Fixed items with attribute modifiers changing after every reload
+- Fixed auto-detected tooltips missing when one of their fields cannot be read
 
 ## [3.0.0]
 

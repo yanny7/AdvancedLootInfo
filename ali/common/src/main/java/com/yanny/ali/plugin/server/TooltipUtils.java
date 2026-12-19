@@ -4,6 +4,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberFunctions;
+import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
@@ -308,20 +309,23 @@ public class TooltipUtils {
                 return;
             }
 
+            String key = f.getName();
+            Object obj;
+
             try {
                 f.setAccessible(true);
+                obj = f.get(object);
+            } catch (Throwable e) {
+                tooltip.add(TooltipBuilder.error(String.format("[%s]", ManagedRegistry.shortClassName(f.getType()))).rawKey(key));
+                return;
+            }
 
-                Object obj = f.get(object);
-                String key = f.getName();
-                TooltipBuilder builder = utils.getValueTooltip(utils, obj);
+            TooltipBuilder builder = utils.getValueTooltip(utils, obj);
 
-                if (builder.hasKey()) {
-                    tooltip.add(TooltipBuilder.array((b) -> b.add(builder).rawKey(key)));
-                } else {
-                    tooltip.add(builder.rawKey(key));
-                }
-            } catch (IllegalAccessException e) {
-                throw new RuntimeException(e);
+            if (builder.hasKey()) {
+                tooltip.add(TooltipBuilder.array((b) -> b.add(builder).rawKey(key)));
+            } else {
+                tooltip.add(builder.rawKey(key));
             }
         });
     }
