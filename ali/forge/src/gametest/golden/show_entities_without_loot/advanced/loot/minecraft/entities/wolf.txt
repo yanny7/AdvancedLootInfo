@@ -1,1 +1,16 @@
 ali:entity_loot_table
+owner minecraft:wolf
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Grove
+    |     -> + Old Growth Pine Taiga
+    |     -> + Old Growth Spruce Taiga
+    |     -> + Snowy Taiga
+    |     -> + Taiga
+    |       -> Category: Creature
+    |       -> Weight: 8
+    |       -> Group size: 4
+    |     -> + Forest
+    |       -> Category: Creature
+    |       -> Weight: 5
+    |       -> Group size: 4

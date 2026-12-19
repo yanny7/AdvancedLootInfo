@@ -15,7 +15,7 @@
 - Added a plugin API call for reading a loot table the plugin rolls itself
 - Fixed global loot modifiers of some mods shown on no page or on every page
 - Fixed a LootJS version ALI cannot read crashing the game
-- LootJS versions older than the supported one are refused
+- Mobs sharing a loot table each get their own page
 
 ## [3.0.0]
 

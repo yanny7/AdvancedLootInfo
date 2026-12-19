@@ -1,5 +1,33 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:pig
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Bamboo Jungle
+    |     -> + Birch Forest
+    |     -> + Dark Forest
+    |     -> + Flower Forest
+    |     -> + Forest
+    |     -> + Grove
+    |     -> + Jungle
+    |     -> + Old Growth Birch Forest
+    |     -> + Old Growth Pine Taiga
+    |     -> + Old Growth Spruce Taiga
+    |     -> + Plains
+    |     -> + Savanna
+    |     -> + Savanna Plateau
+    |     -> + Snowy Taiga
+    |     -> + Sparse Jungle
+    |     -> + Sunflower Plains
+    |     -> + Swamp
+    |     -> + Taiga
+    |     -> + Windswept Forest
+    |     -> + Windswept Gravelly Hills
+    |     -> + Windswept Hills
+    |     -> + Windswept Savanna
+    |       -> Category: Creature
+    |       -> Weight: 10
+    |       -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

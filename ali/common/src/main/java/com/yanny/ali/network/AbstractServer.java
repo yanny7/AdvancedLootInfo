@@ -423,9 +423,13 @@ public abstract class AbstractServer {
     private static IDataNode asEntityNode(IDataNode node, ResourceLocation location, List<EntityType<?>> entityTypes, @Nullable SpawnInfo spawnInfo,
                                           @Nullable EntityLootTableResolver.PageReason reason) {
         if (node instanceof LootTableNode lootTableNode) {
-            TooltipNode spawnTooltip = spawnInfo != null ? spawnInfo.getEntityTooltip(entityTypes.get(0)) : TooltipNode.empty();
+            List<EntityLootTableNode.Owner> owners = entityTypes.stream().map((entityType) -> {
+                TooltipNode spawnTooltip = spawnInfo != null ? spawnInfo.getEntityTooltip(entityType) : TooltipNode.empty();
 
-            return new EntityLootTableNode(lootTableNode, entityTypes.get(0), infoTooltip(location, reason, spawnTooltip));
+                return new EntityLootTableNode.Owner(entityType, infoTooltip(location, reason, spawnTooltip));
+            }).toList();
+
+            return new EntityLootTableNode(lootTableNode, owners);
         }
 
         return node;
@@ -451,7 +455,8 @@ public abstract class AbstractServer {
     private static void addEntitiesWithoutLoot(AliConfig config, SpawnInfo spawnInfo, Map<ResourceLocation, IDataNode> lootNodes) {
         Set<EntityType<?>> shownEntities = lootNodes.values().stream()
                 .filter((n) -> n instanceof EntityLootTableNode)
-                .map((n) -> ((EntityLootTableNode) n).getEntityType())
+                .flatMap((n) -> ((EntityLootTableNode) n).getOwners().stream())
+                .map(EntityLootTableNode.Owner::entityType)
                 .collect(Collectors.toSet());
         int addedEntities = 0;
 
@@ -466,7 +471,7 @@ public abstract class AbstractServer {
 
                 LootTableNode emptyTable = new LootTableNode(Collections.emptyList(), TooltipNode.empty());
 
-                lootNodes.put(location, new EntityLootTableNode(emptyTable, entityType, spawnInfo.getEntityTooltip(entityType)));
+                lootNodes.put(location, new EntityLootTableNode(emptyTable, List.of(new EntityLootTableNode.Owner(entityType, spawnInfo.getEntityTooltip(entityType)))));
                 addedEntities++;
             } catch (Throwable e) {
                 LOGGER.warn("Failed to add spawning entity {} without loot", Registry.ENTITY_TYPE.getKey(entityType), e);

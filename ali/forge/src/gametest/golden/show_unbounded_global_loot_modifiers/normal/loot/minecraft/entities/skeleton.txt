@@ -1,5 +1,30 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:skeleton
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Ice Spikes
+    |     -> - Mushroom Fields
+    |     -> - Snowy Plains
+    |       -> Category: Monster
+    |       -> Weight: 100
+    |       -> Group size: 4
+    |     -> + Ice Spikes
+    |     -> + Snowy Plains
+    |       -> Category: Monster
+    |       -> Weight: 20
+    |       -> Group size: 4
+    |   -> Dimension: minecraft:the_nether
+    |     -> + Soul Sand Valley
+    |       -> Category: Monster
+    |       -> Weight: 20
+    |       -> Group size: 5
+    |       -> Spawn cost: charge 0.7, budget 0.15
+    |     -> Structure: minecraft:fortress
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

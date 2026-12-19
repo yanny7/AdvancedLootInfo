@@ -22,6 +22,7 @@ import dev.emi.emi.api.stack.EmiStack;
 import dev.emi.emi.runtime.EmiHidden;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.ItemStack;
@@ -67,6 +68,7 @@ public class EmiCompatibility implements EmiPlugin {
             tradeCategories.values().forEach(registry::addCategory);
 
             Set<EmiRecipeCategory> withCatalysts = new HashSet<>();
+            Set<ResourceLocation> entityRecipeIds = new HashSet<>();
 
             GenericUtils.processData(
                     clientRegistry,
@@ -74,8 +76,11 @@ public class EmiCompatibility implements EmiPlugin {
                     EmiCompatibility::isVisible,
                     (node, location, block, outputs) ->
                             addRecipe(registry, withCatalysts, blockCategories, block, (category) -> new EmiBlockLoot(category, block, node, outputs)),
-                    (node, location, entity, outputs) ->
-                            addRecipe(registry, withCatalysts, entityCategories, entity, (category) -> new EmiEntityLoot(category, location, entity, node, outputs)),
+                    (node, location, entity, outputs) -> {
+                        ResourceLocation id = entityRecipeIds.add(location) ? location : entityRecipeId(location, entity);
+
+                        addRecipe(registry, withCatalysts, entityCategories, entity, (category) -> new EmiEntityLoot(category, id, location, entity, node, outputs));
+                    },
                     (node, location, outputs) ->
                             addRecipe(registry, withCatalysts, gameplayCategories, location, (category) -> new EmiGameplayLoot(category, location, node, outputs)),
                     (trade) ->
@@ -93,6 +98,13 @@ public class EmiCompatibility implements EmiPlugin {
     private static boolean isVisible(ItemStack stack) {
         EmiStack emiStack = EmiStack.of(stack);
         return emiStack.isEmpty() || (!EmiHidden.isDisabled(emiStack) && !EmiHidden.isHidden(emiStack));
+    }
+
+    @NotNull
+    private static ResourceLocation entityRecipeId(ResourceLocation location, EntityType<?> entity) {
+        ResourceLocation entityId = Registry.ENTITY_TYPE.getKey(entity);
+
+        return new ResourceLocation(location.getNamespace(), location.getPath() + "/" + entityId.getNamespace() + "/" + entityId.getPath());
     }
 
     private static <T, U extends EmiRecipe> void addRecipe(EmiRegistry registry, Set<EmiRecipeCategory> withCatalysts, Map<LootCategory<T>, EmiRecipeCategory> categories, T object, Function<EmiRecipeCategory, U> supplier) {

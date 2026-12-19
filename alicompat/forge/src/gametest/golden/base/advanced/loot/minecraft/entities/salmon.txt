@@ -1,5 +1,20 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:salmon
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Frozen Ocean
+    |     -> + Frozen Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 15
+    |       -> Group size: 1 to 5
+    |     -> + Frozen River
+    |     -> + River
+    |       -> Category: Water Ambient
+    |       -> Weight: 5
+    |       -> Group size: 1 to 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -1,5 +1,23 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:cod
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |     -> + Lukewarm Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 15
+    |       -> Group size: 3 to 6
+    |     -> + Deep Ocean
+    |     -> + Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 10
+    |       -> Group size: 3 to 6
+    |     -> + Deep Lukewarm Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 8
+    |       -> Group size: 3 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

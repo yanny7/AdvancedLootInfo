@@ -80,14 +80,14 @@ public class JeiEntityLoot extends JeiBaseLoot<EntityLootType, EntityType<?>> {
                 if (level != null) {
                     Entity entity = EntityStorage.getEntity(PluginManager.getInstance().commonRegistry, recipe.entityType(), level, recipe.variant());
                     GenericUtils.renderEntity(entity, rect, CATEGORY_WIDTH, guiGraphics, (int) mouseX, (int) mouseY);
-                    GenericUtils.renderSpawnInfoIcon(recipe.entry(), rect, guiGraphics);
+                    GenericUtils.renderSpawnInfoIcon(recipe.entry(), recipe.entityType(), rect, guiGraphics);
                 }
             }
 
             @Override
             public void getTooltip(ITooltipBuilder tooltip, double mouseX, double mouseY) {
                 if (rect.contains((int) mouseX, (int) mouseY)) {
-                    List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(recipe.entry());
+                    List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(recipe.entry(), recipe.entityType());
 
                     if (!spawnTooltip.isEmpty()) {
                         tooltip.add(TooltipUtils.createTooltip(spawnTooltip));

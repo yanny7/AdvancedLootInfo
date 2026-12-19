@@ -36,10 +36,10 @@ public class EmiEntityLoot extends EmiBaseLoot {
     private final ResourceLocation variant;
     private final IDataNode lootTable;
 
-    public EmiEntityLoot(EmiRecipeCategory category, ResourceLocation id, EntityType<?> entityType, IDataNode lootTable, List<ItemStack> outputs) {
+    public EmiEntityLoot(EmiRecipeCategory category, ResourceLocation id, ResourceLocation variant, EntityType<?> entityType, IDataNode lootTable, List<ItemStack> outputs) {
         super(category, id, lootTable, 0, 48, Collections.emptyList(), outputs);
         this.entityType = entityType;
-        this.variant = id;
+        this.variant = variant;
         this.lootTable = lootTable;
 
         SpawnEggItem spawnEgg = Services.getPlatform().getSpawnEggItem(entityType);
@@ -80,13 +80,13 @@ public class EmiEntityLoot extends EmiBaseLoot {
                     if (level != null) {
                         Entity entity = EntityStorage.getEntity(PluginManager.getInstance().commonRegistry, entityType, level, variant);
                         GenericUtils.renderEntity(entity, rect, CATEGORY_WIDTH, guiGraphics, mouseX, mouseY);
-                        GenericUtils.renderSpawnInfoIcon(lootTable, rect, guiGraphics);
+                        GenericUtils.renderSpawnInfoIcon(lootTable, entityType, rect, guiGraphics);
                     }
                 }
 
                 @Override
                 public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
-                    List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(lootTable);
+                    List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(lootTable, entityType);
 
                     return spawnTooltip.isEmpty() ? List.of() : List.of(TooltipUtils.createTooltip(spawnTooltip));
                 }

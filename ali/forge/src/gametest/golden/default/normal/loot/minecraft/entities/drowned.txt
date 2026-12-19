@@ -1,5 +1,32 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:drowned
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Frozen Ocean
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Frozen Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Ocean
+    |     -> + Warm Ocean
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |     -> + Dripstone Caves
+    |       -> Category: Monster
+    |       -> Weight: 95
+    |       -> Group size: 4
+    |     -> + Frozen River
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |     -> + River
+    |       -> Category: Monster
+    |       -> Weight: 100
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
