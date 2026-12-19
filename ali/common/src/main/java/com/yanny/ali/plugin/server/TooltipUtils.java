@@ -276,23 +276,23 @@ public class TooltipUtils {
             boolean isBook = itemStack.is(Items.BOOK);
             boolean compatible = !isBook && function.onlyCompatible;
             ItemStack finalItemStack = itemStack;
-            Optional<HolderSet<Enchantment>> enchantments = function.options;
+            List<Holder<Enchantment>> candidates = function.options.map(HolderSet::stream)
+                    .orElseGet(() -> utils.lookupProvider().lookupOrThrow(Registries.ENCHANTMENT).listElements().map(Function.identity()))
+                    .filter((ref) -> !compatible || ref.value().canEnchant(finalItemStack))
+                    .toList();
 
-            if (enchantments.isEmpty()) {
-                List<Holder<Enchantment>> list = function.options.map(HolderSet::stream).orElseGet(() -> utils.lookupProvider().lookupOrThrow(Registries.ENCHANTMENT)
-                        .listElements().map(Function.identity())).filter((ref) -> compatible || ref.value().canEnchant(finalItemStack)).toList();
+            if (!candidates.isEmpty()) {
+                Holder<Enchantment> first = candidates.getFirst();
 
-                if (list.size() == 1) {
-                    enchantments = Optional.of(HolderSet.direct(list.getFirst()));
+                if (isBook) {
+                    itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
                 }
-            }
 
-            if (enchantments.isPresent() && enchantments.get().size() == 1 && enchantments.get().get(0).value().getMinLevel() == enchantments.get().get(0).value().getMaxLevel()) {
-                itemStack.enchant(enchantments.get().get(0), enchantments.get().get(0).value().getMaxLevel());
-            } else if (isBook) {
-                itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
-            } else if (itemStack.isEnchantable()) {
-                itemStack.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true);
+                if (candidates.size() == 1 && first.value().getMinLevel() == first.value().getMaxLevel()) {
+                    itemStack.enchant(first, first.value().getMaxLevel());
+                } else if (!isBook) {
+                    itemStack.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true);
+                }
             }
         }
 

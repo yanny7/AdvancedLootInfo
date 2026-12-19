@@ -8,6 +8,7 @@
 - EMI pages are as wide as in JEI and REI
 - Looting bonus shown only in advanced tooltips
 - Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
+- Fixed randomly enchanted loot shown with enchantments the game would not pick
 - Reading a loot table through the plugin API no longer hides its page
 - Added a plugin API call for reading a loot table the plugin rolls itself
 - Fixed global loot modifiers of some mods shown on no page or on every page
