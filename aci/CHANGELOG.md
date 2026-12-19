@@ -1,6 +1,7 @@
 ## []
 
 - Fixed a config file that cannot be read being replaced with the defaults
+- Fixed a slow server sending its data to a joining player up to three times
 
 ## [1.7.0]
 
