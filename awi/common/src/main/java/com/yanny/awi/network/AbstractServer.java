@@ -48,10 +48,13 @@ public abstract class AbstractServer {
     public void readWorldgenInfo(ServerLevel level) {
         AwiServerRegistry serverRegistry = PluginManager.getInstance().serverRegistry;
 
+        chunks.clear();
         TooltipContext.setPalette(serverRegistry.getTooltipCache());
 
         try {
             readWorldgenInfo(level, serverRegistry);
+        } catch (Throwable e) {
+            LOGGER.error("Failed to read worldgen info, players will see none", e);
         } finally {
             serverRegistry.clearCaches();
             serverRegistry.clearData();
@@ -133,8 +136,6 @@ public abstract class AbstractServer {
 
         ByteBuf rawBuf = Unpooled.buffer();
         FriendlyByteBuf buf = new FriendlyByteBuf(rawBuf);
-
-        chunks.clear();
 
         serverRegistry.getTooltipCache().encode(serverRegistry, buf);
         NetworkUtils.writeMapData(Utils.MOD_ID, serverRegistry, buf, worldgenNodes);

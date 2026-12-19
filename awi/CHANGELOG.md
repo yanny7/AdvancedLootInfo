@@ -1,3 +1,7 @@
+## []
+
+- Fixed a failed worldgen scan crashing the server
+
 ## [1.4.0]
 
 - Added `disableTooltipScrolling` configuration to turn off tooltip scrolling
