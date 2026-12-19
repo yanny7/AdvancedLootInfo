@@ -27,6 +27,7 @@ import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -113,7 +114,7 @@ public class BaseLayoutScanner {
 
         Set<SurfaceRules.RuleSource> distinctRules = new HashSet<>(distinctRuleInstances);
 
-        Map<CacheKey, NodeUtils.LayerHolder> cache = new ConcurrentHashMap<>();
+        Map<CacheKey, CompletableFuture<NodeUtils.LayerHolder>> cache = new ConcurrentHashMap<>();
         ThreadLocal<ContextCache> threadLocalCtx = ThreadLocal.withInitial(ContextCache::new);
         NodeUtils.ScanOptions scanOptions = new NodeUtils.ScanOptions(scanSettings, logStatistics);
         ExecutorService executor = Executors.newFixedThreadPool(workerCount());
@@ -183,23 +184,28 @@ public class BaseLayoutScanner {
     @NotNull
     private static TaskResult runTask(Task task, RegistryAccess registryAccess, RegistryAccess codecLookup, long seed,
                                       Map<ResourceLocation, Function<ISurfaceRuleHandler.Context, ISurfaceRuleHandler>> handlerFactories,
-                                      Map<CacheKey, NodeUtils.LayerHolder> cache, ContextCache contextCache,
+                                      Map<CacheKey, CompletableFuture<NodeUtils.LayerHolder>> cache, ContextCache contextCache,
                                       NodeUtils.ScanOptions scanOptions) {
         CacheKey key = new CacheKey(settingsKey(task.generator()), biomeKey(task.biome()));
-        NodeUtils.LayerHolder cached = cache.get(key);
+        CompletableFuture<NodeUtils.LayerHolder> scan = new CompletableFuture<>();
+        CompletableFuture<NodeUtils.LayerHolder> cached = cache.putIfAbsent(key, scan);
 
         if (cached != null) {
-            return new TaskResult(task, cached, 0, true);
+            return new TaskResult(task, cached.join(), 0, true);
         }
 
-        NodeUtils.DimensionContext ctx = contextCache.get(task, registryAccess, codecLookup, seed, handlerFactories);
-        long startTime = System.nanoTime();
-        NodeUtils.LayerHolder layers = NodeUtils.getBaseBlocksForBiome(ctx, task.biome(), scanOptions);
-        long duration = System.nanoTime() - startTime;
+        try {
+            NodeUtils.DimensionContext ctx = contextCache.get(task, registryAccess, codecLookup, seed, handlerFactories);
+            long startTime = System.nanoTime();
+            NodeUtils.LayerHolder layers = NodeUtils.getBaseBlocksForBiome(ctx, task.biome(), scanOptions);
+            long duration = System.nanoTime() - startTime;
 
-        cache.putIfAbsent(key, layers);
-
-        return new TaskResult(task, layers, duration, false);
+            scan.complete(layers);
+            return new TaskResult(task, layers, duration, false);
+        } catch (Throwable e) {
+            scan.completeExceptionally(e);
+            throw e;
+        }
     }
 
     @NotNull
