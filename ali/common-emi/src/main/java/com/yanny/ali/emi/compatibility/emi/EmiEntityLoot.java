@@ -64,7 +64,7 @@ public class EmiEntityLoot extends EmiBaseLoot {
 
             widgets.add(new Widget() {
                 private static final int WIDGET_SIZE = 36;
-                final Bounds bounds = new Bounds((widgetHolder.getWidth() - WIDGET_SIZE) / 2, 10, WIDGET_SIZE, WIDGET_SIZE);
+                final Bounds bounds = new Bounds((CATEGORY_WIDTH - WIDGET_SIZE) / 2, 10, WIDGET_SIZE, WIDGET_SIZE);
                 final Rect rect = new Rect(bounds.x(), bounds.y(), bounds.width(), bounds.height());
 
                 @Override
@@ -79,7 +79,7 @@ public class EmiEntityLoot extends EmiBaseLoot {
 
                     if (level != null) {
                         Entity entity = EntityStorage.getEntity(PluginManager.getInstance().commonRegistry, entityType, level, variant);
-                        GenericUtils.renderEntity(entity, rect, widgetHolder.getWidth(), guiGraphics, mouseX, mouseY);
+                        GenericUtils.renderEntity(entity, rect, CATEGORY_WIDTH, guiGraphics, mouseX, mouseY);
                         GenericUtils.renderSpawnInfoIcon(lootTable, rect, guiGraphics);
                     }
                 }
@@ -91,7 +91,7 @@ public class EmiEntityLoot extends EmiBaseLoot {
                     return spawnTooltip.isEmpty() ? List.of() : List.of(TooltipUtils.createTooltip(spawnTooltip));
                 }
             });
-            widgets.add(new TextWidget(entityType.getDescription().getVisualOrderText(), (widgetHolder.getWidth() - length) / 2, 0, 0, false) {
+            widgets.add(new TextWidget(entityType.getDescription().getVisualOrderText(), (CATEGORY_WIDTH - length) / 2, 0, 0, false) {
                 @Override
                 public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
                     return List.of(TooltipUtils.createTooltip(GenericUtils.getEntityNameTooltip(entityType)));

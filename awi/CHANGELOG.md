@@ -5,6 +5,7 @@
 - Fixed one broken biome leaving REI without the rest
 - Fixed features listing blocks they only test for
 - Fixed blocks missing from features that override a method of another feature
+- EMI pages are as wide as in JEI and REI
 
 ## [1.4.0]
 

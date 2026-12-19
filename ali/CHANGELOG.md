@@ -7,6 +7,7 @@
 - Fixed one broken loot table leaving EMI and REI without the rest
 - Fixed items with attribute modifiers changing after every reload
 - Fixed auto-detected tooltips missing when one of their fields cannot be read
+- EMI pages are as wide as in JEI and REI
 
 ## [3.0.0]
 
