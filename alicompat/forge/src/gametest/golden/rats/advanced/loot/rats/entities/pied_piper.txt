@@ -1,5 +1,32 @@
 ali:entity_loot_table
   | Selects all entries
+owner rats:pied_piper
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Beach
+    |     -> + Birch Forest
+    |     -> + Dark Forest
+    |     -> + Flower Forest
+    |     -> + Forest
+    |     -> + Grove
+    |     -> + Mangrove Swamp
+    |     -> + Meadow
+    |     -> + Old Growth Birch Forest
+    |     -> + Old Growth Pine Taiga
+    |     -> + Old Growth Spruce Taiga
+    |     -> + Savanna
+    |     -> + Savanna Plateau
+    |     -> + Snowy Beach
+    |     -> + Snowy Taiga
+    |     -> + Swamp
+    |     -> + Taiga
+    |     -> + Windswept Forest
+    |     -> + Windswept Gravelly Hills
+    |     -> + Windswept Hills
+    |     -> + Windswept Savanna
+    |       -> Category: Monster
+    |       -> Weight: 25
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

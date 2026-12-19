@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner irons_spellbooks:fire_boss
+    | Assigned to the mob by a mod
+    | Loot Table: irons_spellbooks:entities/fire_boss_per_player_ominous
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

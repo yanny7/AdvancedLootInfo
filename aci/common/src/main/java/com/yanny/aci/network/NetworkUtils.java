@@ -27,6 +27,8 @@ public class NetworkUtils {
             rawBuf.readBytes(gzip, rawBuf.readableBytes());
         } catch (IOException e) {
             throw new RuntimeException(e);
+        } finally {
+            rawBuf.release();
         }
 
         byte[] compressedData = bos.toByteArray();
@@ -40,8 +42,6 @@ public class NetworkUtils {
             System.arraycopy(compressedData, offset, chunkData, 0, length);
             chunkConsumer.accept(i, chunkData);
         }
-
-        rawBuf.release();
 
         CommonLogUtils.getLogger(modId).info("Compressed data ({} MB -> {} MB) and stored in {} chunk(s)",
                 NumberText.formatNumber(rawSize / 1024.0 / 1024.0, Locale.ROOT),

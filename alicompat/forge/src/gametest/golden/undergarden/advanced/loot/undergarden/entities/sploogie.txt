@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:sploogie
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> Category: Monster
+    |     -> Weight: 50
+    |     -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

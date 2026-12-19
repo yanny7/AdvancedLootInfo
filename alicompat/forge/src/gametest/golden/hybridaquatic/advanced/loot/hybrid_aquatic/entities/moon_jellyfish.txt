@@ -1,5 +1,18 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:moon_jellyfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Beach
+    |     -> + Coral Reef
+    |     -> + Lukewarm Ocean
+    |     -> + Ocean
+    |     -> + Red Meadow
+    |     -> + Seagrass Bed
+    |     -> + Warm Ocean
+    |       -> Category: hybrid_aquatic:jelly
+    |       -> Weight: 5
+    |       -> Group size: 2 to 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

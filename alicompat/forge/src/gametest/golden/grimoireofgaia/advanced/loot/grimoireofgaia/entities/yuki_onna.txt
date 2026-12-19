@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:yuki_onna
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Old Growth Pine Taiga
+    |     -> + Taiga
+    |       -> Category: Monster
+    |       -> Weight: 60
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

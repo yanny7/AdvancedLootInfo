@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:minoshroom
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 5
@@ -13,9 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 5.25
       |   -> Looting II: 7
       |   -> Looting III: 8.75
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

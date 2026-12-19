@@ -1,5 +1,28 @@
 ali:entity_loot_table
   | Selects all entries
+owner rats:rat
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Cherry Grove
+    |     -> - Cold Ocean
+    |     -> - Deep Cold Ocean
+    |     -> - Deep Dark
+    |     -> - Deep Frozen Ocean
+    |     -> - Deep Lukewarm Ocean
+    |     -> - Deep Ocean
+    |     -> - Frozen Ocean
+    |     -> - Frozen Peaks
+    |     -> - Frozen River
+    |     -> - Ice Spikes
+    |     -> - Lukewarm Ocean
+    |     -> - Mushroom Fields
+    |     -> - Ocean
+    |     -> - River
+    |     -> - Snowy Slopes
+    |     -> - Warm Ocean
+    |       -> Category: rats
+    |       -> Weight: 80
+    |       -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

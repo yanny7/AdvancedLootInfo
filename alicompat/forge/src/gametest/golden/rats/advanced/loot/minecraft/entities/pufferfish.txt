@@ -1,5 +1,17 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:pufferfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Lukewarm Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 5
+    |       -> Group size: 1 to 3
+    |     -> + Warm Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 15
+    |       -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

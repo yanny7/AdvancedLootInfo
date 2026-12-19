@@ -1,5 +1,39 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:bee
+    | Spawns:
+    |   -> Dimension: The Bumblezone
+    |     -> + Crystal Canyon
+    |     -> + Floral Meadows
+    |     -> + Hive Pillar
+    |     -> + Pollinated Fields
+    |     -> + Pollinated Pillar
+    |     -> + Sugar Water Floor
+    |       -> Category: Creature
+    |       -> Weight: 50
+    |       -> Group size: 4 to 8
+    |     -> + Bumbling Beepartments
+    |       -> Category: Creature
+    |       -> Weight: 40
+    |       -> Group size: 4 to 8
+    |     -> + Hive Wall
+    |       -> Category: Creature
+    |       -> Weight: 50
+    |       -> Group size: 5 to 8
+    |     -> + Howling Constructs
+    |       -> Category: Creature
+    |       -> Weight: 70
+    |       -> Group size: 4 to 8
+    |     -> Structure: Bee House
+    |     -> Structure: Dance Floor
+    |     -> Structure: Honitel
+    |       -> Category: Creature
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |     -> Structure: Bumbling Beepartments
+    |       -> Category: Creature
+    |       -> Weight: 1
+    |       -> Group size: 1 to 3
   ali:reference
     | Selects all entries
     ali:loot_table

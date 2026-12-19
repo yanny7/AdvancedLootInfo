@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner occultism:possessed_weak_shulker
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -32,7 +33,3 @@ ali:entity_loot_table
       |   -> Looting I: 4
       |   -> Looting II: 5.42
       |   -> Looting III: 5.86
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 1 to 3
-      |   -> Limit: 6

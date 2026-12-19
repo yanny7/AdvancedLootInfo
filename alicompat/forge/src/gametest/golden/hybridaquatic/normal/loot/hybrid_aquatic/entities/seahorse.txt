@@ -1,10 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:seahorse
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Coral Reef
+    |     -> + Seagrass Bed
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:seahorse x1
       | Count: 1
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

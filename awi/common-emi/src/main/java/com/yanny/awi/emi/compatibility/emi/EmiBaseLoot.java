@@ -39,7 +39,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public abstract class EmiBaseLoot extends BasicEmiRecipe {
-    static final int CATEGORY_WIDTH = 9 * 18 - AbstractScrollWidget.getScrollbarExtraWidth();
+    static final int CATEGORY_WIDTH = 9 * 18;
     private final IDataNode lootTable;
     private final int widgetX;
     private final int widgetY;

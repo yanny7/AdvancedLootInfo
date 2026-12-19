@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:hoglin
+    | Spawns:
+    |   -> Dimension: The Nether
+    |     -> + Crimson Forest
+    |       -> Category: Monster
+    |       -> Weight: 9
+    |       -> Group size: 3 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -31,9 +38,6 @@ ali:entity_loot_table
       |                 -> Enchantments:
       |                   -> Enchantments:
       |                     -> Tag: minecraft:smelts_loot
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -47,10 +51,6 @@ ali:entity_loot_table
       |   -> Looting I: 1
       |   -> Looting II: 1.5
       |   -> Looting III: 2
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
   ali:reference
     | Selects all entries
     ali:loot_table
@@ -68,7 +68,3 @@ ali:entity_loot_table
           |   -> Looting I: 1.5
           |   -> Looting II: 2.5
           |   -> Looting III: 3.5
-          | ----- Modifiers -----
-          | Enchanted Count Increase:
-          |   -> Enchantment: Looting
-          |   -> Value: 0 to 2

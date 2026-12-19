@@ -2,10 +2,12 @@ package com.yanny.awi.plugin.server;
 
 import com.yanny.aci.CommonLogUtils;
 import com.yanny.awi.Utils;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelWriter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -39,12 +41,14 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.ArrayDeque;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.Deque;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
@@ -78,6 +82,8 @@ public final class FeatureBytecodeScanner {
     // Runaway guard, not a tuning knob: lowering it silently drops blocks rather than failing.
     private static final int MAX_METHODS = 1000;
     private static final int MAX_RESOLVE_DEPTH = 12;
+    private static final int MAX_NESTED_RESOLUTIONS = 32;
+    private static final String BUDGET_CUT = "";
     // Keeps abstract dispatch off the wide base types, which are implemented by every block in the game.
     private static final int MAX_IMPLEMENTORS = 4;
 
@@ -94,6 +100,8 @@ public final class FeatureBytecodeScanner {
     private static final String PLACE_NAME;
     private static final String PLACE_DESC;
 
+    private static final Set<String> SINKS = new HashSet<>();
+
     static {
         Method place = null;
 
@@ -107,6 +115,28 @@ public final class FeatureBytecodeScanner {
 
         PLACE_NAME = place != null ? place.getName() : null;
         PLACE_DESC = place != null ? Type.getMethodDescriptor(place) : null;
+
+        for (Method m : LevelWriter.class.getDeclaredMethods()) {
+            if (takes(m, BlockState.class)) {
+                SINKS.add(m.getName() + Type.getMethodDescriptor(m));
+            }
+        }
+
+        for (Method m : Level.class.getDeclaredMethods()) {
+            if (Arrays.equals(m.getParameterTypes(), new Class<?>[]{BlockPos.class, BlockState.class}) && m.getReturnType() == boolean.class) {
+                SINKS.add(m.getName() + Type.getMethodDescriptor(m));
+            }
+        }
+
+        for (Method m : Feature.class.getDeclaredMethods()) {
+            if (takes(m, BlockState.class) && takes(m, LevelWriter.class)) {
+                SINKS.add(m.getName() + Type.getMethodDescriptor(m));
+            }
+        }
+    }
+
+    private static boolean takes(Method method, Class<?> type) {
+        return Arrays.stream(method.getParameterTypes()).anyMatch(type::isAssignableFrom);
     }
 
     /** Callee method key -> parameter position -> what its call sites were seen passing in. One scan's worth. */
@@ -124,6 +154,9 @@ public final class FeatureBytecodeScanner {
     /** Return values and fields currently being resolved, so a cyclic helper cannot recurse forever. */
     private final Set<String> inProgress = new HashSet<>();
 
+    /** Keys met again in {@link #inProgress}, or {@link #BUDGET_CUT}: a result that saw one not its own is partial. */
+    private final List<String> cuts = new ArrayList<>();
+
     /** Callee method key -> boolean parameter positions its call sites were seen passing a config-derived value into. */
     private final Map<String, Set<Integer>> configTaintedParameters = new HashMap<>();
 
@@ -135,8 +168,12 @@ public final class FeatureBytecodeScanner {
 
     private String rootPkg;
 
+    private Class<?> scannedClass;
+
     /** Key of the method being analyzed, so a parameter can be matched against {@link #parameterCandidates}. */
     private String currentMethodKey;
+
+    private String currentOwner;
 
     /** Instructions of the method being analyzed that survive {@link #reachableInstructions}. */
     private Set<AbstractInsnNode> currentReachable;
@@ -197,12 +234,19 @@ public final class FeatureBytecodeScanner {
         MethodRef root = new MethodRef(Type.getInternalName(featureClass), PLACE_NAME, PLACE_DESC);
 
         rootPkg = rootPackage(Type.getInternalName(featureClass));
+        scannedClass = featureClass;
 
         walk(cl, featureClass, root);
         reachedGuarded.clear();
         reachedUnguarded.clear();
 
-        return walk(cl, featureClass, root);
+        ScanResult result = walk(cl, featureClass, root);
+
+        if (result.methodLimitReached()) {
+            LOGGER.warn("Bytecode scan of {} hit its limit of {} methods or {} nested helpers, some of its blocks may be missing", featureClass.getName(), MAX_METHODS, MAX_NESTED_RESOLUTIONS);
+        }
+
+        return result;
     }
 
     private ScanResult walk(ClassLoader cl, Class<?> featureClass, MethodRef root) {
@@ -246,6 +290,7 @@ public final class FeatureBytecodeScanner {
             analyzed++;
             // Keyed by the reference, not the declaring class, so it matches what a call site records for it.
             currentMethodKey = ref.key();
+            currentOwner = declaration.owner().name;
             currentEnteredGuarded = reachedGuarded.contains(ref.key());
             // Absent information counts as unguarded, so a block is only reported as conditional on positive evidence.
             currentEnteredUnguarded = reachedUnguarded.contains(ref.key()) || !currentEnteredGuarded;
@@ -253,7 +298,7 @@ public final class FeatureBytecodeScanner {
         }
 
         // Only a still-pending, not-yet-visited method means the budget actually cut the walk short.
-        boolean truncated = worklist.stream().anyMatch((pending) -> !visited.contains(pending.key()));
+        boolean truncated = worklist.stream().anyMatch((pending) -> !visited.contains(pending.key())) || cuts.contains(BUDGET_CUT);
 
         Set<Block> blocks = new HashSet<>(unguarded.blocks());
         Set<TagKey<Block>> tags = new HashSet<>(unguarded.tags());
@@ -315,21 +360,22 @@ public final class FeatureBytecodeScanner {
                 continue;
             }
 
+            MethodRef callee = callee(cl, call, frame, method);
+            boolean sink = isSink(cl, call);
+
             // Transitive follow into feature/block/level-gen code and the mod's own package.
-            if (shouldRecurse(call.owner)) {
-                markReached(new MethodRef(call.owner, call.name, call.desc), siteGuarded, siteUnguarded, worklist, visited);
-                bindArguments(cl, call, frame, frames, method, worklist, visited);
-                recordFunctionalArguments(call, frame, worklist, visited);
-                recordConfigTaint(cl, call, frame, frames, method, worklist, visited);
+            if (!sink && shouldRecurse(callee.owner)) {
+                markReached(callee, siteGuarded, siteUnguarded, worklist, visited);
+                bindArguments(cl, callee, call, frame, frames, method, worklist, visited);
+                recordFunctionalArguments(callee, call, frame, worklist, visited);
+                recordConfigTaint(cl, callee, call, frame, frames, method, worklist, visited);
             }
 
             // Not gated on shouldRecurse: the call handing a lambda its values is usually a JDK one (Optional#ifPresent).
             bindLambdaParameters(cl, call, frame, frames, method, worklist, visited);
             bindFunctionalCandidates(cl, call, frame, frames, method, worklist, visited);
 
-            Class<?> callOwner = loadClass(cl, call.owner);
-
-            if (callOwner == null || !(LevelWriter.class.isAssignableFrom(callOwner) || Feature.class.isAssignableFrom(callOwner))) {
+            if (!sink) {
                 continue;
             }
 
@@ -361,6 +407,55 @@ public final class FeatureBytecodeScanner {
         }
     }
 
+    private boolean isSink(ClassLoader cl, MethodInsnNode call) {
+        Class<?> owner = loadClass(cl, call.owner);
+
+        if (owner == null || !(LevelWriter.class.isAssignableFrom(owner) || Feature.class.isAssignableFrom(owner))) {
+            return false;
+        }
+
+        if (SINKS.contains(call.name + call.desc)) {
+            return true;
+        }
+
+        return Feature.class.isAssignableFrom(owner) && !shouldRecurse(call.owner) && Arrays.stream(Type.getArgumentTypes(call.desc))
+                .map((type) -> loadClass(cl, type.getInternalName()))
+                .anyMatch((type) -> type != null && LevelWriter.class.isAssignableFrom(type));
+    }
+
+    private MethodRef callee(ClassLoader cl, MethodInsnNode call, Frame<SourceValue> frame, MethodNode method) {
+        MethodRef declared = new MethodRef(call.owner, call.name, call.desc);
+
+        if (call.getOpcode() == Opcodes.INVOKESTATIC || call.getOpcode() == Opcodes.INVOKESPECIAL
+                || (method.access & Opcodes.ACC_STATIC) != 0 || !isSubclass(cl, scannedClass, call.owner) || !inScannedHierarchy(cl, currentOwner)
+                || !isThis(receiverValue(frame, call))) {
+            return declared;
+        }
+
+        String scannedName = Type.getInternalName(scannedClass);
+        Declaration base = declaration(cl, call.owner, call.name, call.desc);
+        Declaration override = declaration(cl, scannedName, call.name, call.desc);
+
+        if (override == null || override.isAbstract()) {
+            return declared;
+        }
+
+        if (base != null && (base.owner() == override.owner() || (base.method().access & Opcodes.ACC_PRIVATE) != 0)) {
+            return declared;
+        }
+
+        return new MethodRef(scannedName, call.name, call.desc);
+    }
+
+    private boolean inScannedHierarchy(ClassLoader cl, String internalName) {
+        return internalName != null && (internalName.equals(Type.getInternalName(scannedClass)) || isSubclass(cl, scannedClass, internalName));
+    }
+
+    private static boolean isThis(SourceValue value) {
+        return value != null && !value.insns.isEmpty() && value.insns.stream()
+                .allMatch((insn) -> insn instanceof VarInsnNode local && local.getOpcode() == Opcodes.ALOAD && local.var == 0);
+    }
+
     /** Whether an instruction only runs when a config-dependent test passed, locally or on the way into this method. */
     private boolean isConfigGuarded(AbstractInsnNode insn) {
         return currentConfigGuarded.contains(insn) || currentEnteredGuarded;
@@ -387,7 +482,7 @@ public final class FeatureBytecodeScanner {
      * flows into a sink. A callee already analyzed without them is dropped from {@code visited} and re-queued; the
      * candidate sets only ever grow, so that terminates.
      */
-    private void bindArguments(ClassLoader cl, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
+    private void bindArguments(ClassLoader cl, MethodRef callee, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
                                MethodNode method, Deque<MethodRef> worklist, Set<String> visited) {
         Type[] args = Type.getArgumentTypes(call.desc);
 
@@ -406,7 +501,7 @@ public final class FeatureBytecodeScanner {
                 continue;
             }
 
-            recordCandidates(new MethodRef(call.owner, call.name, call.desc), i, resolved, worklist, visited);
+            recordCandidates(callee, i, resolved, worklist, visited);
         }
     }
 
@@ -456,10 +551,9 @@ public final class FeatureBytecodeScanner {
      * for a lambda that gets its values from inside the callee rather than from the receiver
      * {@link #bindLambdaParameters} looks at. Re-queued on growth, like {@link #recordCandidates}.
      */
-    private void recordFunctionalArguments(MethodInsnNode call, Frame<SourceValue> frame, Deque<MethodRef> worklist,
+    private void recordFunctionalArguments(MethodRef callee, MethodInsnNode call, Frame<SourceValue> frame, Deque<MethodRef> worklist,
                                            Set<String> visited) {
         Type[] args = Type.getArgumentTypes(call.desc);
-        MethodRef callee = new MethodRef(call.owner, call.name, call.desc);
 
         for (int i = 0; i < args.length; i++) {
             SourceValue value = argValue(frame, call, i);
@@ -547,7 +641,7 @@ public final class FeatureBytecodeScanner {
         Type[] implArgs = Type.getArgumentTypes(handle.getDesc());
         int index = functional.firstFunctionalParameter() + argIndex;
 
-        if (index >= implArgs.length) {
+        if (index < 0 || index >= implArgs.length) {
             return;
         }
 
@@ -575,7 +669,7 @@ public final class FeatureBytecodeScanner {
             }
 
             Type[] implArgs = Type.getArgumentTypes(handle.getDesc());
-            int first = new Functional(handle, captured).firstFunctionalParameter();
+            int first = Math.max(new Functional(handle, captured).firstFunctionalParameter(), 0);
 
             for (int i = first; i < implArgs.length; i++) {
                 Class<?> type = loadClass(cl, implArgs[i].getInternalName());
@@ -677,7 +771,7 @@ public final class FeatureBytecodeScanner {
             if (producer instanceof FieldInsnNode field && producer.getOpcode() == Opcodes.GETSTATIC) {
                 addFieldValue(cl, field, out);
             } else if (producer instanceof FieldInsnNode field && producer.getOpcode() == Opcodes.GETFIELD) {
-                addInstanceFieldValue(cl, field, out, depth);
+                addInstanceFieldValue(cl, field, out);
             } else if (producer instanceof VarInsnNode local) {
                 SourceValue stored = throughLocal(local, frames, method);
 
@@ -712,7 +806,7 @@ public final class FeatureBytecodeScanner {
                     }
                 }
 
-                resolveReturnValue(cl, call, out, depth);
+                resolveReturnValue(cl, callee(cl, call, frame, method), call, out);
             }
         }
     }
@@ -723,10 +817,10 @@ public final class FeatureBytecodeScanner {
      * ({@code ProtoChunk#getBlockState} returns {@code VOID_AIR}), which a feature copying a state back into the world
      * would otherwise report.
      */
-    private void resolveReturnValue(ClassLoader cl, MethodInsnNode call, Candidates out, int depth) {
+    private void resolveReturnValue(ClassLoader cl, MethodRef callee, MethodInsnNode call, Candidates out) {
         Class<?> callOwner = loadClass(cl, call.owner);
 
-        if (!shouldRecurse(call.owner) || callOwner == null || BlockGetter.class.isAssignableFrom(callOwner)) {
+        if (!shouldRecurse(callee.owner) || callOwner == null || BlockGetter.class.isAssignableFrom(callOwner)) {
             return;
         }
 
@@ -734,12 +828,11 @@ public final class FeatureBytecodeScanner {
         Class<?> returnClass = returnType.getSort() == Type.OBJECT ? loadClass(cl, returnType.getInternalName()) : null;
 
         if (returnClass != null && carriesBlocks(returnClass)) {
-            out.addAll(returnedCandidates(cl, new MethodRef(call.owner, call.name, call.desc), depth));
+            out.addAll(returnedCandidates(cl, callee));
         }
     }
 
-    /** Blocks a method's return value can be, resolved once per method and reused. */
-    private Candidates returnedCandidates(ClassLoader cl, MethodRef ref, int depth) {
+    private Candidates returnedCandidates(ClassLoader cl, MethodRef ref) {
         Candidates known = returnedValues.get(ref.key());
 
         if (known != null) {
@@ -748,9 +841,17 @@ public final class FeatureBytecodeScanner {
 
         Candidates collected = Candidates.create();
 
-        if (depth > MAX_RESOLVE_DEPTH || analyzedReturns >= MAX_METHODS || !inProgress.add(ref.key())) {
+        if (analyzedReturns >= MAX_METHODS || inProgress.size() >= MAX_NESTED_RESOLUTIONS) {
+            cuts.add(BUDGET_CUT);
             return collected;
         }
+
+        if (!inProgress.add(ref.key())) {
+            cuts.add(ref.key());
+            return collected;
+        }
+
+        int cutsBefore = cuts.size();
 
         try {
             Declaration declaration = declaration(cl, ref.owner, ref.name, ref.desc);
@@ -767,10 +868,13 @@ public final class FeatureBytecodeScanner {
 
             analyzedReturns++;
             collectStackTops(cl, declaration.owner().name, declaration.method(), frames,
-                    (insn) -> insn.getOpcode() == Opcodes.ARETURN, collected, depth);
-            returnedValues.put(ref.key(), collected);
+                    (insn) -> insn.getOpcode() == Opcodes.ARETURN, collected);
         } finally {
             inProgress.remove(ref.key());
+        }
+
+        if (isComplete(ref.key(), cutsBefore)) {
+            returnedValues.put(ref.key(), collected);
         }
 
         return collected;
@@ -783,7 +887,7 @@ public final class FeatureBytecodeScanner {
      *
      * <p>Restricted to {@code final} fields: anything else can be reassigned from outside the constructor.
      */
-    private void addInstanceFieldValue(ClassLoader cl, FieldInsnNode field, Candidates out, int depth) {
+    private void addInstanceFieldValue(ClassLoader cl, FieldInsnNode field, Candidates out) {
         String key = field.owner + '#' + field.name + ':' + field.desc;
         Candidates known = instanceFieldValues.get(key);
 
@@ -792,9 +896,21 @@ public final class FeatureBytecodeScanner {
             return;
         }
 
-        if (!shouldRecurse(field.owner) || !isFinalBlockField(cl, field) || depth > MAX_RESOLVE_DEPTH || !inProgress.add(key)) {
+        if (!shouldRecurse(field.owner) || !isFinalBlockField(cl, field)) {
             return;
         }
+
+        if (inProgress.size() >= MAX_NESTED_RESOLUTIONS) {
+            cuts.add(BUDGET_CUT);
+            return;
+        }
+
+        if (!inProgress.add(key)) {
+            cuts.add(key);
+            return;
+        }
+
+        int cutsBefore = cuts.size();
 
         try {
             ClassNode owner = classNode(cl, field.owner);
@@ -811,15 +927,26 @@ public final class FeatureBytecodeScanner {
                 if (frames != null) {
                     collectStackTops(cl, owner.name, method, frames, (insn) -> insn.getOpcode() == Opcodes.PUTFIELD
                             && insn instanceof FieldInsnNode store && store.name.equals(field.name)
-                            && store.desc.equals(field.desc), collected, depth);
+                            && store.desc.equals(field.desc), collected);
                 }
             }
 
-            instanceFieldValues.put(key, collected);
+            if (isComplete(key, cutsBefore)) {
+                instanceFieldValues.put(key, collected);
+            }
+
             out.addAll(collected);
         } finally {
             inProgress.remove(key);
         }
+    }
+
+    private boolean isComplete(String key, int cutsBefore) {
+        List<String> own = cuts.subList(cutsBefore, cuts.size());
+        boolean complete = own.stream().allMatch(key::equals);
+
+        own.removeIf(key::equals);
+        return complete;
     }
 
     /** Whether a field is declared {@code final} and typed to carry a block, checked on the bytecode, not reflectively. */
@@ -847,21 +974,24 @@ public final class FeatureBytecodeScanner {
      * so both have to be swapped for the duration and put back afterwards.
      */
     private void collectStackTops(ClassLoader cl, String ownerName, MethodNode method, Frame<SourceValue>[] frames,
-                                  Predicate<AbstractInsnNode> selector, Candidates out, int depth) {
+                                  Predicate<AbstractInsnNode> selector, Candidates out) {
         String previousKey = currentMethodKey;
+        String previousOwner = currentOwner;
         Set<AbstractInsnNode> previousReachable = currentReachable;
 
         currentMethodKey = MethodRef.key(ownerName, method.name, method.desc);
+        currentOwner = ownerName;
         currentReachable = reachable(cl, method);
 
         try {
             for (AbstractInsnNode insn : method.instructions.toArray()) {
                 if (currentReachable.contains(insn) && selector.test(insn)) {
-                    resolve(stackTop(insn, frames, method), frames, method, cl, out, new HashSet<>(), depth + 1);
+                    resolve(stackTop(insn, frames, method), frames, method, cl, out, new HashSet<>(), 1);
                 }
             }
         } finally {
             currentMethodKey = previousKey;
+            currentOwner = previousOwner;
             currentReachable = previousReachable;
         }
     }
@@ -1170,10 +1300,9 @@ public final class FeatureBytecodeScanner {
      * ({@link #isConfigSelectiveTest}), not merely config-derived. Leaving anything else unrecognized keeps the block
      * reported unconditionally, which is the safe direction.
      */
-    private void recordConfigTaint(ClassLoader cl, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
+    private void recordConfigTaint(ClassLoader cl, MethodRef callee, MethodInsnNode call, Frame<SourceValue> frame, Frame<SourceValue>[] frames,
                                    MethodNode method, Deque<MethodRef> worklist, Set<String> visited) {
         Type[] args = Type.getArgumentTypes(call.desc);
-        MethodRef callee = new MethodRef(call.owner, call.name, call.desc);
 
         for (int i = 0; i < args.length; i++) {
             if (!Type.BOOLEAN_TYPE.equals(args[i])
@@ -1408,6 +1537,7 @@ public final class FeatureBytecodeScanner {
     /** Resolves a method reference to the class that actually declares it, walking up the superclass chain. */
     private static Declaration declaration(ClassLoader cl, String internalName, String name, String desc) {
         ClassNode owner = classNode(cl, internalName);
+        Deque<String> interfaces = new ArrayDeque<>();
 
         while (owner != null) {
             MethodNode method = findMethod(owner, name, desc);
@@ -1416,10 +1546,37 @@ public final class FeatureBytecodeScanner {
                 return new Declaration(owner, method);
             }
 
+            interfaces.addAll(owner.interfaces);
             owner = owner.superName != null ? classNode(cl, owner.superName) : null;
         }
 
-        return null;
+        Set<String> seen = new HashSet<>();
+        Declaration abstractDeclaration = null;
+
+        while (!interfaces.isEmpty()) {
+            String itfName = interfaces.poll();
+            ClassNode itf = seen.add(itfName) ? classNode(cl, itfName) : null;
+
+            if (itf == null) {
+                continue;
+            }
+
+            MethodNode method = findMethod(itf, name, desc);
+
+            if (method != null && (method.access & Opcodes.ACC_STATIC) == 0) {
+                if ((method.access & Opcodes.ACC_ABSTRACT) == 0) {
+                    return new Declaration(itf, method);
+                }
+
+                if (abstractDeclaration == null) {
+                    abstractDeclaration = new Declaration(itf, method);
+                }
+            }
+
+            interfaces.addAll(itf.interfaces);
+        }
+
+        return abstractDeclaration;
     }
 
     private static boolean isSubclass(ClassLoader cl, Class<?> type, String internalName) {
@@ -1499,13 +1656,11 @@ public final class FeatureBytecodeScanner {
      * parameters of the implementation method from the ones the functional interface supplies.
      */
     private record Functional(Handle handle, int captured) {
-        /**
-         * Index of the implementation method's first parameter that comes from the functional interface. A non-static
-         * implementation takes its receiver from the first captured value, so it consumes one capture without spending
-         * a parameter.
-         */
+        /** First parameter the interface supplies; -1 for an unbound reference, whose receiver is that argument. */
         int firstFunctionalParameter() {
-            return Math.max(captured - (handle.getTag() == Opcodes.H_INVOKESTATIC ? 0 : 1), 0);
+            boolean hasReceiver = handle.getTag() != Opcodes.H_INVOKESTATIC && handle.getTag() != Opcodes.H_NEWINVOKESPECIAL;
+
+            return hasReceiver ? captured - 1 : captured;
         }
     }
 

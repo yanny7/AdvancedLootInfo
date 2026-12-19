@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner deeperdarker:sludge
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -20,7 +21,3 @@ ali:entity_loot_table
       |     -> Entity Sub Predicate:
       |       -> Slime:
       |         -> Size: 1
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1

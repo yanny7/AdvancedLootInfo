@@ -114,16 +114,17 @@ public class CoreConfigUtilsTest {
     }
 
     @Test
-    public void testMalformedConfigIsRecreated() throws IOException {
+    public void testMalformedConfigIsKept() throws IOException {
         String malformed = "{ this is not json";
 
         writeConfig(malformed);
 
         TestConfig config = read();
 
-        assertEquals(List.of(malformed), backups());
-        assertEquals(TestConfig.CURRENT_VERSION, config.configVersion);
-        assertEquals(TestConfig.CURRENT_VERSION, writtenConfig().get("configVersion").getAsInt());
+        assertTrue(backups().isEmpty());
+        assertEquals(malformed, Files.readString(configFile()));
+        assertEquals(new TestConfig().values, config.values);
+        assertTrue(config.flag);
     }
 
     @Test

@@ -1,5 +1,30 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:sixgill_shark
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.4, budget 0.8
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 3
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.4, budget 0.8
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.5, budget 0.8
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 3
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.5, budget 0.8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

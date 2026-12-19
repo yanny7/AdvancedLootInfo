@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:polar_bear
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -32,9 +33,6 @@ ali:entity_loot_table
       |                 -> Enchantments:
       |                   -> Enchantments:
       |                     -> Tag: minecraft:smelts_loot
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
     ali:item minecraft:salmon x0-5
       | Chance: 25%
       | Count: 0 to 2
@@ -64,6 +62,3 @@ ali:entity_loot_table
       |                 -> Enchantments:
       |                   -> Enchantments:
       |                     -> Tag: minecraft:smelts_loot
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1

@@ -20,7 +20,7 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 public class AliMod {
     public static final Server SERVER = new Server();
     public static final Client CLIENT = new Client();
-    private static final String PROTOCOL_VERSION = "2";
+    private static final String PROTOCOL_VERSION = "3";
 
     public AliMod(IEventBus modEventBus) {
         modEventBus.addListener(DataGeneration::generate);

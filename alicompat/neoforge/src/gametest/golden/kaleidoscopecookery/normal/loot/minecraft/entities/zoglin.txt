@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:zoglin
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 2.5
       |   -> Looting II: 3
       |   -> Looting III: 3.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
   ali:reference
     | Selects all entries
     ali:loot_table
@@ -39,7 +36,3 @@ ali:entity_loot_table
           |   -> Equipment Slot: Main Hand
           |   -> Items:
           |     -> Tag: kaleidoscope_cookery:kitchen_knife
-          | ----- Modifiers -----
-          | Enchanted Count Increase:
-          |   -> Enchantment: Looting
-          |   -> Value: 0 to 1

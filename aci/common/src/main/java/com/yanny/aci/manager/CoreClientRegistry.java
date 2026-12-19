@@ -18,6 +18,7 @@ import java.util.Optional;
 import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicReference;
 import java.util.function.BiConsumer;
 import java.util.function.BiFunction;
@@ -52,6 +53,7 @@ public abstract class CoreClientRegistry<
 
     private final AtomicInteger receivedChunks = new AtomicInteger(0);
     private final AtomicInteger receivedChunksPerSecond = new AtomicInteger(0);
+    private final AtomicLong lastProgress = new AtomicLong(System.nanoTime());
     private ScheduledExecutorService loggerScheduler;
     private final AtomicBoolean loggedIn = new AtomicBoolean(false);
     private volatile boolean modAvailableOnServer = false;
@@ -205,6 +207,7 @@ public abstract class CoreClientRegistry<
 
         receivedChunks.incrementAndGet();
         receivedChunksPerSecond.incrementAndGet();
+        lastProgress.set(System.nanoTime());
         receiver.messageReceived(index, data);
     }
 
@@ -215,6 +218,7 @@ public abstract class CoreClientRegistry<
         }
 
         currentDataReceiver = new DataReceiver(getModId(), totalMessages);
+        lastProgress.set(System.nanoTime());
         CompletableFuture<byte[]> currentPromise = activeDataPromise.get();
 
         if (currentPromise.isDone()) {
@@ -307,9 +311,9 @@ public abstract class CoreClientRegistry<
             logger.info("Data not ready. Requesting data from server (Attempt {}/{})", attempt, MAX_REQUESTS);
             requestData.run();
 
-            long deadline = System.nanoTime() + REQUEST_TIMEOUT.toNanos();
+            long requested = System.nanoTime();
 
-            while (System.nanoTime() < deadline) {
+            while (System.nanoTime() - Math.max(requested, lastProgress.get()) < REQUEST_TIMEOUT.toNanos()) {
                 try {
                     return promise.get(POLL_INTERVAL.toMillis(), TimeUnit.MILLISECONDS);
                 } catch (TimeoutException ignored) {
@@ -323,7 +327,7 @@ public abstract class CoreClientRegistry<
                 }
             }
 
-            logger.warn("Timeout while waiting for server data! The server didn't respond in time or packets were lost.");
+            logger.warn("No server data arrived for {} s! The server didn't respond in time or packets were lost.", REQUEST_TIMEOUT.toSeconds());
             clearReceivedData();
         }
 

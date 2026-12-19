@@ -11,7 +11,6 @@ import com.yanny.aci.manager.CoreServerRegistry;
 import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.manager.NumberConverters;
 import com.yanny.aci.tooltip.TooltipBuilder;
-import com.yanny.aci.tooltip.TooltipContext;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.*;
@@ -103,9 +102,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     private final List<Function<IServerUtils, List<ILootModifier<?>>>> lootModifierGetters = new LinkedList<>();
     private final List<BiFunction<IServerUtils, ResourceLocation, Int2ObjectMap<TradeLevel>>> tradeOverrides = new LinkedList<>();
     private final List<Function<Ingredient, Object>> ingredientUnwrappers = new LinkedList<>();
-    private final List<ILootModifier<?>> lootModifierMap = new LinkedList<>();
     private final List<Function<IServerUtils, List<IPageLootModifier>>> pageLootModifierGetters = new LinkedList<>();
-    private final List<IPageLootModifier> pageLootModifiers = new LinkedList<>();
     private final List<ILootContextPreparer> lootContextPreparers = new ArrayList<>();
     private final Set<ResourceLocation> lootTableReferences = new HashSet<>();
 
@@ -124,9 +121,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         ingredientUnwrappers.clear();
         lootModifierGetters.clear();
         tradeOverrides.clear();
-        lootModifierMap.clear();
         pageLootModifierGetters.clear();
-        pageLootModifiers.clear();
         lootContextPreparers.clear();
         lootTableReferences.clear();
     }
@@ -142,12 +137,26 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         hitMap.clear();
     }
 
-    public List<ILootModifier<?>> getLootModifiers() {
-        return lootModifierMap;
+    @NotNull
+    public List<ILootModifier<?>> buildLootModifiers() {
+        List<ILootModifier<?>> modifiers = new ArrayList<>();
+
+        for (Function<IServerUtils, List<ILootModifier<?>>> getter : lootModifierGetters) {
+            modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
+        }
+
+        return modifiers;
     }
 
-    public List<IPageLootModifier> getPageLootModifiers() {
-        return pageLootModifiers;
+    @NotNull
+    public List<IPageLootModifier> buildPageLootModifiers() {
+        List<IPageLootModifier> modifiers = new ArrayList<>();
+
+        for (Function<IServerUtils, List<IPageLootModifier>> getter : pageLootModifierGetters) {
+            modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
+        }
+
+        return modifiers;
     }
 
     @Override
@@ -605,6 +614,12 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     @Nullable
     @Override
     public LootTable getLootTable(Either<ResourceLocation, LootTable> either) {
+        return either.map(lootTableMap::get, lootTable -> lootTable);
+    }
+
+    @Nullable
+    @Override
+    public LootTable getReferencedLootTable(Either<ResourceLocation, LootTable> either) {
         either.ifLeft((resourceLocation) -> hitMap.compute(resourceLocation, (k, v) -> v == null ? 1 : v + 1));
         either.ifRight((lootTable) -> {
             Optional<Map.Entry<ResourceLocation, LootTable>> entry = lootTableMap.entrySet().stream().filter((l) -> l.getValue().equals(lootTable)).findFirst();
@@ -707,34 +722,12 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         return commonUtils.createEntities(type, level);
     }
 
-    public void printRegistrationInfo() {
-        super.printRegistrationInfo();
-        prepareLootModifiers();
-        LOGGER.info("Registered {} loot modifiers", lootModifierMap.size() + pageLootModifiers.size());
-    }
-
     @Override
     public void printRuntimeInfo(boolean logAutoDetected) {
         super.printRuntimeInfo(logAutoDetected);
 
         if (this.getConfiguration().logMoreStatistics) {
             getTooltipCache().logStatistics();
-        }
-    }
-
-    private void prepareLootModifiers() {
-        TooltipContext.setPalette(getTooltipCache());
-
-        try {
-            for (Function<IServerUtils, List<ILootModifier<?>>> lootModifierGetter : lootModifierGetters) {
-                lootModifierMap.addAll(attempt("loot modifier getter", lootModifierGetter, () -> lootModifierGetter.apply(this), List::of));
-            }
-
-            for (Function<IServerUtils, List<IPageLootModifier>> pageLootModifierGetter : pageLootModifierGetters) {
-                pageLootModifiers.addAll(attempt("loot modifier getter", pageLootModifierGetter, () -> pageLootModifierGetter.apply(this), List::of));
-            }
-        } finally {
-            TooltipContext.clearPalette();
         }
     }
 

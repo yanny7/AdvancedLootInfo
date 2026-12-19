@@ -1,10 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:trout
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Frozen River
+    |     -> + River
+    |     -> + Tropical River
+    |       -> Category: hybrid_aquatic:river_fish
+    |       -> Weight: 2
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:trout x1
       | Count: 1
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 1 to 2

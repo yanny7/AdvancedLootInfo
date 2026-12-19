@@ -15,6 +15,7 @@ import com.yanny.ali.network.LootDataReader;
 import com.yanny.ali.plugin.client.TooltipUtils;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.component.DataComponentPatch;
+import com.yanny.ali.plugin.common.nodes.EntityLootTableNode;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.NbtOps;
@@ -85,6 +86,16 @@ public class LootDataCapture {
             @Override
             protected String describe(ICoreDataNode<?> node) {
                 return node instanceof IItemNode itemNode ? itemToString(itemNode, registryAccess) : null;
+            }
+
+            @Override
+            protected void appendExtra(StringBuilder builder, String indent, ICoreDataNode<?> node) {
+                if (node instanceof EntityLootTableNode entityNode) {
+                    for (EntityLootTableNode.Owner owner : entityNode.getOwners()) {
+                        builder.append(indent).append("owner ").append(BuiltInRegistries.ENTITY_TYPE.getKey(owner.entityType())).append('\n');
+                        appendTooltip(builder, indent + "  ", owner.infoTooltip());
+                    }
+                }
             }
         };
     }

@@ -1,5 +1,24 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:sharko
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Beach
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Frozen Ocean
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Frozen Ocean
+    |     -> + Frozen River
+    |     -> + Lukewarm Ocean
+    |     -> + Ocean
+    |     -> + River
+    |     -> + Snowy Beach
+    |     -> + Warm Ocean
+    |       -> Category: Monster
+    |       -> Weight: 40
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
