@@ -11,11 +11,8 @@ import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
-import net.minecraft.Util;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.util.RandomSource;
-import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -37,6 +34,7 @@ import org.jetbrains.annotations.Unmodifiable;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
+import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 public class TooltipUtils {
@@ -261,18 +259,18 @@ public class TooltipUtils {
 
     public static ItemStack applySetAttributesItemStackModifier(IServerUtils ignoredUtils, SetAttributesFunction function, ItemStack itemStack) {
         if (function.predicates.length == 0) {
-            for (SetAttributesFunction.Modifier modifier : function.modifiers) {
+            for (int i = 0; i < function.modifiers.size(); i++) {
+                SetAttributesFunction.Modifier modifier = function.modifiers.get(i);
                 UUID id = modifier.id;
 
                 if (id == null) {
-                    id = UUID.randomUUID();
+                    id = UUID.nameUUIDFromBytes(String.format("%s/%s/%d", Registry.ATTRIBUTE.getKey(modifier.attribute), modifier.name, i).getBytes(StandardCharsets.UTF_8));
                 }
 
                 if (modifier.slots.length == 1 && modifier.amount.getType() == NumberProviders.CONSTANT) {
-                    EquipmentSlot equipmentSlot = Util.getRandom(modifier.slots, RandomSource.create());
                     ConstantValue value = (ConstantValue) modifier.amount;
 
-                    itemStack.addAttributeModifier(modifier.attribute, new AttributeModifier(id, modifier.name, value.getFloat(null), modifier.operation), equipmentSlot);
+                    itemStack.addAttributeModifier(modifier.attribute, new AttributeModifier(id, modifier.name, value.getFloat(null), modifier.operation), modifier.slots[0]);
                 }
             }
         }
