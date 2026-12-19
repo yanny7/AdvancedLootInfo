@@ -1,5 +1,17 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:witch
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Mushroom Fields
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |     -> Structure: minecraft:swamp_hut
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
@@ -14,9 +26,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.75
       |   -> Looting II: 1
       |   -> Looting III: 1.25
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:glowstone_dust x0-5
       | Chance: 22.98%
       | Count: 0 to 2
@@ -28,9 +37,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:sugar x0-5
       | Chance: 22.98%
       | Count: 0 to 2
@@ -42,9 +48,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:redstone x0-5
       | Chance: 22.98%
       | Count: 0 to 2
@@ -56,9 +59,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:spider_eye x0-5
       | Chance: 22.98%
       | Count: 0 to 2
@@ -70,9 +70,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:glass_bottle x0-5
       | Chance: 22.98%
       | Count: 0 to 2
@@ -84,9 +81,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:gunpowder x0-5
       | Chance: 22.98%
       | Count: 0 to 2
@@ -98,9 +92,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

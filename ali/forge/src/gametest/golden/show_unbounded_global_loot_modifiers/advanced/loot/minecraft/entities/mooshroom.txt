@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:mooshroom
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Mushroom Fields
+    |       -> Category: Creature
+    |       -> Weight: 8
+    |       -> Group size: 4 to 8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

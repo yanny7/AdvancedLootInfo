@@ -306,7 +306,7 @@ public class NodeUtils {
 
     @NotNull
     private static Either<LootModel.Table, IDataNode> getReferencedTable(IServerUtils utils, ResourceLocation table, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
-        LootTable lootTable = utils.getLootTable(table);
+        LootTable lootTable = utils.getReferencedLootTable(table);
 
         if (lootTable == null) {
             return Either.right(new MissingNode(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)));

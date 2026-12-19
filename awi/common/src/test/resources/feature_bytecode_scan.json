@@ -1,6 +1,6 @@
 {
   "minecraft:bamboo": {
-    "visitedMethods": 37,
+    "visitedMethods": 39,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:bamboo",
@@ -19,7 +19,7 @@
     "tags": []
   },
   "minecraft:basalt_pillar": {
-    "visitedMethods": 41,
+    "visitedMethods": 45,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:basalt"
@@ -35,7 +35,7 @@
     "tags": []
   },
   "minecraft:block_pile": {
-    "visitedMethods": 35,
+    "visitedMethods": 38,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -51,7 +51,7 @@
     "tags": []
   },
   "minecraft:bonus_chest": {
-    "visitedMethods": 54,
+    "visitedMethods": 58,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:chest",
@@ -61,7 +61,7 @@
     "tags": []
   },
   "minecraft:chorus_plant": {
-    "visitedMethods": 41,
+    "visitedMethods": 43,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:chorus_flower",
@@ -110,14 +110,14 @@
     ]
   },
   "minecraft:delta_feature": {
-    "visitedMethods": 35,
+    "visitedMethods": 33,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:desert_well": {
-    "visitedMethods": 39,
+    "visitedMethods": 45,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:sand",
@@ -130,14 +130,14 @@
     "tags": []
   },
   "minecraft:disk": {
-    "visitedMethods": 48,
+    "visitedMethods": 51,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:dripstone_cluster": {
-    "visitedMethods": 92,
+    "visitedMethods": 93,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:dripstone_block",
@@ -148,7 +148,7 @@
     "tags": []
   },
   "minecraft:end_gateway": {
-    "visitedMethods": 106,
+    "visitedMethods": 110,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:air",
@@ -159,7 +159,7 @@
     "tags": []
   },
   "minecraft:end_island": {
-    "visitedMethods": 15,
+    "visitedMethods": 13,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:end_stone"
@@ -168,7 +168,7 @@
     "tags": []
   },
   "minecraft:end_spike": {
-    "visitedMethods": 163,
+    "visitedMethods": 230,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:air",
@@ -180,28 +180,28 @@
     "tags": []
   },
   "minecraft:fill_layer": {
-    "visitedMethods": 18,
+    "visitedMethods": 19,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:flower": {
-    "visitedMethods": 38,
+    "visitedMethods": 37,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:forest_rock": {
-    "visitedMethods": 33,
+    "visitedMethods": 36,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:fossil": {
-    "visitedMethods": 421,
+    "visitedMethods": 496,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:barrier"
@@ -210,7 +210,7 @@
     "tags": []
   },
   "minecraft:freeze_top_layer": {
-    "visitedMethods": 58,
+    "visitedMethods": 67,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:ice",
@@ -220,7 +220,7 @@
     "tags": []
   },
   "minecraft:geode": {
-    "visitedMethods": 117,
+    "visitedMethods": 120,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:air"
@@ -229,7 +229,7 @@
     "tags": []
   },
   "minecraft:glowstone_blob": {
-    "visitedMethods": 23,
+    "visitedMethods": 24,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:glowstone"
@@ -238,14 +238,14 @@
     "tags": []
   },
   "minecraft:huge_brown_mushroom": {
-    "visitedMethods": 59,
+    "visitedMethods": 58,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:huge_fungus": {
-    "visitedMethods": 77,
+    "visitedMethods": 79,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:air",
@@ -256,7 +256,7 @@
     "tags": []
   },
   "minecraft:huge_red_mushroom": {
-    "visitedMethods": 59,
+    "visitedMethods": 58,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -272,7 +272,7 @@
     "tags": []
   },
   "minecraft:iceberg": {
-    "visitedMethods": 47,
+    "visitedMethods": 45,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:air",
@@ -293,7 +293,7 @@
     "tags": []
   },
   "minecraft:lake": {
-    "visitedMethods": 77,
+    "visitedMethods": 95,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:cave_air",
@@ -314,7 +314,7 @@
     "tags": []
   },
   "minecraft:monster_room": {
-    "visitedMethods": 91,
+    "visitedMethods": 93,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:cave_air",
@@ -327,28 +327,28 @@
     "tags": []
   },
   "minecraft:multiface_growth": {
-    "visitedMethods": 108,
+    "visitedMethods": 112,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:nether_forest_vegetation": {
-    "visitedMethods": 25,
+    "visitedMethods": 29,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:netherrack_replace_blobs": {
-    "visitedMethods": 45,
+    "visitedMethods": 46,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:no_bonemeal_flower": {
-    "visitedMethods": 38,
+    "visitedMethods": 37,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -362,14 +362,14 @@
     "tags": []
   },
   "minecraft:ore": {
-    "visitedMethods": 114,
+    "visitedMethods": 118,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:pointed_dripstone": {
-    "visitedMethods": 56,
+    "visitedMethods": 60,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:dripstone_block",
@@ -379,21 +379,21 @@
     "tags": []
   },
   "minecraft:random_boolean_selector": {
-    "visitedMethods": 19,
+    "visitedMethods": 18,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:random_patch": {
-    "visitedMethods": 38,
+    "visitedMethods": 37,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:random_selector": {
-    "visitedMethods": 20,
+    "visitedMethods": 19,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
@@ -421,7 +421,7 @@
     "tags": []
   },
   "minecraft:sculk_patch": {
-    "visitedMethods": 259,
+    "visitedMethods": 262,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:air",
@@ -454,35 +454,35 @@
     "tags": []
   },
   "minecraft:simple_block": {
-    "visitedMethods": 32,
+    "visitedMethods": 34,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:simple_random_selector": {
-    "visitedMethods": 19,
+    "visitedMethods": 18,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:spring_feature": {
-    "visitedMethods": 28,
+    "visitedMethods": 34,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:tree": {
-    "visitedMethods": 102,
+    "visitedMethods": 103,
     "methodLimitReached": false,
     "blocks": [],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:twisting_vines": {
-    "visitedMethods": 47,
+    "visitedMethods": 50,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:twisting_vines",
@@ -508,7 +508,7 @@
     "tags": []
   },
   "minecraft:vines": {
-    "visitedMethods": 57,
+    "visitedMethods": 59,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:vine"
@@ -527,14 +527,16 @@
     "tags": []
   },
   "minecraft:waterlogged_vegetation_patch": {
-    "visitedMethods": 74,
+    "visitedMethods": 85,
     "methodLimitReached": false,
-    "blocks": [],
+    "blocks": [
+      "minecraft:water"
+    ],
     "configConditionalBlocks": [],
     "tags": []
   },
   "minecraft:weeping_vines": {
-    "visitedMethods": 43,
+    "visitedMethods": 46,
     "methodLimitReached": false,
     "blocks": [
       "minecraft:nether_wart_block",

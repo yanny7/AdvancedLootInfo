@@ -1,5 +1,32 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:enderman
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Mushroom Fields
+    |       -> Category: Monster
+    |       -> Weight: 10
+    |       -> Group size: 1 to 4
+    |   -> Dimension: minecraft:the_end
+    |     -> Category: Monster
+    |     -> Weight: 10
+    |     -> Group size: 4
+    |   -> Dimension: minecraft:the_nether
+    |     -> + Nether Wastes
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 4
+    |     -> + Soul Sand Valley
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 4
+    |       -> Spawn cost: charge 0.7, budget 0.15
+    |     -> + Warped Forest
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 4
+    |       -> Spawn cost: charge 1, budget 0.12
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +40,6 @@ ali:entity_loot_table
       |   -> Looting I: 1
       |   -> Looting II: 1.5
       |   -> Looting III: 2
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:item supplementaries:ash x1
     | Chance: 15%
     | Count: 1

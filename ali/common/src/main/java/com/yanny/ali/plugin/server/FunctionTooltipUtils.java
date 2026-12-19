@@ -118,7 +118,7 @@ public class FunctionTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getLootingEnchantTooltip(IServerUtils utils, LootingEnchantFunction fun) {
-        return TooltipBuilder.array((b) -> {
+        return hideWhenFoldedIntoCount(TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, fun.value).build(Lang.Value.VALUE));
 
             if (fun.limit > 0) {
@@ -127,7 +127,7 @@ public class FunctionTooltipUtils {
 
             b.add(utils.getValueTooltip(utils, fun.predicates).build(Lang.Branch.PREDICATES));
             b.showEmpty();
-        }, Lang.Functions.LOOTING_ENCHANT);
+        }, Lang.Functions.LOOTING_ENCHANT), fun);
     }
 
     @NotNull

@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:chest
+    | Assigned to the mob by a mod
+    | Loot Table: grimoireofgaia:entities/chest_tables
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

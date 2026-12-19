@@ -1,5 +1,18 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:satyress
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Badlands
+    |     -> + Eroded Badlands
+    |     -> + Meadow
+    |     -> + Plains
+    |     -> + Snowy Plains
+    |     -> + Sunflower Plains
+    |     -> + Wooded Badlands
+    |       -> Category: Monster
+    |       -> Weight: 20
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

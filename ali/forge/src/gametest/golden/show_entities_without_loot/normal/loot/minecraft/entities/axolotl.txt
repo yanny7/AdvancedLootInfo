@@ -1,1 +1,8 @@
 ali:entity_loot_table
+owner minecraft:axolotl
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Lush Caves
+    |       -> Category: Axolotls
+    |       -> Weight: 10
+    |       -> Group size: 4 to 6

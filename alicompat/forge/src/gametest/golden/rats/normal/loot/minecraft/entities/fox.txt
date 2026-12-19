@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:fox
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Grove
+    |     -> + Old Growth Pine Taiga
+    |     -> + Old Growth Spruce Taiga
+    |     -> + Snowy Taiga
+    |     -> + Taiga
+    |       -> Category: Creature
+    |       -> Weight: 8
+    |       -> Group size: 2 to 4
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

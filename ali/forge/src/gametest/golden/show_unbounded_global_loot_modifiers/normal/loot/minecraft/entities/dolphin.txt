@@ -1,5 +1,19 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:dolphin
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Warm Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 2
+    |       -> Group size: 1 to 2
+    |     -> + Deep Ocean
+    |     -> + Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -14,8 +28,6 @@ ali:entity_loot_table
       |   -> Looting II: 1.5
       |   -> Looting III: 2
       | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
       | Furnace Smelt
       |   -> Predicates:
       |     -> Entity Properties:

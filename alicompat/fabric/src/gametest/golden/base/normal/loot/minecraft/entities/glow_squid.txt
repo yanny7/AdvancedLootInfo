@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:glow_squid
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Category: Underground Water Creature
+    |     -> Weight: 10
+    |     -> Group size: 4 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,6 +19,3 @@ ali:entity_loot_table
       |   -> Looting I: 2.5
       |   -> Looting II: 3
       |   -> Looting III: 3.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

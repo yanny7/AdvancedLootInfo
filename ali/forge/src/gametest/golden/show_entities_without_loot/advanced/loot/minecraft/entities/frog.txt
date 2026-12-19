@@ -1,1 +1,9 @@
 ali:entity_loot_table
+owner minecraft:frog
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Mangrove Swamp
+    |     -> + Swamp
+    |       -> Category: Creature
+    |       -> Weight: 10
+    |       -> Group size: 2 to 5

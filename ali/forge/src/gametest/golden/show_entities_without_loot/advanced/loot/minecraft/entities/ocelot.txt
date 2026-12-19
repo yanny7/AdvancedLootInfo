@@ -1,1 +1,12 @@
 ali:entity_loot_table
+owner minecraft:ocelot
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Bamboo Jungle
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 1
+    |     -> + Jungle
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 1 to 3

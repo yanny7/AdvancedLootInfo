@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:sea_bass
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Coral Reef
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Ocean
+    |     -> + Tropical Deep Coral Reef
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 3
+    |       -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

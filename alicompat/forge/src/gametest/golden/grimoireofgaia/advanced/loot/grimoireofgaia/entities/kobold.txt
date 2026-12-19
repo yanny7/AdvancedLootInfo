@@ -1,5 +1,17 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:kobold
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Frozen Peaks
+    |     -> + Ice Spikes
+    |     -> + Jagged Peaks
+    |     -> + Snowy Plains
+    |     -> + Snowy Slopes
+    |     -> + Snowy Taiga
+    |       -> Category: Monster
+    |       -> Weight: 60
+    |       -> Group size: 4 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

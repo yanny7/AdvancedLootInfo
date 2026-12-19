@@ -99,10 +99,10 @@ public class ReiCompatibility implements REIClientPlugin {
                             addLootType(tradeCategories, tradeRecipeTypes, trade.id(), () -> trade)
             );
 
-            registerFiller(registry, blockRecipeTypes, ReiCompatibility::blockPredicate);
-            registerFiller(registry, entityRecipeTypes, ReiCompatibility::entityPredicate);
-            registerFiller(registry, gameplayRecipeTypes, ReiCompatibility::gameplayPredicate);
-            registerFiller(registry, tradeRecipeTypes, ReiCompatibility::tradePredicate);
+            registerFiller(registry, blockRecipeTypes, ReiCompatibility::containedIn);
+            registerFiller(registry, entityRecipeTypes, ReiCompatibility::containedIn);
+            registerFiller(registry, gameplayRecipeTypes, ReiCompatibility::containedIn);
+            registerFiller(registry, tradeRecipeTypes, ReiCompatibility::containedIn);
         } else {
             LOGGER.warn("REI integration was not loaded! Level is null!");
         }
@@ -153,55 +153,11 @@ public class ReiCompatibility implements REIClientPlugin {
     }
 
     @NotNull
-    private static Predicate<Object> blockPredicate(List<BlockLootType> lootTypes) {
-        return (o) -> {
-            if (o != null) {
-                if (o instanceof BlockLootType type) {
-                    return lootTypes.contains(type);
-                }
-            }
+    private static <T> Predicate<Object> containedIn(List<T> lootTypes) {
+        Set<Object> types = Collections.newSetFromMap(new IdentityHashMap<>());
 
-            return false;
-        };
-    }
-
-    @NotNull
-    private static Predicate<Object> entityPredicate(List<EntityLootType> lootTypes) {
-        return (o) -> {
-            if (o != null) {
-                if (o instanceof EntityLootType type) {
-                    return lootTypes.contains(type);
-                }
-            }
-
-            return false;
-        };
-    }
-
-    @NotNull
-    private static Predicate<Object> gameplayPredicate(List<GameplayLootType> lootTypes) {
-        return (o) -> {
-            if (o != null) {
-                if (o instanceof GameplayLootType type) {
-                    return lootTypes.contains(type);
-                }
-            }
-
-            return false;
-        };
-    }
-
-    @NotNull
-    private static Predicate<Object> tradePredicate(List<TradeLootType> lootTypes) {
-        return (o) -> {
-            if (o != null) {
-                if (o instanceof TradeLootType type) {
-                    return lootTypes.contains(type);
-                }
-            }
-
-            return false;
-        };
+        types.addAll(lootTypes);
+        return types::contains;
     }
 
     private static <D extends ReiBaseDisplay, T, U> void registerCategory(CategoryRegistry registry, Map<LootCategory<U>, Holder<D, T, U>> categories) {
@@ -220,7 +176,14 @@ public class ReiCompatibility implements REIClientPlugin {
     private static <D extends ReiBaseDisplay, T, U> void registerFiller(DisplayRegistry registry, Map<Holder<D, T, U>, List<T>> categories, Function<List<T>, Predicate<Object>> predicate) {
         for (Map.Entry<Holder<D, T, U>, List<T>> entry : categories.entrySet()) {
             registry.registerFiller(predicate.apply(entry.getValue()), entry.getKey().filler());
-            entry.getValue().forEach(registry::add);
+
+            for (T type : entry.getValue()) {
+                try {
+                    registry.add(type);
+                } catch (Throwable e) {
+                    LOGGER.error("Failed to add REI display in category {}", entry.getKey().identifier(), e);
+                }
+            }
         }
     }
 

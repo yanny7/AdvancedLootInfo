@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:guardian
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Structure: minecraft:monument
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

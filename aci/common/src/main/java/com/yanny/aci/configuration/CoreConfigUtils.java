@@ -22,6 +22,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.function.Supplier;
 
 public class CoreConfigUtils {
@@ -56,6 +57,12 @@ public class CoreConfigUtils {
         }
 
         T loadedConfig = load(modId, configFile, type, factory, gson);
+
+        if (loadedConfig == null) {
+            logger.warn("Using default configuration until {} is fixed", configFile);
+            return factory.get();
+        }
+
         int currentVersion = loadedConfig.getCurrentVersion();
 
         if (loadedConfig.getConfigVersion() < currentVersion) {
@@ -69,7 +76,7 @@ public class CoreConfigUtils {
                 }
 
                 saveConfig(modId, configFile, factory, gson);
-                return load(modId, configFile, type, factory, gson);
+                return Objects.requireNonNullElseGet(load(modId, configFile, type, factory, gson), factory);
             } catch (Exception e) {
                 logger.warn("Failed to rotate outdated config file!", e);
                 return loadedConfig;
@@ -99,7 +106,7 @@ public class CoreConfigUtils {
                 .registerTypeAdapter(ResourceLocation.class, new ResourceLocation.Serializer());
     }
 
-    @NotNull
+    @Nullable
     private static <T extends ICoreConfig> T load(String modId, Path configFilePath, Class<T> type, Supplier<T> factory, Gson gson) {
         Logger logger = CommonLogUtils.getLogger(modId);
 
@@ -115,7 +122,7 @@ public class CoreConfigUtils {
             return config;
         } catch (Exception e) {
             logger.warn("Error while reading configuration file: {}", e.getMessage(), e);
-            return factory.get();
+            return null;
         }
     }
 

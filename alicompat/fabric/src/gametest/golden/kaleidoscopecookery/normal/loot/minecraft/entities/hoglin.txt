@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:hoglin
+    | Spawns:
+    |   -> Dimension: minecraft:the_nether
+    |     -> + Crimson Forest
+    |       -> Category: Monster
+    |       -> Weight: 9
+    |       -> Group size: 3 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -21,8 +28,6 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -36,9 +41,6 @@ ali:entity_loot_table
       |   -> Looting I: 1
       |   -> Looting II: 1.5
       |   -> Looting III: 2
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
@@ -57,9 +59,6 @@ ali:entity_loot_table
       | Killer Equipment:
       |   -> Equipment Slot: Main Hand
       |   -> Tag: kaleidoscope_cookery:kitchen_knife
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:empty
       | Drops nothing
       | Chance: 75%
@@ -85,9 +84,6 @@ ali:entity_loot_table
       | Killer Equipment:
       |   -> Equipment Slot: Main Hand
       |   -> Tag: kaleidoscope_cookery:kitchen_knife
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:empty
       | Drops nothing
       | Chance: 75%

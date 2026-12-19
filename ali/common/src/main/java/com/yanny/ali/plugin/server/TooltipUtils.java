@@ -4,6 +4,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberFunctions;
+import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
@@ -11,11 +12,8 @@ import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
-import net.minecraft.Util;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.util.RandomSource;
-import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -38,6 +36,7 @@ import org.jetbrains.annotations.Unmodifiable;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
+import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 public class TooltipUtils {
@@ -246,7 +245,7 @@ public class TooltipUtils {
 
     @NotNull
     public static ItemStack applyEnchantRandomlyItemStackModifier(IServerUtils ignoredUtils, EnchantRandomlyFunction function, ItemStack itemStack) {
-        if (itemStack.isEnchantable() && function.predicates.length == 0) {
+        if (function.predicates.length == 0) {
             boolean isBook = itemStack.is(Items.BOOK);
             ItemStack finalItemStack = itemStack;
             List<Enchantment> enchantments = function.enchantments;
@@ -267,7 +266,7 @@ public class TooltipUtils {
 
     @NotNull
     public static ItemStack applyEnchantWithLevelsItemStackModifier(IServerUtils ignoredUtils, EnchantWithLevelsFunction function, ItemStack itemStack) {
-        if (itemStack.isEnchantable() && function.predicates.length == 0) {
+        if (function.predicates.length == 0) {
             if (itemStack.is(Items.BOOK)) {
                 itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
             }
@@ -278,18 +277,18 @@ public class TooltipUtils {
 
     public static ItemStack applySetAttributesItemStackModifier(IServerUtils ignoredUtils, SetAttributesFunction function, ItemStack itemStack) {
         if (function.predicates.length == 0) {
-            for (SetAttributesFunction.Modifier modifier : function.modifiers) {
+            for (int i = 0; i < function.modifiers.size(); i++) {
+                SetAttributesFunction.Modifier modifier = function.modifiers.get(i);
                 UUID id = modifier.id;
 
                 if (id == null) {
-                    id = UUID.randomUUID();
+                    id = UUID.nameUUIDFromBytes(String.format("%s/%s/%d", BuiltInRegistries.ATTRIBUTE.getKey(modifier.attribute), modifier.name, i).getBytes(StandardCharsets.UTF_8));
                 }
 
                 if (modifier.slots.length == 1 && modifier.amount.getType() == NumberProviders.CONSTANT) {
-                    EquipmentSlot equipmentSlot = Util.getRandom(modifier.slots, RandomSource.create());
                     ConstantValue value = (ConstantValue) modifier.amount;
 
-                    itemStack.addAttributeModifier(modifier.attribute, new AttributeModifier(id, modifier.name, value.getFloat(null), modifier.operation), equipmentSlot);
+                    itemStack.addAttributeModifier(modifier.attribute, new AttributeModifier(id, modifier.name, value.getFloat(null), modifier.operation), modifier.slots[0]);
                 }
             }
         }
@@ -327,20 +326,23 @@ public class TooltipUtils {
                 return;
             }
 
+            String key = f.getName();
+            Object obj;
+
             try {
                 f.setAccessible(true);
+                obj = f.get(object);
+            } catch (Throwable e) {
+                tooltip.add(TooltipBuilder.error(String.format("[%s]", ManagedRegistry.shortClassName(f.getType()))).rawKey(key));
+                return;
+            }
 
-                Object obj = f.get(object);
-                String key = f.getName();
-                TooltipBuilder builder = utils.getValueTooltip(utils, obj);
+            TooltipBuilder builder = utils.getValueTooltip(utils, obj);
 
-                if (builder.hasKey()) {
-                    tooltip.add(TooltipBuilder.array((b) -> b.add(builder).rawKey(key)));
-                } else {
-                    tooltip.add(builder.rawKey(key));
-                }
-            } catch (IllegalAccessException e) {
-                throw new RuntimeException(e);
+            if (builder.hasKey()) {
+                tooltip.add(TooltipBuilder.array((b) -> b.add(builder).rawKey(key)));
+            } else {
+                tooltip.add(builder.rawKey(key));
             }
         });
     }

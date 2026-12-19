@@ -1,3 +1,14 @@
+## []
+
+- Fixed a failed worldgen scan crashing the server
+- Fixed EMI key binds not working on block slots
+- Fixed one broken biome leaving REI without the rest
+- Fixed features listing blocks they only test for
+- Fixed blocks missing from features that override a method of another feature
+- EMI pages are as wide as in JEI and REI
+- Fixed blocks missing from features that reach them through deeply nested helper methods
+- Fabric refuses EMI and REI versions older than the supported ones
+
 ## [1.4.0]
 
 - Added `disableTooltipScrolling` configuration to turn off tooltip scrolling

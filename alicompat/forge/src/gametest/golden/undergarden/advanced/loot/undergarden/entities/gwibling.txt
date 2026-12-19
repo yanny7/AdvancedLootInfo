@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:gwibling
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> + Ancient Sea
+    |     -> + Icy Sea
+    |       -> Category: Water Ambient
+    |       -> Weight: 5
+    |       -> Group size: 3 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

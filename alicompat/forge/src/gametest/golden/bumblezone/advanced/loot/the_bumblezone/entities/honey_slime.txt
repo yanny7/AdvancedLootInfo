@@ -1,5 +1,39 @@
 ali:entity_loot_table
   | Selects all entries
+owner the_bumblezone:honey_slime
+    | Spawns:
+    |   -> Dimension: The Bumblezone
+    |     -> + Hive Pillar
+    |     -> + Sugar Water Floor
+    |       -> Category: Creature
+    |       -> Weight: 20
+    |       -> Group size: 1 to 3
+    |     -> + Pollinated Fields
+    |     -> + Pollinated Pillar
+    |       -> Category: Creature
+    |       -> Weight: 40
+    |       -> Group size: 1 to 3
+    |     -> + Crystal Canyon
+    |       -> Category: Creature
+    |       -> Weight: 35
+    |       -> Group size: 1 to 3
+    |     -> + Floral Meadows
+    |       -> Category: Creature
+    |       -> Weight: 5
+    |       -> Group size: 1 to 3
+    |     -> + Hive Wall
+    |       -> Category: Creature
+    |       -> Weight: 10
+    |       -> Group size: 1 to 2
+    |     -> + Howling Constructs
+    |       -> Category: Creature
+    |       -> Weight: 2
+    |       -> Group size: 1 to 3
+    |     -> Structure: Hive Temple
+    |     -> Structure: the_bumblezone:honey_slime_ranch
+    |       -> Category: Creature
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -37,9 +37,12 @@ import org.jetbrains.annotations.NotNull;
 import org.slf4j.Logger;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.IdentityHashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Function;
 import java.util.function.Predicate;
@@ -143,21 +146,23 @@ public class ReiCompatibility implements REIClientPlugin {
 
     @NotNull
     private static Predicate<Object> biomePredicate(List<RecipeHolder> lootTypes) {
-        return (o) -> {
-            if (o != null) {
-                if (o instanceof RecipeHolder type) {
-                    return lootTypes.contains(type);
-                }
-            }
+        Set<Object> types = Collections.newSetFromMap(new IdentityHashMap<>());
 
-            return false;
-        };
+        types.addAll(lootTypes);
+        return types::contains;
     }
 
     private static void registerFiller(DisplayRegistry registry, Map<Holder, List<RecipeHolder>> categories, Function<List<RecipeHolder>, Predicate<Object>> predicate) {
         for (Map.Entry<Holder, List<RecipeHolder>> entry : categories.entrySet()) {
             registry.registerFiller(predicate.apply(entry.getValue()), entry.getKey().filler());
-            entry.getValue().forEach(registry::add);
+
+            for (RecipeHolder holder : entry.getValue()) {
+                try {
+                    registry.add(holder);
+                } catch (Throwable e) {
+                    LOGGER.error("Failed to add REI display in category {}", entry.getKey().identifier(), e);
+                }
+            }
         }
     }
 

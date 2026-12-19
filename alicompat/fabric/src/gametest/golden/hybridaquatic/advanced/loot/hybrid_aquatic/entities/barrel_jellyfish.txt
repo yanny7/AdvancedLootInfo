@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:barrel_jellyfish
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

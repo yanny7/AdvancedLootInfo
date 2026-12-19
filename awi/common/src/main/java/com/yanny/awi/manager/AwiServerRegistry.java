@@ -199,7 +199,7 @@ public class AwiServerRegistry extends CoreServerRegistry<AwiConfig, AwiCommonRe
     public <T extends FeatureConfiguration> List<Either<Block, TagKey<Block>>> collectBlocks(IServerUtils utils, T entry) {
         return featureBlockCollector.get(entry.getClass())
                 .map((e) -> e.apply(utils, entry))
-                .orElseGet(List::of); //TODO log missing collector ?
+                .orElseGet(List::of);
     }
 
     @NotNull
@@ -207,21 +207,21 @@ public class AwiServerRegistry extends CoreServerRegistry<AwiConfig, AwiCommonRe
     public <T extends BlockStateProvider> List<Block> collectBlocks(IServerUtils utils, T entry) {
         return stateProviderBlockCollector.get(entry.getClass())
                 .map((e) -> e.apply(utils, entry))
-                .orElseGet(List::of); //TODO log missing collector ?
+                .orElseGet(List::of);
     }
 
     @Override
     public @NotNull <T extends RootPlacer> List<Block> collectBlocks(IServerUtils utils, T entry) {
         return rootPlacerBlockCollector.get(entry.getClass())
                 .map((e) -> e.apply(utils, entry))
-                .orElseGet(List::of); //TODO log missing collector ?
+                .orElseGet(List::of);
     }
 
     @Override
     public @NotNull <T extends TreeDecorator> List<Block> collectBlocks(IServerUtils utils, T entry) {
         return treeDecoratorBlockCollector.get(entry.getClass())
                 .map((e) -> e.apply(utils, entry))
-                .orElseGet(List::of); //TODO log missing collector ?
+                .orElseGet(List::of);
     }
 
     @Override

@@ -1,5 +1,37 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:squid
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Frozen Ocean
+    |     -> + Deep Ocean
+    |     -> + Frozen Ocean
+    |     -> + Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 1
+    |       -> Group size: 1 to 4
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 3
+    |       -> Group size: 1 to 4
+    |     -> + Frozen River
+    |     -> + River
+    |       -> Category: Water Creature
+    |       -> Weight: 2
+    |       -> Group size: 1 to 4
+    |     -> + Deep Lukewarm Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 8
+    |       -> Group size: 1 to 4
+    |     -> + Lukewarm Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 10
+    |       -> Group size: 1 to 2
+    |     -> + Warm Ocean
+    |       -> Category: Water Creature
+    |       -> Weight: 10
+    |       -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +45,6 @@ ali:entity_loot_table
       |   -> Looting I: 2.5
       |   -> Looting II: 3
       |   -> Looting III: 3.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

@@ -1,5 +1,17 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:pleco
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Bamboo Jungle
+    |     -> + Jungle
+    |     -> + Mangrove Swamp
+    |     -> + Sparse Jungle
+    |     -> + Swamp
+    |     -> + Tropical River
+    |       -> Category: hybrid_aquatic:river_fish
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

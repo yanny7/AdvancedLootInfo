@@ -4,6 +4,7 @@ import com.yanny.awi.network.DoneMessage;
 import com.yanny.awi.network.RequestWorldgenDataMessage;
 import com.yanny.awi.network.StartMessage;
 import com.yanny.awi.network.WorldgenDataChunkMessage;
+import net.minecraftforge.network.NetworkDirection;
 import net.minecraftforge.network.simple.SimpleChannel;
 
 public class NetworkUtils {
@@ -12,13 +13,17 @@ public class NetworkUtils {
     public static void registerClient(SimpleChannel channel) {
         Client client = new Client(channel);
 
-        channel.registerMessage(getMessageId(), WorldgenDataChunkMessage.class, WorldgenDataChunkMessage::encode, WorldgenDataChunkMessage::new, client::onWorldgenDataChunk);
-        channel.registerMessage(getMessageId(), StartMessage.class, StartMessage::encode, StartMessage::new, client::onStart);
-        channel.registerMessage(getMessageId(), DoneMessage.class, DoneMessage::encode, DoneMessage::new, client::onDone);
+        channel.messageBuilder(WorldgenDataChunkMessage.class, getMessageId(), NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(WorldgenDataChunkMessage::encode).decoder(WorldgenDataChunkMessage::new).consumerNetworkThread(client::onWorldgenDataChunk).add();
+        channel.messageBuilder(StartMessage.class, getMessageId(), NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(StartMessage::encode).decoder(StartMessage::new).consumerNetworkThread(client::onStart).add();
+        channel.messageBuilder(DoneMessage.class, getMessageId(), NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(DoneMessage::encode).decoder(DoneMessage::new).consumerNetworkThread(client::onDone).add();
     }
 
     public static void registerCommon(SimpleChannel channel, Server server) {
-        channel.registerMessage(getMessageId(), RequestWorldgenDataMessage.class, RequestWorldgenDataMessage::encode, RequestWorldgenDataMessage::new, server::onStartSendingWorldgenData);
+        channel.messageBuilder(RequestWorldgenDataMessage.class, getMessageId(), NetworkDirection.PLAY_TO_SERVER)
+                .encoder(RequestWorldgenDataMessage::encode).decoder(RequestWorldgenDataMessage::new).consumerNetworkThread(server::onStartSendingWorldgenData).add();
     }
 
     private static int getMessageId() {

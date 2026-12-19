@@ -1,3 +1,7 @@
+## []
+
+- ALI versions older than 3.1.0 are refused
+
 ## [1.4.1]
 
 - Fixed drop chances of loot that other mods remove, replace or change behind a random chance

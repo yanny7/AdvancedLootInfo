@@ -21,7 +21,7 @@ public class AliMod {
     public static final Server SERVER;
     public static final SimpleChannel CHANNEL;
 
-    private static final String PROTOCOL_VERSION = "2";
+    private static final String PROTOCOL_VERSION = "3";
 
     static {
         CHANNEL = NetworkRegistry.ChannelBuilder.named(Utils.modLoc("network"))

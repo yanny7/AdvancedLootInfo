@@ -1,5 +1,23 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:zombie_villager
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Desert
+    |     -> - Mushroom Fields
+    |     -> - Old Growth Pine Taiga
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |     -> + Desert
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |     -> + Old Growth Pine Taiga
+    |       -> Category: Monster
+    |       -> Weight: 25
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +31,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

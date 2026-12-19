@@ -46,7 +46,7 @@ public class ServerUtilsTest {
         ResourceLocation id = new ResourceLocation("ali", "test/sub_table");
 
         registry.addLootTable(id, LootTable.lootTable().build());
-        registry.getLootTable(id);
+        registry.getReferencedLootTable(id);
         assertTrue(registry.isSubTable(id));
 
         registry.clearCaches();

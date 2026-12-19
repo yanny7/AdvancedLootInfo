@@ -71,6 +71,10 @@ public interface IServerUtils extends ICoreServerUtils<IServerUtils>, ICommonUti
     @Nullable
     LootTable getLootTable(ResourceLocation location);
 
+    /** {@link #getLootTable} for a table rolled from another one: a typeless table then gets no page of its own. */
+    @Nullable
+    LootTable getReferencedLootTable(ResourceLocation location);
+
     @NotNull
     List<LootPool> getLootPools(LootTable lootTable);
 
