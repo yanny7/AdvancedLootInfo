@@ -149,12 +149,13 @@ public class BaseLayoutScanner {
                 } catch (InterruptedException e) {
                     Thread.currentThread().interrupt();
                     LOGGER.error("Base layout scan interrupted for biome {} in {}", biomeName(task.biome()), task.dimension(), e);
+                    break;
                 } catch (Exception e) {
                     LOGGER.error("Failed to scan base layout for biome {} in {}", biomeName(task.biome()), task.dimension(), e);
                 }
             }
         } finally {
-            executor.shutdown();
+            executor.shutdownNow();
         }
 
         List<DimensionCost> costliest = costs.values().stream()
