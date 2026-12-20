@@ -1,5 +1,21 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:gloomper
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> + Dense Forest
+    |     -> + Forgotten Field
+    |     -> + Gronglegrowth
+    |     -> + Smogstem Forest
+    |     -> + Wigglewood Forest
+    |       -> Category: Creature
+    |       -> Weight: 100
+    |       -> Group size: 4
+    |     -> + Indigo Mushroom Bog
+    |     -> + Veil Mushroom Bog
+    |       -> Category: Creature
+    |       -> Weight: 100
+    |       -> Group size: 8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +29,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -37,5 +50,3 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1

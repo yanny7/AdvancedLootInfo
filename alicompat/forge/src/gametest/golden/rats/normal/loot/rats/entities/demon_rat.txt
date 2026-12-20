@@ -1,5 +1,14 @@
 ali:entity_loot_table
   | Selects all entries
+owner rats:demon_rat
+    | Spawns:
+    |   -> Dimension: minecraft:the_nether
+    |     -> + Basalt Deltas
+    |     -> + Crimson Forest
+    |     -> + Nether Wastes
+    |       -> Category: Monster
+    |       -> Weight: 15
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -35,9 +44,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.45
       |   -> Looting II: 0.7
       |   -> Looting III: 1
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item minecraft:magma_cream x1-4
       | Chance: 25%
       |   -> Looting I: 30%
@@ -52,9 +58,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.45
       |   -> Looting II: 0.7
       |   -> Looting III: 1
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

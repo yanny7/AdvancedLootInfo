@@ -125,6 +125,10 @@ subprojects {
                 "rei_version_range"            : rei_version_range,
                 "rei_version_range_fabric"     : rei_version_range_fabric,
                 "rei_version_breaks_fabric"    : rei_version_breaks_fabric,
+
+                "lootjs_version_range"         : lootjs_version_range,
+                "lootjs_version_range_fabric"  : lootjs_version_range_fabric,
+                "lootjs_version_breaks_fabric" : lootjs_version_breaks_fabric,
                 "cloth_config_version"         : cloth_config_version,
                 "architectury_version"         : architectury_version
         ]

@@ -1,19 +1,39 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:sea_urchin
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Cold Trench
+    |     -> + Coral Reef
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Coral Reef
+    |     -> + Deep Frozen Ocean
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Deep Warm Ocean
+    |     -> + Frozen Ocean
+    |     -> + Frozen Trench
+    |     -> + Lukewarm Ocean
+    |     -> + Lukewarm Trench
+    |     -> + Ocean
+    |     -> + Red Meadow
+    |     -> + Seagrass Bed
+    |     -> + Trench
+    |     -> + Tropical Deep Coral Reef
+    |     -> + Warm Ocean
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:critter
+    |       -> Weight: 3
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:sea_urchin_spine x1
       | Count: 1
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:uni x0-3
       | Count: 0 to 3
       | Average: 1.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

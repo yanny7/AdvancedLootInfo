@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:ocelot
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Bamboo Jungle
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 1
+    |     -> + Jungle
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 1 to 3
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

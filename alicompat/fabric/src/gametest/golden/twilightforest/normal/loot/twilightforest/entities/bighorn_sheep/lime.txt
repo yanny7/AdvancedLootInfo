@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:bighorn_sheep
+    | Dropped by this variant of the mob
+    | Loot Table: twilightforest:entities/bighorn_sheep/lime
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -36,6 +39,3 @@ ali:entity_loot_table
       |                 -> Enchantments:
       |                   -> Enchantments:
       |                     -> Tag: minecraft:smelts_loot
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1

@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:spriggan
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Birch Forest
+    |     -> + Flower Forest
+    |     -> + Forest
+    |     -> + Old Growth Birch Forest
+    |       -> Category: Monster
+    |       -> Weight: 40
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

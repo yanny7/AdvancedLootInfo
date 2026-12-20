@@ -116,7 +116,7 @@ ali:loot_table
       |   -> Destination: the_bumblezone:honey_compass/lesser_misc_locating
       |   -> Search Radius: 50
       |   -> Skip Known Structures: False
-    ali:item minecraft:book x1 {"minecraft:enchantments":{levels:{"the_bumblezone:hive_lifeline":1}}}
+    ali:item minecraft:enchanted_book x1 {"minecraft:stored_enchantments":{levels:{"the_bumblezone:hive_lifeline":1}}}
       | Chance: 2.02%
       | Count: 1
       | ----- Modifiers -----

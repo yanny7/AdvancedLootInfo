@@ -1960,6 +1960,7 @@ awi:biome minecraft:lush_caves
       awi:block minecraft:small_dripleaf
       awi:block minecraft:big_dripleaf_stem
       awi:block minecraft:big_dripleaf
+      awi:block minecraft:water
     awi:placed_feature minecraft:lush_caves_vegetation
       | Attempts Per Chunk: 125
       | Height: −64 to 256

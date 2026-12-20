@@ -1,1 +1,2 @@
 ali:entity_loot_table
+owner minecraft:camel

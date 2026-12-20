@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner the_bumblezone:rootmin
+    | Spawns:
+    |   -> Dimension: The Bumblezone
+    |     -> + Floral Meadows
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 1, budget 0.1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

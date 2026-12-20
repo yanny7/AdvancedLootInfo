@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:lions_mane_jellyfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Frozen Ocean
+    |     -> + Frozen Ocean
+    |       -> Category: hybrid_aquatic:jelly
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

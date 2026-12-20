@@ -1,0 +1,3 @@
+# Occultism's ItemNBTUtil.getBoundSpiritName stores a random TextUtil.generateName name on a stack that has none the
+# first time anything reads it, so the name differs on every run
+(?<="occultism:spirit_name":")[^"]+

@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:toad
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Dark Forest
+    |       -> Category: Monster
+    |       -> Weight: 80
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:stonefish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Coral Reef
+    |     -> + Seagrass Bed
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 3
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

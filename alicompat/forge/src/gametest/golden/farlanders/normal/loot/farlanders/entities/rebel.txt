@@ -1,5 +1,14 @@
 ali:entity_loot_table
   | Selects all entries
+owner farlanders:rebel
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Lush Caves
+    |     -> - Mushroom Fields
+    |       -> Category: Monster
+    |       -> Weight: 10
+    |       -> Group size: 2 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

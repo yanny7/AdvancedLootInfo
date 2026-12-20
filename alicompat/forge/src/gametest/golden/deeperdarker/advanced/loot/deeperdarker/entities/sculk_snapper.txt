@@ -1,5 +1,20 @@
 ali:entity_loot_table
   | Selects all entries
+owner deeperdarker:sculk_snapper
+    | Spawns:
+    |   -> Dimension: deeperdarker:otherside
+    |     -> + Blooming Caverns
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
+    |     -> + Deeplands
+    |       -> Category: Monster
+    |       -> Weight: 11
+    |       -> Group size: 3 to 6
+    |     -> + Echoing Forest
+    |       -> Category: Monster
+    |       -> Weight: 9
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

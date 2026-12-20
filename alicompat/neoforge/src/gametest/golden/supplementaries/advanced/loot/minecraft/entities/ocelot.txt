@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:ocelot
   ali:item supplementaries:ash x1
     | Chance: 15%
     | Count: 1

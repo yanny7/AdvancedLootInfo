@@ -1,5 +1,21 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:minotaurus
+    | Assigned to the mob by a mod
+    | Loot Table: grimoireofgaia:entities/minotaurus_ranged
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Badlands
+    |     -> + Dark Forest
+    |     -> + Eroded Badlands
+    |     -> + Meadow
+    |     -> + Plains
+    |     -> + Snowy Plains
+    |     -> + Sunflower Plains
+    |     -> + Wooded Badlands
+    |       -> Category: Monster
+    |       -> Weight: 80
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

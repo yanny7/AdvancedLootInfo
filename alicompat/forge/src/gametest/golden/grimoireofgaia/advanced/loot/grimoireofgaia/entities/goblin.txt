@@ -1,5 +1,14 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:goblin
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Savanna
+    |     -> + Savanna Plateau
+    |     -> + Windswept Savanna
+    |       -> Category: Monster
+    |       -> Weight: 30
+    |       -> Group size: 2 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

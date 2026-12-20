@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:bone_knight
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 40
+    |     -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

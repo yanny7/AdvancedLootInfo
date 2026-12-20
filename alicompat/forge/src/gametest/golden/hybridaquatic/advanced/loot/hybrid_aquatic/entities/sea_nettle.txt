@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:sea_nettle
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Ocean
+    |     -> + Warm Ocean
+    |       -> Category: hybrid_aquatic:jelly
+    |       -> Weight: 3
+    |       -> Group size: 1 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

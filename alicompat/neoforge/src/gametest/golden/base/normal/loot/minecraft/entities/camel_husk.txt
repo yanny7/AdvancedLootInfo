@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:camel_husk
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,7 +14,3 @@ ali:entity_loot_table
       |   -> Looting I: 3
       |   -> Looting II: 3.5
       |   -> Looting III: 4
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1

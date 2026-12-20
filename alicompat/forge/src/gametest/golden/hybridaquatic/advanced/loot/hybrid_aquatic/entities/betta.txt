@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:betta
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Mangrove Swamp
+    |     -> + Swamp
+    |       -> Category: hybrid_aquatic:river_fish
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

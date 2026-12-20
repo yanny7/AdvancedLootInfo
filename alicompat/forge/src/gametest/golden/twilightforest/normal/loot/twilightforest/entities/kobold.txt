@@ -1,5 +1,18 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:kobold
+    | Spawns:
+    |   -> Dimension: Twilight Forest
+    |     -> + Dark Forest
+    |       -> Category: Monster
+    |       -> Weight: 10
+    |       -> Group size: 1 to 3
+    |       -> Spawn cost: charge 0.7, budget 0.11
+    |     -> + Underground
+    |       -> Category: Monster
+    |       -> Weight: 10
+    |       -> Group size: 1 to 3
+    |       -> Spawn cost: charge 0.2, budget 0.1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +26,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -31,6 +41,3 @@ ali:entity_loot_table
       |   -> Looting III: 1.83
       | ----- Predicates -----
       | Killed by player
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
