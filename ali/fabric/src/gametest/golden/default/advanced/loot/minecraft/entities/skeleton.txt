@@ -20,14 +20,12 @@ owner minecraft:skeleton
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:arrow x0-5
-      | Count: 0 to 2  [max(0; U[0; 2])]
-      |   -> Looting LVL: max(0; U[0; 2]) + round(LVL × U[0; 1))
+      | Count: 0 to 2  [max(0; U[0; 2]) + round(LVL × U[0; 1))]
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
       |   -> Looting II: 0 to 4  ~2 (33%)
       |   -> Looting III: 0 to 5  ~2 to 3 (28%)
       |   [chart 0..2 0-2 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false, false] heights=0.2500,0.7500,1.0000,0.7500,0.2500,0.0000 | 0..5 0-5 base=false modes=[false, false, true, true, false, false] heights=0.1667,0.5000,0.8333,0.8333,0.5000,0.1667]
-      | Average: 1
-      |   -> Looting LVL: 1 + LVL × 0.5
+      | Average: 1  [1 + LVL × 0.5]
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
@@ -41,14 +39,12 @@ owner minecraft:skeleton
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:bone x0-5
-      | Count: 0 to 2  [max(0; U[0; 2])]
-      |   -> Looting LVL: max(0; U[0; 2]) + round(LVL × U[0; 1))
+      | Count: 0 to 2  [max(0; U[0; 2]) + round(LVL × U[0; 1))]
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
       |   -> Looting II: 0 to 4  ~2 (33%)
       |   -> Looting III: 0 to 5  ~2 to 3 (28%)
       |   [chart 0..2 0-2 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false, false] heights=0.2500,0.7500,1.0000,0.7500,0.2500,0.0000 | 0..5 0-5 base=false modes=[false, false, true, true, false, false] heights=0.1667,0.5000,0.8333,0.8333,0.5000,0.1667]
-      | Average: 1
-      |   -> Looting LVL: 1 + LVL × 0.5
+      | Average: 1  [1 + LVL × 0.5]
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
@@ -72,8 +68,7 @@ owner minecraft:skeleton
         |     -> Entity Type: Creeper
         |     -> Nbt: {powered:1b}
       ali:item minecraft:bow x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -96,8 +91,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -120,8 +114,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -144,8 +137,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -168,8 +160,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -192,8 +183,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -216,8 +206,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -240,8 +229,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -264,8 +252,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -288,8 +275,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -312,8 +298,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -336,8 +321,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -360,8 +344,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -384,8 +367,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -408,8 +390,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -432,8 +413,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -456,8 +436,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -480,8 +459,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -504,8 +482,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -528,8 +505,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -552,8 +528,7 @@ owner minecraft:skeleton
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%

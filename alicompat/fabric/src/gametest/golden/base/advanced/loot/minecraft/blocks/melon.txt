@@ -13,8 +13,7 @@ ali:loot_table
         |     -> Enchantment: Silk Touch
         |     -> Level: ≥ 1
       ali:item minecraft:melon_slice x3-9
-        | Count: 3 to 7  [min(max(0; U[3; 7]); 9)]
-        |   -> Fortune LVL: min(max(0; U[3; 7]) + U[0; LVL]; 9)
+        | Count: 3 to 7  [min(max(0; U[3; 7]) + U[0; LVL]; 9)]
         |   -> Fortune I: 3 to 8  ~4 to 7 (20%)
         |   -> Fortune II: 3 to 9  ~5 to 7 (20%)
         |   -> Fortune III: 3 to 9  ~6 to 7 (20%)

@@ -16,22 +16,19 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
       ali:item minecraft:stick x1-2
-        | Chance: 2%
-        |   -> Fortune LVL: [2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]
+        | Chance: 2%  [[2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]]
         |   -> Fortune I: 2.22%
         |   -> Fortune II: 2.5%
         |   -> Fortune III: 3.33%
         | Count: 1 to 2  [max(0; U[1; 2])]
-        | Average: 0.03
-        |   -> Fortune LVL: 1.5 × [0.02; 0.022; 0.025; 0.033; 0.1][min(LVL; 4)]
+        | Average: 0.03  [1.5 × [0.02; 0.022; 0.025; 0.033; 0.1][min(LVL; 4)]]
         |   -> Fortune I: 0.033
         |   -> Fortune II: 0.038
         |   -> Fortune III: 0.05
         | ----- Predicates -----
         | Table Bonus:
         |   -> Enchantment: Fortune
-        |   -> Values: 2%
-        |     -> Fortune LVL: [2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]
+        |   -> Values: 2%  [[2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]]
         |     -> Fortune I: 2.22%
         |     -> Fortune II: 2.5%
         |     -> Fortune III: 3.33%

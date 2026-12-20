@@ -201,7 +201,7 @@ final class NumberView {
         }
 
         List<NumberExpr> levels = new ArrayList<>();
-        Text text = text(unbound(expr), showFormulas, number);
+        Text text = text(expr, showFormulas, number);
 
         levelRows(rows, expr, number, showFormulas, 1, showCharts, levels);
 
@@ -222,7 +222,7 @@ final class NumberView {
 
     private static void block(List<Row> rows, NumberExpr value, TooltipNumber number, boolean showFormulas, int depth, int condition,
                               @Nullable NumberText probability, boolean otherwise) {
-        Text formatted = text(unbound(value), showFormulas, number);
+        Text formatted = text(value, showFormulas, number);
         NumberText text = formatted.value();
 
         if (probability != null) {
@@ -249,7 +249,7 @@ final class NumberView {
                 }
             }
 
-            if (showFormulas && !number.tabulated()) {
+            if (showFormulas && !number.tabulated() && vars.size() > 1) {
                 rows.add(new Row(depth, rowName(var, 0), rowLabel(var, 0), NumberFormatter.format(single, true, number.percent()).value(), null, null, -1, NO_COLOR));
             }
 
@@ -319,15 +319,17 @@ final class NumberView {
 
     @NotNull
     private static Text text(NumberExpr expr, boolean showFormulas, TooltipNumber number) {
-        NumberFormatter.Formatted range = format(expr, false, number);
+        NumberExpr unbound = unbound(expr);
+        NumberExpr shown = !number.tabulated() && steppedVars(expr).size() == 1 ? expr : unbound;
+        NumberFormatter.Formatted range = format(unbound, false, number);
 
-        if (!showFormulas || expr.isSimple()) {
+        if (!showFormulas || shown.isSimple()) {
             return new Text(range.value(), range.mode(), null);
         }
 
-        NumberText formula = format(expr, true, number).value();
+        NumberText formula = format(shown, true, number).value();
 
-        if (expr.bounds().isUnknown()) {
+        if (unbound.bounds().isUnknown()) {
             return new Text(formula, range.mode(), null);
         }
 

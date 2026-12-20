@@ -7,8 +7,7 @@ owner minecraft:wandering_trader
     ali:alternatives
       | Selects only first successful entry
       ali:item minecraft:milk_bucket x1
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -23,8 +22,7 @@ owner minecraft:wandering_trader
         |     -> Entity Equipment:
         |       -> Main Hand: Item: Milk Bucket
       ali:item minecraft:potion x1 {Potion:"minecraft:invisibility"}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%

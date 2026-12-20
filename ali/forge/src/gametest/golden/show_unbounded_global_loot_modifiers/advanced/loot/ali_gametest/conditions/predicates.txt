@@ -310,8 +310,7 @@ ali:loot_table
       | ----- Predicates -----
       | Table Bonus:
       |   -> Enchantment: Fortune
-      |   -> Values: 10%
-      |     -> Fortune LVL: [10%; 20%; 40%][min(LVL; 2)]
+      |   -> Values: 10%  [[10%; 20%; 40%][min(LVL; 2)]]
       |     -> Fortune I: 20%
       |     -> Fortune II: 40%
       |     -> Fortune III: 40%

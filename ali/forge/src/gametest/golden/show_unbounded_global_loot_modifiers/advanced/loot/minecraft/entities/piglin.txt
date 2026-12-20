@@ -17,8 +17,7 @@ owner minecraft:piglin
     ali:alternatives
       | Selects only first successful entry
       ali:item minecraft:golden_sword x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -41,8 +40,7 @@ owner minecraft:piglin
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:crossbow x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -65,8 +63,7 @@ owner minecraft:piglin
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -89,8 +86,7 @@ owner minecraft:piglin
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -113,8 +109,7 @@ owner minecraft:piglin
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -137,8 +132,7 @@ owner minecraft:piglin
         |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
