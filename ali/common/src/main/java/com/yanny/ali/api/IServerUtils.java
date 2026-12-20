@@ -90,6 +90,10 @@ public interface IServerUtils extends ICoreServerUtils<IServerUtils>, ICommonUti
     @Nullable
     LootTable getLootTable(Either<Identifier, LootTable> either);
 
+    /** {@link #getLootTable} for a table rolled from another one: a typeless table then gets no page of its own. */
+    @Nullable
+    LootTable getReferencedLootTable(Either<Identifier, LootTable> either);
+
     @NotNull
     Verdict testPage(IServerUtils utils, Object value, LootPage page);
 

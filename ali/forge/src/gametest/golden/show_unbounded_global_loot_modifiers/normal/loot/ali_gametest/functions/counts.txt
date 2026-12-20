@@ -29,10 +29,6 @@ ali:loot_table
       |   -> Add: True
       |   -> Predicates:
       |     -> Killed by player
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
-      |   -> Limit: 5
     ali:item minecraft:bone x0-6
       | Chance: 20%
       | Count: 0
@@ -44,10 +40,6 @@ ali:loot_table
       |   -> Looting I: 0.2
       |   -> Looting II: 0.4
       |   -> Looting III: 0.6
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 2
     ali:item minecraft:raw_iron x1-4
       | Chance: 20%
       | Count: 1

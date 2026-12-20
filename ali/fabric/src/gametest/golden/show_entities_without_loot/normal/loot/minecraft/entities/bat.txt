@@ -1,1 +1,7 @@
 ali:entity_loot_table
+owner minecraft:bat
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Category: Ambient
+    |     -> Weight: 10
+    |     -> Group size: 8

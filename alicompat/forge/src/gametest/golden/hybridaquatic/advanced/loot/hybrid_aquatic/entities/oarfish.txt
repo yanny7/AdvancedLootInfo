@@ -1,5 +1,22 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:oarfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Deep Warm Ocean
+    |     -> + Tropical Deep Coral Reef
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
+    |       -> Spawn cost: charge 0.5, budget 0.8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

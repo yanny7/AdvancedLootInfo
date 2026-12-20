@@ -1,5 +1,14 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:goat
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Frozen Peaks
+    |     -> + Jagged Peaks
+    |     -> + Snowy Slopes
+    |       -> Category: Creature
+    |       -> Weight: 5
+    |       -> Group size: 1 to 3
   ali:item supplementaries:ash x1
     | Chance: 15%
     | Count: 1

@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner occultism:possessed_bee
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,7 +14,3 @@ ali:entity_loot_table
       |   -> Looting I: 1.21
       |   -> Looting II: 1.86
       |   -> Looting III: 2.45
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0.3 to 1

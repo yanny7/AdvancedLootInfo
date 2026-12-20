@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:sploogie
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> Category: Monster
+    |     -> Weight: 50
+    |     -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,6 +19,3 @@ ali:entity_loot_table
       |   -> Looting I: 6
       |   -> Looting II: 7.5
       |   -> Looting III: 9
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 1 to 2

@@ -1,5 +1,17 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:witch
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Mushroom Fields
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |     -> Structure: minecraft:swamp_hut
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3

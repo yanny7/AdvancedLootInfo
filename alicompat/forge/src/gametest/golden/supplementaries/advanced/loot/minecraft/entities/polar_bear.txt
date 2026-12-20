@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:polar_bear
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Frozen Ocean
+    |     -> + Frozen Ocean
+    |     -> + Ice Spikes
+    |     -> + Snowy Plains
+    |       -> Category: Creature
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

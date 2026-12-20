@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner occultism:possessed_guardian
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -55,10 +56,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.4
       |   -> Looting III: 0.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:brain_coral x1-4
       | Chance: 20%
       | Count: 1
@@ -70,10 +67,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.4
       |   -> Looting III: 0.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:bubble_coral x1-4
       | Chance: 20%
       | Count: 1
@@ -85,10 +78,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.4
       |   -> Looting III: 0.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:fire_coral x1-4
       | Chance: 20%
       | Count: 1
@@ -100,10 +89,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.4
       |   -> Looting III: 0.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:horn_coral x1-4
       | Chance: 20%
       | Count: 1
@@ -115,10 +100,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.4
       |   -> Looting III: 0.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -132,10 +113,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.4
       |   -> Looting II: 0.6
       |   -> Looting III: 0.8
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:brain_coral_fan x1-4
       | Chance: 20%
       | Count: 1
@@ -146,10 +123,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.4
       |   -> Looting II: 0.6
       |   -> Looting III: 0.8
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:bubble_coral_fan x1-4
       | Chance: 20%
       | Count: 1
@@ -160,10 +133,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.4
       |   -> Looting II: 0.6
       |   -> Looting III: 0.8
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:fire_coral_fan x1-4
       | Chance: 20%
       | Count: 1
@@ -174,10 +143,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.4
       |   -> Looting II: 0.6
       |   -> Looting III: 0.8
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:horn_coral_fan x1-4
       | Chance: 20%
       | Count: 1
@@ -188,10 +153,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.4
       |   -> Looting II: 0.6
       |   -> Looting III: 0.8
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -209,10 +170,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.5
       |   -> Looting II: 0.67
       |   -> Looting III: 0.83
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:prismarine_crystals x1-4
       | Chance: 16.67%
       | Count: 1
@@ -224,7 +181,3 @@ ali:entity_loot_table
       |   -> Looting I: 0.25
       |   -> Looting II: 0.33
       |   -> Looting III: 0.42
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1

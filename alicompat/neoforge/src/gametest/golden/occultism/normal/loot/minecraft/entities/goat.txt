@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:goat
   ali:item occultism:tallow x2
     | Count: 2
     | ----- Predicates -----

@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner rats:plague_beast
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
@@ -17,9 +18,6 @@ ali:entity_loot_table
       |   -> Looting I: 2.32
       |   -> Looting II: 2.22
       |   -> Looting III: 2.33
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
     ali:item rats:filth x1
       | Chance: 37.33%
       |   -> Looting I: 46.47%

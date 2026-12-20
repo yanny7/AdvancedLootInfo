@@ -34,6 +34,7 @@ public class FabricCommonBusSubscriber {
 
     private static void onServerStopping(MinecraftServer server) {
         PluginManager.getInstance().deregisterServerEvent();
+        CommonAliMod.SERVER.clearLootData();
     }
 
     private static void onReload(MinecraftServer server, CloseableResourceManager resourceManager, boolean success) {

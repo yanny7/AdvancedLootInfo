@@ -4,6 +4,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonPrimitive;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.api.NumberFunctions;
+import com.yanny.aci.manager.ManagedRegistry;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
@@ -260,27 +261,27 @@ public class TooltipUtils {
 
     @NotNull
     public static ItemStack applyEnchantRandomlyItemStackModifier(IServerUtils utils, EnchantRandomlyFunction function, ItemStack itemStack) {
-        if (itemStack.isEnchantable() && function.condition.isEmpty()) {
+        if (function.condition.isEmpty()) {
             boolean isBook = itemStack.is(Items.BOOK);
             boolean compatible = !isBook && function.onlyCompatible;
             ItemStack finalItemStack = itemStack;
-            Optional<HolderSet<Enchantment>> enchantments = function.options;
+            List<Holder<Enchantment>> candidates = function.options.map(HolderSet::stream)
+                    .orElseGet(() -> utils.lookupProvider().lookupOrThrow(Registries.ENCHANTMENT).listElements().map(Function.identity()))
+                    .filter((ref) -> !compatible || ref.value().canEnchant(finalItemStack))
+                    .toList();
 
-            if (enchantments.isEmpty()) {
-                List<Holder<Enchantment>> list = function.options.map(HolderSet::stream).orElseGet(() -> utils.lookupProvider().lookupOrThrow(Registries.ENCHANTMENT)
-                        .listElements().map(Function.identity())).filter((ref) -> compatible || ref.value().canEnchant(finalItemStack)).toList();
+            if (!candidates.isEmpty()) {
+                Holder<Enchantment> first = candidates.getFirst();
 
-                if (list.size() == 1) {
-                    enchantments = Optional.of(HolderSet.direct(list.getFirst()));
+                if (isBook) {
+                    itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
                 }
-            }
 
-            if (enchantments.isPresent() && enchantments.get().size() == 1 && enchantments.get().get(0).value().getMinLevel() == enchantments.get().get(0).value().getMaxLevel()) {
-                itemStack.enchant(enchantments.get().get(0), enchantments.get().get(0).value().getMaxLevel());
-            } else if (isBook) {
-                itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
-            } else {
-                itemStack.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true);
+                if (candidates.size() == 1 && first.value().getMinLevel() == first.value().getMaxLevel()) {
+                    itemStack.enchant(first, first.value().getMaxLevel());
+                } else if (!isBook) {
+                    itemStack.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true);
+                }
             }
         }
 
@@ -355,20 +356,23 @@ public class TooltipUtils {
                 return;
             }
 
+            String key = f.getName();
+            Object obj;
+
             try {
                 f.setAccessible(true);
+                obj = f.get(object);
+            } catch (Throwable e) {
+                tooltip.add(TooltipBuilder.error(String.format("[%s]", ManagedRegistry.shortClassName(f.getType()))).rawKey(key));
+                return;
+            }
 
-                Object obj = f.get(object);
-                String key = f.getName();
-                TooltipBuilder builder = utils.getValueTooltip(utils, obj);
+            TooltipBuilder builder = utils.getValueTooltip(utils, obj);
 
-                if (builder.hasKey()) {
-                    tooltip.add(TooltipBuilder.array((b) -> b.add(builder).rawKey(key)));
-                } else {
-                    tooltip.add(builder.rawKey(key));
-                }
-            } catch (IllegalAccessException e) {
-                throw new RuntimeException(e);
+            if (builder.hasKey()) {
+                tooltip.add(TooltipBuilder.array((b) -> b.add(builder).rawKey(key)));
+            } else {
+                tooltip.add(builder.rawKey(key));
             }
         });
     }

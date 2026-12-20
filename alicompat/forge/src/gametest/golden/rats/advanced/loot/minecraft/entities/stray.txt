@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:stray
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Ice Spikes
+    |     -> + Snowy Plains
+    |       -> Category: Monster
+    |       -> Weight: 80
+    |       -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

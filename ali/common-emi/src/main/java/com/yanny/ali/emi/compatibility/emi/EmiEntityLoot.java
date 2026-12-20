@@ -35,10 +35,10 @@ public class EmiEntityLoot extends EmiBaseLoot {
     private final Identifier variant;
     private final IDataNode lootTable;
 
-    public EmiEntityLoot(EmiRecipeCategory category, Identifier id, EntityType<?> entityType, IDataNode lootTable, List<ItemStack> outputs) {
+    public EmiEntityLoot(EmiRecipeCategory category, Identifier id, Identifier variant, EntityType<?> entityType, IDataNode lootTable, List<ItemStack> outputs) {
         super(category, id, lootTable, 0, 48, Collections.emptyList(), outputs);
         this.entityType = entityType;
-        this.variant = id;
+        this.variant = variant;
         this.lootTable = lootTable;
 
         SpawnEggItem spawnEgg = Services.getPlatform().getSpawnEggItem(entityType);
@@ -63,7 +63,7 @@ public class EmiEntityLoot extends EmiBaseLoot {
 
             widgets.add(new Widget() {
                 private static final int WIDGET_SIZE = 36;
-                final Bounds bounds = new Bounds((widgetHolder.getWidth() - WIDGET_SIZE) / 2, 10, WIDGET_SIZE, WIDGET_SIZE);
+                final Bounds bounds = new Bounds((CATEGORY_WIDTH - WIDGET_SIZE) / 2, 10, WIDGET_SIZE, WIDGET_SIZE);
                 final Rect rect = new Rect(bounds.x(), bounds.y(), bounds.width(), bounds.height());
 
                 @Override
@@ -77,19 +77,19 @@ public class EmiEntityLoot extends EmiBaseLoot {
 
                     if (level != null) {
                         Entity entity = EntityStorage.getEntity(PluginManager.getInstance().commonRegistry, entityType, level, variant);
-                        GenericUtils.renderEntity(entity, rect, widgetHolder.getWidth(), guiGraphics, mouseX, mouseY);
-                        GenericUtils.renderSpawnInfoIcon(lootTable, rect, guiGraphics);
+                        GenericUtils.renderEntity(entity, rect, CATEGORY_WIDTH, guiGraphics, mouseX, mouseY);
+                        GenericUtils.renderSpawnInfoIcon(lootTable, entityType, rect, guiGraphics);
                     }
                 }
 
                 @Override
                 public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
-                    List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(lootTable);
+                    List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(lootTable, entityType);
 
                     return spawnTooltip.isEmpty() ? List.of() : List.of(TooltipUtils.createTooltip(spawnTooltip));
                 }
             });
-            widgets.add(new TextWidget(entityType.getDescription().getVisualOrderText(), (widgetHolder.getWidth() - length) / 2, 0, 0, false) {
+            widgets.add(new TextWidget(entityType.getDescription().getVisualOrderText(), (CATEGORY_WIDTH - length) / 2, 0, 0, false) {
                 @Override
                 public List<ClientTooltipComponent> getTooltip(int mouseX, int mouseY) {
                     return List.of(TooltipUtils.createTooltip(GenericUtils.getEntityNameTooltip(entityType)));

@@ -1,5 +1,28 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:firefly_squid
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Coral Reef
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Warm Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Warm Ocean
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 11
+    |       -> Group size: 1 to 2
+    |     -> + Lukewarm Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 10
+    |       -> Group size: 1 to 2
+    |       -> Spawn cost: charge 0.7, budget 0.2
+    |     -> + Lukewarm Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 11
+    |       -> Group size: 1 to 2
+    |       -> Spawn cost: charge 0.7, budget 0.2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -19,5 +42,3 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1

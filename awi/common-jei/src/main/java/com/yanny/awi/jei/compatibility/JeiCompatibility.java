@@ -53,6 +53,9 @@ public class JeiCompatibility implements IModPlugin {
 
     @Override
     public void registerCategories(IRecipeCategoryRegistration registration) {
+        dimensions.clear();
+        blockGeneration.clear();
+
         GenericUtils.register(registration, this::registerData);
     }
 
@@ -96,7 +99,6 @@ public class JeiCompatibility implements IModPlugin {
 
             registration.addRecipeCategories(new JeiBlockGenerationCategory(BLOCK_GENERATION, Component.translatable(Lang.BlockGeneration.TITLE.singular()),
                     guiHelper.createDrawableItemLike(Items.GRASS_BLOCK)));
-            blockGeneration.clear();
             blockGeneration.addAll(BlockGeneration.build(worldgenData));
         }
     }

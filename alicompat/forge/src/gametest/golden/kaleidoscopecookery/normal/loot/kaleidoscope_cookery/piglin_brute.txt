@@ -17,6 +17,3 @@ ali:loot_table
       | Killer Equipment:
       |   -> Equipment Slot: Main Hand
       |   -> Tag: kaleidoscope_cookery:kitchen_knife
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

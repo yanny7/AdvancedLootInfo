@@ -38,6 +38,7 @@ public class ClassKeyedMap<T> implements Map<Class<?>, T> {
     public T put(Class<?> key, T value) {
         exactMatchMap.put(key, value);
         subTypeSupportedKeys.add(key);
+        closestKeyCache.clear();
         return value;
     }
 

@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner occultism:possessed_blaze
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 5
       |   -> Looting II: 6
       |   -> Looting III: 7
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -37,10 +34,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.9
       |   -> Looting II: 1.5
       |   -> Looting III: 2.1
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:crimson_fungus x1-10
       | Chance: 15%
       | Count: 1
@@ -52,10 +45,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.45
       |   -> Looting II: 0.75
       |   -> Looting III: 1.05
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:warped_fungus x1-10
       | Chance: 15%
       | Count: 1
@@ -67,10 +56,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.45
       |   -> Looting II: 0.75
       |   -> Looting III: 1.05
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:red_mushroom x1-10
       | Chance: 10%
       | Count: 1
@@ -82,10 +67,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.5
       |   -> Looting III: 0.7
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:brown_mushroom x1-10
       | Chance: 10%
       | Count: 1
@@ -97,10 +78,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.3
       |   -> Looting II: 0.5
       |   -> Looting III: 0.7
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:crimson_roots x1-10
       | Chance: 5%
       | Count: 1
@@ -112,10 +89,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.15
       |   -> Looting II: 0.25
       |   -> Looting III: 0.35
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:warped_roots x1-10
       | Chance: 5%
       | Count: 1
@@ -127,10 +100,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.15
       |   -> Looting II: 0.25
       |   -> Looting III: 0.35
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:weeping_vines x1-10
       | Chance: 5%
       | Count: 1
@@ -142,10 +111,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.15
       |   -> Looting II: 0.25
       |   -> Looting III: 0.35
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
     ali:item minecraft:twisting_vines x1-10
       | Chance: 5%
       | Count: 1
@@ -157,10 +122,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.15
       |   -> Looting II: 0.25
       |   -> Looting III: 0.35
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -175,10 +136,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.68
       |   -> Looting II: 0.9
       |   -> Looting III: 1.13
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:nether_quartz_ore x1-4
       | Chance: 25%
       | Count: 1
@@ -190,17 +147,9 @@ ali:entity_loot_table
       |   -> Looting I: 0.38
       |   -> Looting II: 0.5
       |   -> Looting III: 0.63
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:empty
       | Drops nothing
       | Chance: 10%
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:crimson_nylium x1-4
       | Chance: 9%
       | Count: 1
@@ -212,10 +161,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.14
       |   -> Looting II: 0.18
       |   -> Looting III: 0.22
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:warped_nylium x1-4
       | Chance: 9%
       | Count: 1
@@ -227,10 +172,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.14
       |   -> Looting II: 0.18
       |   -> Looting III: 0.22
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:nether_wart_block x1-4
       | Chance: 1%
       | Count: 1
@@ -242,10 +183,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.015
       |   -> Looting II: 0.02
       |   -> Looting III: 0.025
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:warped_wart_block x1-4
       | Chance: 1%
       | Count: 1
@@ -257,20 +194,12 @@ ali:entity_loot_table
       |   -> Looting I: 0.015
       |   -> Looting II: 0.02
       |   -> Looting III: 0.025
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:empty
       | Drops nothing
       | Chance: 25%
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:soul_sand x1-4
       | Chance: 15%
       | Count: 1
@@ -282,10 +211,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.22
       |   -> Looting II: 0.3
       |   -> Looting III: 0.38
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:soul_soil x1-4
       | Chance: 15%
       | Count: 1
@@ -297,10 +222,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.22
       |   -> Looting II: 0.3
       |   -> Looting III: 0.38
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:basalt x1-4
       | Chance: 15%
       | Count: 1
@@ -312,10 +233,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.22
       |   -> Looting II: 0.3
       |   -> Looting III: 0.38
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:blackstone x1-4
       | Chance: 15%
       | Count: 1
@@ -327,10 +244,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.22
       |   -> Looting II: 0.3
       |   -> Looting III: 0.38
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:gravel x1-4
       | Chance: 9%
       | Count: 1
@@ -342,10 +255,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.14
       |   -> Looting II: 0.18
       |   -> Looting III: 0.22
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:bone_block x1-4
       | Chance: 5%
       | Count: 1
@@ -357,10 +266,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.075
       |   -> Looting II: 0.1
       |   -> Looting III: 0.13
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:gilded_blackstone x1-4
       | Chance: 1%
       | Count: 1
@@ -372,20 +277,12 @@ ali:entity_loot_table
       |   -> Looting I: 0.015
       |   -> Looting II: 0.02
       |   -> Looting III: 0.025
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:empty
       | Drops nothing
       | Chance: 50%
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:glowstone_dust x1-9
       | Chance: 25%
       | Count: 1 to 6
@@ -397,10 +294,6 @@ ali:entity_loot_table
       |   -> Looting I: 1
       |   -> Looting II: 1.13
       |   -> Looting III: 1.25
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:magma_block x1-4
       | Chance: 15%
       | Count: 1
@@ -412,10 +305,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.22
       |   -> Looting II: 0.3
       |   -> Looting III: 0.38
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:glowstone x1-4
       | Chance: 9%
       | Count: 1
@@ -427,10 +316,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.14
       |   -> Looting II: 0.18
       |   -> Looting III: 0.22
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:shroomlight x1-4
       | Chance: 1%
       | Count: 1
@@ -442,20 +327,12 @@ ali:entity_loot_table
       |   -> Looting I: 0.015
       |   -> Looting II: 0.02
       |   -> Looting III: 0.025
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:empty
       | Drops nothing
       | Chance: 75%
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:obsidian x1-4
       | Chance: 20%
       | Count: 1
@@ -466,10 +343,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.4
       |   -> Looting II: 0.6
       |   -> Looting III: 0.8
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:crying_obsidian x1-4
       | Chance: 4%
       | Count: 1
@@ -480,10 +353,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.08
       |   -> Looting II: 0.12
       |   -> Looting III: 0.16
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1
     ali:item minecraft:ancient_debris x1-4
       | Chance: 1%
       | Count: 1
@@ -494,7 +363,3 @@ ali:entity_loot_table
       |   -> Looting I: 0.02
       |   -> Looting II: 0.03
       |   -> Looting III: 0.04
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 1

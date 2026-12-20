@@ -2,6 +2,7 @@ package com.yanny.ali.plugin.glm;
 
 import com.yanny.ali.api.IServerUtils;
 import net.minecraft.core.HolderGetter;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.context.ContextKey;
 import net.minecraft.util.context.ContextMap;
@@ -23,14 +24,19 @@ final class LootContextProbe {
     static Verdict probe(IServerUtils utils, LootItemCondition condition, LootPage page, List<ILootContextPreparer> preparers, HolderGetter.Provider lootData) {
         try {
             ParamMap params = new ParamMap(page);
-            //noinspection DataFlowIssue
-            LootContext context = new LootContext(new LootParams(null, new ContextMap(params), Map.of(), 0F), TrapRandom.INSTANCE, lootData);
+            ProbeContext context = new ProbeContext(params, lootData);
 
             for (ILootContextPreparer preparer : preparers) {
                 preparer.prepare(utils, context, page);
             }
 
-            if (condition.test(context)) {
+            boolean result = condition.test(context);
+
+            if (context.levelRead) {
+                return Verdict.UNKNOWN;
+            }
+
+            if (result) {
                 return Verdict.yes(true);
             }
 
@@ -45,6 +51,21 @@ final class LootContextProbe {
     private static final class Trap extends Error {
         private Trap() {
             super(null, null, false, false);
+        }
+    }
+
+    private static final class ProbeContext extends LootContext {
+        private boolean levelRead;
+
+        private ProbeContext(ParamMap params, HolderGetter.Provider lootData) {
+            //noinspection DataFlowIssue
+            super(new LootParams(null, new ContextMap(params), Map.of(), 0F), TrapRandom.INSTANCE, lootData);
+        }
+
+        @Override
+        public ServerLevel getLevel() {
+            levelRead = true;
+            return super.getLevel();
         }
     }
 

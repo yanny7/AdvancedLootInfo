@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:magma_cube
+    | Spawns:
+    |   -> Dimension: The Nether
+    |     -> Category: Monster
+    |     -> Weight: 100
+    |     -> Group size: 2 to 5
+    |     -> Structure: minecraft:fortress
+    |       -> Category: Monster
+    |       -> Weight: 3
+    |       -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

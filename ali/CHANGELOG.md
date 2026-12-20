@@ -1,3 +1,20 @@
+## []
+
+- Fixed a failed loot scan crashing the server or leaving recipe viewers empty
+- Fixed disabled entities shown on loot tables they share with other entities
+- Fixed EMI key binds not working on loot and trade slots
+- Fixed one broken loot table leaving EMI and REI without the rest
+- Fixed auto-detected tooltips missing when one of their fields cannot be read
+- EMI pages are as wide as in JEI and REI
+- Looting bonus shown only in advanced tooltips
+- Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
+- Fixed randomly enchanted loot shown with enchantments the game would not pick
+- Reading a loot table through the plugin API no longer hides its page
+- Added a plugin API call for reading a loot table the plugin rolls itself
+- Fixed global loot modifiers of some mods shown on no page or on every page
+- Fixed a LootJS version ALI cannot read crashing the game
+- Mobs sharing a loot table each get their own page
+
 ## [3.0.0]
 
 - Added the average number of items dropped

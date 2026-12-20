@@ -19,5 +19,6 @@ public class NeoForgeCommonBusSubscriber {
     @SubscribeEvent
     public static void onServerStopping(ServerStoppingEvent event) {
         PluginManager.getInstance().deregisterServerEvent();
+        AliMod.SERVER.clearLootData();
     }
 }

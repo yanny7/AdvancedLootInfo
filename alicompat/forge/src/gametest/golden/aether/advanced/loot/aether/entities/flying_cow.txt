@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner aether:flying_cow
+    | Spawns:
+    |   -> Dimension: The Aether
+    |     -> Category: Creature
+    |     -> Weight: 12
+    |     -> Group size: 2 to 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

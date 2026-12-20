@@ -1,14 +1,24 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:colossal_squid
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Trench
+    |     -> + Frozen Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 1, budget 0.1
+    |     -> + Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:ink_sac x1-3
       | Count: 1 to 3
       | Average: 2
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -23,5 +33,3 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1

@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:blue_jellyfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Ocean
+    |     -> + Ocean
+    |       -> Category: hybrid_aquatic:jelly
+    |       -> Weight: 3
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
