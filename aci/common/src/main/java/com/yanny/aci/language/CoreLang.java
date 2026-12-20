@@ -18,6 +18,7 @@ public final class CoreLang {
         NOT_IMPLEMENTED("missing", "Not implemented: %s"),
         TRUE("true", "True"),
         FALSE("false", "False"),
+        MERGED("merged", "%s %s"),
         ;
 
         private final Translation translation;

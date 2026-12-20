@@ -69,8 +69,7 @@ public class ConditionTooltipTest {
                 .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(BlockStateProperties.FACING, Direction.EAST)).build()).build(), List.of(
                 "Block State Property:",
                 "  -> Block: minecraft:bamboo",
-                "  -> Properties:",
-                "    -> facing: east"
+                "  -> Properties: facing: east"
         ));
     }
 

@@ -9,5 +9,4 @@ ali:loot_table
       | Survives Explosion
       | Block State Property:
       |   -> Block: Mangrove Door
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower

@@ -10,8 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Block State Property:
         |   -> Block: Wheat Crops
-        |   -> Properties:
-        |     -> age: 7
+        |   -> Properties: age: 7
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:wheat_seeds x1
@@ -34,7 +33,6 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Wheat Crops
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
       | ----- Modifiers -----
       | Explosion Decay

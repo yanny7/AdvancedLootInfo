@@ -9,5 +9,4 @@ ali:loot_table
       | Survives Explosion
       | Block State Property:
       |   -> Block: Magenta Bed
-      |   -> Properties:
-      |     -> part: head
+      |   -> Properties: part: head

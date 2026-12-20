@@ -32,6 +32,7 @@ public class TooltipNode {
     public static final short FLAG_INDEX_KEY = 1 << 8;
     public static final short FLAG_NUMBER    = 1 << 9;
     public static final short FLAG_INTERVALS = 1 << 10;
+    public static final short FLAG_MERGEABLE = 1 << 11;
 
     private @Nullable final String key;
     private final String @Nullable[] values;
@@ -127,9 +128,7 @@ public class TooltipNode {
             }
         }
 
-        boolean hasOwnValue = is(FLAG_HAS_VALUE) || is(FLAG_COMPONENT) || is(FLAG_NUMBER) || is(FLAG_INTERVALS) || is(FLAG_ERROR);
-
-        if (hasOwnValue) {
+        if (hasOwnValue()) {
             return false;
         }
 
@@ -151,17 +150,24 @@ public class TooltipNode {
             currentLine.append(Component.literal("-> ").withStyle(style.branch()));
         }
 
+        Component mergedChild = mergedChild(isAdvanced, style, options);
+        MutableComponent keyLine = mergedChild != null ? Component.empty() : currentLine;
+
         if (is(FLAG_HAS_KEY)) {
             assert key != null;
 
             if (is(FLAG_RAW_KEY)) {
-                appendRawKey(currentLine, style);
-                appendValuesAndComponentWithColon(currentLine, style, numberValue);
+                appendRawKey(keyLine, style);
+                appendValuesAndComponentWithColon(keyLine, style, numberValue);
             } else {
-                appendTranslatableKeyWithValuesAndComponent(currentLine, style, numberValue);
+                appendTranslatableKeyWithValuesAndComponent(keyLine, style, numberValue);
             }
         } else {
-            appendValuesAncComponentDirectly(currentLine, style, numberValue);
+            appendValuesAncComponentDirectly(keyLine, style, numberValue);
+        }
+
+        if (mergedChild != null) {
+            currentLine.append(Component.translatable(CoreLang.Utils.MERGED.singular(), keyLine, mergedChild).withStyle(style.text()));
         }
 
         String rawText = currentLine.getString().replace("->", "").trim();
@@ -176,13 +182,50 @@ public class TooltipNode {
             lines.addAll(numberLines(view, indentLevel, isAdvanced, style, options));
         }
 
-        for (int i = 0; i < children.size(); i++) {
-            if (view == null || !view.isConditionChild(i)) {
-                lines.addAll(children.get(i).getLines(childIndent, isAdvanced, style, options));
+        if (mergedChild == null) {
+            for (int i = 0; i < children.size(); i++) {
+                if (view == null || !view.isConditionChild(i)) {
+                    lines.addAll(children.get(i).getLines(childIndent, isAdvanced, style, options));
+                }
             }
         }
 
         return lines;
+    }
+
+    @Nullable
+    private Component mergedChild(boolean isAdvanced, TooltipStyle style, NumberOptions options) {
+        if (!is(FLAG_MERGEABLE) || !is(FLAG_HAS_KEY) || hasOwnValue()) {
+            return null;
+        }
+
+        TooltipNode single = null;
+
+        for (TooltipNode child : children) {
+            if (!child.isBlank(isAdvanced)) {
+                if (single != null) {
+                    return null;
+                }
+
+                single = child;
+            }
+        }
+
+        if (single == null) {
+            return null;
+        }
+
+        List<TooltipLine> lines = single.getLines(0, isAdvanced, style, options);
+
+        if (lines.size() == 1 && lines.get(0) instanceof TooltipLine.Text text) {
+            return text.component();
+        }
+
+        return null;
+    }
+
+    private boolean hasOwnValue() {
+        return is(FLAG_HAS_VALUE) || is(FLAG_COMPONENT) || is(FLAG_NUMBER) || is(FLAG_INTERVALS) || is(FLAG_ERROR);
     }
 
     private boolean hasOwnLine() {

@@ -9,8 +9,7 @@ ali:loot_table
       | Survives Explosion
       | Block State Property:
       |   -> Block: Red Bed
-      |   -> Properties:
-      |     -> part: head
+      |   -> Properties: part: head
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

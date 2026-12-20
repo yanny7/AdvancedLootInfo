@@ -23,8 +23,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Potatoes
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
       | ----- Modifiers -----
       | Explosion Decay
   ali:loot_pool
@@ -36,7 +35,6 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Potatoes
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
       | ----- Modifiers -----
       | Explosion Decay

@@ -33,6 +33,7 @@ public class TooltipBuilder {
     private boolean isError = false;
     private boolean isEmptyForced = false;
     private boolean forceVisible = false;
+    private boolean isMergeable = false;
 
     private final List<TooltipNode> children = new ArrayList<>();
 
@@ -223,6 +224,11 @@ public class TooltipBuilder {
         return this;
     }
 
+    public TooltipBuilder mergeable() {
+        this.isMergeable = true;
+        return this;
+    }
+
     public TooltipBuilder add(TooltipBuilder builder) {
         TooltipNode node = builder.build();
 
@@ -346,6 +352,7 @@ public class TooltipBuilder {
         if (componentValue != null) flags |= TooltipNode.FLAG_COMPONENT;
         if (number != null) flags |= TooltipNode.FLAG_NUMBER;
         if (intervals != null) flags |= TooltipNode.FLAG_INTERVALS;
+        if (isMergeable) flags |= TooltipNode.FLAG_MERGEABLE;
 
         return flags;
     }

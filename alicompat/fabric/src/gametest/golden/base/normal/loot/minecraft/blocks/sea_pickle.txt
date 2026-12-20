@@ -8,18 +8,15 @@ ali:loot_table
       |   -> 4
       |     -> Block State Property:
       |       -> Block: Sea Pickle
-      |       -> Properties:
-      |         -> pickles: 4
+      |       -> Properties: pickles: 4
       |   -> otherwise 3
       |     -> Block State Property:
       |       -> Block: Sea Pickle
-      |       -> Properties:
-      |         -> pickles: 3
+      |       -> Properties: pickles: 3
       |   -> otherwise 2
       |     -> Block State Property:
       |       -> Block: Sea Pickle
-      |       -> Properties:
-      |         -> pickles: 2
+      |       -> Properties: pickles: 2
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -28,22 +25,19 @@ ali:loot_table
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Sea Pickle
-      |       -> Properties:
-      |         -> pickles: 2
+      |       -> Properties: pickles: 2
       | Set Count:
       |   -> Count: 3
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Sea Pickle
-      |       -> Properties:
-      |         -> pickles: 3
+      |       -> Properties: pickles: 3
       | Set Count:
       |   -> Count: 4
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Sea Pickle
-      |       -> Properties:
-      |         -> pickles: 4
+      |       -> Properties: pickles: 4
       | Explosion Decay

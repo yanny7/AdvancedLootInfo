@@ -25,8 +25,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Carrots
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
       | ----- Modifiers -----
       | Apply Bonus:
       |   -> Enchantment: Fortune

@@ -92,7 +92,7 @@ public class ValueTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getStatePropertiesPredicateTooltip(IServerUtils utils, StatePropertiesPredicate propertiesPredicate) {
-        return utils.getValueTooltip(utils, propertiesPredicate.properties);
+        return utils.getValueTooltip(utils, propertiesPredicate.properties).mergeable();
     }
 
     @NotNull

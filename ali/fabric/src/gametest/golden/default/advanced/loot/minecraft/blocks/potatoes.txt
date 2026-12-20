@@ -25,8 +25,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Potatoes
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
       | ----- Modifiers -----
       | Apply Bonus:
       |   -> Enchantment: Fortune
@@ -43,8 +42,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Potatoes
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
       | Random Chance:
       |   -> Probability: 0.02
       | ----- Modifiers -----

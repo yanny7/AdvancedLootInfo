@@ -9,8 +9,7 @@ ali:loot_table
       | Survives Explosion
       | Block State Property:
       |   -> Block: Lilac
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

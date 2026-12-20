@@ -8,8 +8,7 @@ ali:loot_table
       |   -> 3
       |     -> Block State Property:
       |       -> Block: Cocoa
-      |       -> Properties:
-      |         -> age: 2
+      |       -> Properties: age: 2
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -18,8 +17,7 @@ ali:loot_table
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Cocoa
-      |       -> Properties:
-      |         -> age: 2
+      |       -> Properties: age: 2
       | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%

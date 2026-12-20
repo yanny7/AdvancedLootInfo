@@ -8,8 +8,7 @@ ali:loot_table
       |   -> 2
       |     -> Block State Property:
       |       -> Block: Stone Slab
-      |       -> Properties:
-      |         -> type: double
+      |       -> Properties: type: double
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -18,6 +17,5 @@ ali:loot_table
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Stone Slab
-      |       -> Properties:
-      |         -> type: double
+      |       -> Properties: type: double
       | Explosion Decay

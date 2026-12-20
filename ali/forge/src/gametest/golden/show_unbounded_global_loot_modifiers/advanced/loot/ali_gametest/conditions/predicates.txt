@@ -89,8 +89,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Wheat Crops
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
     ali:item minecraft:magenta_dye x1
       | Chance: 59.83%
       |   -> Looting I: 59.32%
@@ -258,8 +257,7 @@ ali:loot_table
       |   -> otherwise 3.73%
       |     -> Block State Property:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting LVL: (15% × (100% − (10% + LVL × 2%)) + 10% × (10% + LVL × 2%) + 23.33% × (100% − (10% + LVL × 2%)) + 17.5% × (10% + LVL × 2%)) × 10%
       |     -> Looting I: 3.7%
       |     -> Looting II: 3.68%
@@ -416,8 +414,7 @@ ali:loot_table
       |   -> otherwise 3.73%
       |     -> Block State Property:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting LVL: (10% + LVL × 2%) × 37.25%
       |     -> Looting I: 4.47%
       |     -> Looting II: 5.22%

@@ -10,8 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Block State Property:
         |   -> Block: Beetroots
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:beetroot_seeds x1
@@ -34,8 +33,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Beetroots
-      |   -> Properties:
-      |     -> age: 3
+      |   -> Properties: age: 3
       | ----- Modifiers -----
       | Explosion Decay
   ali:item minecraft:diamond x1

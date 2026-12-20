@@ -8,8 +8,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Mangrove Propagule
-      |   -> Properties:
-      |     -> age: 4
+      |   -> Properties: age: 4
       | ----- Modifiers -----
       | Explosion Decay
   ali:item minecraft:diamond x1

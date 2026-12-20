@@ -8,8 +8,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Cave Vines
-      |   -> Properties:
-      |     -> berries: true
+      |   -> Properties: berries: true
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

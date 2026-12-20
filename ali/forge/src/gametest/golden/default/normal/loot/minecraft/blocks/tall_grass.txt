@@ -10,14 +10,12 @@ ali:loot_table
         | ----- Predicates -----
         | Block State Property:
         |   -> Block: Tall Grass
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | Location Check:
         |   -> Location:
         |     -> Block Predicate:
         |       -> Block: Tall Grass
-        |       -> Properties:
-        |         -> half: upper
+        |       -> Properties: half: upper
         |   -> Offset: [X: 0, Y: 1, Z: 0]
         | Can Tool Perform Action:
         |   -> shears_dig
@@ -27,14 +25,12 @@ ali:loot_table
         | ----- Predicates -----
         | Block State Property:
         |   -> Block: Tall Grass
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | Location Check:
         |   -> Location:
         |     -> Block Predicate:
         |       -> Block: Tall Grass
-        |       -> Properties:
-        |         -> half: upper
+        |       -> Properties: half: upper
         |   -> Offset: [X: 0, Y: 1, Z: 0]
         | Survives Explosion
   ali:loot_pool
@@ -47,14 +43,12 @@ ali:loot_table
         | ----- Predicates -----
         | Block State Property:
         |   -> Block: Tall Grass
-        |   -> Properties:
-        |     -> half: upper
+        |   -> Properties: half: upper
         | Location Check:
         |   -> Location:
         |     -> Block Predicate:
         |       -> Block: Tall Grass
-        |       -> Properties:
-        |         -> half: lower
+        |       -> Properties: half: lower
         |   -> Offset: [X: 0, Y: -1, Z: 0]
         | Can Tool Perform Action:
         |   -> shears_dig
@@ -64,13 +58,11 @@ ali:loot_table
         | ----- Predicates -----
         | Block State Property:
         |   -> Block: Tall Grass
-        |   -> Properties:
-        |     -> half: upper
+        |   -> Properties: half: upper
         | Location Check:
         |   -> Location:
         |     -> Block Predicate:
         |       -> Block: Tall Grass
-        |       -> Properties:
-        |         -> half: lower
+        |       -> Properties: half: lower
         |   -> Offset: [X: 0, Y: -1, Z: 0]
         | Survives Explosion

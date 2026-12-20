@@ -8,23 +8,20 @@ ali:loot_table
       |   -> 1 to 4
       |     -> Block State Property:
       |       -> Block: Nether Wart
-      |       -> Properties:
-      |         -> age: 3
+      |       -> Properties: age: 3
       |     -> Fortune I: 1 to 5
       |     -> Fortune II: 1 to 6
       |     -> Fortune III: 1 to 7
       |   -> otherwise 2 to 4
       |     -> Block State Property:
       |       -> Block: Nether Wart
-      |       -> Properties:
-      |         -> age: 3
+      |       -> Properties: age: 3
       |   -> otherwise 1
       | Average:
       |   -> 3
       |     -> Block State Property:
       |       -> Block: Nether Wart
-      |       -> Properties:
-      |         -> age: 3
+      |       -> Properties: age: 3
       |     -> Fortune I: 3.5
       |     -> Fortune II: 4
       |     -> Fortune III: 4.5
@@ -36,8 +33,7 @@ ali:loot_table
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Nether Wart
-      |       -> Properties:
-      |         -> age: 3
+      |       -> Properties: age: 3
       | Apply Bonus:
       |   -> Enchantment: Fortune
       |   -> Formula: minecraft:uniform_bonus_count
@@ -45,6 +41,5 @@ ali:loot_table
       |   -> Predicates:
       |     -> Block State Property:
       |       -> Block: Nether Wart
-      |       -> Properties:
-      |         -> age: 3
+      |       -> Properties: age: 3
       | Explosion Decay

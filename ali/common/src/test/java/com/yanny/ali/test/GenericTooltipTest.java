@@ -324,8 +324,7 @@ public class GenericTooltipTest {
         ).build(Lang.Branch.BLOCK_PREDICATE), List.of(
                 "Block Predicate:",
                 "  -> Block: minecraft:stone",
-                "  -> Properties:",
-                "    -> facing: east",
+                "  -> Properties: facing: east",
                 "  -> Nbt: {test:3.0f}"
         ));
     }
@@ -349,8 +348,7 @@ public class GenericTooltipTest {
         ).build(Lang.Branch.FLUID_PREDICATE), List.of(
                 "Fluid Predicate:",
                 "  -> Tag: minecraft:water",
-                "  -> Properties:",
-                "    -> facing: east"
+                "  -> Properties: facing: east"
         ));
     }
 

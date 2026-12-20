@@ -18,8 +18,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Sweet Berry Bush
-      |   -> Properties:
-      |     -> age: 3
+      |   -> Properties: age: 3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -47,8 +46,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Sweet Berry Bush
-      |   -> Properties:
-      |     -> age: 2
+      |   -> Properties: age: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
