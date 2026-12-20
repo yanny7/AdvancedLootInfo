@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner ars_nouveau:wilden_hunter
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Structure: ars_nouveau:hunter_wilden_den
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,6 +20,3 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

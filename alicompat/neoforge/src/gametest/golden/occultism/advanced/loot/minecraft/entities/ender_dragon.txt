@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:ender_dragon
   ali:item minecraft:dragon_head x1
     | Chance: 90%
     | Count: 1

@@ -22,6 +22,7 @@ import dev.emi.emi.api.stack.EmiStack;
 import dev.emi.emi.runtime.EmiHidden;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.ItemStack;
@@ -30,8 +31,10 @@ import net.minecraft.world.level.block.Block;
 import org.jetbrains.annotations.NotNull;
 import org.slf4j.Logger;
 
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Function;
 import java.util.stream.Collector;
 import java.util.stream.Collectors;
@@ -64,19 +67,25 @@ public class EmiCompatibility implements EmiPlugin {
             gameplayCategories.values().forEach(registry::addCategory);
             tradeCategories.values().forEach(registry::addCategory);
 
+            Set<EmiRecipeCategory> withCatalysts = new HashSet<>();
+            Set<Identifier> entityRecipeIds = new HashSet<>();
+
             GenericUtils.processData(
                     clientRegistry,
                     level.registryAccess(),
                     fullCompressedData,
                     EmiCompatibility::isVisible,
                     (node, location, block, outputs) ->
-                            addRecipe(registry, blockCategories, block, (category) -> new EmiBlockLoot(category, block, node, outputs)),
-                    (node, location, entity, outputs) ->
-                            addRecipe(registry, entityCategories, entity, (category) -> new EmiEntityLoot(category, location, entity, node, outputs)),
+                            addRecipe(registry, withCatalysts, blockCategories, block, (category) -> new EmiBlockLoot(category, block, node, outputs)),
+                    (node, location, entity, outputs) -> {
+                        Identifier id = entityRecipeIds.add(location) ? location : entityRecipeId(location, entity);
+
+                        addRecipe(registry, withCatalysts, entityCategories, entity, (category) -> new EmiEntityLoot(category, id, location, entity, node, outputs));
+                    },
                     (node, location, outputs) ->
-                            addRecipe(registry, gameplayCategories, location, (category) -> new EmiGameplayLoot(category, location, node, outputs)),
+                            addRecipe(registry, withCatalysts, gameplayCategories, location, (category) -> new EmiGameplayLoot(category, location, node, outputs)),
                     (trade) ->
-                            addRecipe(registry, tradeCategories, trade.id(), (category) -> new EmiTradeLoot(category, trade))
+                            addRecipe(registry, withCatalysts, tradeCategories, trade.id(), (category) -> new EmiTradeLoot(category, trade))
             );
         } else {
             LOGGER.warn("EMI integration was not loaded! Level is null!");
@@ -92,7 +101,14 @@ public class EmiCompatibility implements EmiPlugin {
         return emiStack.isEmpty() || (!EmiHidden.isDisabled(emiStack) && !EmiHidden.isHidden(emiStack));
     }
 
-    private static <T, U extends EmiRecipe> void addRecipe(EmiRegistry registry, Map<LootCategory<T>, EmiRecipeCategory> categories, T object, Function<EmiRecipeCategory, U> supplier) {
+    @NotNull
+    private static Identifier entityRecipeId(Identifier location, EntityType<?> entity) {
+        Identifier entityId = BuiltInRegistries.ENTITY_TYPE.getKey(entity);
+
+        return Identifier.fromNamespaceAndPath(location.getNamespace(), location.getPath() + "/" + entityId.getNamespace() + "/" + entityId.getPath());
+    }
+
+    private static <T, U extends EmiRecipe> void addRecipe(EmiRegistry registry, Set<EmiRecipeCategory> withCatalysts, Map<LootCategory<T>, EmiRecipeCategory> categories, T object, Function<EmiRecipeCategory, U> supplier) {
         Map.Entry<LootCategory<T>, EmiRecipeCategory> category = null;
 
         for (Map.Entry<LootCategory<T>, EmiRecipeCategory> entry : categories.entrySet()) {
@@ -107,9 +123,14 @@ public class EmiCompatibility implements EmiPlugin {
         }
 
         if (category != null) {
-            registry.addRecipe(supplier.apply(category.getValue()));
+            try {
+                registry.addRecipe(supplier.apply(category.getValue()));
+            } catch (Throwable e) {
+                LOGGER.error("Failed to add EMI recipe for {} in category {}", object, category.getKey().getKey(), e);
+                return;
+            }
 
-            if (!category.getKey().getCatalysts().isEmpty()) {
+            if (withCatalysts.add(category.getValue())) {
                 for (Ingredient catalyst : category.getKey().getCatalysts()) {
                     registry.addWorkstation(category.getValue(), EmiIngredient.of(catalyst));
                 }

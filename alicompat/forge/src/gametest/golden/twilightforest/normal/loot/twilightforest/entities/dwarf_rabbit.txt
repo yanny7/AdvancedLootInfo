@@ -1,5 +1,21 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:dwarf_rabbit
+    | Spawns:
+    |   -> Dimension: Twilight Forest
+    |     -> - Dark Forest
+    |     -> - Dark Forest Center
+    |     -> - Final Plateau
+    |     -> - Fire Swamp
+    |     -> - Twilight Glacier
+    |     -> - Snowy Forest
+    |     -> - Spooky Forest
+    |     -> - Twilight Swamp
+    |     -> - Thornlands
+    |     -> - Underground
+    |       -> Category: Creature
+    |       -> Weight: 10
+    |       -> Group size: 4 to 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -20,9 +36,6 @@ ali:entity_loot_table
             |   -> Looting I: 1
             |   -> Looting II: 1.5
             |   -> Looting III: 2
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -44,8 +57,6 @@ ali:entity_loot_table
             |       -> Predicate:
             |         -> Entity Flags:
             |           -> Is On Fire: True
-            | Looting Enchant:
-            |   -> Value: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1

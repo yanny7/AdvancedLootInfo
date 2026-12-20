@@ -57,7 +57,7 @@ public class ReiEntityCategory extends ReiBaseCategory<ReiEntityDisplay, EntityT
         spawnEgg.ifPresent(itemHolder -> innerWidgets.add(Widgets.createSlot(new Point(innerBounds.getX() + 1, innerBounds.getY() + TEXT_OFFSET + 1)).entry(EntryStacks.of(itemHolder.value())).markInput()));
 
         Rectangle entityBounds = new Rectangle(innerBounds.getCenterX() - WIDGET_SIZE / 2, TEXT_OFFSET, WIDGET_SIZE, WIDGET_SIZE);
-        List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(display.getLootData());
+        List<TooltipLine> spawnTooltip = GenericUtils.getSpawnTooltip(display.getLootData(), display.getEntityType());
 
         innerWidgets.add(Widgets.wrapRenderer(entityBounds, (graphics, bounds1, mouseX, mouseY, delta) -> {
             Level level = Minecraft.getInstance().level;
@@ -68,7 +68,7 @@ public class ReiEntityCategory extends ReiBaseCategory<ReiEntityDisplay, EntityT
                 graphics.pose().pushMatrix();
                 graphics.pose().translate(bounds1.getX(), bounds1.getY());
                 GenericUtils.renderEntity(entity, rect, CATEGORY_WIDTH, graphics, mouseX + WIDGET_SIZE / 2 - innerBounds.width / 2, mouseY);
-                GenericUtils.renderSpawnInfoIcon(display.getLootData(), rect, graphics);
+                GenericUtils.renderSpawnInfoIcon(display.getLootData(), display.getEntityType(), rect, graphics);
                 graphics.pose().popMatrix();
             }
         }));

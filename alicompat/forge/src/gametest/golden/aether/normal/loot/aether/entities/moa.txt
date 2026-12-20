@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner aether:moa
+    | Spawns:
+    |   -> Dimension: The Aether
+    |     -> Category: Creature
+    |     -> Weight: 8
+    |     -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,6 +19,3 @@ ali:entity_loot_table
       |   -> Looting I: 3.5
       |   -> Looting II: 4.5
       |   -> Looting III: 5.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 2

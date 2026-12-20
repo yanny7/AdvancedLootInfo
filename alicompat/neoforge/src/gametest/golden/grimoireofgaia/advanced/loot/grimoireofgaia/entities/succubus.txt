@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:succubus
+    | Spawns:
+    |   -> Dimension: The Nether
+    |     -> Category: Monster
+    |     -> Weight: 16
+    |     -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

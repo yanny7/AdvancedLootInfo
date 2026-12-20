@@ -1,5 +1,14 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:crayfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Frozen River
+    |     -> + River
+    |     -> + Tropical River
+    |       -> Category: hybrid_aquatic:crustacean
+    |       -> Weight: 2
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,5 +22,3 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1

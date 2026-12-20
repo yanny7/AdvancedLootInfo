@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:piglin
+    | Spawns:
+    |   -> Dimension: minecraft:the_nether
+    |     -> + Crimson Forest
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 3 to 4
+    |     -> + Nether Wastes
+    |       -> Category: Monster
+    |       -> Weight: 15
+    |       -> Group size: 4
   ali:reference
     | Selects all entries
     ali:loot_table

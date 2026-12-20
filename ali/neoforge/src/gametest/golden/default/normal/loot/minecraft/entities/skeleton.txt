@@ -1,5 +1,21 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:skeleton
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 100
+    |     -> Group size: 4
+    |   -> Dimension: The Nether
+    |     -> + Soul Sand Valley
+    |       -> Category: Monster
+    |       -> Weight: 20
+    |       -> Group size: 5
+    |       -> Spawn cost: charge 0.7, budget 0.15
+    |     -> Structure: minecraft:fortress
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +29,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -30,10 +42,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

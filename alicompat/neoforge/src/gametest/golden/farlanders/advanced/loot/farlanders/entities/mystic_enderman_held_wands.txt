@@ -1,5 +1,29 @@
 ali:entity_loot_table
   | Selects all entries
+owner farlanders:mystic_enderman
+    | Assigned to the mob by a mod
+    | Loot Table: farlanders:entities/mystic_enderman_held_wands
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 3
+    |     -> Group size: 1
+    |   -> Dimension: The End
+    |     -> + End Barrens
+    |     -> + End Highlands
+    |     -> + End Midlands
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.4, budget 1
+owner farlanders:looter
+    | Assigned to the mob by a mod
+    | Loot Table: farlanders:entities/mystic_enderman_held_wands
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 15
+    |     -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

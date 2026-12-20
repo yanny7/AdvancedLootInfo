@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:naga
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -14,9 +15,6 @@ ali:entity_loot_table
       |   -> Looting II: 9.5
       |   -> Looting III: 10
       | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
       | Multiplayer Based Addition:
       |   -> Extra Count Per Player: 2 to 4
   ali:loot_pool

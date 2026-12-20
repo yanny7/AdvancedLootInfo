@@ -22,6 +22,7 @@ import org.jetbrains.annotations.Nullable;
 import org.slf4j.Logger;
 
 import java.util.*;
+import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -108,7 +109,7 @@ public class BaseLayoutScanner {
 
         Set<SurfaceRules.RuleSource> distinctRules = new HashSet<>(distinctRuleInstances);
 
-        Map<CacheKey, NodeUtils.LayerHolder> cache = new ConcurrentHashMap<>();
+        Map<CacheKey, CompletableFuture<NodeUtils.LayerHolder>> cache = new ConcurrentHashMap<>();
         ThreadLocal<ContextCache> threadLocalCtx = ThreadLocal.withInitial(ContextCache::new);
         NodeUtils.ScanOptions scanOptions = new NodeUtils.ScanOptions(scanSettings, logStatistics);
         ExecutorService executor = Executors.newFixedThreadPool(workerCount());
@@ -144,12 +145,13 @@ public class BaseLayoutScanner {
                 } catch (InterruptedException e) {
                     Thread.currentThread().interrupt();
                     LOGGER.error("Base layout scan interrupted for biome {} in {}", biomeName(task.biome()), task.dimension(), e);
+                    break;
                 } catch (Exception e) {
                     LOGGER.error("Failed to scan base layout for biome {} in {}", biomeName(task.biome()), task.dimension(), e);
                 }
             }
         } finally {
-            executor.shutdown();
+            executor.shutdownNow();
         }
 
         List<DimensionCost> costliest = costs.values().stream()
@@ -177,23 +179,28 @@ public class BaseLayoutScanner {
     @NotNull
     private static TaskResult runTask(Task task, RegistryAccess registryAccess, PalettedContainerFactory palettedContainerFactory, HolderLookup.Provider codecLookup, long seed,
                                       Map<Identifier, Function<ISurfaceRuleHandler.Context, ISurfaceRuleHandler>> handlerFactories,
-                                      Map<CacheKey, NodeUtils.LayerHolder> cache, ContextCache contextCache,
+                                      Map<CacheKey, CompletableFuture<NodeUtils.LayerHolder>> cache, ContextCache contextCache,
                                       NodeUtils.ScanOptions scanOptions) {
         CacheKey key = new CacheKey(settingsKey(task.generator()), biomeKey(task.biome()));
-        NodeUtils.LayerHolder cached = cache.get(key);
+        CompletableFuture<NodeUtils.LayerHolder> scan = new CompletableFuture<>();
+        CompletableFuture<NodeUtils.LayerHolder> cached = cache.putIfAbsent(key, scan);
 
         if (cached != null) {
-            return new TaskResult(task, cached, 0, true);
+            return new TaskResult(task, cached.join(), 0, true);
         }
 
-        NodeUtils.DimensionContext ctx = contextCache.get(task, registryAccess, palettedContainerFactory, codecLookup, seed, handlerFactories);
-        long startTime = System.nanoTime();
-        NodeUtils.LayerHolder layers = NodeUtils.getBaseBlocksForBiome(ctx, task.biome(), scanOptions);
-        long duration = System.nanoTime() - startTime;
+        try {
+            NodeUtils.DimensionContext ctx = contextCache.get(task, registryAccess, palettedContainerFactory, codecLookup, seed, handlerFactories);
+            long startTime = System.nanoTime();
+            NodeUtils.LayerHolder layers = NodeUtils.getBaseBlocksForBiome(ctx, task.biome(), scanOptions);
+            long duration = System.nanoTime() - startTime;
 
-        cache.putIfAbsent(key, layers);
-
-        return new TaskResult(task, layers, duration, false);
+            scan.complete(layers);
+            return new TaskResult(task, layers, duration, false);
+        } catch (Throwable e) {
+            scan.completeExceptionally(e);
+            throw e;
+        }
     }
 
     @NotNull

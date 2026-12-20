@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:hydra
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -14,9 +15,6 @@ ali:entity_loot_table
       |   -> Looting II: 21
       |   -> Looting III: 21.5
       | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
       | Multiplayer Based Addition:
       |   -> Extra Count Per Player: 5 to 10
   ali:loot_pool
@@ -33,9 +31,6 @@ ali:entity_loot_table
       |   -> Looting II: 10.5
       |   -> Looting III: 11.5
       | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 2
       | Multiplayer Based Addition:
       |   -> Extra Count Per Player: 1 to 3
   ali:loot_pool

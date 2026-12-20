@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner aether:aechor_plant
+    | Spawns:
+    |   -> Dimension: The Aether
+    |     -> Category: aether_surface_monster
+    |     -> Weight: 7
+    |     -> Group size: 1
+    |     -> Spawn cost: charge 0.4, budget 0.11
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,6 +20,3 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

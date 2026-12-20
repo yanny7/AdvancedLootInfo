@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:redcap_sapper
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -20,6 +21,3 @@ ali:entity_loot_table
             |   -> Looting I: 1
             |   -> Looting II: 1.5
             |   -> Looting III: 2
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1

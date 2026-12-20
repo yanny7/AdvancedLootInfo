@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:pillager
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Structure: minecraft:pillager_outpost
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

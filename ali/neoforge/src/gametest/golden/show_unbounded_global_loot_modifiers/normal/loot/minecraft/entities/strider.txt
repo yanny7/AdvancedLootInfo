@@ -1,5 +1,20 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:strider
+    | Spawns:
+    |   -> Dimension: The Nether
+    |     -> + Basalt Deltas
+    |     -> + Crimson Forest
+    |     -> + Nether Wastes
+    |     -> + Warped Forest
+    |       -> Category: Creature
+    |       -> Weight: 60
+    |       -> Group size: 1 to 2
+    |     -> + Soul Sand Valley
+    |       -> Category: Creature
+    |       -> Weight: 60
+    |       -> Group size: 1 to 2
+    |       -> Spawn cost: charge 0.7, budget 0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +28,6 @@ ali:entity_loot_table
       |   -> Looting I: 4
       |   -> Looting II: 4.5
       |   -> Looting III: 5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

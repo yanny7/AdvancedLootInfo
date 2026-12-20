@@ -1,5 +1,30 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:lantern_shark
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Coral Reef
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Deep Warm Ocean
+    |     -> + Tropical Deep Coral Reef
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 2
+    |       -> Group size: 1 to 2
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 2
+    |       -> Group size: 1 to 2
+    |       -> Spawn cost: charge 0.1, budget 0.4
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 5
+    |       -> Group size: 1 to 2
+    |       -> Spawn cost: charge 0.1, budget 0.4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner aether:sheepuff
+    | Dropped by this variant of the mob
+    | Loot Table: aether:entities/sheepuff/green
+    | Spawns:
+    |   -> Dimension: The Aether
+    |     -> Category: Creature
+    |     -> Weight: 12
+    |     -> Group size: 3 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

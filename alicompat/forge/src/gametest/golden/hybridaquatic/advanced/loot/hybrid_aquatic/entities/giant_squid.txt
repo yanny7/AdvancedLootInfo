@@ -1,5 +1,20 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:giant_squid
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.9, budget 1
+    |     -> + Cold Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.9, budget 0.1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

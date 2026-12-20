@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:scintling
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> - Barren Abyss
+    |     -> - Frostfields
+    |     -> - Frosty Smogstem Forest
+    |     -> - Icy Sea
+    |       -> Category: Ambient
+    |       -> Weight: 5
+    |       -> Group size: 4 to 8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
