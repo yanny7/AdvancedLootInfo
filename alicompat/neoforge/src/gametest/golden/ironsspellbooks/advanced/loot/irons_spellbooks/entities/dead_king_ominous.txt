@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner irons_spellbooks:dead_king
+    | Assigned to the mob by a mod
+    | Loot Table: irons_spellbooks:entities/dead_king_ominous
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

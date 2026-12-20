@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner rats:black_death
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -19,9 +20,6 @@ ali:entity_loot_table
       |   -> Looting I: 3.5
       |   -> Looting II: 4
       |   -> Looting III: 4.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

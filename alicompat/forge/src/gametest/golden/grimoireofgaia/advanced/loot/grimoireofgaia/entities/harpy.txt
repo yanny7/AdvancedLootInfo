@@ -1,5 +1,19 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:harpy
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Badlands
+    |     -> + Dark Forest
+    |     -> + Eroded Badlands
+    |     -> + Meadow
+    |     -> + Plains
+    |     -> + Snowy Plains
+    |     -> + Sunflower Plains
+    |     -> + Wooded Badlands
+    |       -> Category: Monster
+    |       -> Weight: 100
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -1,1 +1,7 @@
 ali:entity_loot_table
+owner minecraft:camel
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Creature
+    |     -> Weight: 1
+    |     -> Group size: 1

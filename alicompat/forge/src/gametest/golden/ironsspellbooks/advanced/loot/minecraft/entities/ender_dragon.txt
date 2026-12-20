@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:ender_dragon
   ali:reference
     | Selects all entries
     ali:loot_table

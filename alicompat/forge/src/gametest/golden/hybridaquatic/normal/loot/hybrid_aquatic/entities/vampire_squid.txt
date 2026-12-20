@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:vampire_squid
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 7
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.1, budget 0.2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -14,5 +24,3 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1

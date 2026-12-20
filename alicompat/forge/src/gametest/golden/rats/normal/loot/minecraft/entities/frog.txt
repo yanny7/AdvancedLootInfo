@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:frog
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Mangrove Swamp
+    |     -> + Swamp
+    |       -> Category: Creature
+    |       -> Weight: 10
+    |       -> Group size: 2 to 5
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

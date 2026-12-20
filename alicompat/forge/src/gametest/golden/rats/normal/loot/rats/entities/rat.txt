@@ -1,5 +1,28 @@
 ali:entity_loot_table
   | Selects all entries
+owner rats:rat
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Cherry Grove
+    |     -> - Cold Ocean
+    |     -> - Deep Cold Ocean
+    |     -> - Deep Dark
+    |     -> - Deep Frozen Ocean
+    |     -> - Deep Lukewarm Ocean
+    |     -> - Deep Ocean
+    |     -> - Frozen Ocean
+    |     -> - Frozen Peaks
+    |     -> - Frozen River
+    |     -> - Ice Spikes
+    |     -> - Lukewarm Ocean
+    |     -> - Mushroom Fields
+    |     -> - Ocean
+    |     -> - River
+    |     -> - Snowy Slopes
+    |     -> - Warm Ocean
+    |       -> Category: rats
+    |       -> Weight: 80
+    |       -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -88,9 +111,6 @@ ali:entity_loot_table
             | Chance: 55.56%
             | ----- Predicates -----
             | Rat has toga in Ratlantis
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
           ali:item rats:cheese x1-7
             | Chance: 16.67%
             | Count: 1 to 4
@@ -104,9 +124,6 @@ ali:entity_loot_table
             |   -> Looting III: 0.67
             | ----- Predicates -----
             | Rat has toga in Ratlantis
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
           ali:item minecraft:gold_ingot x1-4
             | Chance: 8.33%
             | Count: 1
@@ -120,9 +137,6 @@ ali:entity_loot_table
             |   -> Looting III: 0.21
             | ----- Predicates -----
             | Rat has toga in Ratlantis
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
           ali:item minecraft:prismarine_crystals x1-4
             | Chance: 8.33%
             | Count: 1
@@ -136,9 +150,6 @@ ali:entity_loot_table
             |   -> Looting III: 0.21
             | ----- Predicates -----
             | Rat has toga in Ratlantis
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
           ali:item minecraft:book x1-4
             | Chance: 8.33%
             | Count: 1
@@ -152,9 +163,6 @@ ali:entity_loot_table
             |   -> Looting III: 0.21
             | ----- Predicates -----
             | Rat has toga in Ratlantis
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
           ali:item minecraft:diamond x1-4
             | Chance: 2.78%
             | Count: 1
@@ -168,9 +176,6 @@ ali:entity_loot_table
             |   -> Looting III: 0.069
             | ----- Predicates -----
             | Rat has toga in Ratlantis
-            | ----- Modifiers -----
-            | Looting Enchant:
-            |   -> Value: 0 to 1
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

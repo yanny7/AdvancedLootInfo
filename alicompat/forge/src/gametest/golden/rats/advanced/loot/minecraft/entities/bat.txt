@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:bat
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |       -> Category: Ambient
+    |       -> Weight: 10
+    |       -> Group size: 8
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

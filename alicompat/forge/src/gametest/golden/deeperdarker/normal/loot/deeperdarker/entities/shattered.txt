@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner deeperdarker:shattered
+    | Spawns:
+    |   -> Dimension: deeperdarker:otherside
+    |     -> + Deeplands
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 2 to 4
+    |     -> + Echoing Forest
+    |       -> Category: Monster
+    |       -> Weight: 17
+    |       -> Group size: 2 to 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,6 +24,3 @@ ali:entity_loot_table
       |   -> Looting I: 2.5
       |   -> Looting II: 3
       |   -> Looting III: 3.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

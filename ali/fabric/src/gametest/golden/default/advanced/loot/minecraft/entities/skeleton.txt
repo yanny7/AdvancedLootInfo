@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:skeleton
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Category: Monster
+    |     -> Weight: 50
+    |     -> Group size: 4
+    |   -> Dimension: minecraft:the_nether
+    |     -> Structure: minecraft:fortress
+    |       -> Category: Monster
+    |       -> Weight: 2
+    |       -> Group size: 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

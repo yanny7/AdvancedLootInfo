@@ -267,6 +267,8 @@ public class GlobalLootModifierTest {
 
         assertEquals(Verdict.UNKNOWN, verdict(chest, LootItemRandomChanceCondition.randomChance(0.5F).build()));
         assertEquals(Verdict.UNKNOWN, verdict(chest, new LevelCondition()));
+        assertEquals(Verdict.UNKNOWN, verdict(chest, new NullLevelCondition(false)));
+        assertEquals(Verdict.UNKNOWN, verdict(chest, new NullLevelCondition(true)));
         assertEquals(Verdict.UNKNOWN, verdict(chest, LocationCheck.checkLocation(LocationPredicate.Builder.inDimension(net.minecraft.world.level.Level.NETHER)).build()));
         assertEquals(Verdict.UNKNOWN, verdict(chest, new HasParamCondition()));
         assertEquals(Verdict.yes(true), verdict(page(DUNGEON, LootContextParamSets.GIFT), new HasParamCondition()));
@@ -771,6 +773,19 @@ public class GlobalLootModifierTest {
         @Override
         public boolean test(LootContext lootContext) {
             return lootContext.getLevel().isRaining();
+        }
+    }
+
+    private record NullLevelCondition(boolean result) implements MockCondition {
+        @NotNull
+        @Override
+        public MapCodec<? extends LootItemCondition> codec() {
+            return LootConditionTypes.UNUSED;
+        }
+
+        @Override
+        public boolean test(LootContext lootContext) {
+            return lootContext.getLevel() == null ? result : !result;
         }
     }
 

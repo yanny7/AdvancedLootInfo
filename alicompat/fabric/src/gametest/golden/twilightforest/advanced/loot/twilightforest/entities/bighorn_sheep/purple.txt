@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:bighorn_sheep
+    | Dropped by this variant of the mob
+    | Loot Table: twilightforest:entities/bighorn_sheep/purple
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

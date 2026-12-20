@@ -1,5 +1,18 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:mauve_stinger
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Trench
+    |     -> + Deep Coral Reef
+    |     -> + Frozen Trench
+    |     -> + Lukewarm Trench
+    |     -> + Trench
+    |     -> + Tropical Deep Coral Reef
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:jelly
+    |       -> Weight: 2
+    |       -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

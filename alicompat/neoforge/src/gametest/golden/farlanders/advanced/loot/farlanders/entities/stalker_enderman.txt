@@ -1,5 +1,19 @@
 ali:entity_loot_table
   | Selects all entries
+owner farlanders:stalker_enderman
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 5
+    |     -> Group size: 1
+    |   -> Dimension: The End
+    |     -> + End Barrens
+    |     -> + End Highlands
+    |     -> + End Midlands
+    |       -> Category: Monster
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 2, budget 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

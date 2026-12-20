@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:zombified_piglin
+    | Spawns:
+    |   -> Dimension: The Nether
+    |     -> Structure: minecraft:fortress
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -125,6 +125,10 @@ public class SurfaceRuleSpecializer {
                 Rewrite rewrite = new Rewrite(dynamicOps, ghostsAllowed ? handlers : Map.of(), replaced);
                 JsonElement substituted = rewrite.apply(json, Position.RULE);
 
+                if (logStatistics && !rewrite.unghosted.isEmpty()) {
+                    LOGGER.info("Surface rule has {} rule definitions beyond its {} ghost blocks, they are measured instead", rewrite.unghosted.size(), GHOST_COUNT);
+                }
+
                 if (!replaced.isEmpty() || rewrite.coins > 0) {
                     rule = MaterialRule.CODEC.parse(dynamicOps, substituted).getOrThrow();
                     json = substituted;
@@ -445,6 +449,7 @@ public class SurfaceRuleSpecializer {
         private final List<Ghost> ghosts;
         private final Map<List<Object>, BlockState> ghostStates = new HashMap<>();
         private final Map<String, JsonElement> resolved = new HashMap<>();
+        private final Set<List<Object>> unghosted = new HashSet<>();
         private int coins;
 
         Rewrite(DynamicOps<JsonElement> ops, Map<String, ISurfaceRuleHandler> handlers, List<Ghost> ghosts) {
@@ -603,6 +608,8 @@ public class SurfaceRuleSpecializer {
                 state = Blocks.LIGHT.defaultBlockState().setValue(LightBlock.LEVEL, ghosts.size());
                 ghosts.add(new Ghost(state, handler, definition.deepCopy()));
                 ghostStates.put(rule, state);
+            } else if (state == null) {
+                unghosted.add(rule);
             }
 
             return state;

@@ -36,7 +36,7 @@ public class EmiGameplayLoot extends EmiBaseLoot {
 
     @Override
     protected List<Widget> getAdditionalWidgets(WidgetHolder widgetHolder) {
-        Triplet<Component, Component, Rect> title = GenericUtils.prepareGameplayTitle(location, widgetHolder.getWidth() - AbstractScrollWidget.getScrollbarExtraWidth());
+        Triplet<Component, Component, Rect> title = GenericUtils.prepareGameplayTitle(location, CATEGORY_WIDTH - AbstractScrollWidget.getScrollbarExtraWidth());
         Rect rect = title.getC();
 
         return List.of(

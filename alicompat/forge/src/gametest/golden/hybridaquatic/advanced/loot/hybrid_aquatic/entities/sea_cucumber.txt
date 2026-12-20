@@ -1,5 +1,31 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:sea_cucumber
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Ocean
+    |     -> + Cold Trench
+    |     -> + Coral Reef
+    |     -> + Deep Cold Ocean
+    |     -> + Deep Coral Reef
+    |     -> + Deep Frozen Ocean
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Deep Ocean
+    |     -> + Deep Warm Ocean
+    |     -> + Frozen Ocean
+    |     -> + Frozen Trench
+    |     -> + Lukewarm Ocean
+    |     -> + Lukewarm Trench
+    |     -> + Ocean
+    |     -> + Red Meadow
+    |     -> + Seagrass Bed
+    |     -> + Trench
+    |     -> + Tropical Deep Coral Reef
+    |     -> + Warm Ocean
+    |     -> + Warm Trench
+    |       -> Category: hybrid_aquatic:critter
+    |       -> Weight: 3
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

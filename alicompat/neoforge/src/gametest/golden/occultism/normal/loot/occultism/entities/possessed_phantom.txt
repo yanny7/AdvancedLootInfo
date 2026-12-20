@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner occultism:possessed_phantom
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 3.5
       |   -> Looting II: 4.5
       |   -> Looting III: 5.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -31,7 +28,3 @@ ali:entity_loot_table
       |   -> Looting I: 0.075
       |   -> Looting II: 0.1
       |   -> Looting III: 0.13
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1

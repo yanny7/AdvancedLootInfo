@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:mummy
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Beach
+    |     -> + Desert
+    |       -> Category: Monster
+    |       -> Weight: 100
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

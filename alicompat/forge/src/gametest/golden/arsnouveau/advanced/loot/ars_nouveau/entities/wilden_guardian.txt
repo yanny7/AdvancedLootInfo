@@ -1,5 +1,12 @@
 ali:entity_loot_table
   | Selects all entries
+owner ars_nouveau:wilden_guardian
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Structure: ars_nouveau:guardian_wilden_den
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

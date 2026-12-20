@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:witch
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Category: Monster
+    |     -> Weight: 5
+    |     -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
@@ -14,10 +20,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.86
       |   -> Looting II: 1.14
       |   -> Looting III: 1.43
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:glowstone_dust x0-5
       | Chance: 25.95%
       | Count: 0 to 2
@@ -29,10 +31,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.43
       |   -> Looting II: 0.57
       |   -> Looting III: 0.71
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:sugar x0-5
       | Chance: 25.95%
       | Count: 0 to 2
@@ -44,10 +42,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.43
       |   -> Looting II: 0.57
       |   -> Looting III: 0.71
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:spider_eye x0-5
       | Chance: 25.95%
       | Count: 0 to 2
@@ -59,10 +53,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.43
       |   -> Looting II: 0.57
       |   -> Looting III: 0.71
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:glass_bottle x0-5
       | Chance: 25.95%
       | Count: 0 to 2
@@ -74,10 +64,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.43
       |   -> Looting II: 0.57
       |   -> Looting III: 0.71
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
     ali:item minecraft:gunpowder x0-5
       | Chance: 25.95%
       | Count: 0 to 2
@@ -89,10 +75,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.43
       |   -> Looting II: 0.57
       |   -> Looting III: 0.71
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -106,10 +88,6 @@ ali:entity_loot_table
       |   -> Looting I: 6.5
       |   -> Looting II: 7
       |   -> Looting III: 7.5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

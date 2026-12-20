@@ -118,7 +118,7 @@ public class FunctionTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getEnchantedCountIncreaseTooltip(IServerUtils utils, EnchantedCountIncreaseFunction fun) {
-        return TooltipBuilder.array((b) -> {
+        return hideWhenFoldedIntoCount(TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, fun.enchantment).build(Lang.Value.ENCHANTMENT));
             b.add(utils.getValueTooltip(utils, fun.count).build(Lang.Value.COUNT));
 
@@ -128,7 +128,7 @@ public class FunctionTooltipUtils {
 
             b.add(utils.getValueTooltip(utils, fun.condition).build(Lang.Branch.PREDICATES));
             b.showEmpty();
-        }, Lang.Functions.ENCHANTED_COUNT_INCREASE);
+        }, Lang.Functions.ENCHANTED_COUNT_INCREASE), fun);
     }
 
     @NotNull

@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner irons_spellbooks:dead_king
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 40.5
       |   -> Looting II: 44.5
       |   -> Looting III: 48.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 2 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 2

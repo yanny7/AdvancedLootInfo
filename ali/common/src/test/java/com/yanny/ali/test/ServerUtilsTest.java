@@ -45,7 +45,7 @@ public class ServerUtilsTest {
         Identifier id = Identifier.fromNamespaceAndPath("ali", "test/sub_table");
 
         registry.addLootTable(id, LootTable.lootTable().build());
-        registry.getLootTable(Either.left(id));
+        registry.getReferencedLootTable(Either.left(id));
         assertTrue(registry.isSubTable(id));
 
         registry.clearCaches();

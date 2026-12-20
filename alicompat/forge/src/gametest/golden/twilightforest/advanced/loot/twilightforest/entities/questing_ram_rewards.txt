@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:quest_ram
+    | Assigned to the mob by a mod
+    | Loot Table: twilightforest:entities/questing_ram_rewards
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

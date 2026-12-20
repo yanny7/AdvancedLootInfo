@@ -5,6 +5,7 @@ import com.yanny.aci.api.ICoreDataNode;
 import com.yanny.aci.api.Rect;
 import com.yanny.aci.tooltip.CoreTooltipUtils;
 import com.yanny.aci.tooltip.TooltipLine;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.Utils;
 import com.yanny.ali.api.*;
 import com.yanny.ali.language.Lang;
@@ -115,19 +116,17 @@ public class GenericUtils {
         }
     }
 
-    public static void renderSpawnInfoIcon(IDataNode node, Rect bounds, GuiGraphicsExtractor guiGraphics) {
-        if (hasSpawnInfo(node)) {
+    public static void renderSpawnInfoIcon(IDataNode node, EntityType<?> entityType, Rect bounds, GuiGraphicsExtractor guiGraphics) {
+        if (hasSpawnInfo(node, entityType)) {
             guiGraphics.blit(GuiPipeline.TEXTURED, TEXTURE_LOC, bounds.right() - SPAWN_INFO_SIZE - 1, bounds.y() + 1, 120, 0, SPAWN_INFO_SIZE, SPAWN_INFO_SIZE, 256, 256);
         }
     }
 
     @NotNull
-    public static List<TooltipLine> getSpawnTooltip(IDataNode node) {
-        if (node instanceof EntityLootTableNode entityNode) {
-            return CoreTooltipUtils.toLines(entityNode.getInfoTooltip(), 0, Minecraft.getInstance().options.advancedItemTooltips, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions());
-        }
-
-        return Collections.emptyList();
+    public static List<TooltipLine> getSpawnTooltip(IDataNode node, EntityType<?> entityType) {
+        return getInfoTooltip(node, entityType)
+                .map((tooltip) -> CoreTooltipUtils.toLines(tooltip, 0, Minecraft.getInstance().options.advancedItemTooltips, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions()))
+                .orElse(Collections.emptyList());
     }
 
     @NotNull
@@ -152,8 +151,21 @@ public class GenericUtils {
         return new Rect(centerX - width / 2, y, width, Minecraft.getInstance().font.lineHeight);
     }
 
+    private static boolean hasSpawnInfo(IDataNode node, EntityType<?> entityType) {
+        return getInfoTooltip(node, entityType).map((tooltip) -> !tooltip.isBlank(false)).orElse(false);
+    }
+
     private static boolean hasSpawnInfo(IDataNode node) {
-        return node instanceof EntityLootTableNode entityNode && !entityNode.getInfoTooltip().isBlank(false);
+        return node instanceof EntityLootTableNode entityNode && entityNode.getOwners().stream().anyMatch((owner) -> !owner.infoTooltip().isBlank(false));
+    }
+
+    @NotNull
+    private static Optional<TooltipNode> getInfoTooltip(IDataNode node, EntityType<?> entityType) {
+        if (node instanceof EntityLootTableNode entityNode) {
+            return entityNode.getOwners().stream().filter((owner) -> owner.entityType() == entityType).map(EntityLootTableNode.Owner::infoTooltip).findFirst();
+        }
+
+        return Optional.empty();
     }
 
     @NotNull
@@ -371,19 +383,16 @@ public class GenericUtils {
             }
         }
 
-        List<Map.Entry<Identifier, IDataNode>> entityEntries = lootData.entrySet()
+        List<EntityPage> entityPages = lootData.entrySet()
                 .stream()
                 .filter((e) -> e.getValue() instanceof EntityLootTableNode)
-                .sorted(Comparator.<Map.Entry<Identifier, IDataNode>>comparingInt((e) -> BuiltInRegistries.ENTITY_TYPE.getId(((EntityLootTableNode) e.getValue()).getEntityType()))
-                        .thenComparing(Map.Entry::getKey))
+                .flatMap((e) -> ((EntityLootTableNode) e.getValue()).getOwners().stream().map((owner) -> new EntityPage(e.getKey(), (EntityLootTableNode) e.getValue(), owner.entityType())))
+                .sorted(Comparator.<EntityPage>comparingInt((p) -> BuiltInRegistries.ENTITY_TYPE.getId(p.entityType())).thenComparing(EntityPage::location))
                 .toList();
 
-        for (Map.Entry<Identifier, IDataNode> entry : entityEntries) {
-            EntityLootTableNode node = (EntityLootTableNode) entry.getValue();
-            Identifier location = entry.getKey();
-
-            entityConsumer.accept(node, location, node.getEntityType(), collectItems(node));
-            claimedLootTables.add(location);
+        for (EntityPage page : entityPages) {
+            entityConsumer.accept(page.node(), page.location(), page.entityType(), collectItems(page.node()));
+            claimedLootTables.add(page.location());
         }
 
         lootData.keySet().removeAll(claimedLootTables);
@@ -551,5 +560,8 @@ public class GenericUtils {
                 .filter(s -> !s.isEmpty())
                 .map(word -> Character.toUpperCase(word.charAt(0)) + word.substring(1))
                 .collect(Collectors.joining(" "));
+    }
+
+    private record EntityPage(Identifier location, EntityLootTableNode node, EntityType<?> entityType) {
     }
 }

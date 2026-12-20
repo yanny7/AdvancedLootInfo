@@ -1,5 +1,18 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:skeleton_druid
+    | Spawns:
+    |   -> Dimension: Twilight Forest
+    |     -> + Dark Forest
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.85, budget 0.4
+    |     -> + Spooky Forest
+    |       -> Category: Monster
+    |       -> Weight: 5
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.95, budget 0.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +26,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -29,6 +39,3 @@ ali:entity_loot_table
       |   -> Looting I: 1.5
       |   -> Looting II: 2
       |   -> Looting III: 2.5
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

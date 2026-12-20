@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:enderman
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 10
+    |     -> Group size: 1 to 4
+    |   -> Dimension: The End
+    |     -> Category: Monster
+    |     -> Weight: 10
+    |     -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
