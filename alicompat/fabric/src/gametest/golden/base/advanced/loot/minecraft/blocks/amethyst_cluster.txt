@@ -15,7 +15,7 @@ ali:loot_table
       ali:alternatives
         | Selects only first successful entry
         ali:item minecraft:amethyst_shard x4-16
-          | Count: 4 × max(1; U[0; 1])
+          | Count: 4  [4 × max(1; U[0; 1])]
           |   -> Fortune LVL: 4 × max(1; U[0; LVL + 1])
           |   -> Fortune I: 4 to 8  ~4 (67%)
           |   -> Fortune II: 4 to 12  ~4 (50%)

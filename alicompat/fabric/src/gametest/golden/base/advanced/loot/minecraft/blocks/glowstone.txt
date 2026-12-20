@@ -13,7 +13,7 @@ ali:loot_table
         |     -> Enchantment: Silk Touch
         |     -> Level: ≥ 1
       ali:item minecraft:glowstone_dust x2-4
-        | Count: clamp(max(0; U[2; 4]); 1; 4)
+        | Count: 2 to 4  [clamp(max(0; U[2; 4]); 1; 4)]
         |   -> Fortune LVL: clamp(max(0; U[2; 4]) + U[0; LVL]; 1; 4)
         |   -> Fortune I: 2 to 4  ~4 (50%)
         |   -> Fortune II: 2 to 4  ~4 (67%)

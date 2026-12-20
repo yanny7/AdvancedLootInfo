@@ -7,7 +7,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:arrow x2-3
         | Chance: 50%
-        | Count: clamp(max(0; U[2; 4]); 0; 3)  ~3 (67%)
+        | Count: 2 to 3  ~3 (67%)  [clamp(max(0; U[2; 4]); 0; 3)]
         |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
         | ----- Predicates -----
         | Random Chance:
@@ -20,7 +20,7 @@ ali:loot_table
         |   -> Limit: 0 to 3
       ali:item minecraft:arrow x2-4
         | Chance: 50%
-        | Count: max(0; U[2; 4])
+        | Count: 2 to 4  [max(0; U[2; 4])]
         | Average: 1.5
         | ----- Modifiers -----
         | Set Count:

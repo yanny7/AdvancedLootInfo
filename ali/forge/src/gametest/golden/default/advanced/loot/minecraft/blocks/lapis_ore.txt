@@ -13,7 +13,7 @@ ali:loot_table
         |     -> Enchantment: Silk Touch
         |     -> Level: ≥ 1
       ali:item minecraft:lapis_lazuli x4-36
-        | Count: max(0; U[4; 9]) × max(1; U[0; 1])
+        | Count: 4 to 9  [max(0; U[4; 9]) × max(1; U[0; 1])]
         |   -> Fortune LVL: max(0; U[4; 9]) × max(1; U[0; LVL + 1])
         |   -> Fortune I: 4 to 18  ~8 (17%)
         |   -> Fortune II: 4 to 27  ~8 (13%)

@@ -66,7 +66,7 @@ ali:loot_table
     ali:item minecraft:wheat x1-4
       | Chance: 34.1%
       | Chance per roll: 16%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 1
       | ----- Modifiers -----
       | Set Count:
@@ -75,7 +75,7 @@ ali:loot_table
     ali:item minecraft:redstone x1-4
       | Chance: 26.61%
       | Chance per roll: 12%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.75
       | ----- Modifiers -----
       | Set Count:
@@ -84,7 +84,7 @@ ali:loot_table
     ali:item minecraft:coal x1-4
       | Chance: 26.61%
       | Chance per roll: 12%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.75
       | ----- Modifiers -----
       | Set Count:
@@ -93,7 +93,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.5
       | ----- Modifiers -----
       | Set Count:
@@ -107,7 +107,7 @@ ali:loot_table
     ali:item minecraft:melon_seeds x2-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4  [max(0; U[2; 4])]
       | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
@@ -116,7 +116,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x2-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4  [max(0; U[2; 4])]
       | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
@@ -125,7 +125,7 @@ ali:loot_table
     ali:item minecraft:beetroot_seeds x2-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4  [max(0; U[2; 4])]
       | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
@@ -134,7 +134,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-4
       | Chance: 9.61%
       | Chance per roll: 4%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.25
       | ----- Modifiers -----
       | Set Count:
@@ -146,7 +146,7 @@ ali:loot_table
     ali:item minecraft:bone x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
+      | Count: 1 to 8  [max(0; U[1; 8])]
       | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
@@ -155,7 +155,7 @@ ali:loot_table
     ali:item minecraft:gunpowder x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
+      | Count: 1 to 8  [max(0; U[1; 8])]
       | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
@@ -164,7 +164,7 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
+      | Count: 1 to 8  [max(0; U[1; 8])]
       | Average: 3.38
       | ----- Modifiers -----
       | Set Count:
@@ -173,7 +173,7 @@ ali:loot_table
     ali:item minecraft:string x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
+      | Count: 1 to 8  [max(0; U[1; 8])]
       | Average: 3.38
       | ----- Modifiers -----
       | Set Count:

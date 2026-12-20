@@ -13,7 +13,7 @@ ali:loot_table
         |     -> Enchantment: Silk Touch
         |     -> Level: ≥ 1
       ali:item minecraft:redstone x4-8
-        | Count: max(0; U[4; 5])
+        | Count: 4 to 5  [max(0; U[4; 5])]
         |   -> Fortune LVL: max(0; U[4; 5]) + U[0; LVL]
         |   -> Fortune I: 4 to 6  ~5 (50%)
         |   -> Fortune II: 4 to 7  ~5 to 6 (33%)

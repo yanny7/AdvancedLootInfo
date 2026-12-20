@@ -60,7 +60,7 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Value Check:
-      |   -> Provider: score(gametest; points)
+      |   -> Provider: any (score "points" (gametest))  [score(gametest; points)]
       |   -> Range: ≥ 5
     ali:item minecraft:blue_dye x1
       | Chance: 59.83%
@@ -228,7 +228,7 @@ ali:loot_table
       |     -> Fortune III: 14.9%
       |   -> otherwise 3.73%
       |     -> Value Check:
-      |       -> Provider: score(gametest; points)
+      |       -> Provider: any (score "points" (gametest))  [score(gametest; points)]
       |       -> Range: ≥ 5
       |     -> Looting LVL: (15% × (100% − (10% + LVL × 2%)) + 10% × (10% + LVL × 2%) + 23.33% × (100% − (10% + LVL × 2%)) + 17.5% × (10% + LVL × 2%)) × 10%
       |     -> Looting I: 3.7%
@@ -383,7 +383,7 @@ ali:loot_table
       |     -> Fortune III: 3.4%
       |   -> otherwise 3.73%
       |     -> Value Check:
-      |       -> Provider: score(gametest; points)
+      |       -> Provider: any (score "points" (gametest))  [score(gametest; points)]
       |       -> Range: ≥ 5
       |     -> Looting LVL: (10% + LVL × 2%) × 37.25%
       |     -> Looting I: 4.47%

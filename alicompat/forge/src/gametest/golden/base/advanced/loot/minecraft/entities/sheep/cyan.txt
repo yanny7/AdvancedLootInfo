@@ -50,7 +50,7 @@ owner minecraft:sheep
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:mutton x1-5
-            | Count: max(0; U[1; 2])
+            | Count: 1 to 2  [max(0; U[1; 2])]
             |   -> Looting LVL: max(0; U[1; 2]) + round(LVL × U[0; 1))
             |   -> Looting I: 1 to 3  ~2 (50%)
             |   -> Looting II: 1 to 4  ~2 to 3 (38%)
@@ -72,4 +72,4 @@ owner minecraft:sheep
             |       -> Predicate:
             |         -> Entity Flags: Is On Fire: True
             | Looting Enchant:
-            |   -> Value: U[0; 1)
+            |   -> Value: 0 to 1  [U[0; 1)]

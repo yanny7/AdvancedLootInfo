@@ -46,7 +46,10 @@ final class NumberView {
     }
 
     private record Row(int depth, @Nullable NumberText name, @Nullable NumberText label, @Nullable NumberText value, @Nullable NumberText mode,
-                       int condition, int color) {
+                       @Nullable NumberText formula, int condition, int color) {
+    }
+
+    private record Text(NumberText value, @Nullable NumberText mode, @Nullable NumberText formula) {
     }
 
     private record ChartData(List<SeriesData> series, int columnWidth) {
@@ -155,6 +158,9 @@ final class NumberView {
         if (row.mode != null) {
             value.append(Component.literal("  ")).append(row.mode.toComponent(locale).withStyle(style.secondary()));
         }
+        if (row.formula != null) {
+            value.append(Component.literal("  ")).append(NumberText.key(CoreLang.Numbers.FORMULA.singular(), row.formula).toComponent(locale).withStyle(style.secondary()));
+        }
 
         return value;
     }
@@ -189,17 +195,17 @@ final class NumberView {
 
             w.entries().forEach((e) -> block(rows, e.value(), number, showFormulas, 1, -1, NumberFormatter.number(e.weight() / total, true), false));
 
-            Row main = new Row(0, null, null, formatted.value(), formatted.mode(), -1, NO_COLOR);
+            Row main = new Row(0, null, null, formatted.value(), formatted.mode(), null, -1, NO_COLOR);
 
             return new NumberView(main, rows, showCharts ? chart(List.of(unbound(expr)), number) : null, false);
         }
 
         List<NumberExpr> levels = new ArrayList<>();
-        NumberFormatter.Formatted formatted = format(unbound(expr), showFormulas, number);
+        Text text = text(unbound(expr), showFormulas, number);
 
         levelRows(rows, expr, number, showFormulas, 1, showCharts, levels);
 
-        Row main = new Row(0, null, null, formatted.value(), formatted.mode(), -1, NO_COLOR);
+        Row main = new Row(0, null, null, text.value(), text.mode(), text.formula(), -1, NO_COLOR);
         List<NumberExpr> series = new ArrayList<>();
 
         series.add(unbound(expr));
@@ -208,7 +214,7 @@ final class NumberView {
         ChartData chart = showCharts ? chart(series, number) : null;
 
         if (chart == null) {
-            rows.replaceAll((r) -> new Row(r.depth, r.name, r.label, r.value, r.mode, r.condition, NO_COLOR));
+            rows.replaceAll((r) -> new Row(r.depth, r.name, r.label, r.value, r.mode, r.formula, r.condition, NO_COLOR));
         }
 
         return new NumberView(main, rows, chart, false);
@@ -216,7 +222,7 @@ final class NumberView {
 
     private static void block(List<Row> rows, NumberExpr value, TooltipNumber number, boolean showFormulas, int depth, int condition,
                               @Nullable NumberText probability, boolean otherwise) {
-        NumberFormatter.Formatted formatted = format(unbound(value), showFormulas, number);
+        Text formatted = text(unbound(value), showFormulas, number);
         NumberText text = formatted.value();
 
         if (probability != null) {
@@ -226,7 +232,7 @@ final class NumberView {
             text = NumberText.key(CoreLang.Numbers.OTHERWISE.singular(), text);
         }
 
-        rows.add(new Row(depth, null, null, text, formatted.mode(), condition, NO_COLOR));
+        rows.add(new Row(depth, null, null, text, formatted.mode(), formatted.formula(), condition, NO_COLOR));
         levelRows(rows, value, number, showFormulas, depth + 1, false, new ArrayList<>());
     }
 
@@ -244,7 +250,7 @@ final class NumberView {
             }
 
             if (showFormulas && !number.tabulated()) {
-                rows.add(new Row(depth, rowName(var, 0), rowLabel(var, 0), NumberFormatter.format(single, true, number.percent()).value(), null, -1, NO_COLOR));
+                rows.add(new Row(depth, rowName(var, 0), rowLabel(var, 0), NumberFormatter.format(single, true, number.percent()).value(), null, null, -1, NO_COLOR));
             }
 
             int min = (int) Math.max(Math.ceil(var.min()), -MAX_LEVEL_ROWS);
@@ -260,7 +266,7 @@ final class NumberView {
                 int color = colored ? levels.size() : NO_COLOR;
 
                 levels.add(bound);
-                rows.add(new Row(depth, rowName(var, value), rowLabel(var, value), formatted.value(), formatted.mode(), -1, color));
+                rows.add(new Row(depth, rowName(var, value), rowLabel(var, value), formatted.value(), formatted.mode(), null, -1, color));
             }
         }
     }
@@ -309,6 +315,23 @@ final class NumberView {
     @NotNull
     private static NumberFormatter.Formatted format(NumberExpr expr, boolean showFormulas, TooltipNumber number) {
         return NumberFormatter.format(expr, showFormulas, number.percent(), number.limit());
+    }
+
+    @NotNull
+    private static Text text(NumberExpr expr, boolean showFormulas, TooltipNumber number) {
+        NumberFormatter.Formatted range = format(expr, false, number);
+
+        if (!showFormulas || expr.isSimple()) {
+            return new Text(range.value(), range.mode(), null);
+        }
+
+        NumberText formula = format(expr, true, number).value();
+
+        if (expr.bounds().isUnknown()) {
+            return new Text(formula, range.mode(), null);
+        }
+
+        return new Text(range.value(), range.mode(), formula);
     }
 
     @Nullable

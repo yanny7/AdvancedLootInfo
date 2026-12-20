@@ -6,7 +6,7 @@ ali:loot_table
     ali:item minecraft:snowball x2-6
       | Chance: 96.99%
       | Chance per roll: 44.44%
-      | Count: max(0; U[2; 6])
+      | Count: 2 to 6  [max(0; U[2; 6])]
       | Average: 12.44
       | ----- Modifiers -----
       | Set Count:
@@ -15,7 +15,7 @@ ali:loot_table
     ali:item minecraft:packed_ice x2-6
       | Chance: 80.53%
       | Chance per roll: 22.22%
-      | Count: max(0; U[2; 6])
+      | Count: 2 to 6  [max(0; U[2; 6])]
       | Average: 6.22
       | ----- Modifiers -----
       | Set Count:
@@ -24,7 +24,7 @@ ali:loot_table
     ali:item minecraft:suspicious_stew x1
       | Chance: 54.93%
       | Chance per roll: 11.11%
-      | Count: min(max(0; U[2; 6]); 1)
+      | Count: 1  [min(max(0; U[2; 6]); 1)]
       | Average: 0.78
       | ----- Modifiers -----
       | Set Stew Effect:
@@ -38,7 +38,7 @@ ali:loot_table
     ali:item minecraft:golden_carrot x1-10
       | Chance: 54.93%
       | Chance per roll: 11.11%
-      | Count: max(0; U[1; 10])
+      | Count: 1 to 10  [max(0; U[1; 10])]
       | Average: 4.28
       | ----- Modifiers -----
       | Set Count:
@@ -47,7 +47,7 @@ ali:loot_table
     ali:item minecraft:baked_potato x1-10
       | Chance: 54.93%
       | Chance per roll: 11.11%
-      | Count: max(0; U[1; 10])
+      | Count: 1 to 10  [max(0; U[1; 10])]
       | Average: 4.28
       | ----- Modifiers -----
       | Set Count:

@@ -27,7 +27,7 @@ owner minecraft:rabbit
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:rabbit_hide x0-4
-      | Count: max(0; U[0; 1])
+      | Count: 0 to 1  [max(0; U[0; 1])]
       |   -> Looting LVL: max(0; U[0; 1]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 2  ~1 (50%)
       |   -> Looting II: 0 to 3  ~1 to 2 (38%)
@@ -43,12 +43,12 @@ owner minecraft:rabbit
       |   -> Count: 0 to 1
       |   -> Add: False
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:rabbit x0-4
-      | Count: max(0; U[0; 1])
+      | Count: 0 to 1  [max(0; U[0; 1])]
       |   -> Looting LVL: max(0; U[0; 1]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 2  ~1 (50%)
       |   -> Looting II: 0 to 3  ~1 to 2 (38%)
@@ -70,7 +70,7 @@ owner minecraft:rabbit
       |       -> Predicate:
       |         -> Entity Flags: Is On Fire: True
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

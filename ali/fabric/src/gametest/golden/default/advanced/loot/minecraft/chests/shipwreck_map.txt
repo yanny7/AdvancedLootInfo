@@ -20,7 +20,7 @@ ali:loot_table
     ali:item minecraft:paper x1-10
       | Chance: 89.37%
       | Chance per roll: 52.63%
-      | Count: max(0; U[1; 10])
+      | Count: 1 to 10  [max(0; U[1; 10])]
       | Average: 8.68
       | ----- Modifiers -----
       | Set Count:
@@ -29,7 +29,7 @@ ali:loot_table
     ali:item minecraft:feather x1-5
       | Chance: 59.99%
       | Chance per roll: 26.32%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 2.37
       | ----- Modifiers -----
       | Set Count:
@@ -38,7 +38,7 @@ ali:loot_table
     ali:item minecraft:book x1-5
       | Chance: 34.51%
       | Chance per roll: 13.16%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 1.18
       | ----- Modifiers -----
       | Set Count:

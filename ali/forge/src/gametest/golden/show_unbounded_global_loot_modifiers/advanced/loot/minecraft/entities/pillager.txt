@@ -32,7 +32,7 @@ owner minecraft:pillager
       |     -> Random Chance:
       |       -> Probability: 0.25
       | Set Damage:
-      |   -> Damage: U[0%; 100%)
+      |   -> Damage: 0% to 100%  [U[0%; 100%)]
       |   -> Add: False
   ali:item minecraft:diamond x1
     | Chance: 1%

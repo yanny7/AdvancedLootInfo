@@ -3,6 +3,7 @@
 - Fixed a config file that cannot be read being replaced with the defaults
 - Fixed a slow server sending its data to a joining player up to three times
 - Added `mergeable` to tooltip builders, showing a header and its only child on one line
+- Advanced tooltips show the value of a number before its formula
 
 ## [1.7.0]
 

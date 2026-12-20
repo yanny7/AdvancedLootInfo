@@ -34,6 +34,7 @@
   "aci.number.fn.trunc": "trunc",
   "aci.number.fn.uniform_float": "U",
   "aci.number.fn.uniform_int": "U",
+  "aci.number.formula": "[%s]",
   "aci.number.level_row": "%s %s: %s",
   "aci.number.mode": "~%s (%s)",
   "aci.number.mode_peak": "~%s",

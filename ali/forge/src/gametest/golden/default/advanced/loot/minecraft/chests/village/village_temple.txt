@@ -6,7 +6,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 89.33%
       | Chance per roll: 36.84%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 5.07
       | ----- Modifiers -----
       | Set Count:
@@ -15,7 +15,7 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1-4
       | Chance: 89.33%
       | Chance per roll: 36.84%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 5.07
       | ----- Modifiers -----
       | Set Count:
@@ -24,7 +24,7 @@ ali:loot_table
     ali:item minecraft:redstone x1-4
       | Chance: 44.78%
       | Chance per roll: 10.53%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 1.45
       | ----- Modifiers -----
       | Set Count:
@@ -33,7 +33,7 @@ ali:loot_table
     ali:item minecraft:lapis_lazuli x1-4
       | Chance: 25.41%
       | Chance per roll: 5.26%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.72
       | ----- Modifiers -----
       | Set Count:
@@ -42,7 +42,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-4
       | Chance: 25.41%
       | Chance per roll: 5.26%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.72
       | ----- Modifiers -----
       | Set Count:
@@ -51,7 +51,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-4
       | Chance: 25.41%
       | Chance per roll: 5.26%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.72
       | ----- Modifiers -----
       | Set Count:

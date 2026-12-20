@@ -12,7 +12,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:golden_carrot x6-17
       | Chance: 13.48%
-      | Count: max(0; U[6; 17])
+      | Count: 6 to 17  [max(0; U[6; 17])]
       | Average: 1.55
       | ----- Modifiers -----
       | Set Count:
@@ -20,7 +20,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:spectral_arrow x10-22
       | Chance: 11.24%
-      | Count: max(0; U[10; 22])
+      | Count: 10 to 22  [max(0; U[10; 22])]
       | Average: 1.8
       | ----- Modifiers -----
       | Set Count:
@@ -66,7 +66,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 90%)
+      |   -> Damage: 10% to 90%  [U[10%; 90%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:music_disc_pigstep x1
@@ -93,7 +93,7 @@ ali:loot_table
       | Average: 0.2
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 90%)
+      |   -> Damage: 10% to 90%  [U[10%; 90%)]
       |   -> Add: False
       | Set Count:
       |   -> Count: 1
@@ -120,7 +120,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-6
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 6])
+      | Count: 1 to 6  [max(0; U[1; 6])]
       | Average: 0.7
       | ----- Modifiers -----
       | Set Count:
@@ -129,7 +129,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-6
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 6])
+      | Count: 1 to 6  [max(0; U[1; 6])]
       | Average: 0.7
       | ----- Modifiers -----
       | Set Count:
@@ -138,7 +138,7 @@ ali:loot_table
     ali:item minecraft:crying_obsidian x1-5
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 0.6
       | ----- Modifiers -----
       | Set Count:
@@ -225,7 +225,7 @@ ali:loot_table
     ali:item minecraft:gilded_blackstone x1-5
       | Chance: 44.08%
       | Chance per roll: 15.38%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 1.62
       | ----- Modifiers -----
       | Set Count:
@@ -234,7 +234,7 @@ ali:loot_table
     ali:item minecraft:magma_cream x2-6
       | Chance: 44.08%
       | Chance per roll: 15.38%
-      | Count: max(0; U[2; 6])
+      | Count: 2 to 6  [max(0; U[2; 6])]
       | Average: 2.15
       | ----- Modifiers -----
       | Set Count:
@@ -243,7 +243,7 @@ ali:loot_table
     ali:item minecraft:arrow x5-17
       | Chance: 44.08%
       | Chance per roll: 15.38%
-      | Count: max(0; U[5; 17])
+      | Count: 5 to 17  [max(0; U[5; 17])]
       | Average: 5.92
       | ----- Modifiers -----
       | Set Count:
@@ -252,7 +252,7 @@ ali:loot_table
     ali:item minecraft:chain x2-10
       | Chance: 24.37%
       | Chance per roll: 7.69%
-      | Count: max(0; U[2; 10])
+      | Count: 2 to 10  [max(0; U[2; 10])]
       | Average: 1.62
       | ----- Modifiers -----
       | Set Count:
@@ -261,7 +261,7 @@ ali:loot_table
     ali:item minecraft:bone_block x3-6
       | Chance: 24.37%
       | Chance per roll: 7.69%
-      | Count: max(0; U[3; 6])
+      | Count: 3 to 6  [max(0; U[3; 6])]
       | Average: 1.21
       | ----- Modifiers -----
       | Set Count:
@@ -270,7 +270,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x2-8
       | Chance: 24.37%
       | Chance per roll: 7.69%
-      | Count: max(0; U[2; 8])
+      | Count: 2 to 8  [max(0; U[2; 8])]
       | Average: 1.35
       | ----- Modifiers -----
       | Set Count:
@@ -279,7 +279,7 @@ ali:loot_table
     ali:item minecraft:obsidian x4-6
       | Chance: 24.37%
       | Chance per roll: 7.69%
-      | Count: max(0; U[4; 6])
+      | Count: 4 to 6  [max(0; U[4; 6])]
       | Average: 1.35
       | ----- Modifiers -----
       | Set Count:
@@ -288,7 +288,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x2-8
       | Chance: 24.37%
       | Chance per roll: 7.69%
-      | Count: max(0; U[2; 8])
+      | Count: 2 to 8  [max(0; U[2; 8])]
       | Average: 1.35
       | ----- Modifiers -----
       | Set Count:
@@ -297,7 +297,7 @@ ali:loot_table
     ali:item minecraft:string x4-6
       | Chance: 24.37%
       | Chance per roll: 7.69%
-      | Count: max(0; U[4; 6])
+      | Count: 4 to 6  [max(0; U[4; 6])]
       | Average: 1.35
       | ----- Modifiers -----
       | Set Count:

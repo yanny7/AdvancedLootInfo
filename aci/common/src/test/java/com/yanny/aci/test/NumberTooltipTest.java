@@ -126,7 +126,7 @@ public class NumberTooltipTest {
         TooltipNode node = TooltipBuilder.number(add(constant(1), binomial(add(constant(3), FORTUNE), constant(0.5714)))).build(COUNT);
 
         assertEquals(List.of(
-                "Count: 1 + binom(3; 57.14%)  ~3 (42%)",
+                "Count: 1 to 4  ~3 (42%)  [1 + binom(3; 57.14%)]",
                 "  -> Fortune LVL: 1 + binom(3 + LVL; 57.14%)",
                 "  -> Fortune I: 1 to 5  ~3 (36%)",
                 "  -> Fortune II: 1 to 6  ~4 (34%)",

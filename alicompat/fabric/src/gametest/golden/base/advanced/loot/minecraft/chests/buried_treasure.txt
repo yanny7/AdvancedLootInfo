@@ -11,7 +11,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-4
       | Chance: 99.39%
       | Chance per roll: 57.14%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 9.29
       | ----- Modifiers -----
       | Set Count:
@@ -20,7 +20,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-4
       | Chance: 87.97%
       | Chance per roll: 28.57%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 4.64
       | ----- Modifiers -----
       | Set Count:
@@ -29,7 +29,7 @@ ali:loot_table
     ali:item minecraft:tnt x1-2
       | Chance: 62.74%
       | Chance per roll: 14.29%
-      | Count: max(0; U[1; 2])
+      | Count: 1 to 2  [max(0; U[1; 2])]
       | Average: 1.39
       | ----- Modifiers -----
       | Set Count:
@@ -41,7 +41,7 @@ ali:loot_table
     ali:item minecraft:emerald x4-8
       | Chance: 53.09%
       | Chance per roll: 33.33%
-      | Count: max(0; U[4; 8])
+      | Count: 4 to 8  [max(0; U[4; 8])]
       | Average: 4
       | ----- Modifiers -----
       | Set Count:
@@ -50,7 +50,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-2
       | Chance: 53.09%
       | Chance per roll: 33.33%
-      | Count: max(0; U[1; 2])
+      | Count: 1 to 2  [max(0; U[1; 2])]
       | Average: 1
       | ----- Modifiers -----
       | Set Count:
@@ -59,7 +59,7 @@ ali:loot_table
     ali:item minecraft:prismarine_crystals x1-5
       | Chance: 53.09%
       | Chance per roll: 33.33%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 2
       | ----- Modifiers -----
       | Set Count:
@@ -84,7 +84,7 @@ ali:loot_table
     ali:item minecraft:cooked_cod x2-4
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4  [max(0; U[2; 4])]
       | Average: 3
       | ----- Modifiers -----
       | Set Count:
@@ -93,7 +93,7 @@ ali:loot_table
     ali:item minecraft:cooked_salmon x2-4
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4  [max(0; U[2; 4])]
       | Average: 3
       | ----- Modifiers -----
       | Set Count:

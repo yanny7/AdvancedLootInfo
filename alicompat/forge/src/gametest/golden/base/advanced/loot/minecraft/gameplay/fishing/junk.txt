@@ -29,7 +29,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[0%; 90%)
+      |   -> Damage: 0% to 90%  [U[0%; 90%)]
       |   -> Add: False
     ali:item minecraft:leather x1
       | Chance:
@@ -155,7 +155,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[0%; 90%)
+      |   -> Damage: 0% to 90%  [U[0%; 90%)]
       |   -> Add: False
     ali:item minecraft:ink_sac x10
       | Chance:

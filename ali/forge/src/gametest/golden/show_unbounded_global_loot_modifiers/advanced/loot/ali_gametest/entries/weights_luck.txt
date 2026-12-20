@@ -2,7 +2,7 @@ ali:loot_table
   | Selects all entries
   ali:loot_pool
     | Selects random entry
-    | Rolls: max(0; U[1; 3])
+    | Rolls: 1 to 3  [max(0; U[1; 3])]
     |   -> luck: max(0; U[1; 3] + floor(luck))
     |   -> Bad Luck: 0 to 2
     |   -> Luck 1: 2 to 4

@@ -6,7 +6,7 @@ ali:loot_table
     ali:item minecraft:potato x1-7
       | Chance: 65.56%
       | Chance per roll: 18.52%
-      | Count: max(0; U[1; 7])
+      | Count: 1 to 7  [max(0; U[1; 7])]
       | Average: 4.07
       | ----- Modifiers -----
       | Set Count:
@@ -15,7 +15,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 65.56%
       | Chance per roll: 18.52%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 2.55
       | ----- Modifiers -----
       | Set Count:
@@ -24,7 +24,7 @@ ali:loot_table
     ali:item minecraft:spruce_log x1-5
       | Chance: 65.56%
       | Chance per roll: 18.52%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 3.06
       | ----- Modifiers -----
       | Set Count:
@@ -33,7 +33,7 @@ ali:loot_table
     ali:item minecraft:sweet_berries x1-7
       | Chance: 40.59%
       | Chance per roll: 9.26%
-      | Count: max(0; U[1; 7])
+      | Count: 1 to 7  [max(0; U[1; 7])]
       | Average: 2.04
       | ----- Modifiers -----
       | Set Count:
@@ -42,7 +42,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x1-5
       | Chance: 40.59%
       | Chance per roll: 9.26%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 1.53
       | ----- Modifiers -----
       | Set Count:
@@ -51,7 +51,7 @@ ali:loot_table
     ali:item minecraft:spruce_sapling x1-5
       | Chance: 40.59%
       | Chance per roll: 9.26%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 1.53
       | ----- Modifiers -----
       | Set Count:
@@ -70,7 +70,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-4
       | Chance: 18.58%
       | Chance per roll: 3.7%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average: 0.51
       | ----- Modifiers -----
       | Set Count:
@@ -79,7 +79,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x1-5
       | Chance: 9.72%
       | Chance per roll: 1.85%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 0.31
       | ----- Modifiers -----
       | Set Count:

@@ -254,7 +254,7 @@ awi:biome minecraft:basalt_deltas
       |       -> Max: Below Top: 4
       awi:block minecraft:soul_fire
     awi:placed_feature minecraft:glowstone_extra
-      | Attempts Per Chunk: biased(0; 9)  ~0 (29%)
+      | Attempts Per Chunk: 0 to 9  ~0 (29%)  [biased(0; 9)]
       |   [chart 0..9 0-9 base=true modes=[true, false, false, false, false, false, false, false, false, false] heights=1.0000,0.6586,0.4879,0.3741,0.2887,0.2204,0.1635,0.1148,0.0721,0.0341]
       | Height: 4 to 123
       | Configured Feature:
@@ -263,7 +263,7 @@ awi:biome minecraft:basalt_deltas
       | Placement:
       |   -> Count Placement:
       |     -> Count:
-      |       -> biased(0; 9)  ~0 (29%)
+      |       -> 0 to 9  ~0 (29%)  [biased(0; 9)]
       |         [chart 0..9 0-9 base=true modes=[true, false, false, false, false, false, false, false, false, false] heights=1.0000,0.6586,0.4879,0.3741,0.2887,0.2204,0.1635,0.1148,0.0721,0.0341]
       |   -> Height Range Placement:
       |     -> Uniform:
@@ -432,7 +432,7 @@ awi:biome minecraft:basalt_deltas
       |       -> Max: Below Top: 10
       awi:block minecraft:nether_quartz_ore
     awi:placed_feature minecraft:ore_ancient_debris_large
-      | Height: trapezoid(8; 24; 0)  ~16 (11%)
+      | Height: 8 to 24  ~16 (11%)  [trapezoid(8; 24; 0)]
       |   [chart 0..16 8-24 base=true modes=[false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false] heights=0.1111,0.2222,0.3333,0.4444,0.5556,0.6667,0.7778,0.8889,1.0000,0.8889,0.7778,0.6667,0.5556,0.4444,0.3333,0.2222,0.1111]
       | Configured Feature:
       |   -> Feature: minecraft:scattered_ore

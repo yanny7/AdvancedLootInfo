@@ -6,7 +6,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-5
       | Chance: 97.4%
       | Chance per roll: 60%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 8.1
       | ----- Modifiers -----
       | Set Count:
@@ -15,7 +15,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-5
       | Chance: 73.72%
       | Chance per roll: 26.67%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 3.6
       | ----- Modifiers -----
       | Set Count:
@@ -24,7 +24,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-5
       | Chance: 26.47%
       | Chance per roll: 6.67%
-      | Count: max(0; U[1; 5])
+      | Count: 1 to 5  [max(0; U[1; 5])]
       | Average: 0.9
       | ----- Modifiers -----
       | Set Count:
@@ -46,7 +46,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x1-10
       | Chance: 94.49%
       | Chance per roll: 62.5%
-      | Count: max(0; U[1; 10])
+      | Count: 1 to 10  [max(0; U[1; 10])]
       | Average: 12.03
       | ----- Modifiers -----
       | Set Count:
@@ -55,7 +55,7 @@ ali:loot_table
     ali:item minecraft:lapis_lazuli x1-10
       | Chance: 61.55%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 10])
+      | Count: 1 to 10  [max(0; U[1; 10])]
       | Average: 4.81
       | ----- Modifiers -----
       | Set Count:
@@ -64,7 +64,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x1-10
       | Chance: 36.63%
       | Chance per roll: 12.5%
-      | Count: max(0; U[1; 10])
+      | Count: 1 to 10  [max(0; U[1; 10])]
       | Average: 2.41
       | ----- Modifiers -----
       | Set Count:

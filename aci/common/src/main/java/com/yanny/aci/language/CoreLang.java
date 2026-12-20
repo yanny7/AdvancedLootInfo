@@ -73,6 +73,7 @@ public final class CoreLang {
         VAR_ROW("var_row", "%s: %s"),
         WEIGHTED_ENTRY("weighted_entry", "%s (%s)"),
         OTHERWISE("otherwise", "otherwise %s"),
+        FORMULA("formula", "[%s]"),
         FN_MOD("fn.mod", "mod"),
         FN_FLOOR_MOD("fn.floor_mod", "floorMod"),
         FN_FLOOR_DIV("fn.floor_div", "floorDiv"),

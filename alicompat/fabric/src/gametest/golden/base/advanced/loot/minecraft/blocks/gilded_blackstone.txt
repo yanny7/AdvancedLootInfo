@@ -20,7 +20,7 @@ ali:loot_table
           |   -> Fortune I: 14.29%
           |   -> Fortune II: 25%
           |   -> Fortune III: 100%
-          | Count: max(0; U[2; 5])
+          | Count: 2 to 5  [max(0; U[2; 5])]
           | Average: 0.35
           |   -> Fortune I: 0.5
           |   -> Fortune II: 0.88

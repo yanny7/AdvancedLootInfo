@@ -4,7 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:arrow x2-7
-      | Count: max(0; U[2; 7])
+      | Count: 2 to 7  [max(0; U[2; 7])]
       | Average: 6.75
       | ----- Modifiers -----
       | Set Count:

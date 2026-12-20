@@ -10,7 +10,7 @@ owner minecraft:zombie
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:rotten_flesh x0-5
-      | Count: max(0; U[0; 2])
+      | Count: 0 to 2  [max(0; U[0; 2])]
       |   -> Looting LVL: max(0; U[0; 2]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 3  ~1 to 2 (33%)
       |   -> Looting II: 0 to 4  ~2 (33%)
@@ -26,7 +26,7 @@ owner minecraft:zombie
       |   -> Count: 0 to 2
       |   -> Add: False
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -108,7 +108,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_sword x1 {Damage:0}
         | Chance: 8.5%
@@ -132,7 +132,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_helmet x1 {Damage:0}
         | Chance: 8.5%
@@ -156,7 +156,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_chestplate x1 {Damage:0}
         | Chance: 8.5%
@@ -180,7 +180,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_leggings x1 {Damage:0}
         | Chance: 8.5%
@@ -204,7 +204,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:leather_boots x1 {Damage:0}
         | Chance: 8.5%
@@ -228,7 +228,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_helmet x1 {Damage:0}
         | Chance: 8.5%
@@ -252,7 +252,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_chestplate x1 {Damage:0}
         | Chance: 8.5%
@@ -276,7 +276,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_leggings x1 {Damage:0}
         | Chance: 8.5%
@@ -300,7 +300,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_boots x1 {Damage:0}
         | Chance: 8.5%
@@ -324,7 +324,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_helmet x1 {Damage:0}
         | Chance: 8.5%
@@ -348,7 +348,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_chestplate x1 {Damage:0}
         | Chance: 8.5%
@@ -372,7 +372,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_leggings x1 {Damage:0}
         | Chance: 8.5%
@@ -396,7 +396,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:chainmail_boots x1 {Damage:0}
         | Chance: 8.5%
@@ -420,7 +420,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_helmet x1 {Damage:0}
         | Chance: 8.5%
@@ -444,7 +444,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_chestplate x1 {Damage:0}
         | Chance: 8.5%
@@ -468,7 +468,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_leggings x1 {Damage:0}
         | Chance: 8.5%
@@ -492,7 +492,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:iron_boots x1 {Damage:0}
         | Chance: 8.5%
@@ -516,7 +516,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_helmet x1 {Damage:0}
         | Chance: 8.5%
@@ -540,7 +540,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_chestplate x1 {Damage:0}
         | Chance: 8.5%
@@ -564,7 +564,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_leggings x1 {Damage:0}
         | Chance: 8.5%
@@ -588,7 +588,7 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:diamond_boots x1 {Damage:0}
         | Chance: 8.5%
@@ -612,5 +612,5 @@ owner minecraft:zombie
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False

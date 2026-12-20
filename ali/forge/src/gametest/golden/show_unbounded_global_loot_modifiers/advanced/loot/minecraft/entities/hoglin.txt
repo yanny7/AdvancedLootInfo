@@ -11,7 +11,7 @@ owner minecraft:hoglin
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:porkchop x2-7
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4  [max(0; U[2; 4])]
       |   -> Looting LVL: max(0; U[2; 4]) + round(LVL × U[0; 1))
       |   -> Looting I: 2 to 5  ~3 to 4 (33%)
       |   -> Looting II: 2 to 6  ~4 (33%)
@@ -33,12 +33,12 @@ owner minecraft:hoglin
       |       -> Predicate:
       |         -> Entity Flags: Is On Fire: True
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:leather x0-4
-      | Count: max(0; U[0; 1])
+      | Count: 0 to 1  [max(0; U[0; 1])]
       |   -> Looting LVL: max(0; U[0; 1]) + round(LVL × U[0; 1))
       |   -> Looting I: 0 to 2  ~1 (50%)
       |   -> Looting II: 0 to 3  ~1 to 2 (38%)
@@ -54,7 +54,7 @@ owner minecraft:hoglin
       |   -> Count: 0 to 1
       |   -> Add: False
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1
