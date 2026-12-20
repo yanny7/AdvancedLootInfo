@@ -1,5 +1,8 @@
 ali:entity_loot_table
   | Selects all entries
+owner twilightforest:death_tome
+    | Assigned to the mob by a mod
+    | Loot Table: twilightforest:entities/death_tome_hurt
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:rotling
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> Category: Monster
+    |     -> Weight: 100
+    |     -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

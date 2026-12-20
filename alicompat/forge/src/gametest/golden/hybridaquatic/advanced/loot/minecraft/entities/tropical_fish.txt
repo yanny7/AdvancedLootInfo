@@ -1,0 +1,39 @@
+ali:entity_loot_table
+  | Selects all entries
+owner minecraft:tropical_fish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Lush Caves
+    |     -> + Mangrove Swamp
+    |     -> + Warm Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 25
+    |       -> Group size: 8
+    |     -> + Coral Reef
+    |       -> Category: Water Ambient
+    |       -> Weight: 3
+    |       -> Group size: 3 to 6
+    |     -> + Seagrass Bed
+    |       -> Category: Water Ambient
+    |       -> Weight: 8
+    |       -> Group size: 2 to 4
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:tropical_fish x1
+      | Count: 1
+      | ----- Modifiers -----
+      | Set Count:
+      |   -> Count: 1
+      |   -> Add: False
+  ali:loot_pool
+    | Selects random entry
+    | Rolls: 1
+    ali:item minecraft:bone_meal x1
+      | Chance: 5%
+      | Count: 1
+      | ----- Predicates -----
+      | Random Chance:
+      |   -> Probability: 0.05

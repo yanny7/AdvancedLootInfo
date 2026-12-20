@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner occultism:possessed_witch
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -14,10 +15,6 @@ ali:entity_loot_table
       |   -> Looting I: 1.07
       |   -> Looting II: 1.6
       |   -> Looting III: 2.13
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 2
     ali:item minecraft:honey_bottle x1-7
       | Chance: 26.67%
       | Count: 1
@@ -29,10 +26,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.53
       |   -> Looting II: 0.8
       |   -> Looting III: 1.07
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 2
     ali:item minecraft:ominous_bottle x1-7
       | Chance: 13.33%
       | Count: 1
@@ -44,10 +37,6 @@ ali:entity_loot_table
       |   -> Looting I: 0.27
       |   -> Looting II: 0.4
       |   -> Looting III: 0.53
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 2
     ali:item minecraft:potion x1-7 {"minecraft:potion_contents":{potion:"minecraft:water"}}
       | Chance: 6.67%
       | Count: 1
@@ -62,6 +51,3 @@ ali:entity_loot_table
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Water Bottle
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Count: 0 to 2

@@ -104,6 +104,8 @@ Core flow, per mod (see `ali/CLAUDE.md` / `awi/CLAUDE.md` for the concrete insta
 
 Server-collected data is sent to the client over custom networking (`network` package). **Only the transfer is on demand**: the whole data tree is built eagerly on the server thread at server start by `AbstractServer.readLootTables`/`readWorldgenInfo`, and ALI rebuilds it on datapack/tag reload, and the recipe viewer's `RequestLootDataMessage`/`RequestWorldgenDataMessage` merely starts streaming the already-built, gzipped chunks to that client. Scan cost is therefore server-startup cost — it is never deferred until a viewer asks. See `ali/CLAUDE.md`'s networking section (canonical) and `awi/CLAUDE.md`'s (the same pattern, diffed).
 
+Client and server are assumed to run the same versions of ACI, ALI, AWI and every plugin. The payload is decoded against the client's own registrations — translation keys by their index in a sorted dictionary, node types by id, tooltips by palette id — so a mismatch garbles or breaks the data, and making a mismatched pair partially work is not a goal: no code compensates for one.
+
 Mod compatibility for ALI's built-in loot categories is data-driven: `ali_config.schema.json` documents the datapack-based configuration format (loot categories, ingredients, tags) that ALI's `configuration`/`datagen` packages read and generate — see `ali/CLAUDE.md`. AWI's config surface is much smaller: `AwiConfig` (`configVersion`, `tooltipColors`, `logMoreStatistics`, `showInGameNames`, `showConfigConditionalBlocks`, `showCharts`, `disableTooltipScrolling`, `spawnInfo`, `dimensions`, `dimensionIcons`) in `awi/common`'s `configuration` package, documented by `awi_config.schema.json` — no datapack-driven categories; `dimensions` is its only filter applied on server and client like ALI's hidden categories (see `awi/CLAUDE.md`).
 
 ## Common commands
@@ -289,6 +291,13 @@ The user-facing documentation is the project's GitHub wiki — a separate reposi
 ## Publishing
 
 `scripts/upload.py` pushes built jars to Modrinth and CurseForge; it reads mod metadata from `gradle.properties`. Treat running it as a release action, not something to invoke incidentally. ACI is published as its own project and must go out **before** ALI/AWI, which declare it as a required dependency.
+
+Files are uploaded as beta. `scripts/promote.py` switches the already published beta files of a mod version to release on both sites once the version has been out for at least 3 days without a serious bug — a major rework for at least one weekend. One run covers the files of every Minecraft version and all four mods, ACI first, with versions taken from `gradle.properties` unless `--version` names one for a single mod. It lists the files and changes nothing until `yes` is typed; like `upload.py`, it is a release action. It reads the same environment variables as `upload.py`:
+```
+python3 scripts/promote.py --dry-run
+python3 scripts/promote.py --mod-id aci --target curseforge --minecraft-version 26.4
+python3 scripts/promote.py --mod-id ali --version 3.0.0
+```
 
 Before a release, list what is queued for removal:
 

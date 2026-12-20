@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:parrot
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 2
       |   -> Looting II: 2.5
       |   -> Looting III: 3
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
   ali:item supplementaries:ash x1
     | Chance: 15%
     | Count: 1

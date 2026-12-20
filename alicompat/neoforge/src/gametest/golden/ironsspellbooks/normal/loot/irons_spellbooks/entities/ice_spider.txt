@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner irons_spellbooks:ice_spider
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,10 +14,6 @@ ali:entity_loot_table
       |   -> Looting I: 11
       |   -> Looting II: 12
       |   -> Looting III: 13
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -30,10 +27,6 @@ ali:entity_loot_table
       |   -> Looting I: 4
       |   -> Looting II: 4.5
       |   -> Looting III: 5
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

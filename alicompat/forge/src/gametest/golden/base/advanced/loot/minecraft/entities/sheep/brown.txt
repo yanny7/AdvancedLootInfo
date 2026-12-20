@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:sheep
+    | Dropped by this variant of the mob
+    | Loot Table: minecraft:entities/sheep/brown
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> Category: Creature
+    |     -> Weight: 12
+    |     -> Group size: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

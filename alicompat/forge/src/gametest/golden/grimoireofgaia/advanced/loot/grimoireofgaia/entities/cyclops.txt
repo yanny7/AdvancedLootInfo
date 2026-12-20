@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:cyclops
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Old Growth Pine Taiga
+    |     -> + Taiga
+    |       -> Category: Monster
+    |       -> Weight: 40
+    |       -> Group size: 4 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

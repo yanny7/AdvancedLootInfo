@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:ender_eye
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> - Deep Dark
+    |     -> - Mushroom Fields
+    |       -> Category: Monster
+    |       -> Weight: 40
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

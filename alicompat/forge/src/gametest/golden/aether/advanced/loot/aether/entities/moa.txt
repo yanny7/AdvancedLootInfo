@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner aether:moa
+    | Spawns:
+    |   -> Dimension: The Aether
+    |     -> Category: Creature
+    |     -> Weight: 8
+    |     -> Group size: 1 to 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

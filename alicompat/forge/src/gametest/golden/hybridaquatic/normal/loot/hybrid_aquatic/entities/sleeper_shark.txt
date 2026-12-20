@@ -1,5 +1,20 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:sleeper_shark
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Cold Trench
+    |     -> + Frozen Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 1
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.5, budget 0.8
+    |     -> + Cold Trench
+    |     -> + Frozen Trench
+    |       -> Category: hybrid_aquatic:shark
+    |       -> Weight: 3
+    |       -> Group size: 1
+    |       -> Spawn cost: charge 0.5, budget 0.8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

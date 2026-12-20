@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner undergarden:smog_mog
+    | Spawns:
+    |   -> Dimension: undergarden:undergarden
+    |     -> + Barren Abyss
+    |     -> + Smog Spires
+    |       -> Category: Creature
+    |       -> Weight: 100
+    |       -> Group size: 2 to 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -13,9 +21,6 @@ ali:entity_loot_table
       |   -> Looting I: 6
       |   -> Looting II: 7.5
       |   -> Looting III: 9
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

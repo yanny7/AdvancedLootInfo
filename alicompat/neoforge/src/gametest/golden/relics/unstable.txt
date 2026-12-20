@@ -1,0 +1,3 @@
+# Relics' ItemMixin.onVerifyComponentsAfterLoad rolls new relics:data ability stats (initialQuality, sometimes none)
+# for every relic stack as it is decoded, so they differ on every run
+(?<="relics:data":)\{abilities:.*

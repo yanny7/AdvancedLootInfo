@@ -1,5 +1,15 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:octopus
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Coral Reef
+    |     -> + Lukewarm Ocean
+    |     -> + Ocean
+    |     -> + Red Meadow
+    |       -> Category: hybrid_aquatic:cephalopod
+    |       -> Weight: 11
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -14,5 +24,3 @@ ali:entity_loot_table
       |       -> Predicate:
       |         -> Entity Flags:
       |           -> Is On Fire: True
-      | Looting Enchant:
-      |   -> Value: 0 to 1

@@ -1,5 +1,14 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:manatee
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Mangrove Swamp
+    |     -> + Seagrass Bed
+    |     -> + Tropical River
+    |       -> Category: hybrid_aquatic:mammal
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

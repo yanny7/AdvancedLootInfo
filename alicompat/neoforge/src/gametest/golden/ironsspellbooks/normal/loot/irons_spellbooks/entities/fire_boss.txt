@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner irons_spellbooks:fire_boss
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -39,10 +40,6 @@ ali:entity_loot_table
       |   -> Looting I: 81
       |   -> Looting II: 89
       |   -> Looting III: 97
-      | ----- Modifiers -----
-      | Enchanted Count Increase:
-      |   -> Enchantment: Looting
-      |   -> Value: 2 to 6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

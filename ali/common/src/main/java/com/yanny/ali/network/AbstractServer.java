@@ -80,6 +80,10 @@ public abstract class AbstractServer {
         return Collections.unmodifiableList(chunks);
     }
 
+    public final void clearLootData() {
+        chunks.clear();
+    }
+
     public final void readLootTables(ReloadableServerRegistries.Holder manager) {
         AliServerRegistry serverRegistry = PluginManager.getInstance().serverRegistry;
 
@@ -87,6 +91,8 @@ public abstract class AbstractServer {
 
         try {
             readLootTables(manager, serverRegistry);
+        } catch (Throwable e) {
+            LOGGER.error("Failed to read loot info, keeping the data of the last successful scan", e);
         } finally {
             fakeLootDataManager.clearLootTables();
             serverRegistry.clearCaches();
@@ -104,8 +110,10 @@ public abstract class AbstractServer {
         Map<Identifier, IDataNode> lootNodes;
         Map<Identifier, LootTable> unprocessedLootTables = new HashMap<>(lootTables);
         Map<Identifier, LootTable> fakeLootTables = new HashMap<>(fakeLootDataManager.getLootTables());
-        List<ILootModifier<?>> lootModifiers = serverRegistry.getLootModifiers();
-        List<IPageLootModifier> pageLootModifiers = serverRegistry.getPageLootModifiers();
+        List<ILootModifier<?>> lootModifiers = serverRegistry.buildLootModifiers();
+        List<IPageLootModifier> pageLootModifiers = serverRegistry.buildPageLootModifiers();
+
+        LOGGER.info("Collected {} loot modifiers", lootModifiers.size() + pageLootModifiers.size());
         Map<ILootModifier.IType<?>, List<ILootModifier<?>>> groupedTypes = lootModifiers.stream().collect(Collectors.groupingBy(ILootModifier::getType));
         List<ILootModifier<?>> blockLootModifiers = groupedTypes.getOrDefault(ILootModifier.IType.BLOCK, Collections.emptyList());
         List<ILootModifier<?>> entityLootModifiers = groupedTypes.getOrDefault(ILootModifier.IType.ENTITY, Collections.emptyList());
@@ -131,8 +139,6 @@ public abstract class AbstractServer {
 
         Map<LootTable, LootModel.Table> models = new IdentityHashMap<>();
         Set<Identifier> referencedLootTables = collectReferencedLootTables(serverRegistry, lootTables, fakeLootTables, models);
-
-        chunks.clear();
 
         long collectionStart = System.currentTimeMillis();
 
@@ -177,13 +183,16 @@ public abstract class AbstractServer {
 
         ByteBuf rawBuf = Unpooled.buffer();
         RegistryFriendlyByteBuf buf = new RegistryFriendlyByteBuf(rawBuf, serverRegistry.getServerLevel().registryAccess());
+        List<LootDataChunkMessage> newChunks = new ArrayList<>();
 
         // storing and compressing data
         serverRegistry.getTooltipCache().encode(serverRegistry, buf);
         writeLootData(serverRegistry, buf, lootNodes);
         NetworkUtils.writeMapData(Utils.MOD_ID, serverRegistry, buf, tradeNodes);
 
-        NetworkUtils.compressAndStoreData(Utils.MOD_ID, rawBuf, (i, data) -> chunks.add(new LootDataChunkMessage(i, data)));
+        NetworkUtils.compressAndStoreData(Utils.MOD_ID, rawBuf, (i, data) -> newChunks.add(new LootDataChunkMessage(i, data)));
+        chunks.clear();
+        chunks.addAll(newChunks);
 
         serverRegistry.printRuntimeInfo(config.logMoreStatistics);
     }
@@ -345,12 +354,16 @@ public abstract class AbstractServer {
         for (EntityLootTableResolver.EntityPage entityPage : resolver.resolveAll(candidates)) {
             Identifier location = entityPage.id();
 
-            if (entityPage.types().stream().allMatch((t) -> config.disabledEntities.stream().anyMatch((f) -> f.equals(BuiltInRegistries.ENTITY_TYPE.getKey(t))))) {
+            List<EntityType<?>> enabledTypes = entityPage.types().stream()
+                    .filter((t) -> !config.disabledEntities.contains(BuiltInRegistries.ENTITY_TYPE.getKey(t)))
+                    .toList();
+
+            if (enabledTypes.isEmpty()) {
                 disabledLootTables.add(location); // remove the table, otherwise it will end up in gameplay category
                 continue;
             }
 
-            List<EntityType<?>> entityTypes = entityPage.types().stream()
+            List<EntityType<?>> entityTypes = enabledTypes.stream()
                     .filter((t) -> config.entityCategories.stream().filter((f) -> f.validate(t)).findFirst().map((f) -> !f.isHidden()).orElse(false))
                     .toList();
             LootTable lootTable = lootTables.remove(location);
@@ -417,9 +430,13 @@ public abstract class AbstractServer {
     private static IDataNode asEntityNode(IDataNode node, Identifier location, List<EntityType<?>> entityTypes, @Nullable SpawnInfo spawnInfo,
                                           @Nullable EntityLootTableResolver.PageReason reason) {
         if (node instanceof LootTableNode lootTableNode) {
-            TooltipNode spawnTooltip = spawnInfo != null ? spawnInfo.getEntityTooltip(entityTypes.getFirst()) : TooltipNode.empty();
+            List<EntityLootTableNode.Owner> owners = entityTypes.stream().map((entityType) -> {
+                TooltipNode spawnTooltip = spawnInfo != null ? spawnInfo.getEntityTooltip(entityType) : TooltipNode.empty();
 
-            return new EntityLootTableNode(lootTableNode, entityTypes.getFirst(), infoTooltip(location, reason, spawnTooltip));
+                return new EntityLootTableNode.Owner(entityType, infoTooltip(location, reason, spawnTooltip));
+            }).toList();
+
+            return new EntityLootTableNode(lootTableNode, owners);
         }
 
         return node;
@@ -445,7 +462,8 @@ public abstract class AbstractServer {
     private static void addEntitiesWithoutLoot(AliConfig config, SpawnInfo spawnInfo, Map<Identifier, IDataNode> lootNodes) {
         Set<EntityType<?>> shownEntities = lootNodes.values().stream()
                 .filter((n) -> n instanceof EntityLootTableNode)
-                .map((n) -> ((EntityLootTableNode) n).getEntityType())
+                .flatMap((n) -> ((EntityLootTableNode) n).getOwners().stream())
+                .map(EntityLootTableNode.Owner::entityType)
                 .collect(Collectors.toSet());
         int addedEntities = 0;
 
@@ -460,7 +478,7 @@ public abstract class AbstractServer {
 
                 LootTableNode emptyTable = new LootTableNode(Collections.emptyList(), TooltipNode.empty());
 
-                lootNodes.put(location, new EntityLootTableNode(emptyTable, entityType, spawnInfo.getEntityTooltip(entityType)));
+                lootNodes.put(location, new EntityLootTableNode(emptyTable, List.of(new EntityLootTableNode.Owner(entityType, spawnInfo.getEntityTooltip(entityType)))));
                 addedEntities++;
             } catch (Throwable e) {
                 LOGGER.warn("Failed to add spawning entity {} without loot", BuiltInRegistries.ENTITY_TYPE.getKey(entityType), e);

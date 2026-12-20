@@ -1,5 +1,13 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:boxfish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Coral Reef
+    |     -> + Warm Ocean
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 2
+    |       -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

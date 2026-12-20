@@ -1,10 +1,18 @@
 ali:entity_loot_table
   | Selects all entries
+owner hybrid_aquatic:stingray
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Coral Reef
+    |     -> + Lukewarm Ocean
+    |     -> + Red Meadow
+    |     -> + Seagrass Bed
+    |     -> + Warm Ocean
+    |       -> Category: hybrid_aquatic:fish
+    |       -> Weight: 2
+    |       -> Group size: 1 to 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:stingray x1
       | Count: 1
-      | ----- Modifiers -----
-      | Looting Enchant:
-      |   -> Value: 0 to 1

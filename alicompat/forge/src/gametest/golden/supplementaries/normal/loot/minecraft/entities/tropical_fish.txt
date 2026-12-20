@@ -1,5 +1,16 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:tropical_fish
+    | Spawns:
+    |   -> Dimension: minecraft:overworld
+    |     -> + Deep Lukewarm Ocean
+    |     -> + Lukewarm Ocean
+    |     -> + Lush Caves
+    |     -> + Mangrove Swamp
+    |     -> + Warm Ocean
+    |       -> Category: Water Ambient
+    |       -> Weight: 25
+    |       -> Group size: 8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

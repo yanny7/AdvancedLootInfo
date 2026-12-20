@@ -1,5 +1,11 @@
 ali:entity_loot_table
   | Selects all entries
+owner grimoireofgaia:mimic
+    | Spawns:
+    |   -> Dimension: Overworld
+    |     -> Category: Monster
+    |     -> Weight: 40
+    |     -> Group size: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -22,10 +28,6 @@ ali:entity_loot_table
             |   -> Looting I: 0.25
             |   -> Looting II: 0.33
             |   -> Looting III: 0.42
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -58,10 +60,6 @@ ali:entity_loot_table
             |   -> Looting I: 0.25
             |   -> Looting II: 0.33
             |   -> Looting III: 0.42
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -78,10 +76,6 @@ ali:entity_loot_table
             |   -> Looting III: 0.31
             | ----- Predicates -----
             | Killed by player
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
     ali:reference
       | Selects all entries
       | Chance: 16.67%
@@ -101,10 +95,6 @@ ali:entity_loot_table
             |   -> Looting I: 0.17
             |   -> Looting II: 0.25
             |   -> Looting III: 0.33
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
     ali:reference
       | Selects all entries
       | Chance: 16.67%
@@ -134,10 +124,6 @@ ali:entity_loot_table
             |   -> Damage Source Properties:
             |     -> Source Entity:
             |       -> Entity Type: Frog
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
           ali:item minecraft:slime_ball x1
             | Chance: 16.67%
             | Count: 1
@@ -169,10 +155,6 @@ ali:entity_loot_table
             |   -> Looting I: 0.25
             |   -> Looting II: 0.33
             |   -> Looting III: 0.42
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -193,10 +175,6 @@ ali:entity_loot_table
             |   -> Predicate:
             |     -> Vehicle:
             |       -> Entity Type: Zombie Horse
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -278,10 +256,6 @@ ali:entity_loot_table
             |   -> Looting I: 0.25
             |   -> Looting II: 0.33
             |   -> Looting III: 0.42
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -296,10 +270,6 @@ ali:entity_loot_table
             |   -> Looting I: 0.25
             |   -> Looting II: 0.33
             |   -> Looting III: 0.42
-            | ----- Modifiers -----
-            | Enchanted Count Increase:
-            |   -> Enchantment: Looting
-            |   -> Count: 0 to 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

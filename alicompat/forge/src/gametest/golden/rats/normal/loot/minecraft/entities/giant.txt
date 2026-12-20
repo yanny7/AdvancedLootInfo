@@ -1,5 +1,6 @@
 ali:entity_loot_table
   | Selects all entries
+owner minecraft:giant
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

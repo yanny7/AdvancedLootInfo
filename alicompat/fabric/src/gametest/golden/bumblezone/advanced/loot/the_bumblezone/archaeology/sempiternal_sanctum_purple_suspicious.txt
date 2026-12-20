@@ -25,7 +25,7 @@ ali:loot_table
     ali:item the_bumblezone:banner_pattern_eyes x1
       | Chance: 4.31%
       | Count: 1
-    ali:item minecraft:book x1 {"minecraft:enchantments":{levels:{"the_bumblezone:hive_lifeline":1}}}
+    ali:item minecraft:enchanted_book x1 {"minecraft:stored_enchantments":{levels:{"the_bumblezone:hive_lifeline":1}}}
       | Chance: 4.31%
       | Count: 1
       | ----- Modifiers -----
