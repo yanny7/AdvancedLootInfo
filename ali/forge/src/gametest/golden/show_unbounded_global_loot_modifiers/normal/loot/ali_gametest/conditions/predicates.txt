@@ -16,13 +16,11 @@ ali:loot_table
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Types:
-      |       -> Tag: minecraft:skeletons
+      |     -> Entity Types: Tag: minecraft:skeletons
       |     -> Mob Effects:
       |       -> Poison
       |         -> Amplifier: ≥ 1
-      |     -> Entity Flags:
-      |       -> Is Baby: False
+      |     -> Entity Flags: Is Baby: False
     ali:item minecraft:green_dye x1
       | Chance: 59.83%
       |   -> Looting I: 59.32%
@@ -179,13 +177,11 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
+      |         -> Entity Types: Tag: minecraft:skeletons
       |         -> Mob Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
-      |         -> Entity Flags:
-      |           -> Is Baby: False
+      |         -> Entity Flags: Is Baby: False
       |     -> Looting I: 3.7%
       |     -> Looting II: 3.68%
       |     -> Looting III: 3.66%
@@ -304,13 +300,11 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
+      |         -> Entity Types: Tag: minecraft:skeletons
       |         -> Mob Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
-      |         -> Entity Flags:
-      |           -> Is Baby: False
+      |         -> Entity Flags: Is Baby: False
       |     -> Looting I: 4.47%
       |     -> Looting II: 5.22%
       |     -> Looting III: 5.96%

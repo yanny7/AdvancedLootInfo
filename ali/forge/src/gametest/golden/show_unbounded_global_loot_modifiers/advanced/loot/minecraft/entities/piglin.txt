@@ -31,8 +31,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Sword
+        |       -> Main Hand: Item: Golden Sword
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
@@ -56,8 +55,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Crossbow
+        |       -> Main Hand: Item: Crossbow
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
@@ -81,8 +79,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Golden Helmet
+        |       -> Head: Item: Golden Helmet
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
@@ -106,8 +103,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Golden Chestplate
+        |       -> Chest: Item: Golden Chestplate
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
@@ -131,8 +127,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Golden Leggings
+        |       -> Legs: Item: Golden Leggings
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
@@ -156,8 +151,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Golden Boots
+        |       -> Feet: Item: Golden Boots
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:

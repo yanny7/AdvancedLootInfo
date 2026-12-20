@@ -39,8 +39,7 @@ owner minecraft:mooshroom
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

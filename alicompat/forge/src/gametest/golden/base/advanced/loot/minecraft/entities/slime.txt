@@ -32,8 +32,7 @@ owner minecraft:slime
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Sub Predicate:
-      |       -> Size: 1
+      |     -> Entity Sub Predicate: Size: 1
       | Inverted:
       |   -> Damage Source Properties:
       |     -> Source Entity:
@@ -50,8 +49,7 @@ owner minecraft:slime
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Sub Predicate:
-      |       -> Size: 1
+      |     -> Entity Sub Predicate: Size: 1
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog

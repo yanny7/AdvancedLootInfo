@@ -38,8 +38,7 @@ owner minecraft:creeper
       | Entity Properties:
       |   -> Target: Killer
       |   -> Predicate:
-      |     -> Entity Types:
-      |       -> Tag: minecraft:skeletons
+      |     -> Entity Types: Tag: minecraft:skeletons
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

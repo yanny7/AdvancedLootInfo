@@ -8,6 +8,7 @@
 - EMI pages are as wide as in JEI and REI
 - Fixed blocks missing from features that reach them through deeply nested helper methods
 - Fabric refuses EMI and REI versions older than the supported ones
+- Block states and height anchors with a single entry are shown on the same line as their header
 
 ## [1.4.0]
 

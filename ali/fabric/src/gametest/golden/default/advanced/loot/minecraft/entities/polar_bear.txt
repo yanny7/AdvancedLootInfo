@@ -23,8 +23,7 @@ owner minecraft:polar_bear
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True
       | Set Count:
       |   -> Count: 0 to 2
       |   -> Add: False
@@ -49,8 +48,7 @@ owner minecraft:polar_bear
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True
       | Set Count:
       |   -> Count: 0 to 2
       |   -> Add: False

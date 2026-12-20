@@ -38,8 +38,7 @@ owner minecraft:creeper
       | Entity Properties:
       |   -> Target: Killer
       |   -> Predicate:
-      |     -> Entity Types:
-      |       -> Tag: minecraft:skeletons
+      |     -> Entity Types: Tag: minecraft:skeletons
   lootjs:add_loot
     | Selects all entries
     lootjs:item_stack minecraft:tnt x1

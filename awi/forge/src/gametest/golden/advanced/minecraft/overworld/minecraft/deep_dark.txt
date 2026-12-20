@@ -27,24 +27,19 @@ awi:biome minecraft:deep_dark
       |     -> Geode Block Settings:
       |       -> Filling Provider:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Air
+      |           -> State: Block: Air
       |       -> Inner Layer Provider:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Block of Amethyst
+      |           -> State: Block: Block of Amethyst
       |       -> Alternate Inner Layer Provider:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Budding Amethyst
+      |           -> State: Block: Budding Amethyst
       |       -> Middle Layer Provider:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Calcite
+      |           -> State: Block: Calcite
       |       -> Outer Layer Provider:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Smooth Basalt
+      |           -> State: Block: Smooth Basalt
       |       -> Inner Placements:
       |         -> Entry:
       |           -> Block: Small Amethyst Bud
@@ -95,10 +90,8 @@ awi:biome minecraft:deep_dark
       |     -> Chance: 24
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 6
-      |       -> Max:
-      |         -> Absolute Y: 30
+      |       -> Min: Above Bottom: 6
+      |       -> Max: Absolute Y: 30
       awi:block minecraft:amethyst_block
       awi:block minecraft:budding_amethyst
       awi:block minecraft:calcite
@@ -121,10 +114,8 @@ awi:biome minecraft:deep_dark
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 0
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Absolute Y: 0
+      |       -> Max: Below Top: 0
       awi:block minecraft:chest
       awi:block minecraft:cobblestone
       awi:block minecraft:mossy_cobblestone
@@ -141,10 +132,8 @@ awi:biome minecraft:deep_dark
       |       -> 4
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 6
-      |       -> Max:
-      |         -> Absolute Y: -1
+      |       -> Min: Above Bottom: 6
+      |       -> Max: Absolute Y: -1
       awi:block minecraft:chest
       awi:block minecraft:cobblestone
       awi:block minecraft:mossy_cobblestone
@@ -160,8 +149,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Dirt
+      |       -> State: Block: Dirt
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -171,10 +159,8 @@ awi:biome minecraft:deep_dark
       |       -> 7
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 0
-      |       -> Max:
-      |         -> Absolute Y: 160
+      |       -> Min: Absolute Y: 0
+      |       -> Max: Absolute Y: 160
       awi:block minecraft:dirt
     awi:placed_feature minecraft:ore_gravel
       | Attempts Per Chunk: 14
@@ -185,8 +171,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Gravel
+      |       -> State: Block: Gravel
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -196,10 +181,8 @@ awi:biome minecraft:deep_dark
       |       -> 14
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 0
       awi:block minecraft:gravel
     awi:placed_feature minecraft:ore_granite_upper
       | Chance: 16.67%
@@ -210,8 +193,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Granite
+      |       -> State: Block: Granite
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -220,10 +202,8 @@ awi:biome minecraft:deep_dark
       |     -> Chance: 6
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 64
-      |       -> Max:
-      |         -> Absolute Y: 128
+      |       -> Min: Absolute Y: 64
+      |       -> Max: Absolute Y: 128
       awi:block minecraft:granite
     awi:placed_feature minecraft:ore_granite_lower
       | Attempts Per Chunk: 2
@@ -234,8 +214,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Granite
+      |       -> State: Block: Granite
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -245,10 +224,8 @@ awi:biome minecraft:deep_dark
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 0
-      |       -> Max:
-      |         -> Absolute Y: 60
+      |       -> Min: Absolute Y: 0
+      |       -> Max: Absolute Y: 60
       awi:block minecraft:granite
     awi:placed_feature minecraft:ore_diorite_upper
       | Chance: 16.67%
@@ -259,8 +236,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Diorite
+      |       -> State: Block: Diorite
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -269,10 +245,8 @@ awi:biome minecraft:deep_dark
       |     -> Chance: 6
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 64
-      |       -> Max:
-      |         -> Absolute Y: 128
+      |       -> Min: Absolute Y: 64
+      |       -> Max: Absolute Y: 128
       awi:block minecraft:diorite
     awi:placed_feature minecraft:ore_diorite_lower
       | Attempts Per Chunk: 2
@@ -283,8 +257,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Diorite
+      |       -> State: Block: Diorite
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -294,10 +267,8 @@ awi:biome minecraft:deep_dark
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 0
-      |       -> Max:
-      |         -> Absolute Y: 60
+      |       -> Min: Absolute Y: 0
+      |       -> Max: Absolute Y: 60
       awi:block minecraft:diorite
     awi:placed_feature minecraft:ore_andesite_upper
       | Chance: 16.67%
@@ -308,8 +279,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Andesite
+      |       -> State: Block: Andesite
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -318,10 +288,8 @@ awi:biome minecraft:deep_dark
       |     -> Chance: 6
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 64
-      |       -> Max:
-      |         -> Absolute Y: 128
+      |       -> Min: Absolute Y: 64
+      |       -> Max: Absolute Y: 128
       awi:block minecraft:andesite
     awi:placed_feature minecraft:ore_andesite_lower
       | Attempts Per Chunk: 2
@@ -332,8 +300,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Andesite
+      |       -> State: Block: Andesite
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -343,10 +310,8 @@ awi:biome minecraft:deep_dark
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 0
-      |       -> Max:
-      |         -> Absolute Y: 60
+      |       -> Min: Absolute Y: 0
+      |       -> Max: Absolute Y: 60
       awi:block minecraft:andesite
     awi:placed_feature minecraft:ore_tuff
       | Attempts Per Chunk: 2
@@ -357,8 +322,7 @@ awi:biome minecraft:deep_dark
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 64
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Tuff
+      |       -> State: Block: Tuff
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_overworld
@@ -368,10 +332,8 @@ awi:biome minecraft:deep_dark
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 0
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 0
       awi:block minecraft:tuff
     awi:placed_feature minecraft:ore_coal_upper
       | Attempts Per Chunk: 30
@@ -383,14 +345,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 17
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Coal Ore
+      |         -> State: Block: Coal Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Coal Ore
+      |         -> State: Block: Deepslate Coal Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -400,10 +360,8 @@ awi:biome minecraft:deep_dark
       |       -> 30
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 136
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Absolute Y: 136
+      |       -> Max: Below Top: 0
       awi:block minecraft:coal_ore
       awi:block minecraft:deepslate_coal_ore
     awi:placed_feature minecraft:ore_coal_lower
@@ -417,14 +375,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 17
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Coal Ore
+      |         -> State: Block: Coal Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Coal Ore
+      |         -> State: Block: Deepslate Coal Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -434,10 +390,8 @@ awi:biome minecraft:deep_dark
       |       -> 20
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: 0
-      |       -> Max:
-      |         -> Absolute Y: 192
+      |       -> Min: Absolute Y: 0
+      |       -> Max: Absolute Y: 192
       |       -> Plateau: 0
       awi:block minecraft:coal_ore
       awi:block minecraft:deepslate_coal_ore
@@ -452,14 +406,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 9
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Iron Ore
+      |         -> State: Block: Iron Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Iron Ore
+      |         -> State: Block: Deepslate Iron Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -469,10 +421,8 @@ awi:biome minecraft:deep_dark
       |       -> 90
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: 80
-      |       -> Max:
-      |         -> Absolute Y: 384
+      |       -> Min: Absolute Y: 80
+      |       -> Max: Absolute Y: 384
       |       -> Plateau: 0
       awi:block minecraft:iron_ore
       awi:block minecraft:deepslate_iron_ore
@@ -487,14 +437,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 9
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Iron Ore
+      |         -> State: Block: Iron Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Iron Ore
+      |         -> State: Block: Deepslate Iron Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -504,10 +452,8 @@ awi:biome minecraft:deep_dark
       |       -> 10
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: -24
-      |       -> Max:
-      |         -> Absolute Y: 56
+      |       -> Min: Absolute Y: -24
+      |       -> Max: Absolute Y: 56
       |       -> Plateau: 0
       awi:block minecraft:iron_ore
       awi:block minecraft:deepslate_iron_ore
@@ -521,14 +467,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 4
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Iron Ore
+      |         -> State: Block: Iron Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Iron Ore
+      |         -> State: Block: Deepslate Iron Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -538,10 +482,8 @@ awi:biome minecraft:deep_dark
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 72
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 72
       awi:block minecraft:iron_ore
       awi:block minecraft:deepslate_iron_ore
     awi:placed_feature minecraft:ore_gold
@@ -555,14 +497,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 9
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Gold Ore
+      |         -> State: Block: Gold Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Gold Ore
+      |         -> State: Block: Deepslate Gold Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -572,10 +512,8 @@ awi:biome minecraft:deep_dark
       |       -> 4
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: -64
-      |       -> Max:
-      |         -> Absolute Y: 32
+      |       -> Min: Absolute Y: -64
+      |       -> Max: Absolute Y: 32
       |       -> Plateau: 0
       awi:block minecraft:gold_ore
       awi:block minecraft:deepslate_gold_ore
@@ -589,14 +527,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 9
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Gold Ore
+      |         -> State: Block: Gold Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Gold Ore
+      |         -> State: Block: Deepslate Gold Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -606,10 +542,8 @@ awi:biome minecraft:deep_dark
       |       -> 0 to 1
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: -64
-      |       -> Max:
-      |         -> Absolute Y: -48
+      |       -> Min: Absolute Y: -64
+      |       -> Max: Absolute Y: -48
       awi:block minecraft:gold_ore
       awi:block minecraft:deepslate_gold_ore
     awi:placed_feature minecraft:ore_redstone
@@ -624,16 +558,14 @@ awi:biome minecraft:deep_dark
       |       -> Entry:
       |         -> State:
       |           -> Block: Redstone Ore
-      |           -> Properties:
-      |             -> lit: false
+      |           -> Properties: lit: false
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Redstone Ore
-      |           -> Properties:
-      |             -> lit: false
+      |           -> Properties: lit: false
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -643,10 +575,8 @@ awi:biome minecraft:deep_dark
       |       -> 4
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 15
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 15
       awi:block minecraft:redstone_ore
       awi:block minecraft:deepslate_redstone_ore
     awi:placed_feature minecraft:ore_redstone_lower
@@ -662,16 +592,14 @@ awi:biome minecraft:deep_dark
       |       -> Entry:
       |         -> State:
       |           -> Block: Redstone Ore
-      |           -> Properties:
-      |             -> lit: false
+      |           -> Properties: lit: false
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
       |         -> State:
       |           -> Block: Deepslate Redstone Ore
-      |           -> Properties:
-      |             -> lit: false
+      |           -> Properties: lit: false
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -681,10 +609,8 @@ awi:biome minecraft:deep_dark
       |       -> 8
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Above Bottom: -32
-      |       -> Max:
-      |         -> Above Bottom: 32
+      |       -> Min: Above Bottom: -32
+      |       -> Max: Above Bottom: 32
       |       -> Plateau: 0
       awi:block minecraft:redstone_ore
       awi:block minecraft:deepslate_redstone_ore
@@ -699,14 +625,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 4
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Diamond Ore
+      |         -> State: Block: Diamond Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Diamond Ore
+      |         -> State: Block: Deepslate Diamond Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -716,10 +640,8 @@ awi:biome minecraft:deep_dark
       |       -> 7
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Above Bottom: -80
-      |       -> Max:
-      |         -> Above Bottom: 80
+      |       -> Min: Above Bottom: -80
+      |       -> Max: Above Bottom: 80
       |       -> Plateau: 0
       awi:block minecraft:diamond_ore
       awi:block minecraft:deepslate_diamond_ore
@@ -734,14 +656,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 12
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Diamond Ore
+      |         -> State: Block: Diamond Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Diamond Ore
+      |         -> State: Block: Deepslate Diamond Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -750,10 +670,8 @@ awi:biome minecraft:deep_dark
       |     -> Chance: 9
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Above Bottom: -80
-      |       -> Max:
-      |         -> Above Bottom: 80
+      |       -> Min: Above Bottom: -80
+      |       -> Max: Above Bottom: 80
       |       -> Plateau: 0
       awi:block minecraft:diamond_ore
       awi:block minecraft:deepslate_diamond_ore
@@ -768,14 +686,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 8
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Diamond Ore
+      |         -> State: Block: Diamond Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Diamond Ore
+      |         -> State: Block: Deepslate Diamond Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -785,10 +701,8 @@ awi:biome minecraft:deep_dark
       |       -> 4
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Above Bottom: -80
-      |       -> Max:
-      |         -> Above Bottom: 80
+      |       -> Min: Above Bottom: -80
+      |       -> Max: Above Bottom: 80
       |       -> Plateau: 0
       awi:block minecraft:diamond_ore
       awi:block minecraft:deepslate_diamond_ore
@@ -803,14 +717,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 7
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Lapis Lazuli Ore
+      |         -> State: Block: Lapis Lazuli Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Lapis Lazuli Ore
+      |         -> State: Block: Deepslate Lapis Lazuli Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -820,10 +732,8 @@ awi:biome minecraft:deep_dark
       |       -> 2
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: -32
-      |       -> Max:
-      |         -> Absolute Y: 32
+      |       -> Min: Absolute Y: -32
+      |       -> Max: Absolute Y: 32
       |       -> Plateau: 0
       awi:block minecraft:lapis_ore
       awi:block minecraft:deepslate_lapis_ore
@@ -837,14 +747,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 7
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Lapis Lazuli Ore
+      |         -> State: Block: Lapis Lazuli Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Lapis Lazuli Ore
+      |         -> State: Block: Deepslate Lapis Lazuli Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -854,10 +762,8 @@ awi:biome minecraft:deep_dark
       |       -> 4
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 64
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 64
       awi:block minecraft:lapis_ore
       awi:block minecraft:deepslate_lapis_ore
     awi:placed_feature minecraft:ore_copper_large
@@ -871,14 +777,12 @@ awi:biome minecraft:deep_dark
       |     -> Size: 20
       |     -> Target States:
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Copper Ore
+      |         -> State: Block: Copper Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:stone_ore_replaceables
       |       -> Entry:
-      |         -> State:
-      |           -> Block: Deepslate Copper Ore
+      |         -> State: Block: Deepslate Copper Ore
       |         -> Target:
       |           -> Tag Match:
       |             -> Tag: minecraft:deepslate_ore_replaceables
@@ -888,10 +792,8 @@ awi:biome minecraft:deep_dark
       |       -> 16
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: -16
-      |       -> Max:
-      |         -> Absolute Y: 112
+      |       -> Min: Absolute Y: -16
+      |       -> Max: Absolute Y: 112
       |       -> Plateau: 0
       awi:block minecraft:copper_ore
       awi:block minecraft:deepslate_copper_ore
@@ -910,10 +812,8 @@ awi:biome minecraft:deep_dark
       |       -> 44 to 52
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 256
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 256
       |   -> Surface Relative Threshold Filter:
       |     -> Heightmap: Solid Ground, Ignores Water
       |     -> Range: ≤ −2
@@ -927,8 +827,7 @@ awi:biome minecraft:deep_dark
       |     -> State Provider:
       |       -> Fallback:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Sand
+      |           -> State: Block: Sand
       |       -> Rules:
       |         -> If True:
       |           -> Matching Blocks:
@@ -936,8 +835,7 @@ awi:biome minecraft:deep_dark
       |             -> Offset: [0,-1,0]
       |         -> Then:
       |           -> Simple:
-      |             -> State:
-      |               -> Block: Sandstone
+      |             -> State: Block: Sandstone
       |     -> Target:
       |       -> Matching Blocks:
       |         -> Blocks:
@@ -964,8 +862,7 @@ awi:biome minecraft:deep_dark
       |     -> State Provider:
       |       -> Fallback:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Clay
+      |           -> State: Block: Clay
       |     -> Target:
       |       -> Matching Blocks:
       |         -> Blocks:
@@ -988,8 +885,7 @@ awi:biome minecraft:deep_dark
       |     -> State Provider:
       |       -> Fallback:
       |         -> Simple:
-      |           -> State:
-      |             -> Block: Gravel
+      |           -> State: Block: Gravel
       |     -> Target:
       |       -> Matching Blocks:
       |         -> Blocks:
@@ -1033,10 +929,8 @@ awi:biome minecraft:deep_dark
       |       -> 204 to 250
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 256
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 256
       awi:block minecraft:sculk_vein
     awi:placed_feature minecraft:sculk_patch_deep_dark
       | Attempts Per Chunk: 256
@@ -1058,10 +952,8 @@ awi:biome minecraft:deep_dark
       |       -> 256
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 256
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 256
       awi:block minecraft:sculk
       awi:block minecraft:sculk_catalyst
       awi:block minecraft:sculk_sensor
@@ -1096,10 +988,8 @@ awi:biome minecraft:deep_dark
       |       -> 104 to 157
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Absolute Y: 256
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Absolute Y: 256
       |   -> Surface Relative Threshold Filter:
       |     -> Heightmap: Solid Ground, Ignores Water
       |     -> Range: ≤ −13
@@ -1127,8 +1017,7 @@ awi:biome minecraft:deep_dark
       |               -> Simple:
       |                 -> State:
       |                   -> Block: Tall Grass
-      |                   -> Properties:
-      |                     -> half: lower
+      |                   -> Properties: half: lower
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> Matching Blocks:
@@ -1162,12 +1051,10 @@ awi:biome minecraft:deep_dark
       |                 -> Simple:
       |                   -> State:
       |                     -> Block: Oak Log
-      |                     -> Properties:
-      |                       -> axis: y
+      |                     -> Properties: axis: y
       |               -> Dirt Provider:
       |                 -> Simple:
-      |                   -> State:
-      |                     -> Block: Dirt
+      |                   -> State: Block: Dirt
       |               -> Trunk Placer:
       |                 -> Fancy Trunk:
       |                   -> Base Height: 3
@@ -1208,12 +1095,10 @@ awi:biome minecraft:deep_dark
       |               -> Simple:
       |                 -> State:
       |                   -> Block: Oak Log
-      |                   -> Properties:
-      |                     -> axis: y
+      |                   -> Properties: axis: y
       |             -> Dirt Provider:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Dirt
+      |                 -> State: Block: Dirt
       |             -> Trunk Placer:
       |               -> Straight Trunk:
       |                 -> Base Height: 4
@@ -1258,8 +1143,7 @@ awi:biome minecraft:deep_dark
       |     -> Would Survive:
       |       -> State:
       |         -> Block: Oak Sapling
-      |         -> Properties:
-      |           -> stage: 0
+      |         -> Properties: stage: 0
       awi:block minecraft:oak_log
       awi:block minecraft:dirt
       awi:block minecraft:oak_leaves
@@ -1286,8 +1170,7 @@ awi:biome minecraft:deep_dark
       |               -> Noise Threshold:
       |                 -> Threshold: -0.8
       |                 -> High Chance: 0.33333334
-      |                 -> Default State:
-      |                   -> Block: Dandelion
+      |                 -> Default State: Block: Dandelion
       |                 -> Low States:
       |                   -> Block: Orange Tulip
       |                   -> Block: Red Tulip
@@ -1340,8 +1223,7 @@ awi:biome minecraft:deep_dark
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Grass
+      |                 -> State: Block: Grass
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> Matching Blocks:
@@ -1370,8 +1252,7 @@ awi:biome minecraft:deep_dark
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Brown Mushroom
+      |                 -> State: Block: Brown Mushroom
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> Matching Blocks:
@@ -1398,8 +1279,7 @@ awi:biome minecraft:deep_dark
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Red Mushroom
+      |                 -> State: Block: Red Mushroom
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> Matching Blocks:
@@ -1431,8 +1311,7 @@ awi:biome minecraft:deep_dark
       |                 -> Simple:
       |                   -> State:
       |                     -> Block: Sugar Cane
-      |                     -> Properties:
-      |                       -> age: 0
+      |                     -> Properties: age: 0
       |             -> Direction: Up
       |             -> Allowed Placement:
       |               -> Matching Blocks:
@@ -1447,8 +1326,7 @@ awi:biome minecraft:deep_dark
       |               -> Would Survive:
       |                 -> State:
       |                   -> Block: Sugar Cane
-      |                   -> Properties:
-      |                     -> age: 0
+      |                   -> Properties: age: 0
       |               -> Any Of:
       |                 -> Predicates:
       |                   -> Matching Fluids:
@@ -1493,8 +1371,7 @@ awi:biome minecraft:deep_dark
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Pumpkin
+      |                 -> State: Block: Pumpkin
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> All Of:

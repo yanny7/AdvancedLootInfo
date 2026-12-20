@@ -36,32 +36,28 @@ owner minecraft:magma_cube
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Sub Predicate:
-      |       -> Size: ≥ 2
+      |     -> Entity Sub Predicate: Size: ≥ 2
     ali:item minecraft:pearlescent_froglight x1
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog
-      |     -> Entity Sub Predicate:
-      |       -> Variant: minecraft:warm
+      |     -> Entity Sub Predicate: Variant: minecraft:warm
     ali:item minecraft:verdant_froglight x1
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog
-      |     -> Entity Sub Predicate:
-      |       -> Variant: minecraft:cold
+      |     -> Entity Sub Predicate: Variant: minecraft:cold
     ali:item minecraft:ochre_froglight x1
       | Count: 1
       | ----- Predicates -----
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog
-      |     -> Entity Sub Predicate:
-      |       -> Variant: minecraft:temperate
+      |     -> Entity Sub Predicate: Variant: minecraft:temperate
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

@@ -68,8 +68,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Sword
+        |       -> Main Hand: Item: Golden Sword
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -85,8 +84,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Axe
+        |       -> Main Hand: Item: Golden Axe
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -102,8 +100,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Crossbow
+        |       -> Main Hand: Item: Crossbow
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -119,8 +116,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Warped Fungus on a Stick
+        |       -> Main Hand: Item: Warped Fungus on a Stick
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -136,8 +132,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Golden Helmet
+        |       -> Head: Item: Golden Helmet
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -153,8 +148,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Golden Chestplate
+        |       -> Chest: Item: Golden Chestplate
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -170,8 +164,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Golden Leggings
+        |       -> Legs: Item: Golden Leggings
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -187,8 +180,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Golden Boots
+        |       -> Feet: Item: Golden Boots
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%

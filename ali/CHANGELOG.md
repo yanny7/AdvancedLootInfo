@@ -10,7 +10,7 @@
 - EMI pages are as wide as in JEI and REI
 - Looting bonus shown only in advanced tooltips
 - Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
-- A single block state property is shown on the same line as its header
+- Block state properties and predicates with a single entry are shown on the same line as their header
 - Fabric refuses EMI and REI versions older than the supported ones
 - Reading a loot table through the plugin API no longer hides its page
 - Added a plugin API call for reading a loot table the plugin rolls itself

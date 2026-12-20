@@ -11,8 +11,7 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Sub Predicate:
-      |           -> Is In Open Water: True
+      |         -> Entity Sub Predicate: Is In Open Water: True
       |     -> Bad Luck: 85.15%
       |     -> Luck 1: 84.85%
       |     -> Luck 2: 84.69%
@@ -35,8 +34,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 51.09%
             |     -> Luck 1: 50.91%
             |     -> Luck 2: 50.82%
@@ -55,8 +53,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 21.29%
             |     -> Luck 1: 21.21%
             |     -> Luck 2: 21.17%
@@ -75,8 +72,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 11.07%
             |     -> Luck 1: 11.03%
             |     -> Luck 2: 11.01%
@@ -95,8 +91,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.7%
             |     -> Luck 1: 1.7%
             |     -> Luck 2: 1.69%
@@ -117,8 +112,7 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Sub Predicate:
-      |           -> Is In Open Water: True
+      |         -> Entity Sub Predicate: Is In Open Water: True
       |     -> Bad Luck: 11.88%
       |     -> Luck 1: 8.08%
       |     -> Luck 2: 6.12%
@@ -141,19 +135,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.84%
             |     -> Luck 1: 1.25%
             |     -> Luck 2: 0.95%
@@ -162,14 +152,11 @@ ali:loot_table
             |   -> otherwise 1.63%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.89%
             |     -> Luck 1: 1.34%
             |     -> Luck 2: 1.04%
@@ -179,8 +166,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 2.02%
             |     -> Luck 1: 1.37%
             |     -> Luck 2: 1.04%
@@ -199,19 +185,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -220,14 +202,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -237,8 +216,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -261,19 +239,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -282,14 +256,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -299,8 +270,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -319,19 +289,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -340,14 +306,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -357,8 +320,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -377,19 +339,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -398,14 +356,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -415,8 +370,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -438,19 +392,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -459,14 +409,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -476,8 +423,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -496,19 +442,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -517,14 +459,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -534,8 +473,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -554,19 +492,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -575,14 +509,11 @@ ali:loot_table
             |   -> otherwise 0.96%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -592,8 +523,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
@@ -612,8 +542,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
@@ -629,33 +558,26 @@ ali:loot_table
             | ----- Predicates -----
             | Any Of:
             |   -> Location Check:
-            |     -> Location:
-            |       -> Biome: Jungle
+            |     -> Location: Biome: Jungle
             |   -> Location Check:
-            |     -> Location:
-            |       -> Biome: Sparse Jungle
+            |     -> Location: Biome: Sparse Jungle
             |   -> Location Check:
-            |     -> Location:
-            |       -> Biome: Bamboo Jungle
+            |     -> Location: Biome: Bamboo Jungle
           ali:item minecraft:string x1
             | Chance:
             |   -> 0.45%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.54%
             |     -> Luck 1: 0.37%
             |     -> Luck 2: 0.28%
@@ -664,14 +586,11 @@ ali:loot_table
             |   -> otherwise 0.48%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 0.56%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
@@ -681,8 +600,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.59%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
@@ -701,19 +619,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.54%
             |     -> Luck 1: 0.37%
             |     -> Luck 2: 0.28%
@@ -722,14 +636,11 @@ ali:loot_table
             |   -> otherwise 0.48%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 0.56%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
@@ -739,8 +650,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.59%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
@@ -759,19 +669,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.22%
             |     -> Luck 1: 0.15%
             |     -> Luck 2: 0.11%
@@ -780,14 +686,11 @@ ali:loot_table
             |   -> otherwise 0.19%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 0.22%
             |     -> Luck 1: 0.16%
             |     -> Luck 2: 0.12%
@@ -797,8 +700,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.24%
             |     -> Luck 1: 0.16%
             |     -> Luck 2: 0.12%
@@ -821,19 +723,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.11%
             |     -> Luck 1: 0.073%
             |     -> Luck 2: 0.056%
@@ -842,14 +740,11 @@ ali:loot_table
             |   -> otherwise 0.096%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 0.11%
             |     -> Luck 1: 0.079%
             |     -> Luck 2: 0.061%
@@ -859,8 +754,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.12%
             |     -> Luck 1: 0.081%
             |     -> Luck 2: 0.061%
@@ -878,19 +772,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Jungle
+            |           -> Location: Biome: Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Sparse Jungle
+            |           -> Location: Biome: Sparse Jungle
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Bamboo Jungle
+            |           -> Location: Biome: Bamboo Jungle
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Sub Predicate:
-            |             -> Is In Open Water: True
+            |           -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.011
             |     -> Luck 1: 0.0073
             |     -> Luck 2: 0.0056
@@ -899,14 +789,11 @@ ali:loot_table
             |   -> otherwise 0.0096
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Jungle
+            |         -> Location: Biome: Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Sparse Jungle
+            |         -> Location: Biome: Sparse Jungle
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Bamboo Jungle
+            |         -> Location: Biome: Bamboo Jungle
             |     -> Bad Luck: 0.011
             |     -> Luck 1: 0.0079
             |     -> Luck 2: 0.0061
@@ -916,8 +803,7 @@ ali:loot_table
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Sub Predicate:
-            |           -> Is In Open Water: True
+            |         -> Entity Sub Predicate: Is In Open Water: True
             |     -> Bad Luck: 0.012
             |     -> Luck 1: 0.0081
             |     -> Luck 2: 0.0061
@@ -955,8 +841,7 @@ ali:loot_table
             | Entity Properties:
             |   -> Target: This Entity
             |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
+            |     -> Entity Sub Predicate: Is In Open Water: True
           ali:item minecraft:saddle x1
             | Chance: 0.83%
             |   -> Bad Luck: 0.5%
@@ -969,8 +854,7 @@ ali:loot_table
             | Entity Properties:
             |   -> Target: This Entity
             |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
+            |     -> Entity Sub Predicate: Is In Open Water: True
           ali:item minecraft:bow x1 {Damage:0}
             | Chance: 0.83%
             |   -> Bad Luck: 0.5%
@@ -983,8 +867,7 @@ ali:loot_table
             | Entity Properties:
             |   -> Target: This Entity
             |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
+            |     -> Entity Sub Predicate: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: 0% to 25%
@@ -1004,8 +887,7 @@ ali:loot_table
             | Entity Properties:
             |   -> Target: This Entity
             |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
+            |     -> Entity Sub Predicate: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: 0% to 25%
@@ -1025,8 +907,7 @@ ali:loot_table
             | Entity Properties:
             |   -> Target: This Entity
             |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
+            |     -> Entity Sub Predicate: Is In Open Water: True
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -1043,8 +924,7 @@ ali:loot_table
             | Entity Properties:
             |   -> Target: This Entity
             |   -> Predicate:
-            |     -> Entity Sub Predicate:
-            |       -> Is In Open Water: True
+            |     -> Entity Sub Predicate: Is In Open Water: True
   lootjs:add_loot
     | Selects all entries
     lootjs:item_stack minecraft:nautilus_shell x1

@@ -60,5 +60,4 @@ owner minecraft:cow
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True

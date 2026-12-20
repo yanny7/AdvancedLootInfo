@@ -42,8 +42,7 @@ owner minecraft:vindicator
       |   -> Target: This Entity
       |   -> Predicate:
       |     -> Entity Equipment:
-      |       -> Main Hand:
-      |         -> Item: Iron Axe
+      |       -> Main Hand: Item: Iron Axe
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Predicates:

@@ -58,8 +58,7 @@ awi:biome minecraft:warped_forest
       |   -> Spring:
       |     -> State:
       |       -> Fluid: minecraft:lava
-      |       -> Properties:
-      |         -> falling: true
+      |       -> Properties: falling: true
       |     -> Requires Block Below: False
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -70,10 +69,8 @@ awi:biome minecraft:warped_forest
       |       -> 8
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       awi:block minecraft:lava
     awi:placed_feature minecraft:patch_fire
       | Attempts Per Chunk: 0 to 5
@@ -115,10 +112,8 @@ awi:biome minecraft:warped_forest
       |       -> 0 to 5
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       awi:block minecraft:fire
     awi:placed_feature minecraft:patch_soul_fire
       | Attempts Per Chunk: 0 to 5
@@ -136,8 +131,7 @@ awi:biome minecraft:warped_forest
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Soul Fire
+      |                 -> State: Block: Soul Fire
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> All Of:
@@ -153,10 +147,8 @@ awi:biome minecraft:warped_forest
       |       -> 0 to 5
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       awi:block minecraft:soul_fire
     awi:placed_feature minecraft:glowstone_extra
       | Attempts Per Chunk: biased(0; 9)  ~0 (29%)
@@ -172,10 +164,8 @@ awi:biome minecraft:warped_forest
       |         [chart 0..9 0-9 base=true modes=[true, false, false, false, false, false, false, false, false, false] heights=1.0000,0.6586,0.4879,0.3741,0.2887,0.2204,0.1635,0.1148,0.0721,0.0341]
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       awi:block minecraft:glowstone
     awi:placed_feature minecraft:glowstone
       | Attempts Per Chunk: 10
@@ -189,10 +179,8 @@ awi:biome minecraft:warped_forest
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 0
       awi:block minecraft:glowstone
     awi:placed_feature minecraft:ore_magma
       | Attempts Per Chunk: 4
@@ -203,8 +191,7 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Magma Block
+      |       -> State: Block: Magma Block
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -214,10 +201,8 @@ awi:biome minecraft:warped_forest
       |       -> 4
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 27
-      |       -> Max:
-      |         -> Absolute Y: 36
+      |       -> Min: Absolute Y: 27
+      |       -> Max: Absolute Y: 36
       awi:block minecraft:magma_block
     awi:placed_feature minecraft:spring_closed
       | Attempts Per Chunk: 16
@@ -227,8 +212,7 @@ awi:biome minecraft:warped_forest
       |   -> Spring:
       |     -> State:
       |       -> Fluid: minecraft:lava
-      |       -> Properties:
-      |         -> falling: true
+      |       -> Properties: falling: true
       |     -> Requires Block Below: False
       |     -> Rock Count: 5
       |     -> Hole Count: 0
@@ -239,10 +223,8 @@ awi:biome minecraft:warped_forest
       |       -> 16
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 10
-      |       -> Max:
-      |         -> Below Top: 10
+      |       -> Min: Above Bottom: 10
+      |       -> Max: Below Top: 10
       awi:block minecraft:lava
     awi:placed_feature minecraft:ore_gravel_nether
       | Attempts Per Chunk: 2
@@ -253,8 +235,7 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Gravel
+      |       -> State: Block: Gravel
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -264,10 +245,8 @@ awi:biome minecraft:warped_forest
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 5
-      |       -> Max:
-      |         -> Absolute Y: 41
+      |       -> Min: Absolute Y: 5
+      |       -> Max: Absolute Y: 41
       awi:block minecraft:gravel
     awi:placed_feature minecraft:ore_blackstone
       | Attempts Per Chunk: 2
@@ -278,8 +257,7 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Blackstone
+      |       -> State: Block: Blackstone
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -289,10 +267,8 @@ awi:biome minecraft:warped_forest
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 5
-      |       -> Max:
-      |         -> Absolute Y: 31
+      |       -> Min: Absolute Y: 5
+      |       -> Max: Absolute Y: 31
       awi:block minecraft:blackstone
     awi:placed_feature minecraft:ore_gold_nether
       | Attempts Per Chunk: 10
@@ -303,8 +279,7 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 10
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Nether Gold Ore
+      |       -> State: Block: Nether Gold Ore
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -314,10 +289,8 @@ awi:biome minecraft:warped_forest
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 10
-      |       -> Max:
-      |         -> Below Top: 10
+      |       -> Min: Above Bottom: 10
+      |       -> Max: Below Top: 10
       awi:block minecraft:nether_gold_ore
     awi:placed_feature minecraft:ore_quartz_nether
       | Attempts Per Chunk: 16
@@ -328,8 +301,7 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 14
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Nether Quartz Ore
+      |       -> State: Block: Nether Quartz Ore
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -339,10 +311,8 @@ awi:biome minecraft:warped_forest
       |       -> 16
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 10
-      |       -> Max:
-      |         -> Below Top: 10
+      |       -> Min: Above Bottom: 10
+      |       -> Max: Below Top: 10
       awi:block minecraft:nether_quartz_ore
     awi:placed_feature minecraft:ore_ancient_debris_large
       | Height: trapezoid(8; 24; 0)  ~16 (11%)
@@ -353,18 +323,15 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 1.0
       |     -> Size: 3
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Ancient Debris
+      |       -> State: Block: Ancient Debris
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_nether
       | Placement:
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: 8
-      |       -> Max:
-      |         -> Absolute Y: 24
+      |       -> Min: Absolute Y: 8
+      |       -> Max: Absolute Y: 24
       |       -> Plateau: 0
       awi:block minecraft:ancient_debris
     awi:placed_feature minecraft:ore_debris_small
@@ -375,18 +342,15 @@ awi:biome minecraft:warped_forest
       |     -> Discard Chance On Air Exposure: 1.0
       |     -> Size: 2
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Ancient Debris
+      |       -> State: Block: Ancient Debris
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_nether
       | Placement:
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 8
-      |       -> Max:
-      |         -> Below Top: 8
+      |       -> Min: Above Bottom: 8
+      |       -> Max: Below Top: 8
       awi:block minecraft:ancient_debris
   awi:generation_step 9
     | Generation Step: Vegetation Decoration
@@ -399,8 +363,7 @@ awi:biome minecraft:warped_forest
       |   -> Spring:
       |     -> State:
       |       -> Fluid: minecraft:lava
-      |       -> Properties:
-      |         -> falling: true
+      |       -> Properties: falling: true
       |     -> Requires Block Below: True
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -419,10 +382,8 @@ awi:biome minecraft:warped_forest
       |       -> 20
       |   -> Height Range Placement:
       |     -> Very Biased To Bottom:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 8
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 8
       |       -> Inner: 8
       awi:block minecraft:lava
     awi:placed_feature minecraft:brown_mushroom_normal
@@ -441,8 +402,7 @@ awi:biome minecraft:warped_forest
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Brown Mushroom
+      |                 -> State: Block: Brown Mushroom
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> Matching Blocks:
@@ -469,8 +429,7 @@ awi:biome minecraft:warped_forest
       |           -> Simple Block:
       |             -> To Place:
       |               -> Simple:
-      |                 -> State:
-      |                   -> Block: Red Mushroom
+      |                 -> State: Block: Red Mushroom
       |       -> Placement:
       |         -> Block Predicate Filter:
       |           -> Matching Blocks:
@@ -489,16 +448,12 @@ awi:biome minecraft:warped_forest
       | Configured Feature:
       |   -> Feature: minecraft:huge_fungus
       |   -> Huge Fungus:
-      |     -> Valid Base State:
-      |       -> Block: Warped Nylium
+      |     -> Valid Base State: Block: Warped Nylium
       |     -> Stem State:
       |       -> Block: Warped Stem
-      |       -> Properties:
-      |         -> axis: y
-      |     -> Hat State:
-      |       -> Block: Warped Wart Block
-      |     -> Decor State:
-      |       -> Block: Shroomlight
+      |       -> Properties: axis: y
+      |     -> Hat State: Block: Warped Wart Block
+      |     -> Decor State: Block: Shroomlight
       |     -> Planted: False
       | Placement:
       |   -> Count On Every Layer:
@@ -524,20 +479,16 @@ awi:biome minecraft:warped_forest
       |           -> Items:
       |             -> Entry:
       |               -> Weight: 85
-      |               -> Data:
-      |                 -> Block: Warped Roots
+      |               -> Data: Block: Warped Roots
       |             -> Entry:
       |               -> Weight: 1
-      |               -> Data:
-      |                 -> Block: Crimson Roots
+      |               -> Data: Block: Crimson Roots
       |             -> Entry:
       |               -> Weight: 13
-      |               -> Data:
-      |                 -> Block: Warped Fungus
+      |               -> Data: Block: Warped Fungus
       |             -> Entry:
       |               -> Weight: 1
-      |               -> Data:
-      |                 -> Block: Crimson Fungus
+      |               -> Data: Block: Crimson Fungus
       |     -> Spread Width: 8
       |     -> Spread Height: 4
       | Placement:
@@ -558,8 +509,7 @@ awi:biome minecraft:warped_forest
       |   -> Nether Forest Vegetation:
       |     -> State Provider:
       |       -> Simple:
-      |         -> State:
-      |           -> Block: Nether Sprouts
+      |         -> State: Block: Nether Sprouts
       |     -> Spread Width: 8
       |     -> Spread Height: 4
       | Placement:
@@ -582,9 +532,7 @@ awi:biome minecraft:warped_forest
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 0
       awi:block minecraft:twisting_vines
       awi:block minecraft:twisting_vines_plant

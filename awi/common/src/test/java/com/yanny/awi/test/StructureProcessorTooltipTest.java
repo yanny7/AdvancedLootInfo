@@ -70,8 +70,7 @@ public class StructureProcessorTooltipTest {
                 "    -> Location Predicate:",
                 "      -> Always True",
                 "    -> Position Predicate: minecraft:always_true",
-                "    -> Output State:",
-                "      -> Block: Stone"
+                "    -> Output State: Block: Stone"
         ));
     }
 

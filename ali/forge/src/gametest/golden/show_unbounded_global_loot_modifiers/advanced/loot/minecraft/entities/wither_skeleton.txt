@@ -82,8 +82,7 @@ owner minecraft:wither_skeleton
       |   -> Target: This Entity
       |   -> Predicate:
       |     -> Entity Equipment:
-      |       -> Main Hand:
-      |         -> Item: Stone Sword
+      |       -> Main Hand: Item: Stone Sword
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Predicates:

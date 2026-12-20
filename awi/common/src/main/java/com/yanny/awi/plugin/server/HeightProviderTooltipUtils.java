@@ -58,13 +58,13 @@ public class HeightProviderTooltipUtils {
     @NotNull
     private static TooltipBuilder getVerticalAnchorTooltip(IServerUtils utils, VerticalAnchor anchor) {
         if (anchor instanceof VerticalAnchor.Absolute absolute) {
-            return array((b) -> b.add(utils.getValueTooltip(utils, absolute.y()).build(Lang.Value.ABSOLUTE_Y)));
+            return array((b) -> b.add(utils.getValueTooltip(utils, absolute.y()).build(Lang.Value.ABSOLUTE_Y))).mergeable();
         } else if (anchor instanceof VerticalAnchor.AboveBottom aboveBottom) {
-            return array((b) -> b.add(utils.getValueTooltip(utils, aboveBottom.offset()).build(Lang.Value.ABOVE_BOTTOM)));
+            return array((b) -> b.add(utils.getValueTooltip(utils, aboveBottom.offset()).build(Lang.Value.ABOVE_BOTTOM))).mergeable();
         } else if (anchor instanceof VerticalAnchor.BelowTop belowTop) {
-            return array((b) -> b.add(utils.getValueTooltip(utils, belowTop.offset()).build(Lang.Value.BELOW_TOP)));
+            return array((b) -> b.add(utils.getValueTooltip(utils, belowTop.offset()).build(Lang.Value.BELOW_TOP))).mergeable();
         } else {
-            return array((b) -> b.add(utils.getValueTooltip(utils, anchor.toString())));
+            return array((b) -> b.add(utils.getValueTooltip(utils, anchor.toString()))).mergeable();
         }
     }
 }

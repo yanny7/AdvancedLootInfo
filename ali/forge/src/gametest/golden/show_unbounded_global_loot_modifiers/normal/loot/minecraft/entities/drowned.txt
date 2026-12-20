@@ -63,8 +63,7 @@ owner minecraft:drowned
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Nautilus Shell
+        |       -> Main Hand: Item: Nautilus Shell
       ali:item minecraft:trident x1 {Damage:0}
         | Chance: 8.5%
         |   -> Looting I: 9.5%
@@ -76,8 +75,7 @@ owner minecraft:drowned
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Trident
+        |       -> Main Hand: Item: Trident
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -93,8 +91,7 @@ owner minecraft:drowned
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Fishing Rod
+        |       -> Main Hand: Item: Fishing Rod
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%

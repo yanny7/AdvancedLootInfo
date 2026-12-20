@@ -68,8 +68,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Bow
+        |       -> Main Hand: Item: Bow
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -85,8 +84,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Leather Cap
+        |       -> Head: Item: Leather Cap
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -102,8 +100,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Leather Tunic
+        |       -> Chest: Item: Leather Tunic
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -119,8 +116,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Leather Pants
+        |       -> Legs: Item: Leather Pants
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -136,8 +132,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Leather Boots
+        |       -> Feet: Item: Leather Boots
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -153,8 +148,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Golden Helmet
+        |       -> Head: Item: Golden Helmet
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -170,8 +164,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Golden Chestplate
+        |       -> Chest: Item: Golden Chestplate
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -187,8 +180,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Golden Leggings
+        |       -> Legs: Item: Golden Leggings
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -204,8 +196,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Golden Boots
+        |       -> Feet: Item: Golden Boots
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -221,8 +212,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Chainmail Helmet
+        |       -> Head: Item: Chainmail Helmet
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -238,8 +228,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Chainmail Chestplate
+        |       -> Chest: Item: Chainmail Chestplate
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -255,8 +244,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Chainmail Leggings
+        |       -> Legs: Item: Chainmail Leggings
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -272,8 +260,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Chainmail Boots
+        |       -> Feet: Item: Chainmail Boots
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -289,8 +276,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Iron Helmet
+        |       -> Head: Item: Iron Helmet
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -306,8 +292,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Iron Chestplate
+        |       -> Chest: Item: Iron Chestplate
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -323,8 +308,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Iron Leggings
+        |       -> Legs: Item: Iron Leggings
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -340,8 +324,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Iron Boots
+        |       -> Feet: Item: Iron Boots
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -357,8 +340,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Diamond Helmet
+        |       -> Head: Item: Diamond Helmet
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -374,8 +356,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Diamond Chestplate
+        |       -> Chest: Item: Diamond Chestplate
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -391,8 +372,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Diamond Leggings
+        |       -> Legs: Item: Diamond Leggings
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%
@@ -408,8 +388,7 @@ owner minecraft:stray
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Diamond Boots
+        |       -> Feet: Item: Diamond Boots
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 0% to 100%

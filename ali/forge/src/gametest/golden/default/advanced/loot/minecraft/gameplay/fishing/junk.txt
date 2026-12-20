@@ -8,14 +8,11 @@ ali:loot_table
       |   -> 15.45%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 17%
       | Count: 1
     ali:item minecraft:leather_boots x1 {Damage:0}
@@ -23,14 +20,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
       | ----- Modifiers -----
@@ -42,14 +36,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
     ali:item minecraft:bone x1
@@ -57,14 +48,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
     ali:item minecraft:potion x1 {Potion:"minecraft:water"}
@@ -72,14 +60,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
       | ----- Modifiers -----
@@ -90,14 +75,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
     ali:item minecraft:tripwire_hook x1
@@ -105,14 +87,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
     ali:item minecraft:rotten_flesh x1
@@ -120,14 +99,11 @@ ali:loot_table
       |   -> 9.09%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 10%
       | Count: 1
     ali:item minecraft:bamboo x1
@@ -136,27 +112,21 @@ ali:loot_table
       | ----- Predicates -----
       | Any Of:
       |   -> Location Check:
-      |     -> Location:
-      |       -> Biome: Jungle
+      |     -> Location: Biome: Jungle
       |   -> Location Check:
-      |     -> Location:
-      |       -> Biome: Sparse Jungle
+      |     -> Location: Biome: Sparse Jungle
       |   -> Location Check:
-      |     -> Location:
-      |       -> Biome: Bamboo Jungle
+      |     -> Location: Biome: Bamboo Jungle
     ali:item minecraft:string x1
       | Chance:
       |   -> 4.55%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 5%
       | Count: 1
     ali:item minecraft:stick x1
@@ -164,14 +134,11 @@ ali:loot_table
       |   -> 4.55%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 5%
       | Count: 1
     ali:item minecraft:fishing_rod x1 {Damage:0}
@@ -179,14 +146,11 @@ ali:loot_table
       |   -> 1.82%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 2%
       | Count: 1
       | ----- Modifiers -----
@@ -198,28 +162,22 @@ ali:loot_table
       |   -> 0.91%
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 1%
       | Count: 10
       | Average:
       |   -> 0.091
       |     -> Any Of:
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Jungle
+      |         -> Location: Biome: Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Sparse Jungle
+      |         -> Location: Biome: Sparse Jungle
       |       -> Location Check:
-      |         -> Location:
-      |           -> Biome: Bamboo Jungle
+      |         -> Location: Biome: Bamboo Jungle
       |   -> otherwise 0.1
       | ----- Modifiers -----
       | Set Count:

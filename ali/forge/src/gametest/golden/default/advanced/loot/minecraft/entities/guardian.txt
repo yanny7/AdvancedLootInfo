@@ -52,8 +52,7 @@ owner minecraft:guardian
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True
     ali:item minecraft:prismarine_crystals x1-4
       | Chance: 40%
       | Count: 1
@@ -106,8 +105,7 @@ owner minecraft:guardian
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Flags:
-            |           -> Is On Fire: True
+            |         -> Entity Flags: Is On Fire: True
           ali:item minecraft:salmon x1
             | Chance: 0.63%
             |   -> Looting LVL: 25% × (2.5% + LVL × 1%)
@@ -126,8 +124,7 @@ owner minecraft:guardian
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Flags:
-            |           -> Is On Fire: True
+            |         -> Entity Flags: Is On Fire: True
           ali:item minecraft:pufferfish x1
             | Chance: 0.33%
             |   -> Looting LVL: 13% × (2.5% + LVL × 1%)
@@ -146,8 +143,7 @@ owner minecraft:guardian
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Flags:
-            |           -> Is On Fire: True
+            |         -> Entity Flags: Is On Fire: True
           ali:item minecraft:tropical_fish x1
             | Chance: 0.05%
             |   -> Looting LVL: 2% × (2.5% + LVL × 1%)
@@ -166,5 +162,4 @@ owner minecraft:guardian
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
-            |         -> Entity Flags:
-            |           -> Is On Fire: True
+            |         -> Entity Flags: Is On Fire: True

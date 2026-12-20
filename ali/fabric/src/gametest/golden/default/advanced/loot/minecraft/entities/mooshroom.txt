@@ -46,7 +46,6 @@ owner minecraft:mooshroom
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True
       | Looting Enchant:
       |   -> Value: U[0; 1)

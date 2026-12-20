@@ -40,8 +40,7 @@ ali:loot_table
       | ----- Predicates -----
       | Match Player:
       |   -> Predicate:
-      |     -> Entity Flags:
-      |       -> Is Crouching: True
+      |     -> Entity Flags: Is Crouching: True
   lootjs:add_loot
     | Selects all entries
     lootjs:item_stack minecraft:lapis_lazuli x1

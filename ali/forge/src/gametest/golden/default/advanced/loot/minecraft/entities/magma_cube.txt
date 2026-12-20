@@ -38,8 +38,7 @@ owner minecraft:magma_cube
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Sub Predicate:
-      |       -> Size: ≥ 2
+      |     -> Entity Sub Predicate: Size: ≥ 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: −2 to 1
@@ -52,8 +51,7 @@ owner minecraft:magma_cube
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog
-      |     -> Entity Sub Predicate:
-      |       -> Variant: minecraft:warm
+      |     -> Entity Sub Predicate: Variant: minecraft:warm
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -64,8 +62,7 @@ owner minecraft:magma_cube
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog
-      |     -> Entity Sub Predicate:
-      |       -> Variant: minecraft:cold
+      |     -> Entity Sub Predicate: Variant: minecraft:cold
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -76,8 +73,7 @@ owner minecraft:magma_cube
       | Damage Source Properties:
       |   -> Source Entity:
       |     -> Entity Type: Frog
-      |     -> Entity Sub Predicate:
-      |       -> Variant: minecraft:temperate
+      |     -> Entity Sub Predicate: Variant: minecraft:temperate
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
