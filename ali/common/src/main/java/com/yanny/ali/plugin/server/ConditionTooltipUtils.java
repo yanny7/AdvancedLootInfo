@@ -30,7 +30,10 @@ public class ConditionTooltipUtils {
     @NotNull
     public static TooltipBuilder getBlockStatePropertyTooltip(IServerUtils utils, LootItemBlockStatePropertyCondition cond) {
         return TooltipBuilder.array((b) -> {
-            b.add(utils.getValueTooltip(utils, cond.block).build(Lang.Value.BLOCK));
+            if (cond.properties.properties.isEmpty() || !utils.isCurrentBlock(cond.block)) {
+                b.add(utils.getValueTooltip(utils, cond.block).build(Lang.Value.BLOCK));
+            }
+
             b.add(utils.getValueTooltip(utils, cond.properties).build(Lang.Branch.PROPERTIES));
         }, Lang.Conditions.BLOCK_STATE_PROPERTY);
     }

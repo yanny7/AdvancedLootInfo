@@ -6,47 +6,35 @@ ali:loot_table
     ali:item minecraft:sculk_vein x0-6
       | Count: 0 to 6  [max(0; (max(0; (max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) − 1)]
       |   -> Block State Property:
-      |     -> Block: Sculk Vein
       |     -> Properties: down: true
       |   -> Block State Property:
-      |     -> Block: Sculk Vein
       |     -> Properties: up: true
       |   -> Block State Property:
-      |     -> Block: Sculk Vein
       |     -> Properties: north: true
       |   -> Block State Property:
-      |     -> Block: Sculk Vein
       |     -> Properties: south: true
       |   -> Block State Property:
-      |     -> Block: Sculk Vein
       |     -> Properties: west: true
       |   -> Block State Property:
-      |     -> Block: Sculk Vein
       |     -> Properties: east: true
       | Average:
       |   -> 1
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: down: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: up: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: north: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: south: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: west: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: east: true
       |   -> otherwise 0
       | ----- Predicates -----
@@ -60,42 +48,36 @@ ali:loot_table
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: down: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: up: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: north: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: south: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: west: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Sculk Vein
       |       -> Properties: east: true
       | Set Count:
       |   -> Count: −1

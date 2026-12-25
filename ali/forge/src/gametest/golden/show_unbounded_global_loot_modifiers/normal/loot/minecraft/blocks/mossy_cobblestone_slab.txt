@@ -7,7 +7,6 @@ ali:loot_table
       | Count:
       |   -> 2
       |     -> Block State Property:
-      |       -> Block: Mossy Cobblestone Slab
       |       -> Properties: type: double
       |   -> otherwise 1
       | ----- Modifiers -----
@@ -16,7 +15,6 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Mossy Cobblestone Slab
       |       -> Properties: type: double
       | Explosion Decay
   ali:item minecraft:diamond x1

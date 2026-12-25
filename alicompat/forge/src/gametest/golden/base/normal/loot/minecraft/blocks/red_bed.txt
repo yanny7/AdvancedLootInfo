@@ -8,5 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Red Bed
       |   -> Properties: part: head

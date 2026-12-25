@@ -19,6 +19,8 @@
 - Mobs sharing a loot table each get their own page
 - Count shows the number of rolls and the average instead of a separate Average row
 - Numbers no longer show their most likely value
+- Block state conditions on a block's own loot table no longer repeat the block
+- Added a plugin API call telling whether a block owns the loot table being read
 
 ## [3.0.0]
 

@@ -7,14 +7,12 @@ ali:loot_table
       | Count:
       |   -> 1 to 4 ~3  [(max(0; U[2; 4]) | 1) + U[0; LVL]]
       |     -> Block State Property:
-      |       -> Block: Nether Wart
       |       -> Properties: age: 3
       |     -> Fortune I: 1 to 5 ~3.5
       |     -> Fortune II: 1 to 6 ~4
       |     -> Fortune III: 1 to 7 ~4.5
       |   -> otherwise 2 to 4 ~3  [max(0; U[2; 4])]
       |     -> Block State Property:
-      |       -> Block: Nether Wart
       |       -> Properties: age: 3
       |     -> Fortune I: 2 to 4 ~3.5
       |     -> Fortune II: 2 to 4 ~4
@@ -26,7 +24,6 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Nether Wart
       |       -> Properties: age: 3
       | Apply Bonus:
       |   -> Enchantment: Fortune
@@ -34,6 +31,5 @@ ali:loot_table
       |     -> Bonus Multiplier: 1
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Nether Wart
       |       -> Properties: age: 3
       | Explosion Decay

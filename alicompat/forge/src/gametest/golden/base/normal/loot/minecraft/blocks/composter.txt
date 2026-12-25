@@ -14,5 +14,4 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Composter
       |   -> Properties: level: 8

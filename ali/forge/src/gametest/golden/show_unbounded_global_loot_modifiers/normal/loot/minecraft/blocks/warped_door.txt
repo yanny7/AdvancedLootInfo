@@ -8,7 +8,6 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Warped Door
       |   -> Properties: half: lower
   ali:item minecraft:diamond x1
     | Chance: 1%

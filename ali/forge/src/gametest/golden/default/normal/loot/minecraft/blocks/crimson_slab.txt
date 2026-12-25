@@ -7,7 +7,6 @@ ali:loot_table
       | Count:
       |   -> 2
       |     -> Block State Property:
-      |       -> Block: Crimson Slab
       |       -> Properties: type: double
       |   -> otherwise 1
       | ----- Modifiers -----
@@ -16,6 +15,5 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Crimson Slab
       |       -> Properties: type: double
       | Explosion Decay

@@ -18,7 +18,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 1
         ali:item minecraft:snowball x2
           | Count: 2
@@ -31,7 +30,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 2
         ali:item minecraft:snowball x3
           | Count: 3
@@ -44,7 +42,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 3
         ali:item minecraft:snowball x4
           | Count: 4
@@ -57,7 +54,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 4
         ali:item minecraft:snowball x5
           | Count: 5
@@ -70,7 +66,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 5
         ali:item minecraft:snowball x6
           | Count: 6
@@ -83,7 +78,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 6
         ali:item minecraft:snowball x7
           | Count: 7
@@ -96,7 +90,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 7
         ali:item minecraft:snowball x8
           | Count: 8
@@ -109,7 +102,6 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 8
       ali:alternatives
         | Selects only first successful entry
@@ -119,7 +111,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 1
         ali:item minecraft:snow x2
           | Count: 2
@@ -127,7 +118,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 2
         ali:item minecraft:snow x3
           | Count: 3
@@ -135,7 +125,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 3
         ali:item minecraft:snow x4
           | Count: 4
@@ -143,7 +132,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 4
         ali:item minecraft:snow x5
           | Count: 5
@@ -151,7 +139,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 5
         ali:item minecraft:snow x6
           | Count: 6
@@ -159,7 +146,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 6
         ali:item minecraft:snow x7
           | Count: 7
@@ -167,7 +153,6 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
           |   -> Properties: layers: 7
         ali:item minecraft:snow_block x1
           | Count: 1

@@ -9,7 +9,6 @@ ali:loot_table
         | Count: 2
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Tall Grass
         |   -> Properties: half: lower
         | Location Check:
         |   -> Location:
@@ -24,7 +23,6 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Tall Grass
         |   -> Properties: half: lower
         | Location Check:
         |   -> Location:
@@ -42,7 +40,6 @@ ali:loot_table
         | Count: 2
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Tall Grass
         |   -> Properties: half: upper
         | Location Check:
         |   -> Location:
@@ -57,7 +54,6 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Tall Grass
         |   -> Properties: half: upper
         | Location Check:
         |   -> Location:

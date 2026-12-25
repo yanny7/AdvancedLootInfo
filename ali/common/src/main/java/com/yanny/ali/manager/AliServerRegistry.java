@@ -35,6 +35,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.*;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.functions.LootItemConditionalFunction;
@@ -96,6 +97,8 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     private final Set<ResourceLocation> lootTableReferences = new HashSet<>();
 
     private final LootContext lootContext;
+    @Nullable
+    private Block currentBlock;
 
     public AliServerRegistry(AliCommonRegistry utils, ServerLevel level) {
         super(utils, level);
@@ -119,11 +122,20 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         lootTableMap.put(resourceLocation, lootTable);
     }
 
+    public void setCurrentBlock(@Nullable Block block) {
+        currentBlock = block;
+    }
+
+    public void clearCurrentBlock() {
+        currentBlock = null;
+    }
+
     @Override
     public void clearCaches() {
         super.clearCaches();
         lootTableMap.clear();
         hitMap.clear();
+        clearCurrentBlock();
     }
 
     @NotNull
@@ -545,6 +557,11 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     public LootTable getReferencedLootTable(ResourceLocation resourceLocation) {
         hitMap.compute(resourceLocation, (k, v) -> v == null ? 1 : v + 1);
         return lootTableMap.get(resourceLocation);
+    }
+
+    @Override
+    public boolean isCurrentBlock(Block block) {
+        return block == currentBlock;
     }
 
     @NotNull
