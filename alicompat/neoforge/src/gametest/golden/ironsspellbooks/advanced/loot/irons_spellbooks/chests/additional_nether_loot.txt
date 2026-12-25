@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x1-7
       | Chance: 75%
-      | Count: max(0; U[1; 7])
-      | Average: 3
+      | Count: 1 to 7 ~3  [max(0; U[1; 7])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.75
@@ -118,7 +117,7 @@ ali:loot_table
       |   -> Chance: 0.6
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.8)
+      |   -> Quality: 0.2 to 0.8  [U[0.2; 0.8)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:scroll x1
@@ -129,7 +128,7 @@ ali:loot_table
       |   -> Chance: 0.6
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.8)
+      |   -> Quality: 0.2 to 0.8  [U[0.2; 0.8)]
       |   -> Applicable Spells:
       |     -> School: Fire
       |     -> Force: False

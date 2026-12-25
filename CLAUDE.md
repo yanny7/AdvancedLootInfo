@@ -44,15 +44,7 @@ The mod's architecture, package layout, and plugin model described across this d
 
 ### Porting between branches
 
-Changes travel **one step up the chain at a time** — each branch merges from the one below it (`git merge origin/<lower>`), never by skipping. Which branch sits below which follows the Minecraft version order; read `minecraft_version` in each checkout rather than assuming a fixed list, since branches are added and archived over time.
-
-A merge moves code, not decisions. It is finished when ACI, ALI and AWI compile on the target branch and the user has committed it — **shim work is not part of it**:
-
-- In `gradle.properties`, the generated target-mod block — `compat_mods` and the `<mod>_<loader>_dep` lines — is resolved silently in favour of the target branch (`ours`), with no attempt to reconcile it. `scripts/supported_mods.json`, which lists the mods themselves, is Minecraft-version-agnostic and merges like any other file. Every `_dep` pins a CurseForge file id or maven artifact versions for one specific Minecraft version, so a value merged down from a lower branch is wrong here by construction, and `compat_mods` states what this branch has actually ported. The rest of the file (loader versions, viewer versions, enabled platforms) conflicts like any other code and is resolved on its merits.
-- An ALICompat shim whose source arrives this way is **dormant**: its files are present, its slug is absent from `compat_mods`, and nothing compiles it. That is the correct end state of a merge (see `alicompat/CLAUDE.md`).
-- Activating those shims is a separate pass, run after the merge commit exists. It starts by repinning the target mods (`check_versions.py --update`) and then re-deriving each shim's class list against the jar for *this* Minecraft version — target-mod classes move, get renamed and disappear between versions, so only the shape of a shim ports, never its contents. A shim is activated together with its ALICompat gametest golden files, regenerated on this version (see `alicompat/CLAUDE.md`).
-
-Doing both in one step hides which failure came from the merge and which from a target mod's API change, and leaves no commit to fall back to.
+Changes travel **one step up the chain at a time** — each branch merges from the one directly below it in Minecraft version order, never by skipping. The merge and the activation of the ALICompat shims it brings in dormant are separate passes, each ending at a commit: the `alicompat-port` skill holds the merge, the `alicompat-activate` skill the activation.
 
 ## Project overview
 
@@ -67,28 +59,17 @@ A fourth jar, **ALICompat** (`ALICompat`, group `com.yanny.alicompat`, under `al
 
 ## Module layout
 
-Each mod (`ali/`, `awi/`, `aci/`) follows the same subproject pattern:
-
-- `common` — platform-agnostic mod logic (loader-independent). Depends on `aci:common`.
-- `common-emi`, `common-jei`, `common-rei` — optional integrations for each supported recipe viewer, enabled independently via `gradle.properties` flags (`<viewer>_enabled` + `<platform>_<viewer>_enabled`).
-- `common-lootjs` (ALI only) — optional LootJS compatibility module.
-- `fabric`, `forge`, `neoforge` — per-loader entry points/glue code. Both ALI and AWI ship whichever of these are enabled on the current branch; on this branch that is `fabric` and `neoforge` only.
-
-`alicompat` has `common` + the loader modules too, plus one extra source set per target mod (`<loader>/src/compat/<slug>/`) — see `alicompat/CLAUDE.md`.
+`alicompat` has `common` + the loader modules, plus one extra source set per target mod (`<loader>/src/compat/<slug>/`) — see `alicompat/CLAUDE.md`.
 
 `aci` has only `common` + the loader modules — no viewer or compat subprojects, since it registers nothing with a recipe viewer. Its loader modules carry no mod logic (no platform-service implementation, and no mixins except `aci/forge`'s one workaround for a Forge bug, see `aci/forge/CLAUDE.md`); they exist to shadow `aci:common` into a loadable jar and to ship `aci.accesswidener` (see `aci/CLAUDE.md`). `ali:common`/`awi:common` compile against `aci:common` directly (`configuration: "namedElements"`). The ALI/AWI/ALICompat loader modules take it through architectury's `common` configuration (compile and dev classpath, never `shadowCommon`) plus `runtimeOnly project(path: ":aci:<loader>", configuration: "namedElements")` for the runtime — `aci:common` is deliberately **not** in their `commonProjects` list, so `com.yanny.aci.*` is not duplicated inside their jars.
 
 Every ACI/ALI/AWI module that compiles mixins sets `loom { mixin { useLegacyMixinAp = true; defaultRefmapName = "<mod>[.<module>].refmap.json" } }`. Loom's default (annotation processor off, mixin targets remapped straight into the bytecode) ships no refmaps, and a Forge or NeoForge mod dev environment depending on ALI/AWI cannot apply their mixins without them.
 
-Which optional subprojects get included is controlled entirely by `settings.gradle` reading flags from `gradle.properties` (e.g. `emi_enabled`, `jei_enabled`, `rei_enabled`, `lootjs_enabled`, `fabric_enabled`, `forge_enabled`, `neoforge_enabled`). A loader is enabled only when it is listed in `enabled_platforms` **and** its `<loader>_enabled` is `true` — `enabled_platforms` may keep naming a loader a branch no longer builds, and the python scripts and generated run configurations below follow the same rule. The root `build.gradle` further gates per-project availability with `<platform>_<viewer>_enabled` properties and wires in the correct `commonProjects` dependency list for each loader module.
+Which optional subprojects get included is controlled entirely by `settings.gradle` reading flags from `gradle.properties` (e.g. `emi_enabled`, `jei_enabled`, `rei_enabled`, `lootjs_enabled`, `fabric_enabled`, `forge_enabled`, `neoforge_enabled`). A loader is enabled only when it is listed in `enabled_platforms` **and** its `<loader>_enabled` is `true` — `enabled_platforms` may keep naming a loader a branch no longer builds, and the python scripts and generated run configurations follow the same rule. The root `build.gradle` further gates per-project availability with `<platform>_<viewer>_enabled` properties and wires in the correct `commonProjects` dependency list for each loader module.
 
 ## Platform abstraction pattern
 
-Loader-specific behavior is isolated via a `ServiceLoader`-based expect/actual pattern:
-
-- `common` modules declare a `services` interface (e.g. `com.yanny.ali.platform.services.IPlatformHelper`) and a static accessor (`com.yanny.ali.platform.Services.getPlatform()`).
-- Each `fabric`/`forge`/`neoforge` module provides the concrete implementation and registers it via `META-INF/services`.
-- Never call Fabric-, Forge-, or NeoForge-specific APIs directly from a `common` module — go through the platform service interface instead. The one sanctioned exception is depending on `fabric-loader` in `common` build scripts purely to get `@Environment` annotations/mixin support — do not use other Fabric loader classes from `common`.
+Loader-specific behavior goes through a `ServiceLoader`-based platform service (`Services.getPlatform()`, implemented and registered in `META-INF/services` by each loader module). Never call Fabric-, Forge-, or NeoForge-specific APIs directly from a `common` module — go through the platform service interface instead. The one sanctioned exception is depending on `fabric-loader` in `common` build scripts purely to get `@Environment` annotations/mixin support — do not use other Fabric loader classes from `common`.
 
 See `aci/CLAUDE.md`'s `platform` section for the shared `ICorePlatformHelper` contract, and `ali/fabric/CLAUDE.md`/`ali/neoforge/CLAUDE.md`/`awi/fabric/CLAUDE.md`/`awi/neoforge/CLAUDE.md` for the concrete per-loader implementations (plus the unbuilt `ali/forge/CLAUDE.md`/`awi/forge/CLAUDE.md`).
 
@@ -96,33 +77,13 @@ See `aci/CLAUDE.md`'s `platform` section for the shared `ICorePlatformHelper` co
 
 Both ALI and AWI expose a plugin API (`com.yanny.<mod>.api.IPlugin`, discovered via `Services.getPlatform().getPlugins()`) so other mods can register their own loot/worldgen compatibility without needing a recipe-viewer-specific integration. Classes annotated `@AliEntrypoint` / equivalent are the registered extension points.
 
-Core flow, per mod (see `ali/CLAUDE.md` / `awi/CLAUDE.md` for the concrete instantiation):
-- `manager.PluginManager` (extends `aci`'s `CorePluginManager`) drives three registries built from all discovered `IPlugin`s: `CommonRegistry` (shared/common-side registration), `ClientRegistry` (client-only rendering/widget registration), `ServerRegistry` (server-side data collection built per `ServerLevel`).
-- `plugin/server` — turns domain entries (loot-table entries/functions/conditions/ingredients for ALI; worldgen types for AWI) into `TooltipBuilder`/`TooltipNode` trees (the generic tooltip tree model lives in `aci.tooltip`, documented in full in `aci/CLAUDE.md`).
-- `plugin/client` — client-side widget/rendering utilities.
-- ALI additionally has `plugin/glm` (Global Loot Modifier compatibility) — see `ali/CLAUDE.md`. The reflective accessor toolkit third-party compat shims are written against lives in `alicompat/common`'s `accessor` package — see `alicompat/CLAUDE.md`.
-
 Server-collected data is sent to the client over custom networking (`network` package). **Only the transfer is on demand**: the whole data tree is built eagerly on the server thread at server start by `AbstractServer.readLootTables`/`readWorldgenInfo`, and ALI rebuilds it on datapack/tag reload, and the recipe viewer's `RequestLootDataMessage`/`RequestWorldgenDataMessage` merely starts streaming the already-built, gzipped chunks to that client. Scan cost is therefore server-startup cost — it is never deferred until a viewer asks. See `ali/CLAUDE.md`'s networking section (canonical) and `awi/CLAUDE.md`'s (the same pattern, diffed).
 
 Client and server are assumed to run the same versions of ACI, ALI, AWI and every plugin. The payload is decoded against the client's own registrations — translation keys by their index in a sorted dictionary, node types by id, tooltips by palette id — so a mismatch garbles or breaks the data, and making a mismatched pair partially work is not a goal: no code compensates for one.
 
-Mod compatibility for ALI's built-in loot categories is data-driven: `ali_config.schema.json` documents the datapack-based configuration format (loot categories, ingredients, tags) that ALI's `configuration`/`datagen` packages read and generate — see `ali/CLAUDE.md`. AWI's config surface is much smaller: `AwiConfig` (`configVersion`, `tooltipColors`, `logMoreStatistics`, `showInGameNames`, `showConfigConditionalBlocks`, `showCharts`, `disableTooltipScrolling`, `spawnInfo`, `dimensions`, `dimensionIcons`) in `awi/common`'s `configuration` package, documented by `awi_config.schema.json` — no datapack-driven categories; `dimensions` is its only filter applied on server and client like ALI's hidden categories (see `awi/CLAUDE.md`).
+Mod compatibility for ALI's built-in loot categories is data-driven: `ali_config.schema.json` documents the datapack-based configuration format (loot categories, ingredients, tags) that ALI's `configuration`/`datagen` packages read and generate — see `ali/CLAUDE.md`.
 
 ## Common commands
-
-Build (from repo root, all subprojects):
-```
-./gradlew build
-```
-
-Build/work on a single mod or module:
-```
-./gradlew :ali:common:build
-./gradlew :aci:common:build
-./gradlew :aci:fabric:build
-./gradlew :aci:forge:build
-./gradlew :aci:neoforge:build
-```
 
 Run the game (client) with a given loader/viewer combination — generated per-platform tasks follow the pattern `run<Ali|Awi><Fabric|Forge|NeoForge><Emi|Jei|Rei>Client`:
 ```
@@ -145,11 +106,6 @@ Run all tests (JUnit 5 via `junit-platform-suite`, in `common` modules only — 
 ./gradlew :ali:common:test
 ./gradlew :awi:common:test
 ./gradlew :alicompat:common:test
-```
-
-Run a single test class:
-```
-./gradlew :ali:common:test --tests "com.yanny.ali.test.NodeTest"
 ```
 
 AWI's base-layout scan is guarded by a golden file instead of unit assertions, with two opt-in switches (see `awi/CLAUDE.md`'s test-harness section):
@@ -190,57 +146,13 @@ AWI has the same per-loader GameTest over a vanilla world with seed 0 (see `awi/
 ./gradlew :awi:neoforge:runGametest -Precipe_viewer=none
 ```
 
-The client side has no GameTest. `scripts/client_check.py` (IDE run configuration `Client Check ALL`) runs every enabled ALI/AWI `runClient` combination of loader and recipe viewer serially, joins the `New World` save each `<mod>/<loader>/run/saves` must hold — on NeoForge with `showLoadWarnings` switched off in `run/config/neoforge-client.toml` for the run and restored afterwards, since the screen listing mod loading warnings waits for a click and older NeoForge versions show it without logging anything — and passes a run on `Data registration finished successfully.`; an error logged by `CoreClientRegistry.registerData`, a crash, an early exit, no registration within two minutes of the `Player login received` line or the timeout fails it. It echoes the `[ali]`/`[awi]`/`[aci]` log lines, writes each full log to `build/client_check/`, stops the game JVM found by its `/proc/<pid>/cwd`, and exits with the number of failed runs:
-```
-python3 scripts/client_check.py
-python3 scripts/client_check.py --mod ali --loader forge --viewer jei --timeout 300
-```
-
-Generate data (recipes/loot/lang, per loader) via the IDE run configurations in `.idea/runConfigurations/Minecraft_Data_*.xml`, or the equivalent `run<Platform><Loader>Datagen`-style Gradle tasks wired by the `architectury-loom` plugin. All four mods have datagen; ACI's generates only its own `aci.*` language keys, ALICompat's only the tooltip keys of the compat shims that are built into it. Fabric datagen initialises the `fabric-datagen` entrypoint of every loaded mod, so a broken ACI datagen class breaks ALI's and AWI's datagen runs too.
-
-Fabric datagen exits on its own. Forge/NeoForge datagen writes every file and then never shuts its JVM down: `Caching: total files: …, written: N`, logged by `HashCache.purgeStaleAndWrite()` as the last step of `DataGenerator.run()`, means everything is on disk, so kill the game JVM (by its `/proc/<pid>/cwd`, `<mod>/<loader>/run`) the moment that line appears rather than after a fixed wait. The Gradle task then fails with exit 143, which is expected; judge the run by that line and the diff under `<mod>/<loader>/src/main/generated/`. Datagen of different mods cannot share one Gradle invocation (included-build path clash), so each is its own `./gradlew` call:
-```
-LOG=$(mktemp); DIR=$PWD/ali/neoforge/run
-./gradlew runAliNeoforgeDatagen >"$LOG" 2>&1 & G=$!
-timeout 900 grep -m1 -qE 'Caching: |BUILD (FAILED|SUCCESSFUL)' <(tail -F "$LOG")
-for p in $(pgrep java); do [ "$(readlink /proc/$p/cwd)" = "$DIR" ] && kill $p; done
-wait $G
-```
-The `timeout` only guards against a crash that prints neither line.
+The client side has no GameTest; `scripts/client_check.py` runs every enabled client combination. It and datagen (`run<Mod><Loader>Datagen`, for ACI `:aci:<loader>:runData`) have non-obvious stop conditions — Forge/NeoForge datagen never exits on its own — so load the `dev-runs` skill before running either.
 
 A dev, datagen or gametest run that refuses to start because it "requires version X" of `aci` or `ali` reads stale build output, not a real mismatch: a dependent reads the processed loader metadata (`fabric.mod.json`, `META-INF/mods.toml`, `META-INF/neoforge.mods.toml`) of the module it depends on, so rerun `./gradlew :<mod>:<loader>:processResources --rerun-tasks` for the mod the error names, then start the run again.
 
 Language files other than `en_us.json` belong to the translators: a change adds and edits English text only, and a key missing from another locale shows its English text.
 
-The mods ALICompat supports are listed in `scripts/supported_mods.json` (schema: `scripts/supported_mods.schema.json`): one entry per mod with its repo-wide slug, display name, runtime mod ids and its CurseForge projects as `<slug>-<project id>` — usually one, a second only for mods published as a separate project per loader. Which project serves which loader is not written down: `scripts/check_versions.py` asks CurseForge per Minecraft version, so a branch that adds a loader needs no edit here. A mod that CurseForge does not carry for some Minecraft version, or carries only in older versions than its own repository, additionally lists `maven` sources — a repository, the loaders it builds for and `<group>:<artifact>` names. They are consulted in order, and the first source whose artifacts all share a version naming this Minecraft version — in the version or in the artifact name — gives its newest such version; it is pinned when no CurseForge project has a file for the loader, or when it is newer than the version in the CurseForge file name. Artifacts renamed between Minecraft versions get a source of their own. Each repository has to be declared in the root `build.gradle` `repositories` by hand as well. The file holds no Minecraft-version-specific data at all. It is the source of truth both python scripts below read; `gradle.properties` carries only what this branch resolves from it, in a block generated by `scripts/check_versions.py`. See `alicompat/CLAUDE.md` for how an entry turns into a shim.
-
-Manual testing against the real target mods runs out of a generated modpack rather than a dev run. `scripts/modpack.py` takes the mods that `scripts/supported_mods.json` lists for the chosen loader and `compat_mods` enables on this branch, keeps only the CurseForge project id (the pinned file id is the compile target, not what the pack uses), resolves the newest release-or-beta file for `minecraft_version` plus that loader, pulls in required dependencies recursively, adds the recipe viewer and — on Fabric — Fabric API, pins the loader to the newest version Prism's meta (`meta.prismlauncher.org`) lists for `minecraft_version` rather than the compile-time one in `gradle.properties`, since the newest mod files routinely require a newer loader, and writes a CurseForge-format zip to `build/modpack/` with the locally built ACI/ALI/ALICompat jars in `overrides/mods/`. A mod pinned from maven cannot be a manifest entry: its newest artifacts, plus the compile-scope dependencies their POMs declare from the same repository, recursively, go into `overrides/mods/` too. Prism Launcher imports that zip directly. It needs the mods built (`./gradlew build`) and `CURSEFORGE_API_KEY` in the environment, the same key `scripts/upload.py` uses:
-```
-python3 scripts/modpack.py --loader forge
-python3 scripts/modpack.py --loader fabric --viewer jei
-```
-Mods with no matching file, and mods whose author disabled third-party downloads (Prism asks for those by hand), are listed at the end of the run instead of failing it. IDE run configurations for it, for `scripts/check_versions.py`, `scripts/client_check.py` and `scripts/upload.py` are written on every Gradle refresh — IntelliJ only configures the build then, so the root `build.gradle` writes the files under `idea.sync.active` rather than from a task — and `./gradlew generatePythonRunConfigs` writes the same set on demand. The modpack ones are one `.idea/runConfigurations/Modpack_<Loader>.xml` per enabled loader, plus a compound `Modpack_ALL.xml` that starts them all at once.
-
-`scripts/check_versions.py` resolves the registry against CurseForge, then the entry's maven sources, for `minecraft_version` and each enabled loader, and reports what is outdated, what has become newly available, what no longer has a file, which registry entries are dormant (source set present, slug absent from `compat_mods` — a shim merged down but not ported yet, left untouched, but resolved anyway so the report says which loaders it has a file on here, i.e. which ones are worth porting) and which pinned mods are no longer in the registry. `--update` regenerates the whole block in `gradle.properties` from that resolution — file ids or comma-separated `<group>:<artifact>:<version>` lists, `compat_mods`, the per-mod comments — drops what disappeared, and scaffolds a compiling `IModCompat` skeleton for a registry entry whose shim source set does not exist yet:
-```
-python3 scripts/check_versions.py --loader forge
-python3 scripts/check_versions.py --update
-python3 scripts/check_versions.py --init
-python3 scripts/check_versions.py --scaffold twilightforest
-python3 scripts/check_versions.py --runtime-deps
-```
-Each pinned mod also gets `<slug>_<loader>_runtime_deps`, the required dependencies its file declares (for a maven pin, what its POMs require from the same repository), resolved recursively for the ALICompat gametest; `--runtime-deps` re-resolves only those, for the current pins. `--init` is the from-scratch variant: it ignores `compat_mods` entirely, pins and enables every registry mod that has a file here, and writes the block even when the file has none — for setting a branch up, never on a fresh merge, where it would switch on every dormant shim at once. `--scaffold <mod>` is the same thing narrowed to one registry entry: it creates that mod's missing source sets, pins it, enables it, and leaves every other line of the block untouched — the way a new shim is started. Repinning only swaps the file id or artifact version, so a build belongs after every `--update`. It is also the first step after merging into a branch, where the pinned ids arrived from a lower branch and name files for the wrong Minecraft version.
-
-Every run then diffs each built shim against the jar it is measured against — the one it is pinned to, or, under `--update`, the one it has just been repinned to — and prints one line per shim and loader plus a report in `build/compat_scan.txt`. `--no-scan` skips it. Findings come in four kinds; `+` and `~` are judgement calls, `-` and `!` are always defects:
-
-| | |
-|---|---|
-| `+` | the jar has a class that reaches an ALI hook and the shim does not register it |
-| `-` | the shim registers a class the jar no longer has — it will not compile |
-| `!` | the shim registers a class that no longer inherits the hook's base type — it compiles and silently renders nothing |
-| `~` | the shim registers a class whose instance fields differ between the pinned file and the newest one — it compiles, and any field the tooltip should show is silently missing |
-
-A `~` exists only while a newer file than the pin is out: it compares those two jars, so it is reported identically by a plain run and by the `--update` that repins, and disappears once the pin is the newest file — act on it in that run. A field that is internal state rather than loot data needs nothing, and there is no ignore list for it, since the finding clears itself. Every `+` is either work to do or noise to record in that shim's `scan_ignore.json` (see `alicompat/CLAUDE.md`); a scan whose `+` findings are all either registered or ignored prints `[OK]`. A custom ingredient counts as registered when the shim gives it (or a supertype) a value tooltip — that is how ALI renders an unwrapped NeoForge/Fabric ingredient — and a value registration is only ever diffed for `~`: it may name a loader's or another library's class, so a `-` or `!` for it would mean nothing. A maven pin is measured against all of its artifacts together. Jars come from the gradle cache when the pinned file is already there and are downloaded into `build/compat_jars/` otherwise, so a re-run of an unchanged branch touches no network. The hierarchy is walked against `scripts/base_types.json`, the Minecraft jar from `.gradle/loom-cache`, every other pinned target jar and the libraries those jars bundle under `META-INF/jars/` — a shim's supertype chain routinely leaves its own jar — with Fabric's intermediary class names translated through loom's `mappings.tiny`. A bundled library never counts as the bundling mod's own classes, so it yields no `+` of its own, but a registered class that lives in one is located, parents resolved and its fields diffed for `-`, `!` and `~` like any other, the jar's own copy of a class taking precedence. A hook whose base type is absent on this Minecraft version, or whose loader half is not on the classpath, is reported as unchecked rather than guessed at.
+The mods ALICompat supports are listed in `scripts/supported_mods.json`; `scripts/check_versions.py` pins them into a generated block in `gradle.properties` and scans each shim against its jar, and `scripts/modpack.py` builds test modpacks from them. Load the `compat-tools` skill before running or changing any of these.
 
 ## Code style
 
@@ -263,9 +175,7 @@ An entry is one short line saying what changed for the player or the plugin auth
 
 `gradle.properties` follows from that. Bump the mod's version property only when the version currently in it has been published — i.e. when you are opening a new `## []` section. While an unreleased `## []` section already exists, the property already points at the coming release and stays untouched no matter how many further changes land. Size the bump to the change: a feature or other significant change raises the minor (`1.0.1` → `1.1.0`), a plain fix raises the patch.
 
-A version number belongs to the mod, not to the branch: once it is published from any branch, it is taken on all of them. Numbering a `## []` section happens only at release, when the user asks for it, for all four mods on the lowest active branch — ALICompat included, although that branch does not publish it — and reaches the others by merging up, so that one release carries one version of a mod on every branch. Only then is the number checked against the highest version of that mod released on **any** active branch (the topmost `## [X.Y.Z]` in its `CHANGELOG.md` there) — a hotfix released from another branch alone moves it. If that version is equal to or above the one in the property, the section gets the next number above it and the property is raised to match. Outside a release, a version that another branch has overtaken is left as it is.
-
-Numbering a release on `master` also checks that its `minecraft_version` is offered in the `Minecraft version` dropdowns of `.github/ISSUE_TEMPLATE/bug_report.yml` and `feature_request.yml` (newest first), and adds it on the lowest active branch if not, from where it merges up with the version numbers — `master` is the only branch whose Minecraft version can be released before it is listed.
+A version number belongs to the mod, not to the branch: once it is published from any branch, it is taken on all of them, and outside a release a version that another branch has overtaken is left as it is. Numbering a `## []` section happens only at release, when the user asks for it — follow the `release` skill.
 
 ### ACI is published API
 
@@ -292,19 +202,4 @@ The user-facing documentation is the project's GitHub wiki — a separate reposi
 
 ## Publishing
 
-`scripts/upload.py` pushes built jars to Modrinth and CurseForge; it reads mod metadata from `gradle.properties`. Treat running it as a release action, not something to invoke incidentally. ACI is published as its own project and must go out **before** ALI/AWI, which declare it as a required dependency.
-
-Files are uploaded as beta. `scripts/promote.py` switches the already published beta files of a mod version to release on both sites once the version has been out for at least 3 days without a serious bug — a major rework for at least one weekend. One run covers the files of every Minecraft version and all four mods, ACI first, with versions taken from `gradle.properties` unless `--version` names one for a single mod. It lists the files and changes nothing until `yes` is typed; like `upload.py`, it is a release action. It reads the same environment variables as `upload.py`:
-```
-python3 scripts/promote.py --dry-run
-python3 scripts/promote.py --mod-id aci --target curseforge --minecraft-version 26.4
-python3 scripts/promote.py --mod-id ali --version 3.0.0
-```
-
-Before a release, list what is queued for removal:
-
-```
-grep -rn "forRemoval = true" --include=*.java --exclude-dir=build .
-```
-
-On a MINOR or MAJOR bump of the mod that owns them, delete everything that prints whose `since` is an older minor than the one being released. On a PATCH release just read it, and check nothing in the repo calls those members: `./gradlew build 2>&1 | grep -i "deprecated and marked for removal"`, ignoring the hits from vanilla/loader classes.
+`scripts/upload.py` and `scripts/promote.py` publish to Modrinth and CurseForge: they are release actions, never run unless the user asks for that release. The procedure, including clearing `forRemoval` deprecations before a release, is in the `release` skill.

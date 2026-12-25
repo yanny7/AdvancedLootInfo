@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x1-7
-      | Count: max(0; U[1; 7])
-      | Average: 4
+      | Count: 1 to 7 ~4  [max(0; U[1; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7
@@ -114,7 +113,7 @@ ali:loot_table
       |   -> Chance: 0.7
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.3; 1)
+      |   -> Quality: 0.3 to 1  [U[0.3; 1)]
       |   -> Applicable Spells:
       |     -> Force: False
   ali:loot_pool
@@ -131,32 +130,28 @@ ali:loot_table
           ali:item irons_spellbooks:uncommon_ink x1
             | Chance: 24.4%
             | Chance per roll: 17.07%
-            | Count: 1
-            | Average: 0.34
+            | Count: 1 (1-3x) ~0.34
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.35
           ali:item irons_spellbooks:common_ink x1
             | Chance: 16.78%
             | Chance per roll: 10.24%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (1-3x) ~0.2
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.35
           ali:item irons_spellbooks:rare_ink x1
             | Chance: 9.28%
             | Chance per roll: 5.12%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (1-3x) ~0.1
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.35
           ali:item irons_spellbooks:epic_ink x1
             | Chance: 4.88%
             | Chance per roll: 2.56%
-            | Count: 1
-            | Average: 0.051
+            | Count: 1 (1-3x) ~0.051
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.35
@@ -175,8 +170,7 @@ ali:loot_table
     ali:item irons_spellbooks:ancient_knowledge_fragment x1
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: 1
-      | Average: 0.75
+      | Count: 1 (3x) ~0.75
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.25

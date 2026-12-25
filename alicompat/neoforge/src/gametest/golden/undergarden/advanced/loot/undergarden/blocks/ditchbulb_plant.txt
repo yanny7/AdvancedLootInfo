@@ -4,21 +4,13 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item undergarden:ditchbulb x1-4
-      | Count: 1
-      |   -> Fortune LVL: 1 + U[0; LVL]
-      |   -> Fortune I: 1 to 2
-      |   -> Fortune II: 1 to 3
-      |   -> Fortune III: 1 to 4
-      | Average: 1
-      |   -> Fortune LVL: 1 + LVL × 0.5
-      |   -> Fortune I: 1.5
-      |   -> Fortune II: 2
-      |   -> Fortune III: 2.5
+      | Count: 1  [1 + U[0; LVL]]
+      |   -> Fortune I: 1 to 2 ~1.5
+      |   -> Fortune II: 1 to 3 ~2
+      |   -> Fortune III: 1 to 4 ~2.5
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Ditchbulb Plant
-      |   -> Properties:
-      |     -> age: 1
+      |   -> Properties: age: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

@@ -138,10 +138,10 @@ public class ValueTooltipUtils {
 
             TooltipBuilder array = TooltipBuilder.array((c) -> {
                 value.getValues().forEach((p, v) -> c.add(TooltipBuilder.keyValue(p.getName(), v.toString())));
-            });
+            }).mergeable();
 
             b.add(array.build(Lang.Branch.PROPERTIES));
-        });
+        }).mergeable();
     }
 
     @NotNull
@@ -151,10 +151,10 @@ public class ValueTooltipUtils {
 
             TooltipBuilder array = TooltipBuilder.array((c) -> {
                 value.getValues().forEach((p, v) -> c.add(TooltipBuilder.keyValue(p.getName(), v.toString())));
-            });
+            }).mergeable();
 
             b.add(array.build(Lang.Branch.PROPERTIES));
-        });
+        }).mergeable();
     }
 
     @NotNull

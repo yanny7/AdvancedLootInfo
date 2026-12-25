@@ -6,8 +6,7 @@ ali:loot_table
     ali:item twilightforest:knightmetal_sword x1 {Damage:0}
       | Chance: 80.25%
       | Chance per roll: 33.33%
-      | Count: 1
-      | Average: 1.33
+      | Count: 1 (4x) ~1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item twilightforest:knightmetal_pickaxe x1 {Damage:0}
       | Chance: 80.25%
       | Chance per roll: 33.33%
-      | Count: 1
-      | Average: 1.33
+      | Count: 1 (4x) ~1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item twilightforest:knightmetal_axe x1 {Damage:0}
       | Chance: 80.25%
       | Chance per roll: 33.33%
-      | Count: 1
-      | Average: 1.33
+      | Count: 1 (4x) ~1.33
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -36,8 +33,7 @@ ali:loot_table
     ali:item twilightforest:phantom_helmet x1 {Damage:0}
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -45,8 +41,7 @@ ali:loot_table
     ali:item twilightforest:phantom_chestplate x1 {Damage:0}
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20

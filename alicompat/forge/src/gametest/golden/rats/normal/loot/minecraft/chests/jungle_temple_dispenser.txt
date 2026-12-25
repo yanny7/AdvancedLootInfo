@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:arrow x2-7
-      | Count: 2 to 7
-      | Average: 6.75
+      | Count: 2 to 7 (1-2x) ~6.75
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

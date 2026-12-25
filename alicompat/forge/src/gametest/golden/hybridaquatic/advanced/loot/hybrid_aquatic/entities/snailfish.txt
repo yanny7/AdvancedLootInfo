@@ -7,26 +7,26 @@ owner hybrid_aquatic:snailfish
     |     -> + Lukewarm Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 10
+    |       -> Weight: 5
     |       -> Group size: 1 to 3
     |       -> Spawn cost: charge 0.1, budget 0.5
     |     -> + Cold Trench
     |     -> + Lukewarm Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 5
+    |       -> Weight: 10
     |       -> Group size: 1 to 3
     |       -> Spawn cost: charge 0.1, budget 0.5
     |     -> + Frozen Trench
     |     -> + Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 10
+    |       -> Weight: 5
     |       -> Group size: 1 to 3
     |       -> Spawn cost: charge 0.1, budget 0.7
     |     -> + Frozen Trench
     |     -> + Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 5
+    |       -> Weight: 10
     |       -> Group size: 1 to 3
     |       -> Spawn cost: charge 0.1, budget 0.7
   ali:loot_pool
@@ -36,7 +36,7 @@ owner hybrid_aquatic:snailfish
       | Count: 1
       | ----- Modifiers -----
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
       | Set Count:
       |   -> Count: 1
       |   -> Add: False

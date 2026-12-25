@@ -23,5 +23,4 @@ owner minecraft:panda
     |   -> Target: Killer
     |   -> Predicate:
     |     -> Entity Equipment:
-    |       -> Main Hand:
-    |         -> Tag: Knives
+    |       -> Main Hand: Tag: Knives

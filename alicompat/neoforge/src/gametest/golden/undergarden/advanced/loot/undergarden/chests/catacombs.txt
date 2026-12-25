@@ -6,8 +6,7 @@ ali:loot_table
     ali:item undergarden:cloggrum_nugget x1-8
       | Chance: 61.55%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.94
+      | Count: 1 to 8 (2-5x) ~3.94  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item undergarden:froststeel_nugget x1-8
       | Chance: 61.55%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.94
+      | Count: 1 to 8 (2-5x) ~3.94  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item undergarden:slop_bowl x1-8
       | Chance: 61.55%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.94
+      | Count: 1 to 8 (2-5x) ~3.94  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item undergarden:utheric_shard x1-4
       | Chance: 36.63%
       | Chance per roll: 12.5%
-      | Count: max(0; U[1; 4])
-      | Average: 1.09
+      | Count: 1 to 4 (2-5x) ~1.09  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item undergarden:regalium_crystal x1-4
       | Chance: 36.63%
       | Chance per roll: 12.5%
-      | Count: max(0; U[1; 4])
-      | Average: 1.09
+      | Count: 1 to 4 (2-5x) ~1.09  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -60,7 +55,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
       | Set Damage:
-      |   -> Damage: U[60%; 90%)
+      |   -> Damage: 60% to 90%  [U[60%; 90%)]
       |   -> Add: False
     ali:item undergarden:cloggrum_axe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 23.81%
@@ -71,7 +66,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
       | Set Damage:
-      |   -> Damage: U[60%; 90%)
+      |   -> Damage: 60% to 90%  [U[60%; 90%)]
       |   -> Add: False
     ali:item undergarden:cloggrum_sword x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 23.81%
@@ -82,7 +77,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:treasure
       | Set Damage:
-      |   -> Damage: U[20%; 50%)
+      |   -> Damage: 20% to 50%  [U[20%; 50%)]
       |   -> Add: False
     ali:item undergarden:cloggrum_axe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 23.81%
@@ -93,7 +88,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:treasure
       | Set Damage:
-      |   -> Damage: U[20%; 50%)
+      |   -> Damage: 20% to 50%  [U[20%; 50%)]
       |   -> Add: False
     ali:empty
       | Drops nothing

@@ -64,8 +64,7 @@ public class SlotSourceTooltipTest {
     public void testFilteredTooltip() {
         assertTooltip(SlotSourceTooltipUtils.getFilteredTooltip(UTILS, new FilteredSlotSource(new EmptySlotSource(), ItemPredicate.Builder.item().withCount(MinMaxBounds.Ints.atLeast(3)).build())).build(), List.of(
                 "Filtered:",
-                "  -> Filter:",
-                "    -> Count: ≥ 3",
+                "  -> Filter: Count: ≥ 3",
                 "  -> Slot Source:",
                 "    -> Empty Slot"
         ));

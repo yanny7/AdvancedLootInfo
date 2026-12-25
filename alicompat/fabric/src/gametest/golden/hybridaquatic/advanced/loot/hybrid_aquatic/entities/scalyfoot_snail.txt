@@ -9,7 +9,7 @@ owner hybrid_aquatic:scalyfoot_snail
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Value: U[0; 2)
+      |   -> Value: 0 to 2  [U[0; 2)]
       | Set Count:
       |   -> Count: 1
       |   -> Add: False

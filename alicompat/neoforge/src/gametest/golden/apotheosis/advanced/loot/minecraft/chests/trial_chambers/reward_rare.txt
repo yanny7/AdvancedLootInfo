@@ -10,14 +10,14 @@ ali:loot_table
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
-        |   -> Damage: U[50%; 100%)
+        |   -> Damage: 50% to 100%  [U[50%; 100%)]
         |   -> Add: False
       ali:item minecraft:shield x1
         | Chance: 4.57%
         | Count: 1
         | ----- Modifiers -----
         | Set Damage:
-        |   -> Damage: U[50%; 100%)
+        |   -> Damage: 50% to 100%  [U[50%; 100%)]
         |   -> Add: False
         | Affix Conversion:
         |   -> Probability: 0.35
@@ -143,16 +143,14 @@ ali:loot_table
         |   -> Probability: 0.35
     ali:item minecraft:emerald x2-4
       | Chance: 13.04%
-      | Count: max(0; U[2; 4])
-      | Average: 0.39
+      | Count: 2 to 4 ~0.39  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:golden_carrot x1-2
       | Chance: 8.7%
-      | Count: max(0; U[1; 2])
-      | Average: 0.13
+      | Count: 1 to 2 ~0.13  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

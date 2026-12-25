@@ -15,8 +15,7 @@ ali:loot_table
       ali:alternatives
         | Selects only first successful entry
         ali:item rats:plastic_waste x1
-          | Chance: 10%
-          |   -> Fortune LVL: [10%; 14.29%; 25%; 100%][min(LVL; 3)]
+          | Chance: 10%  [[10%; 14.29%; 25%; 100%][min(LVL; 3)]]
           |   -> Fortune I: 14.29%
           |   -> Fortune II: 25%
           |   -> Fortune III: 100%
@@ -25,8 +24,7 @@ ali:loot_table
           | Survives Explosion
           | Table Bonus:
           |   -> Enchantment: Fortune
-          |   -> Values: 10%
-          |     -> Fortune LVL: [10%; 14.29%; 25%; 100%][min(LVL; 3)]
+          |   -> Values: 10%  [[10%; 14.29%; 25%; 100%][min(LVL; 3)]]
           |     -> Fortune I: 14.29%
           |     -> Fortune II: 25%
           |     -> Fortune III: 100%
@@ -35,8 +33,7 @@ ali:loot_table
           |   -> Count: 1
           |   -> Add: False
         ali:item rats:garbage_pile x1
-          | Chance: 90%
-          |   -> Fortune LVL: 100% − [10%; 14.29%; 25%; 100%][min(LVL; 3)]
+          | Chance: 90%  [100% − [10%; 14.29%; 25%; 100%][min(LVL; 3)]]
           |   -> Fortune I: 85.71%
           |   -> Fortune II: 75%
           |   -> Fortune III: 0%

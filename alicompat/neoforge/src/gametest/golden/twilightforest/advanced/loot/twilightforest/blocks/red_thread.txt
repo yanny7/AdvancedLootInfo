@@ -4,62 +4,38 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:red_thread x0-6
-      | Count: max(0; (max(0; (max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) − 1)
+      | Count: 0 to 6  [max(0; (max(0; (max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) − 1)]
       |   -> Block State Property:
-      |     -> Block: Red Thread
-      |     -> Properties:
-      |       -> east: true
+      |     -> Properties: east: true
       |   -> Block State Property:
-      |     -> Block: Red Thread
-      |     -> Properties:
-      |       -> west: true
+      |     -> Properties: west: true
       |   -> Block State Property:
-      |     -> Block: Red Thread
-      |     -> Properties:
-      |       -> north: true
+      |     -> Properties: north: true
       |   -> Block State Property:
-      |     -> Block: Red Thread
-      |     -> Properties:
-      |       -> south: true
+      |     -> Properties: south: true
       |   -> Block State Property:
-      |     -> Block: Red Thread
-      |     -> Properties:
-      |       -> up: true
+      |     -> Properties: up: true
       |   -> Block State Property:
-      |     -> Block: Red Thread
-      |     -> Properties:
-      |       -> down: true
+      |     -> Properties: down: true
       | Average:
       |   -> 1
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> east: true
+      |       -> Properties: east: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> west: true
+      |       -> Properties: west: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> north: true
+      |       -> Properties: north: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> south: true
+      |       -> Properties: south: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> up: true
+      |       -> Properties: up: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> down: true
+      |       -> Properties: down: true
       |   -> otherwise 0
       | ----- Modifiers -----
       | Set Count:
@@ -67,49 +43,37 @@ ali:loot_table
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> east: true
+      |       -> Properties: east: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> west: true
+      |       -> Properties: west: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> north: true
+      |       -> Properties: north: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> south: true
+      |       -> Properties: south: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> up: true
+      |       -> Properties: up: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Red Thread
-      |       -> Properties:
-      |         -> down: true
+      |       -> Properties: down: true
       | Set Count:
       |   -> Count: −1
       |   -> Add: True

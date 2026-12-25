@@ -98,8 +98,7 @@ public class FeatureConfigurationTooltipTest {
                 "    -> Height: 3",
                 "    -> State:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Stone",
+                "        -> State: Block: Stone",
                 "  -> Direction: Up",
                 "  -> Allowed Placement:",
                 "    -> Matching Blocks:",
@@ -114,8 +113,7 @@ public class FeatureConfigurationTooltipTest {
                 "Block Pile:",
                 "  -> State Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Sand"
+                "      -> State: Block: Sand"
         ));
     }
 
@@ -123,8 +121,7 @@ public class FeatureConfigurationTooltipTest {
     public void testBlockStateConfigurationTooltip() {
         assertTooltip(FeatureConfigurationTooltipUtils.getBlockStateConfigurationTooltip(UTILS, new BlockStateConfiguration(Blocks.STONE.defaultBlockState())).build(), List.of(
                 "Block State:",
-                "  -> State:",
-                "    -> Block: Stone"
+                "  -> State: Block: Stone"
         ));
     }
 
@@ -147,10 +144,8 @@ public class FeatureConfigurationTooltipTest {
                 ConstantInt.of(1)
         )).build(), List.of(
                 "Delta Feature:",
-                "  -> Contents:",
-                "    -> Block: Magma Block",
-                "  -> Rim:",
-                "    -> Block: Obsidian",
+                "  -> Contents: Block: Magma Block",
+                "  -> Rim: Block: Obsidian",
                 "  -> Size: 3",
                 "  -> Rim Size:",
                 "    -> 1"
@@ -171,16 +166,14 @@ public class FeatureConfigurationTooltipTest {
                 "  -> State Provider:",
                 "    -> Fallback:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Sand",
+                "        -> State: Block: Sand",
                 "    -> Rules:",
                 "      -> If True:",
                 "        -> Matching Blocks:",
                 "          -> Block: Air",
                 "      -> Then:",
                 "        -> Simple:",
-                "          -> State:",
-                "            -> Block: Stone",
+                "          -> State: Block: Stone",
                 "  -> Target:",
                 "    -> Solid:",
                 "  -> Radius: 3",
@@ -264,24 +257,19 @@ public class FeatureConfigurationTooltipTest {
                 "  -> Geode Block Settings:",
                 "    -> Filling Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Air",
+                "        -> State: Block: Air",
                 "    -> Inner Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Block of Amethyst",
+                "        -> State: Block: Block of Amethyst",
                 "    -> Alternate Inner Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Budding Amethyst",
+                "        -> State: Block: Budding Amethyst",
                 "    -> Middle Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Calcite",
+                "        -> State: Block: Calcite",
                 "    -> Outer Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Smooth Basalt",
+                "        -> State: Block: Smooth Basalt",
                 "    -> Inner Placements:",
                 "      -> Block: Amethyst Cluster",
                 "      -> Properties:",
@@ -384,8 +372,7 @@ public class FeatureConfigurationTooltipTest {
         assertTooltip(FeatureConfigurationTooltipUtils.getLayeredConfigurationTooltip(UTILS, new LayerConfiguration(3, Blocks.DIRT.defaultBlockState())).build(), List.of(
                 "Layered:",
                 "  -> Height: 3",
-                "  -> State:",
-                "    -> Block: Dirt"
+                "  -> State: Block: Dirt"
         ));
     }
 
@@ -441,8 +428,7 @@ public class FeatureConfigurationTooltipTest {
                 "Nether Forest Vegetation:",
                 "  -> State Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Crimson Roots",
+                "      -> State: Block: Crimson Roots",
                 "  -> Spread Width: 2",
                 "  -> Spread Height: 3"
         ));
@@ -566,12 +552,10 @@ public class FeatureConfigurationTooltipTest {
         assertTooltip(FeatureConfigurationTooltipUtils.getReplaceableBlockConfigurationTooltip(UTILS, new ReplaceBlockConfiguration(Blocks.STONE.defaultBlockState(), Blocks.DIRT.defaultBlockState())).build(), List.of(
                 "Replaceable Block:",
                 "  -> Target States:",
-                "    -> State:",
-                "      -> Block: Dirt",
+                "    -> State: Block: Dirt",
                 "    -> Target:",
                 "      -> Block State Match:",
-                "        -> State:",
-                "          -> Block: Stone"
+                "        -> State: Block: Stone"
         ));
     }
 
@@ -583,10 +567,8 @@ public class FeatureConfigurationTooltipTest {
                 ConstantInt.of(3)
         )).build(), List.of(
                 "Replaceable Sphere:",
-                "  -> Target State:",
-                "    -> Block: Stone",
-                "  -> Replace State:",
-                "    -> Block: Dirt",
+                "  -> Target State: Block: Stone",
+                "  -> Replace State: Block: Dirt",
                 "  -> Radius: 3"
         ));
     }
@@ -622,16 +604,14 @@ public class FeatureConfigurationTooltipTest {
                 "  -> Root Replaceable: minecraft:wool",
                 "  -> Root State Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Dirt",
+                "      -> State: Block: Dirt",
                 "  -> Root Placement Attempts: 20",
                 "  -> Root Column Max Height: 32",
                 "  -> Hanging Root Radius: 2",
                 "  -> Hanging Root Vertical Span: 4",
                 "  -> Hanging Root State Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Dirt",
+                "      -> State: Block: Dirt",
                 "  -> Hanging Root Placement Attempts: 20",
                 "  -> Allowed Vertical Water For Tree: 2",
                 "  -> Allowed Tree Position:",
@@ -663,8 +643,7 @@ public class FeatureConfigurationTooltipTest {
                 "  -> Schedule Tick: False",
                 "  -> To Place:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Stone"
+                "      -> State: Block: Stone"
         ));
     }
 
@@ -714,8 +693,7 @@ public class FeatureConfigurationTooltipTest {
                 "Spring:",
                 "  -> State:",
                 "    -> Fluid: minecraft:water",
-                "    -> Properties:",
-                "      -> falling: true",
+                "    -> Properties: falling: true",
                 "  -> Requires Block Below: True",
                 "  -> Rock Count: 4",
                 "  -> Hole Count: 1",
@@ -731,8 +709,7 @@ public class FeatureConfigurationTooltipTest {
                 "Spring:",
                 "  -> State:",
                 "    -> Fluid: minecraft:water",
-                "    -> Properties:",
-                "      -> falling: true",
+                "    -> Properties: falling: true",
                 "  -> Requires Block Below: True",
                 "  -> Rock Count: 4",
                 "  -> Hole Count: 1",
@@ -756,12 +733,10 @@ public class FeatureConfigurationTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Oak Log",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Dirt Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Dirt",
+                "      -> State: Block: Dirt",
                 "  -> Trunk Placer:",
                 "    -> Straight Trunk:",
                 "      -> Base Height: 5",
@@ -814,12 +789,10 @@ public class FeatureConfigurationTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Oak Log",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Dirt Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Dirt",
+                "      -> State: Block: Dirt",
                 "  -> Trunk Placer:",
                 "    -> Straight Trunk:",
                 "      -> Base Height: 5",
@@ -847,8 +820,7 @@ public class FeatureConfigurationTooltipTest {
                 "        -> Simple:",
                 "          -> State:",
                 "            -> Block: Mangrove Roots",
-                "            -> Properties:",
-                "              -> waterlogged: false",
+                "            -> Properties: waterlogged: false",
                 "      -> Mangrove Root Placement:",
                 "        -> Can Grow Through: Mud",
                 "        -> Muddy Roots In: Mud",
@@ -856,8 +828,7 @@ public class FeatureConfigurationTooltipTest {
                 "          -> Simple:",
                 "            -> State:",
                 "              -> Block: Muddy Mangrove Roots",
-                "              -> Properties:",
-                "                -> axis: y",
+                "              -> Properties: axis: y",
                 "        -> Max Root Width: 8",
                 "        -> Max Root Length: 15",
                 "        -> Random Skew Chance: 0.5",
@@ -913,8 +884,7 @@ public class FeatureConfigurationTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Podzol",
-                "        -> Properties:",
-                "          -> snowy: false",
+                "        -> Properties: snowy: false",
                 "  -> Vegetation Feature:",
                 "    -> Feature:",
                 "      -> Feature: minecraft:no_op",
@@ -944,12 +914,10 @@ public class FeatureConfigurationTooltipTest {
                 "Lake:",
                 "  -> Fluid:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Stone",
+                "      -> State: Block: Stone",
                 "  -> Barrier:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Dirt"
+                "      -> State: Block: Dirt"
         ));
     }
 
@@ -1002,14 +970,10 @@ public class FeatureConfigurationTooltipTest {
                 true
         )).build(), List.of(
                 "Huge Fungus:",
-                "  -> Valid Base State:",
-                "    -> Block: Netherrack",
-                "  -> Stem State:",
-                "    -> Block: Crimson Nylium",
-                "  -> Hat State:",
-                "    -> Block: Shroomlight",
-                "  -> Decor State:",
-                "    -> Block: Warped Wart Block",
+                "  -> Valid Base State: Block: Netherrack",
+                "  -> Stem State: Block: Crimson Nylium",
+                "  -> Hat State: Block: Shroomlight",
+                "  -> Decor State: Block: Warped Wart Block",
                 "  -> Replaceable Blocks:",
                 "    -> Solid:",
                 "  -> Planted: True"
@@ -1027,8 +991,7 @@ public class FeatureConfigurationTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Oak Log",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Log Length:",
                 "    -> 5",
                 "  -> Stump Decorators:",

@@ -5,8 +5,7 @@ owner supplementaries:plunderer
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:spyglass x1
-      | Chance: 0.25%
-      |   -> Looting LVL: [0.25%][LVL] | 0.5% + 0.25% × (LVL − 100%)
+      | Chance: 0.25%  [[0.25%][LVL] | 0.5% + 0.25% × (LVL − 100%)]
       |   -> Looting I: 0.5%
       |   -> Looting II: 0.75%
       |   -> Looting III: 1%
@@ -14,8 +13,7 @@ owner supplementaries:plunderer
       | ----- Predicates -----
       | Killed by player
       | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.0025
-      |     -> Looting LVL: [0.0025][LVL] | 0.005 + 0.0025 × (LVL − 1)
+      |   -> Chance: 0.0025  [[0.0025][LVL] | 0.005 + 0.0025 × (LVL − 1)]
       |     -> Looting I: 0.005
       |     -> Looting II: 0.0075
       |     -> Looting III: 0.01
@@ -29,10 +27,8 @@ owner supplementaries:plunderer
     |   -> Entity Properties:
     |     -> Target: This Entity
     |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: Can't Turn To Ash
+    |       -> Entity Types: Tag: Can't Turn To Ash
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
+    |     -> Entity Flags: Is On Fire: True

@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 80.63%
       | Chance per roll: 50%
-      | Count: max(0; U[1; 4])
-      | Average: 3.75
+      | Count: 1 to 4 (1-5x) ~3.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-3
       | Chance: 54.24%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 3])
-      | Average: 1.5
+      | Count: 1 to 3 (1-5x) ~1.5  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -24,13 +22,11 @@ ali:loot_table
     ali:item minecraft:iron_helmet x1
       | Chance: 31.81%
       | Chance per roll: 12.5%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:emerald x1
       | Chance: 31.81%
       | Chance per roll: 12.5%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
   ali:reference
     | Selects all entries
     | Any Of:
@@ -47,8 +43,7 @@ ali:loot_table
         | Rolls: 0 to 2
         ali:item enderio:redstone_alloy_ingot x1-3
           | Chance: 18.84%
-          | Count: max(0; U[1; 3])
-          | Average: 0.4
+          | Count: 1 to 3 (0-2x) ~0.4  [max(0; U[1; 3])]
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -65,8 +60,7 @@ ali:loot_table
           |   -> Add: False
         ali:item enderio:pulsating_alloy_ingot x1
           | Chance: 15.95%
-          | Count: 1
-          | Average: 0.17
+          | Count: 1 (0-2x) ~0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -83,8 +77,7 @@ ali:loot_table
           |   -> Add: False
         ali:item enderio:iron_gear x1
           | Chance: 13.13%
-          | Count: 1
-          | Average: 0.14
+          | Count: 1 (0-2x) ~0.14
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -101,8 +94,7 @@ ali:loot_table
           |   -> Add: False
         ali:item enderio:conductive_alloy_ingot x1-2
           | Chance: 10.38%
-          | Count: max(0; U[1; 2])
-          | Average: 0.16
+          | Count: 1 to 2 (0-2x) ~0.16  [max(0; U[1; 2])]
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -119,8 +111,7 @@ ali:loot_table
           |   -> Add: False
         ali:item enderio:vibrant_alloy_ingot x1
           | Chance: 10.38%
-          | Count: 1
-          | Average: 0.11
+          | Count: 1 (0-2x) ~0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -137,8 +128,7 @@ ali:loot_table
           |   -> Add: False
         ali:item enderio:energized_gear x1
           | Chance: 6.38%
-          | Count: 1
-          | Average: 0.065
+          | Count: 1 (0-2x) ~0.065
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -155,8 +145,7 @@ ali:loot_table
           |   -> Add: False
         ali:item enderio:vibrant_gear x1
           | Chance: 3.15%
-          | Count: 1
-          | Average: 0.032
+          | Count: 1 (0-2x) ~0.032
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

@@ -26,7 +26,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:rabbit_hide x1
       | Chance: 6.67%
@@ -39,7 +39,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:charcoal x1
       | Chance: 6.67%

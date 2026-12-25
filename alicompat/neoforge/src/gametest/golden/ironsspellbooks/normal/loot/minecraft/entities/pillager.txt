@@ -41,8 +41,7 @@ owner minecraft:pillager
       |   -> Target: This Entity
       |   -> Predicate:
       |     -> Entity Equipment:
-      |       -> Main Hand:
-      |         -> Item: Crossbow
+      |       -> Main Hand: Item: Crossbow
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Only Compatible: True

@@ -7,8 +7,6 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Droopvine
-      |   -> Properties:
-      |     -> glowy: true
+      |   -> Properties: glowy: true
       | ----- Modifiers -----
       | Explosion Decay

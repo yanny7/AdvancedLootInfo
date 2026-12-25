@@ -32,10 +32,8 @@ public class HeightProviderTooltipTest {
     public void testUniformHeightTooltip() {
         assertTooltip(HeightProviderTooltipUtils.getUniformHeightTooltip(UTILS, UniformHeight.of(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10))).build(), List.of(
                 "Uniform:",
-                "  -> Min:",
-                "    -> Absolute Y: 0",
-                "  -> Max:",
-                "    -> Absolute Y: 10"
+                "  -> Min: Absolute Y: 0",
+                "  -> Max: Absolute Y: 10"
         ));
     }
 
@@ -43,10 +41,8 @@ public class HeightProviderTooltipTest {
     public void testBiasedToBottomHeightTooltip() {
         assertTooltip(HeightProviderTooltipUtils.getBiasedToBottomHeightTooltip(UTILS, BiasedToBottomHeight.of(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10), 3)).build(), List.of(
                 "Biased To Bottom:",
-                "  -> Min:",
-                "    -> Absolute Y: 0",
-                "  -> Max:",
-                "    -> Absolute Y: 10",
+                "  -> Min: Absolute Y: 0",
+                "  -> Max: Absolute Y: 10",
                 "  -> Inner: 3"
         ));
     }
@@ -55,10 +51,8 @@ public class HeightProviderTooltipTest {
     public void testVeryBiasedToBottomHeightTooltip() {
         assertTooltip(HeightProviderTooltipUtils.getVeryBiasedToBottomHeightTooltip(UTILS, VeryBiasedToBottomHeight.of(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10), 3)).build(), List.of(
                 "Very Biased To Bottom:",
-                "  -> Min:",
-                "    -> Absolute Y: 0",
-                "  -> Max:",
-                "    -> Absolute Y: 10",
+                "  -> Min: Absolute Y: 0",
+                "  -> Max: Absolute Y: 10",
                 "  -> Inner: 3"
         ));
     }
@@ -67,18 +61,14 @@ public class HeightProviderTooltipTest {
     public void testTrapezoidHeightTooltip() {
         assertTooltip(HeightProviderTooltipUtils.getTrapezoidHeightTooltip(UTILS, TrapezoidHeight.of(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10))).build(), List.of(
                 "Trapezoid:",
-                "  -> Min:",
-                "    -> Absolute Y: 0",
-                "  -> Max:",
-                "    -> Absolute Y: 10",
+                "  -> Min: Absolute Y: 0",
+                "  -> Max: Absolute Y: 10",
                 "  -> Plateau: 0"
         ));
         assertTooltip(HeightProviderTooltipUtils.getTrapezoidHeightTooltip(UTILS, TrapezoidHeight.of(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10), 5)).build(), List.of(
                 "Trapezoid:",
-                "  -> Min:",
-                "    -> Absolute Y: 0",
-                "  -> Max:",
-                "    -> Absolute Y: 10",
+                "  -> Min: Absolute Y: 0",
+                "  -> Max: Absolute Y: 10",
                 "  -> Plateau: 5"
         ));
     }

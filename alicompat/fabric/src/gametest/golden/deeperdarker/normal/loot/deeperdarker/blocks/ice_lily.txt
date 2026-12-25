@@ -12,6 +12,4 @@ ali:loot_table
       |       -> Value: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Ice Lily
-      |       -> Properties:
-      |         -> has_flower: true
+      |       -> Properties: has_flower: true

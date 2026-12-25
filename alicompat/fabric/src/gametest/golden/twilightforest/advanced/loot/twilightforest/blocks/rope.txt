@@ -4,35 +4,23 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:rope x0-3
-      | Count: max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) − 1)
+      | Count: 0 to 3  [max(0; (max(0; (max(0; (2 | 1) + 1) | 2 | 1) + 1) | max(0; (2 | 1) + 1) | 2 | 1) − 1)]
       |   -> Block State Property:
-      |     -> Block: Rope
-      |     -> Properties:
-      |       -> x: true
+      |     -> Properties: x: true
       |   -> Block State Property:
-      |     -> Block: Rope
-      |     -> Properties:
-      |       -> y: true
+      |     -> Properties: y: true
       |   -> Block State Property:
-      |     -> Block: Rope
-      |     -> Properties:
-      |       -> z: true
+      |     -> Properties: z: true
       | Average:
       |   -> 1
       |     -> Block State Property:
-      |       -> Block: Rope
-      |       -> Properties:
-      |         -> x: true
+      |       -> Properties: x: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Rope
-      |       -> Properties:
-      |         -> y: true
+      |       -> Properties: y: true
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Rope
-      |       -> Properties:
-      |         -> z: true
+      |       -> Properties: z: true
       |   -> otherwise 0
       | ----- Modifiers -----
       | Set Count:
@@ -40,25 +28,19 @@ ali:loot_table
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Rope
-      |       -> Properties:
-      |         -> x: true
+      |       -> Properties: x: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Rope
-      |       -> Properties:
-      |         -> y: true
+      |       -> Properties: y: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Rope
-      |       -> Properties:
-      |         -> z: true
+      |       -> Properties: z: true
       | Set Count:
       |   -> Count: −1
       |   -> Add: True

@@ -7,19 +7,13 @@ ali:loot_table
       | Count:
       |   -> 4
       |     -> Block State Property:
-      |       -> Block: Ominous Pink Candle
-      |       -> Properties:
-      |         -> candles: 4
+      |       -> Properties: candles: 4
       |   -> otherwise 3
       |     -> Block State Property:
-      |       -> Block: Ominous Pink Candle
-      |       -> Properties:
-      |         -> candles: 3
+      |       -> Properties: candles: 3
       |   -> otherwise 2
       |     -> Block State Property:
-      |       -> Block: Ominous Pink Candle
-      |       -> Properties:
-      |         -> candles: 2
+      |       -> Properties: candles: 2
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -27,23 +21,17 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Ominous Pink Candle
-      |       -> Properties:
-      |         -> candles: 2
+      |       -> Properties: candles: 2
       | Set Count:
       |   -> Count: 3
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Ominous Pink Candle
-      |       -> Properties:
-      |         -> candles: 3
+      |       -> Properties: candles: 3
       | Set Count:
       |   -> Count: 4
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Ominous Pink Candle
-      |       -> Properties:
-      |         -> candles: 4
+      |       -> Properties: candles: 4
       | Explosion Decay

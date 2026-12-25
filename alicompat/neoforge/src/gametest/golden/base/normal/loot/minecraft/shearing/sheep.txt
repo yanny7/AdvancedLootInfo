@@ -13,15 +13,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:white_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -34,15 +32,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:orange_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -55,15 +51,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:magenta_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -76,15 +70,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:light_blue_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -97,15 +89,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:yellow_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -118,15 +108,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:lime_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -139,15 +127,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:pink_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -160,15 +146,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:gray_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -181,15 +165,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:light_gray_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -202,15 +184,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:cyan_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -223,15 +203,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:purple_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -244,15 +222,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:blue_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -265,15 +241,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:brown_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -286,15 +260,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:green_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -307,15 +279,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:red_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color
@@ -328,15 +298,13 @@ ali:loot_table
             | Selects random entry
             | Rolls: 1 to 3
             ali:item minecraft:black_wool x1
-              | Count: 1
-              | Average: 2
+              | Count: 1 (1-3x) ~2
               | ----- Predicates -----
               | Entity Properties:
               |   -> Target: This Entity
               |   -> Predicate:
               |     -> Entity Sub Predicate:
-              |       -> Sheep:
-              |         -> Sheared: False
+              |       -> Sheep: Sheared: False
               |     -> Components:
               |       -> Expected Components:
               |         -> minecraft:sheep/color

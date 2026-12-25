@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:suspicious_stew x1
       | Chance: 58.9%
       | Chance per roll: 10.81%
-      | Count: 1
-      | Average: 0.86
+      | Count: 1 (5-11x) ~0.86
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -29,8 +28,7 @@ ali:loot_table
     ali:item minecraft:paper x1-12
       | Chance: 58.9%
       | Chance per roll: 10.81%
-      | Count: max(0; U[1; 12])
-      | Average: 5.62
+      | Count: 1 to 12 (5-11x) ~5.62  [max(0; U[1; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -38,8 +36,7 @@ ali:loot_table
     ali:item minecraft:crimson_fungus x2-12
       | Chance: 53.94%
       | Chance per roll: 9.46%
-      | Count: max(0; U[2; 12])
-      | Average: 5.3
+      | Count: 2 to 12 (5-11x) ~5.3  [max(0; U[2; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 12
@@ -47,8 +44,7 @@ ali:loot_table
     ali:item minecraft:nether_wart_block x1-10
       | Chance: 53.94%
       | Chance per roll: 9.46%
-      | Count: max(0; U[1; 10])
-      | Average: 4.16
+      | Count: 1 to 10 (5-11x) ~4.16  [max(0; U[1; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -56,8 +52,7 @@ ali:loot_table
     ali:item minecraft:shroomlight x5-10
       | Chance: 53.94%
       | Chance per roll: 9.46%
-      | Count: max(0; U[5; 10])
-      | Average: 5.68
+      | Count: 5 to 10 (5-11x) ~5.68  [max(0; U[5; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -65,8 +60,7 @@ ali:loot_table
     ali:item minecraft:ghast_tear x2-5
       | Chance: 48.43%
       | Chance per roll: 8.11%
-      | Count: max(0; U[2; 5])
-      | Average: 2.27
+      | Count: 2 to 5 (5-11x) ~2.27  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -74,8 +68,7 @@ ali:loot_table
     ali:item minecraft:firework_star x1-3 {"minecraft:firework_explosion":{fade_colors:[12201518],has_trail:1b,has_twinkle:1b,shape:"creeper"}}
       | Chance: 35.49%
       | Chance per roll: 5.41%
-      | Count: max(0; U[1; 3])
-      | Average: 0.86
+      | Count: 1 to 3 (5-11x) ~0.86  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -88,8 +81,7 @@ ali:loot_table
     ali:item minecraft:firework_star x1-3 {"minecraft:firework_explosion":{fade_colors:[0],has_trail:1b,has_twinkle:1b,shape:"creeper"}}
       | Chance: 35.49%
       | Chance per roll: 5.41%
-      | Count: max(0; U[1; 3])
-      | Average: 0.86
+      | Count: 1 to 3 (5-11x) ~0.86  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -102,13 +94,11 @@ ali:loot_table
     ali:item minecraft:warped_fungus_on_a_stick x1
       | Chance: 35.49%
       | Chance per roll: 5.41%
-      | Count: 1
-      | Average: 0.43
+      | Count: 1 (5-11x) ~0.43
     ali:item minecraft:gunpowder x10-15
       | Chance: 27.94%
       | Chance per roll: 4.05%
-      | Count: max(0; U[10; 15])
-      | Average: 4.05
+      | Count: 10 to 15 (5-11x) ~4.05  [max(0; U[10; 15])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 15
@@ -116,8 +106,7 @@ ali:loot_table
     ali:item minecraft:iron_helmet x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 27.94%
       | Chance per roll: 4.05%
-      | Count: 1
-      | Average: 0.32
+      | Count: 1 (5-11x) ~0.32
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -126,8 +115,7 @@ ali:loot_table
     ali:item minecraft:iron_chestplate x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 27.94%
       | Chance per roll: 4.05%
-      | Count: 1
-      | Average: 0.32
+      | Count: 1 (5-11x) ~0.32
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -136,8 +124,7 @@ ali:loot_table
     ali:item minecraft:iron_leggings x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 27.94%
       | Chance per roll: 4.05%
-      | Count: 1
-      | Average: 0.32
+      | Count: 1 (5-11x) ~0.32
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -146,8 +133,7 @@ ali:loot_table
     ali:item minecraft:iron_boots x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 27.94%
       | Chance per roll: 4.05%
-      | Count: 1
-      | Average: 0.32
+      | Count: 1 (5-11x) ~0.32
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -156,8 +142,7 @@ ali:loot_table
     ali:item minecraft:red_stained_glass_pane x1-3
       | Chance: 19.56%
       | Chance per roll: 2.7%
-      | Count: max(0; U[1; 3])
-      | Average: 0.43
+      | Count: 1 to 3 (5-11x) ~0.43  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -165,16 +150,14 @@ ali:loot_table
     ali:item minecraft:black_stained_glass_pane x1-3
       | Chance: 19.56%
       | Chance per roll: 2.7%
-      | Count: max(0; U[1; 3])
-      | Average: 0.43
+      | Count: 1 to 3 (5-11x) ~0.43  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
-    | Rolls: 0
-    |   -> luck: max(0; floor(luck))
+    | Rolls: 0  [max(0; floor(luck))]
     |   -> Bad Luck: 0
     |   -> Luck 1: 1
     |   -> Luck 2: 2
@@ -197,14 +180,12 @@ ali:loot_table
       |   -> Luck 3: 98.44%
       |   -> Luck 4: 99.61%
       | Chance per roll: 75%
-      | Count: 1
-      | Average: 0
-      |   -> luck: max(0; floor(luck)) × 0.75
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.75
-      |   -> Luck 2: 1.5
-      |   -> Luck 3: 2.25
-      |   -> Luck 4: 3
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.75
+      |   -> Luck 2: 1 ~1.5
+      |   -> Luck 3: 1 ~2.25
+      |   -> Luck 4: 1 ~3
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -231,8 +212,7 @@ ali:loot_table
       | Chance: 83.33%
     ali:item minecraft:coast_armor_trim_smithing_template x2
       | Chance: 16.67%
-      | Count: 2
-      | Average: 0.33
+      | Count: 2 ~0.33
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
@@ -281,8 +261,7 @@ ali:loot_table
         | Rolls: 3 to 10
         ali:item minecraft:suspicious_stew x1
           | Chance: 54.25%
-          | Count: 1
-          | Average: 0.77
+          | Count: 1 (3-10x) ~0.77
           | ----- Modifiers -----
           | Set Stew Effect:
           |   -> Night Vision
@@ -299,80 +278,70 @@ ali:loot_table
           |     -> Duration: 7 to 10
         ali:item minecraft:paper x1-12
           | Chance: 46.44%
-          | Count: max(0; U[1; 12])
-          | Average: 4.02
+          | Count: 1 to 12 (3-10x) ~4.02  [max(0; U[1; 12])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 12
           |   -> Add: False
         ali:item minecraft:potato x2-6
           | Chance: 42.06%
-          | Count: max(0; U[2; 6])
-          | Average: 2.17
+          | Count: 2 to 6 (3-10x) ~2.17  [max(0; U[2; 6])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2 to 6
           |   -> Add: False
         ali:item minecraft:moss_block x1-4
           | Chance: 42.06%
-          | Count: max(0; U[1; 4])
-          | Average: 1.35
+          | Count: 1 to 4 (3-10x) ~1.35  [max(0; U[1; 4])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 4
           |   -> Add: False
         ali:item minecraft:poisonous_potato x2-6
           | Chance: 42.06%
-          | Count: max(0; U[2; 6])
-          | Average: 2.17
+          | Count: 2 to 6 (3-10x) ~2.17  [max(0; U[2; 6])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2 to 6
           |   -> Add: False
         ali:item minecraft:carrot x4-8
           | Chance: 42.06%
-          | Count: max(0; U[4; 8])
-          | Average: 3.25
+          | Count: 4 to 8 (3-10x) ~3.25  [max(0; U[4; 8])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 4 to 8
           |   -> Add: False
         ali:item minecraft:wheat x8-21
           | Chance: 42.06%
-          | Count: max(0; U[8; 21])
-          | Average: 7.85
+          | Count: 8 to 21 (3-10x) ~7.85  [max(0; U[8; 21])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 8 to 21
           |   -> Add: False
         ali:item minecraft:coal x2-8
           | Chance: 37.33%
-          | Count: max(0; U[2; 8])
-          | Average: 2.32
+          | Count: 2 to 8 (3-10x) ~2.32  [max(0; U[2; 8])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2 to 8
           |   -> Add: False
         ali:item minecraft:rotten_flesh x5-24
           | Chance: 32.23%
-          | Count: max(0; U[5; 24])
-          | Average: 5.61
+          | Count: 5 to 24 (3-10x) ~5.61  [max(0; U[5; 24])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 5 to 24
           |   -> Add: False
         ali:item minecraft:gunpowder x1-5
           | Chance: 20.78%
-          | Count: max(0; U[1; 5])
-          | Average: 0.7
+          | Count: 1 to 5 (3-10x) ~0.7  [max(0; U[1; 5])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 5
           |   -> Add: False
         ali:item minecraft:leather_helmet x1 {"minecraft:enchantment_glint_override":1b}
           | Chance: 20.78%
-          | Count: 1
-          | Average: 0.23
+          | Count: 1 (3-10x) ~0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -380,8 +349,7 @@ ali:loot_table
           |   -> Only Compatible: True
         ali:item minecraft:leather_chestplate x1 {"minecraft:enchantment_glint_override":1b}
           | Chance: 20.78%
-          | Count: 1
-          | Average: 0.23
+          | Count: 1 (3-10x) ~0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -389,8 +357,7 @@ ali:loot_table
           |   -> Only Compatible: True
         ali:item minecraft:leather_leggings x1 {"minecraft:enchantment_glint_override":1b}
           | Chance: 20.78%
-          | Count: 1
-          | Average: 0.23
+          | Count: 1 (3-10x) ~0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -398,8 +365,7 @@ ali:loot_table
           |   -> Only Compatible: True
         ali:item minecraft:leather_boots x1 {"minecraft:enchantment_glint_override":1b}
           | Chance: 20.78%
-          | Count: 1
-          | Average: 0.23
+          | Count: 1 (3-10x) ~0.23
           | ----- Modifiers -----
           | Enchant Randomly:
           |   -> Enchantments:
@@ -407,24 +373,21 @@ ali:loot_table
           |   -> Only Compatible: True
         ali:item minecraft:pumpkin x1-3
           | Chance: 14.37%
-          | Count: max(0; U[1; 3])
-          | Average: 0.31
+          | Count: 1 to 3 (3-10x) ~0.31  [max(0; U[1; 3])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:bamboo x1-3
           | Chance: 14.37%
-          | Count: max(0; U[1; 3])
-          | Average: 0.31
+          | Count: 1 to 3 (3-10x) ~0.31  [max(0; U[1; 3])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:tnt x1-2
           | Chance: 7.45%
-          | Count: max(0; U[1; 2])
-          | Average: 0.12
+          | Count: 1 to 2 (3-10x) ~0.12  [max(0; U[1; 2])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 2
@@ -437,8 +400,7 @@ ali:loot_table
           | Chance: 83.33%
         ali:item minecraft:coast_armor_trim_smithing_template x2
           | Chance: 16.67%
-          | Count: 2
-          | Average: 0.33
+          | Count: 2 ~0.33
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2

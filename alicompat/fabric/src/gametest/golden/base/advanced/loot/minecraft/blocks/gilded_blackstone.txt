@@ -17,22 +17,19 @@ ali:loot_table
       ali:alternatives
         | Selects only first successful entry
         ali:item minecraft:gold_nugget x2-5
-          | Chance: 10%
-          |   -> Fortune LVL: [10%; 14.29%; 25%; 100%][min(LVL; 3)]
+          | Chance: 10%  [[10%; 14.29%; 25%; 100%][min(LVL; 3)]]
           |   -> Fortune I: 14.29%
           |   -> Fortune II: 25%
           |   -> Fortune III: 100%
-          | Count: max(0; U[2; 5])
-          | Average: 0.35
-          |   -> Fortune I: 0.5
-          |   -> Fortune II: 0.88
-          |   -> Fortune III: 3.5
+          | Count: 2 to 5 ~0.35  [max(0; U[2; 5])]
+          |   -> Fortune I: 2 to 5 ~0.5
+          |   -> Fortune II: 2 to 5 ~0.88
+          |   -> Fortune III: 2 to 5 ~3.5
           | ----- Predicates -----
           | Survives Explosion
           | Table Bonus:
           |   -> Enchantment: Fortune
-          |   -> Values: 10%
-          |     -> Fortune LVL: [10%; 14.29%; 25%; 100%][min(LVL; 3)]
+          |   -> Values: 10%  [[10%; 14.29%; 25%; 100%][min(LVL; 3)]]
           |     -> Fortune I: 14.29%
           |     -> Fortune II: 25%
           |     -> Fortune III: 100%
@@ -41,8 +38,7 @@ ali:loot_table
           |   -> Count: 2 to 5
           |   -> Add: False
         ali:item minecraft:gilded_blackstone x1
-          | Chance: 90%
-          |   -> Fortune LVL: 100% − [10%; 14.29%; 25%; 100%][min(LVL; 3)]
+          | Chance: 90%  [100% − [10%; 14.29%; 25%; 100%][min(LVL; 3)]]
           |   -> Fortune I: 85.71%
           |   -> Fortune II: 75%
           |   -> Fortune III: 0%

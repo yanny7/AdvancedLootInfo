@@ -5,20 +5,16 @@ ali:loot_table
     | Rolls: 1 to 5
     ali:item minecraft:bread x1-4
       | Chance: 80.63%
-      | Count: 1 to 4
-      | Average: 3.75
+      | Count: 1 to 4 (1-5x) ~3.75
     ali:item minecraft:iron_ingot x1-3
       | Chance: 54.24%
-      | Count: 1 to 3
-      | Average: 1.5
+      | Count: 1 to 3 (1-5x) ~1.5
     ali:item minecraft:iron_helmet x1
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:emerald x1
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

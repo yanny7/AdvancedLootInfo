@@ -31,8 +31,7 @@ public class RuleTestTooltipTest {
     public void testBlockStateMatchTestTooltip() {
         assertTooltip(RuleTestTooltipUtils.getBlockStateMatchTestTooltip(UTILS, new BlockStateMatchTest(Blocks.STONE.defaultBlockState())).build(), List.of(
                 "Block State Match:",
-                "  -> State:",
-                "    -> Block: Stone"
+                "  -> State: Block: Stone"
         ));
     }
 
@@ -57,8 +56,7 @@ public class RuleTestTooltipTest {
     public void testRandomBlockStateMatchTestTooltip() {
         assertTooltip(RuleTestTooltipUtils.getRandomBlockStateMatchTestTooltip(UTILS, new RandomBlockStateMatchTest(Blocks.STONE.defaultBlockState(), 0.5f)).build(), List.of(
                 "Random Block State Match:",
-                "  -> State:",
-                "    -> Block: Stone",
+                "  -> State: Block: Stone",
                 "  -> Probability: 0.5"
         ));
     }

@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:tannin x2-4
-      | Count: max(0; U[2; 4])
-      | Average: 3
+      | Count: 2 to 4 ~3  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -15,24 +14,21 @@ ali:loot_table
     | Rolls: 1
     ali:item twilightforest:venison_jerky x2-4
       | Chance: 33.33%
-      | Count: max(0; U[2; 4])
-      | Average: 1
+      | Count: 2 to 4 ~1  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item twilightforest:mutton_jerky x2-4
       | Chance: 33.33%
-      | Count: max(0; U[2; 4])
-      | Average: 1
+      | Count: 2 to 4 ~1  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item twilightforest:pork_jerky x2-4
       | Chance: 33.33%
-      | Count: max(0; U[2; 4])
-      | Average: 1
+      | Count: 2 to 4 ~1  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -43,8 +39,7 @@ ali:loot_table
     ali:item minecraft:leather x1-2
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 2])
-      | Average: 0.56
+      | Count: 1 to 2 (1-2x) ~0.56  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -52,8 +47,7 @@ ali:loot_table
     ali:item twilightforest:birch_drying_rack x1
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-2x) ~0.38
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -61,8 +55,7 @@ ali:loot_table
     ali:item minecraft:stick x1-2
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 2])
-      | Average: 0.56
+      | Count: 1 to 2 (1-2x) ~0.56  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -70,8 +63,7 @@ ali:loot_table
     ali:item minecraft:apple x1-2
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 2])
-      | Average: 0.56
+      | Count: 1 to 2 (1-2x) ~0.56  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

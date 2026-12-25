@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:potato x1-7
       | Chance: 65.56%
       | Chance per roll: 18.52%
-      | Count: max(0; U[1; 7])
-      | Average: 4.07
+      | Count: 1 to 7 (3-8x) ~4.07  [max(0; U[1; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 65.56%
       | Chance per roll: 18.52%
-      | Count: max(0; U[1; 4])
-      | Average: 2.55
+      | Count: 1 to 4 (3-8x) ~2.55  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:spruce_log x1-5
       | Chance: 65.56%
       | Chance per roll: 18.52%
-      | Count: max(0; U[1; 5])
-      | Average: 3.06
+      | Count: 1 to 5 (3-8x) ~3.06  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:sweet_berries x1-7
       | Chance: 40.59%
       | Chance per roll: 9.26%
-      | Count: max(0; U[1; 7])
-      | Average: 2.04
+      | Count: 1 to 7 (3-8x) ~2.04  [max(0; U[1; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x1-5
       | Chance: 40.59%
       | Chance per roll: 9.26%
-      | Count: max(0; U[1; 5])
-      | Average: 1.53
+      | Count: 1 to 5 (3-8x) ~1.53  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -51,8 +46,7 @@ ali:loot_table
     ali:item minecraft:spruce_sapling x1-5
       | Chance: 40.59%
       | Chance per roll: 9.26%
-      | Count: max(0; U[1; 5])
-      | Average: 1.53
+      | Count: 1 to 5 (3-8x) ~1.53  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -60,18 +54,15 @@ ali:loot_table
     ali:item minecraft:fern x1
       | Chance: 18.58%
       | Chance per roll: 3.7%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (3-8x) ~0.2
     ali:item minecraft:large_fern x1
       | Chance: 18.58%
       | Chance per roll: 3.7%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (3-8x) ~0.2
     ali:item minecraft:emerald x1-4
       | Chance: 18.58%
       | Chance per roll: 3.7%
-      | Count: max(0; U[1; 4])
-      | Average: 0.51
+      | Count: 1 to 4 (3-8x) ~0.51  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -79,8 +70,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x1-5
       | Chance: 9.72%
       | Chance per roll: 1.85%
-      | Count: max(0; U[1; 5])
-      | Average: 0.31
+      | Count: 1 to 5 (3-8x) ~0.31  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -88,10 +78,8 @@ ali:loot_table
     ali:item minecraft:pumpkin_pie x1
       | Chance: 9.72%
       | Chance per roll: 1.85%
-      | Count: 1
-      | Average: 0.1
+      | Count: 1 (3-8x) ~0.1
     ali:item minecraft:spruce_sign x1
       | Chance: 9.72%
       | Chance per roll: 1.85%
-      | Count: 1
-      | Average: 0.1
+      | Count: 1 (3-8x) ~0.1

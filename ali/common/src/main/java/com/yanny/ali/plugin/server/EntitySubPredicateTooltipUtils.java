@@ -15,6 +15,7 @@ public class EntitySubPredicateTooltipUtils {
         return TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.blocksSetOnFire()).build(Lang.Value.BLOCKS_ON_FIRE));
             b.add(utils.getValueTooltip(utils, predicate.entityStruck()).build(Lang.Branch.STUCK_ENTITY));
+            b.mergeable();
         }, Lang.EntitySubPredicates.LIGHTNING_BOLT);
     }
 
@@ -23,6 +24,7 @@ public class EntitySubPredicateTooltipUtils {
         return TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.inOpenWater()).build(Lang.Value.IN_OPEN_WATER));
             b.showEmpty();
+            b.mergeable();
         }, Lang.EntitySubPredicates.FISHING_HOOK);
     }
 
@@ -36,12 +38,13 @@ public class EntitySubPredicateTooltipUtils {
             b.add(GenericTooltipUtils.getMapTooltip(utils, predicate.advancements(), Comparator.naturalOrder(), GenericTooltipUtils::getAdvancementEntryTooltip).build(Lang.Branch.ADVANCEMENTS));
             b.add(utils.getValueTooltip(utils, predicate.lookingAt()).build(Lang.Branch.LOOKING_AT));
             b.add(utils.getValueTooltip(utils, predicate.input()).build(Lang.Branch.INPUT));
+            b.mergeable();
         }, Lang.EntitySubPredicates.PLAYER);
     }
 
     @NotNull
     public static TooltipBuilder getSlimePredicateTooltip(IServerUtils utils, SlimePredicate predicate) {
-        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.size()).build(Lang.Value.SIZE)), Lang.EntitySubPredicates.SLIME);
+        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.size()).build(Lang.Value.SIZE)).mergeable(), Lang.EntitySubPredicates.SLIME);
     }
 
     @NotNull
@@ -49,11 +52,12 @@ public class EntitySubPredicateTooltipUtils {
         return TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.hasRaid()).build(Lang.Value.HAS_RAID));
             b.add(utils.getValueTooltip(utils, predicate.isCaptain()).build(Lang.Value.IS_CAPTAIN));
+            b.mergeable();
         }, Lang.EntitySubPredicates.RAIDER);
     }
 
     @NotNull
     public static TooltipBuilder getSheepPredicateTooltip(IServerUtils utils, SheepPredicate predicate) {
-        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.sheared()).build(Lang.Value.SHEARED)), Lang.EntitySubPredicates.SHEEP);
+        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.sheared()).build(Lang.Value.SHEARED)).mergeable(), Lang.EntitySubPredicates.SHEEP);
     }
 }

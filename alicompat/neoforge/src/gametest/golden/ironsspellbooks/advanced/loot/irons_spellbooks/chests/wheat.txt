@@ -14,8 +14,7 @@ ali:loot_table
     | Rolls: 12
     ali:item minecraft:wheat x1-4
       | Chance per roll: 83.33%
-      | Count: max(0; U[1; 4])
-      | Average: 25
+      | Count: 1 to 4 (12x) ~25  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -23,5 +22,4 @@ ali:loot_table
     ali:item minecraft:hay_block x1
       | Chance: 88.78%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 2
+      | Count: 1 (12x) ~2

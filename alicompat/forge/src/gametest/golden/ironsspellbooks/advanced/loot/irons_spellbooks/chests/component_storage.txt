@@ -16,8 +16,7 @@ ali:loot_table
             | Chance: 92.59%
             | Chance per item: 22.04%
             | Chance per roll: 66.67%
-            | Count: max(0; U[1; 5])
-            | Average: 5
+            | Count: 1 to 5 (2-3x) ~5  [max(0; U[1; 5])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
@@ -25,8 +24,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x1-2
       | Chance: 36.34%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 2])
-      | Average: 0.63
+      | Count: 1 to 2 (2-3x) ~0.63  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -34,5 +32,4 @@ ali:loot_table
     ali:item irons_spellbooks:shriving_stone x1
       | Chance: 36.34%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 0.42
+      | Count: 1 (2-3x) ~0.42

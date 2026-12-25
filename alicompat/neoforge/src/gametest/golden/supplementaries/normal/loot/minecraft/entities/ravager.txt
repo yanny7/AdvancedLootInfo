@@ -14,10 +14,8 @@ owner minecraft:ravager
     |   -> Entity Properties:
     |     -> Target: This Entity
     |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: Can't Turn To Ash
+    |       -> Entity Types: Tag: Can't Turn To Ash
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
+    |     -> Entity Flags: Is On Fire: True

@@ -11,7 +11,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.25; 0.75)
+      |   -> Quality: 0.25 to 0.75  [U[0.25; 0.75)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:reference
@@ -24,32 +24,28 @@ ali:loot_table
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1-2
             | Chance: 8.41%
-            | Count: max(0; U[1; 2])
-            | Average: 0.13
+            | Count: 1 to 2 ~0.13  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item irons_spellbooks:common_ink x1-2
             | Chance: 5.05%
-            | Count: max(0; U[1; 2])
-            | Average: 0.076
+            | Count: 1 to 2 ~0.076  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item irons_spellbooks:rare_ink x1-2
             | Chance: 2.52%
-            | Count: max(0; U[1; 2])
-            | Average: 0.038
+            | Count: 1 to 2 ~0.038  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
             |   -> Add: False
           ali:item irons_spellbooks:epic_ink x1-2
             | Chance: 1.26%
-            | Count: max(0; U[1; 2])
-            | Average: 0.019
+            | Count: 1 to 2 ~0.019  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -107,8 +103,7 @@ ali:loot_table
             |     -> Force: False
     ali:item irons_spellbooks:arcane_essence x10-20
       | Chance: 10.34%
-      | Count: max(0; U[10; 20])
-      | Average: 1.55
+      | Count: 10 to 20 ~1.55  [max(0; U[10; 20])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 20

@@ -9,8 +9,6 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Poppy
-        |   -> Properties:
-        |     -> uncovered: true
+        |   -> Properties: uncovered: true
       ali:item minecraft:poppy x1
         | Count: 1

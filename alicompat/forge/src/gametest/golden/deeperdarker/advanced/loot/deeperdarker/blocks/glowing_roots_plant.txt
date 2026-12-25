@@ -16,8 +16,7 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
       ali:item deeperdarker:glowing_roots x1
-        | Chance: 33%
-        |   -> Fortune LVL: [33%; 55%; 77%; 100%][min(LVL; 3)]
+        | Chance: 33%  [[33%; 55%; 77%; 100%][min(LVL; 3)]]
         |   -> Fortune I: 55%
         |   -> Fortune II: 77%
         |   -> Fortune III: 100%
@@ -25,8 +24,7 @@ ali:loot_table
         | ----- Predicates -----
         | Table Bonus:
         |   -> Enchantment: Fortune
-        |   -> Values: 33%
-        |     -> Fortune LVL: [33%; 55%; 77%; 100%][min(LVL; 3)]
+        |   -> Values: 33%  [[33%; 55%; 77%; 100%][min(LVL; 3)]]
         |     -> Fortune I: 55%
         |     -> Fortune II: 77%
         |     -> Fortune III: 100%

@@ -5,15 +5,13 @@ ali:loot_table
     | Rolls: 1 to 3
     ali:item minecraft:potion x1 {Potion:"minecraft:strong_healing"}
       | Chance: 70.83%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (1-3x) ~1
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
     ali:item minecraft:potion x1 {Potion:"minecraft:healing"}
       | Chance: 70.83%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (1-3x) ~1
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
@@ -30,23 +28,19 @@ ali:loot_table
           | Rolls: 1
           ali:item irons_spellbooks:common_ink x1
             | Chance: 74.37%
-            | Count: 1
-            | Average: 1.56
+            | Count: 1 (0-4x) ~1.56
           ali:item irons_spellbooks:uncommon_ink x1
             | Chance: 32.77%
-            | Count: 1
-            | Average: 0.4
+            | Count: 1 (0-4x) ~0.4
           ali:item irons_spellbooks:rare_ink x1
             | Chance: 3.92%
-            | Count: 1
-            | Average: 0.04
+            | Count: 1 (0-4x) ~0.04
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 2
     ali:item irons_spellbooks:scroll x1
       | Chance: 66.67%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (0-2x) ~1
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.1 to 0.65
@@ -58,17 +52,13 @@ ali:loot_table
     | Rolls: 12
     ali:item minecraft:emerald x1
       | Chance: 96.83%
-      | Count: 1
-      | Average: 3
+      | Count: 1 (12x) ~3
     ali:item irons_spellbooks:divine_pearl x1
       | Chance: 96.83%
-      | Count: 1
-      | Average: 3
+      | Count: 1 (12x) ~3
     ali:item irons_spellbooks:arcane_essence x1
       | Chance: 96.83%
-      | Count: 1
-      | Average: 3
+      | Count: 1 (12x) ~3
     ali:item minecraft:paper x1
       | Chance: 96.83%
-      | Count: 1
-      | Average: 3
+      | Count: 1 (12x) ~3
