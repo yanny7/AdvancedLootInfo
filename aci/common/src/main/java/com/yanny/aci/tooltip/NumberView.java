@@ -206,6 +206,10 @@ final class NumberView {
 
             w.entries().forEach((e) -> entry(rows, e.value(), number, showFormulas, NumberFormatter.number(e.weight() / total, true)));
 
+            if (average != null && !steppedVars(average).isEmpty()) {
+                levelRows(rows, expr, average, number, false, 1, false, new ArrayList<>());
+            }
+
             Row main = new Row(0, null, null, formatted.value(), formatted.mode(), null, rolls, average(expr, average, number), -1, NO_COLOR);
 
             return new NumberView(main, rows, showCharts ? chart(List.of(unbound(expr)), number) : null, false);

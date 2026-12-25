@@ -203,6 +203,59 @@ public class NumberTooltipTest {
     }
 
     @Test
+    public void testWeightedShowsLevelsOfItsAverage() {
+        TooltipNode node = TooltipBuilder.number(weighted(List.of(new WeightedEntry(1, constant(1)), new WeightedEntry(1, constant(3)))))
+                .average(mul(LOOTING, constant(0.5)))
+                .build(COUNT);
+        List<String> expected = List.of(
+                "Count: 1 to 3 ~0",
+                "  -> 1 (50%)",
+                "  -> 3 (50%)",
+                "  -> Looting I: 1 to 3 ~0.5",
+                "  -> Looting II: 1 to 3 ~1",
+                "  -> Looting III: 1 to 3 ~1.5"
+        );
+
+        assertEquals(expected, lines(node, TEXT));
+        assertEquals(expected, lines(node, FORMULAS));
+    }
+
+    @Test
+    public void testWeightedShowsLevelsOfItsValueAndAverage() {
+        TooltipNode node = TooltipBuilder.number(weighted(List.of(new WeightedEntry(1, add(constant(1), LOOTING)), new WeightedEntry(1, constant(1)))))
+                .average(add(constant(1), mul(LOOTING, constant(0.5))))
+                .build(COUNT);
+
+        assertEquals(List.of(
+                "Count: 1",
+                "  -> 1 (50%)",
+                "    -> Looting I: 2",
+                "    -> Looting II: 3",
+                "    -> Looting III: 4",
+                "  -> 1 (50%)",
+                "  -> Looting I: 1 to 2 ~1.5",
+                "  -> Looting II: 1 to 3 ~2",
+                "  -> Looting III: 1 to 4 ~2.5"
+        ), lines(node, TEXT));
+    }
+
+    @Test
+    public void testWeightedWithPlainAverageHasNoLevelRows() {
+        TooltipNode node = TooltipBuilder.number(weighted(List.of(new WeightedEntry(1, add(constant(1), LOOTING)), new WeightedEntry(1, constant(3)))))
+                .average(constant(2))
+                .build(COUNT);
+
+        assertEquals(List.of(
+                "Count: 1 to 3 ~2",
+                "  -> 1 (50%)",
+                "    -> Looting I: 2",
+                "    -> Looting II: 3",
+                "    -> Looting III: 4",
+                "  -> 3 (50%)"
+        ), lines(node, TEXT));
+    }
+
+    @Test
     public void testChartOverlaysLevels() {
         NumberExpr glowstone = clamp(add(uniformInt(2, 4), uniformInt(constant(0), FORTUNE)), constant(1), constant(4));
         List<TooltipLine> lines = CoreTooltipUtils.toLines(TooltipBuilder.number(glowstone).build(COUNT), 0, true, TooltipStyle.DEFAULT, CHARTS);

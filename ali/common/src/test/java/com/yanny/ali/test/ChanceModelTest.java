@@ -509,6 +509,77 @@ public class ChanceModelTest {
     }
 
     @Test
+    public void averageOfCountUnderConditionWithoutTooltip() {
+        LootTable table = table(LootPool.lootPool()
+                .add(item(Items.EMERALD, 1)
+                        .apply(SetItemCountFunction.setCount(ConstantValue.exactly(3)).when(LootItemKilledByPlayerCondition.killedByPlayer()))
+                        .apply(SetItemCountFunction.setCount(ConstantValue.exactly(5)).when(WeatherCheck.weather())))
+                .add(item(Items.STONE, 1)));
+
+        assertSummary(table, Items.EMERALD, false,
+                "Chance: 50%",
+                "Count:",
+                "  -> 5",
+                "  -> otherwise 3",
+                "    -> Killed by player",
+                "  -> otherwise 1",
+                "Average:",
+                "  -> 1.5",
+                "    -> Killed by player",
+                "  -> otherwise 0.5"
+        );
+    }
+
+    @Test
+    public void averageOfCountUnderOnlyConditionWithoutTooltip() {
+        LootTable table = table(LootPool.lootPool()
+                .add(item(Items.EMERALD, 1).apply(SetItemCountFunction.setCount(ConstantValue.exactly(5)).when(WeatherCheck.weather())))
+                .add(item(Items.STONE, 1)));
+
+        assertSummary(table, Items.EMERALD, false,
+                "Chance: 50%",
+                "Count:",
+                "  -> 5",
+                "  -> otherwise 1",
+                "Average: 0.5"
+        );
+    }
+
+    @Test
+    public void averageOfRandomCountWithLevels() {
+        LootTable table = table(LootPool.lootPool()
+                .add(item(Items.EMERALD, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3)).when(LootItemRandomChanceCondition.randomChance(0.5f))))
+                .when(LootItemRandomChanceWithLootingCondition.randomChanceAndLootingBoost(0.1f, 0.05f)));
+
+        assertSummary(table, Items.EMERALD, false,
+                "Chance: 10%",
+                "  -> Looting I: 15%",
+                "  -> Looting II: 20%",
+                "  -> Looting III: 25%",
+                "Count: 1 to 3  ~1 (67%) ~0.15",
+                "  -> 1 to 3 (50%)",
+                "  -> 1 (50%)",
+                "  -> Looting I: 1 to 3  ~1 (67%) ~0.23",
+                "  -> Looting II: 1 to 3  ~1 (67%) ~0.3",
+                "  -> Looting III: 1 to 3  ~1 (67%) ~0.38"
+        );
+    }
+
+    @Test
+    public void averageOfRandomCountWithoutLevels() {
+        LootTable table = table(LootPool.lootPool()
+                .add(item(Items.EMERALD, 1).apply(SetItemCountFunction.setCount(ConstantValue.exactly(3)).when(LootItemRandomChanceCondition.randomChance(0.5f))))
+                .add(item(Items.STONE, 1)));
+
+        assertSummary(table, Items.EMERALD, false,
+                "Chance: 50%",
+                "Count: 1 to 3 ~1",
+                "  -> 3 (50%)",
+                "  -> 1 (50%)"
+        );
+    }
+
+    @Test
     public void averageOfUnstackableItem() {
         LootTable table = table(LootPool.lootPool().setRolls(ConstantValue.exactly(2))
                 .add(item(Items.WATER_BUCKET, 1).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 3))))

@@ -97,8 +97,10 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     private final Set<ResourceLocation> lootTableReferences = new HashSet<>();
 
     private final LootContext lootContext;
+    private final Set<Block> modifierBlocks = new HashSet<>();
     @Nullable
     private Block currentBlock;
+    private boolean buildingModifiers;
 
     public AliServerRegistry(AliCommonRegistry utils, ServerLevel level) {
         super(utils, level);
@@ -135,26 +137,32 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         super.clearCaches();
         lootTableMap.clear();
         hitMap.clear();
+        modifierBlocks.clear();
         clearCurrentBlock();
     }
 
     @NotNull
     public List<ILootModifier<?>> buildLootModifiers() {
-        List<ILootModifier<?>> modifiers = new ArrayList<>();
-
-        for (Function<IServerUtils, List<ILootModifier<?>>> getter : lootModifierGetters) {
-            modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
-        }
-
-        return modifiers;
+        return buildModifiers(lootModifierGetters);
     }
 
     @NotNull
     public List<IPageLootModifier> buildPageLootModifiers() {
-        List<IPageLootModifier> modifiers = new ArrayList<>();
+        return buildModifiers(pageLootModifierGetters);
+    }
 
-        for (Function<IServerUtils, List<IPageLootModifier>> getter : pageLootModifierGetters) {
-            modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
+    @NotNull
+    private <T> List<T> buildModifiers(List<Function<IServerUtils, List<T>>> getters) {
+        List<T> modifiers = new ArrayList<>();
+
+        buildingModifiers = true;
+
+        try {
+            for (Function<IServerUtils, List<T>> getter : getters) {
+                modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
+            }
+        } finally {
+            buildingModifiers = false;
         }
 
         return modifiers;
@@ -561,7 +569,12 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
 
     @Override
     public boolean isCurrentBlock(Block block) {
-        return block == currentBlock;
+        if (buildingModifiers) {
+            modifierBlocks.add(block);
+            return false;
+        }
+
+        return block == currentBlock && !modifierBlocks.contains(block);
     }
 
     @NotNull

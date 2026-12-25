@@ -495,7 +495,7 @@ public class TooltipUtils {
         if (!(count.value() instanceof NumberExpr.Cond c)) {
             return average.value() instanceof NumberExpr.Cond ? null : average.value();
         }
-        if (!(average.value() instanceof NumberExpr.Cond a)) {
+        if (!(average.value() instanceof NumberExpr.Cond a) || c.branches().stream().anyMatch((b) -> b.condition() < 0)) {
             return null;
         }
 
