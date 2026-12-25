@@ -47,28 +47,28 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:crossbow x1 {Damage:0}
       | Chance: 2.94%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:stone_sword x1 {Damage:0}
       | Chance: 2.94%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:stone_sword x1 {Damage:0}
       | Chance: 2.94%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:chainmail_boots x1 {Damage:0}
@@ -76,35 +76,35 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:chainmail_leggings x1 {Damage:0}
       | Chance: 0.74%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:chainmail_chestplate x1 {Damage:0}
       | Chance: 0.74%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:chainmail_helmet x1 {Damage:0}
       | Chance: 0.74%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
     ali:item minecraft:chainmail_boots x1 {Damage:0}
       | Chance: 0.74%
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:chainmail_leggings x1 {Damage:0}
@@ -112,7 +112,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:chainmail_chestplate x1 {Damage:0}
@@ -120,7 +120,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:chainmail_helmet x1 {Damage:0}
@@ -128,6 +128,6 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 70%)
+      |   -> Damage: 10% to 70%  [U[10%; 70%)]
       |   -> Add: False
       | Enchant Randomly:

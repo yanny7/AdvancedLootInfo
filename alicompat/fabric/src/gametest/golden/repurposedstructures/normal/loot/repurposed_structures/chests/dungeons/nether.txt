@@ -5,192 +5,157 @@ ali:loot_table
     | Rolls: 2 to 6
     ali:item minecraft:coal x1-4
       | Chance: 47.12%
-      | Count: 1 to 4
-      | Average: 1.53
+      | Count: 1 to 4 (2-6x) ~1.53
     ali:item minecraft:gold_ingot x2-7
       | Chance: 47.12%
-      | Count: 2 to 7
-      | Average: 2.76
+      | Count: 2 to 7 (2-6x) ~2.76
     ali:item minecraft:rotten_flesh x1-8
       | Chance: 34.23%
-      | Count: 1 to 8
-      | Average: 1.84
+      | Count: 1 to 8 (2-6x) ~1.84
     ali:item minecraft:iron_ingot x4-8
       | Chance: 34.23%
-      | Count: 4 to 8
-      | Average: 2.45
+      | Count: 4 to 8 (2-6x) ~2.45
     ali:item minecraft:quartz x2-7
       | Chance: 18.68%
-      | Count: 2 to 7
-      | Average: 0.92
+      | Count: 2 to 7 (2-6x) ~0.92
     ali:item minecraft:nether_wart x1-10
       | Chance: 18.68%
-      | Count: 1 to 10
-      | Average: 1.12
+      | Count: 1 to 10 (2-6x) ~1.12
     ali:item minecraft:saddle x1
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
     ali:item minecraft:golden_sword x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 25
       |   -> Treasure: False
     ali:item minecraft:golden_boots x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 25
       |   -> Treasure: False
     ali:item minecraft:golden_chestplate x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 25
       |   -> Treasure: False
     ali:item minecraft:golden_leggings x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 25
       |   -> Treasure: False
     ali:item minecraft:golden_helmet x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 25
       |   -> Treasure: False
     ali:item minecraft:iron_sword x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 25
       |   -> Treasure: False
     ali:item minecraft:chainmail_boots x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 25
       |   -> Treasure: False
     ali:item minecraft:chainmail_chestplate x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 25
       |   -> Treasure: False
     ali:item minecraft:chainmail_leggings x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 25
       |   -> Treasure: False
     ali:item minecraft:chainmail_helmet x1 {Damage:0}
       | Chance: 11.61%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-6x) ~0.12
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 10 to 25
       |   -> Treasure: False
     ali:item minecraft:redstone x2-6
       | Chance: 7.88%
-      | Count: 2 to 6
-      | Average: 0.33
+      | Count: 2 to 6 (2-6x) ~0.33
     ali:item minecraft:music_disc_otherside x1
       | Chance: 7.88%
-      | Count: 1
-      | Average: 0.082
+      | Count: 1 (2-6x) ~0.082
     ali:item minecraft:golden_horse_armor x1
       | Chance: 4.01%
-      | Count: 1
-      | Average: 0.041
+      | Count: 1 (2-6x) ~0.041
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:saddle x1
       | Chance: 34.63%
-      | Count: 1
-      | Average: 0.4
+      | Count: 1 (1-3x) ~0.4
     ali:item minecraft:name_tag x1
       | Chance: 34.63%
-      | Count: 1
-      | Average: 0.4
+      | Count: 1 (1-3x) ~0.4
     ali:item minecraft:music_disc_13 x1
       | Chance: 26.87%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (1-3x) ~0.3
     ali:item minecraft:music_disc_blocks x1
       | Chance: 26.87%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (1-3x) ~0.3
     ali:item minecraft:music_disc_chirp x1
       | Chance: 26.87%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (1-3x) ~0.3
     ali:item minecraft:enchanted_book x1
       | Chance: 18.53%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (1-3x) ~0.2
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:music_disc_pigstep x1
       | Chance: 7.71%
-      | Count: 1
-      | Average: 0.079
+      | Count: 1 (1-3x) ~0.079
     ali:item minecraft:enchanted_golden_apple x1
       | Chance: 3.91%
-      | Count: 1
-      | Average: 0.04
+      | Count: 1 (1-3x) ~0.04
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:coal x1-9
       | Chance: 38.47%
-      | Count: 1 to 9
-      | Average: 2.24
+      | Count: 1 to 9 (1-3x) ~2.24
     ali:item minecraft:gold_nugget x4-8
       | Chance: 38.47%
-      | Count: 4 to 8
-      | Average: 2.69
+      | Count: 4 to 8 (1-3x) ~2.69
     ali:item minecraft:gold_ingot x3-9
       | Chance: 38.47%
-      | Count: 3 to 9
-      | Average: 2.69
+      | Count: 3 to 9 (1-3x) ~2.69
     ali:item minecraft:rotten_flesh x1-5
       | Chance: 26.99%
-      | Count: 1 to 5
-      | Average: 0.9
+      | Count: 1 to 5 (1-3x) ~0.9
     ali:item minecraft:quartz x2-9
       | Chance: 14.2%
-      | Count: 2 to 9
-      | Average: 0.82
+      | Count: 2 to 9 (1-3x) ~0.82
     ali:item minecraft:nether_wart x6-10
       | Chance: 14.2%
-      | Count: 6 to 10
-      | Average: 1.19
+      | Count: 6 to 10 (1-3x) ~1.19
     ali:item minecraft:redstone x2-9
       | Chance: 5.85%
-      | Count: 2 to 9
-      | Average: 0.33
+      | Count: 2 to 9 (1-3x) ~0.33
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -221,13 +186,12 @@ ali:loot_table
             |   -> Luck 2: 15.68%
             |   -> Luck 3: 22.57%
             |   -> Luck 4: 28.9%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.082
-            |   -> Luck 2: 0.16
-            |   -> Luck 3: 0.25
-            |   -> Luck 4: 0.33
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.082
+            |   -> Luck 2: 1 ~0.16
+            |   -> Luck 3: 1 ~0.25
+            |   -> Luck 4: 1 ~0.33
           ali:item minecraft:black_banner x1 {BlockEntityTag:{Patterns:[{Color:5,Pattern:"ts"},{Color:15,Pattern:"mr"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"dls"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bts"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"}]}}
             | Chance: 0%
             |   -> Bad Luck: 0%
@@ -235,13 +199,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:5,Pattern:"ts"},{Color:15,Pattern:"mr"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"dls"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bts"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"},{Color:15,Pattern:"cbo"}]}}
@@ -252,13 +215,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:3,Pattern:"dls"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"}]}}
@@ -269,13 +231,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:1,Pattern:"hh"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"rs"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"hhb"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"cbo"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"ts"}]}}
@@ -286,13 +247,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:14,Pattern:"hhb"},{Color:14,Pattern:"hh"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"},{Color:14,Pattern:"vh"}]}}
@@ -303,13 +263,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:10,Pattern:"bs"},{Color:0,Pattern:"mr"},{Color:0,Pattern:"mr"},{Color:10,Pattern:"bl"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"ts"},{Color:10,Pattern:"pig"},{Color:10,Pattern:"ts"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"bo"},{Color:10,Pattern:"bl"},{Color:10,Pattern:"bl"}]}}
@@ -320,13 +279,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"hhb"},{Color:15,Pattern:"hh"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"rs"},{Color:14,Pattern:"rs"},{Color:15,Pattern:"gra"},{Color:14,Pattern:"drs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"}]}}
@@ -337,13 +295,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"rs"},{Color:4,Pattern:"br"},{Color:4,Pattern:"br"},{Color:4,Pattern:"br"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tt"},{Color:14,Pattern:"tl"},{Color:14,Pattern:"tl"},{Color:0,Pattern:"mc"},{Color:0,Pattern:"mc"},{Color:11,Pattern:"mc"}]}}
@@ -354,13 +311,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:5,Pattern:"bt"},{Color:15,Pattern:"bri"},{Color:5,Pattern:"gru"},{Color:15,Pattern:"mr"},{Color:5,Pattern:"cre"},{Color:13,Pattern:"rud"},{Color:13,Pattern:"ld"},{Color:13,Pattern:"rud"},{Color:13,Pattern:"ld"},{Color:5,Pattern:"tt"},{Color:1,Pattern:"gra"},{Color:13,Pattern:"gra"}]}}
@@ -371,13 +327,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"flo"},{Color:4,Pattern:"mc"},{Color:15,Pattern:"ss"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"flo"},{Color:15,Pattern:"gru"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"cbo"},{Color:5,Pattern:"gru"},{Color:15,Pattern:"bt"},{Color:15,Pattern:"bt"}]}}
@@ -388,13 +343,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:14,Pattern:"tl"},{Color:14,Pattern:"tl"},{Color:5,Pattern:"tr"},{Color:5,Pattern:"tr"},{Color:3,Pattern:"bl"},{Color:4,Pattern:"br"},{Color:3,Pattern:"bl"},{Color:0,Pattern:"sc"},{Color:0,Pattern:"sc"},{Color:0,Pattern:"sc"}]}}
@@ -405,13 +359,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"vhr"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:15,Pattern:"bl"},{Color:0,Pattern:"br"},{Color:0,Pattern:"tr"},{Color:15,Pattern:"tl"},{Color:15,Pattern:"tl"},{Color:0,Pattern:"tr"},{Color:0,Pattern:"br"},{Color:15,Pattern:"bl"}]}}
@@ -422,13 +375,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"rs"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"},{Color:10,Pattern:"ls"}]}}
@@ -439,13 +391,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hh"},{Color:4,Pattern:"hhb"},{Color:11,Pattern:"ms"},{Color:11,Pattern:"ts"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"bo"},{Color:11,Pattern:"ts"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"ms"},{Color:11,Pattern:"ms"}]}}
@@ -456,13 +407,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:11,Pattern:"hhb"},{Color:11,Pattern:"hh"},{Color:4,Pattern:"flo"},{Color:4,Pattern:"flo"},{Color:4,Pattern:"flo"},{Color:11,Pattern:"ss"},{Color:11,Pattern:"ss"},{Color:11,Pattern:"pig"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"mc"},{Color:11,Pattern:"bo"}]}}
@@ -473,13 +423,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:3,Pattern:"hhb"},{Color:3,Pattern:"hh"},{Color:0,Pattern:"bts"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"bts"},{Color:0,Pattern:"cbo"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"ts"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"},{Color:0,Pattern:"glb"}]}}
@@ -490,13 +439,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:0,Pattern:"hhb"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:14,Pattern:"sc"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"bs"}]}}
@@ -507,13 +455,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"bri"},{Color:0,Pattern:"bri"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:15,Pattern:"ss"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"}]}}
@@ -524,13 +471,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"cs"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:13,Pattern:"rs"},{Color:14,Pattern:"ls"},{Color:14,Pattern:"ls"},{Color:15,Pattern:"cs"}]}}
@@ -541,13 +487,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:15,Pattern:"hhb"},{Color:0,Pattern:"hh"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:2,Pattern:"ts"},{Color:2,Pattern:"ts"},{Color:2,Pattern:"ts"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"},{Color:10,Pattern:"ms"}]}}
@@ -558,13 +503,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:7,Pattern:"hhb"},{Color:7,Pattern:"hhb"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"hh"},{Color:13,Pattern:"ts"},{Color:13,Pattern:"ts"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:13,Pattern:"ts"}]}}
@@ -575,13 +519,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:10,Pattern:"cs"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:11,Pattern:"rs"},{Color:2,Pattern:"ls"},{Color:2,Pattern:"ls"},{Color:10,Pattern:"cs"}]}}
@@ -592,13 +535,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hh"},{Color:14,Pattern:"gra"},{Color:14,Pattern:"gru"},{Color:4,Pattern:"gra"},{Color:4,Pattern:"gra"},{Color:2,Pattern:"gru"},{Color:10,Pattern:"gru"},{Color:4,Pattern:"gra"},{Color:14,Pattern:"gra"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"},{Color:0,Pattern:"ms"}]}}
@@ -609,13 +551,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hhb"},{Color:4,Pattern:"hh"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:6,Pattern:"ts"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"bs"}]}}
@@ -626,13 +567,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hh"},{Color:4,Pattern:"ts"},{Color:4,Pattern:"ts"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:10,Pattern:"hhb"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"}]}}
@@ -643,13 +583,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:8,Pattern:"hh"},{Color:15,Pattern:"ts"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hhb"},{Color:10,Pattern:"bs"},{Color:10,Pattern:"bs"},{Color:10,Pattern:"bs"},{Color:15,Pattern:"ts"}]}}
@@ -660,13 +599,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:13,Pattern:"hhb"},{Color:11,Pattern:"bs"},{Color:11,Pattern:"bs"},{Color:10,Pattern:"bts"},{Color:4,Pattern:"hh"},{Color:1,Pattern:"ts"},{Color:1,Pattern:"ts"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:10,Pattern:"bts"},{Color:10,Pattern:"bts"},{Color:14,Pattern:"tts"}]}}
@@ -677,13 +615,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"hhb"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"},{Color:11,Pattern:"hh"}]}}
@@ -694,13 +631,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:0,Pattern:"cs"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"bo"},{Color:3,Pattern:"bo"}]}}
@@ -711,13 +647,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:9,Pattern:"flo"},{Color:9,Pattern:"mr"},{Color:3,Pattern:"mc"},{Color:15,Pattern:"glb"},{Color:13,Pattern:"glb"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"bo"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"bs"}]}}
@@ -728,13 +663,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:14,Pattern:"gru"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"tt"},{Color:4,Pattern:"rs"},{Color:4,Pattern:"ls"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"bo"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:14,Pattern:"tts"}]}}
@@ -745,13 +679,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:7,Pattern:"gru"},{Color:0,Pattern:"gra"},{Color:15,Pattern:"cr"},{Color:15,Pattern:"cr"},{Color:5,Pattern:"cr"}]}}
@@ -762,13 +695,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"mc"},{Color:14,Pattern:"flo"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"bo"}]}}
@@ -779,13 +711,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"gru"},{Color:0,Pattern:"gra"},{Color:15,Pattern:"mc"},{Color:15,Pattern:"mc"},{Color:9,Pattern:"mc"},{Color:0,Pattern:"mc"},{Color:15,Pattern:"bs"},{Color:15,Pattern:"bs"},{Color:5,Pattern:"bs"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"bs"}]}}
@@ -796,13 +727,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:13,Pattern:"cs"},{Color:1,Pattern:"hh"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:0,Pattern:"ss"},{Color:1,Pattern:"ts"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"ls"},{Color:0,Pattern:"rs"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"cbo"}]}}
@@ -813,13 +743,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:0,Pattern:"hhb"},{Color:0,Pattern:"hh"},{Color:3,Pattern:"bs"},{Color:3,Pattern:"ts"},{Color:0,Pattern:"cbo"},{Color:0,Pattern:"mr"},{Color:3,Pattern:"cr"},{Color:0,Pattern:"bt"},{Color:3,Pattern:"cbo"},{Color:3,Pattern:"bo"},{Color:0,Pattern:"bo"},{Color:0,Pattern:"cbo"}]}}
@@ -830,13 +759,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:4,Pattern:"rd"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"drs"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ls"},{Color:15,Pattern:"ts"},{Color:15,Pattern:"ts"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"bo"},{Color:4,Pattern:"bo"}]}}
@@ -847,13 +775,12 @@ ali:loot_table
             |   -> Luck 2: 0.54%
             |   -> Luck 3: 0.82%
             |   -> Luck 4: 1.09%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0027
-            |   -> Luck 2: 0.0054
-            |   -> Luck 3: 0.0082
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0027
+            |   -> Luck 2: 1 ~0.0054
+            |   -> Luck 3: 1 ~0.0082
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Nbt:
             |   -> Tag: {BlockEntityTag:{Patterns:[{Color:5,Pattern:"hhb"},{Color:5,Pattern:"hh"},{Color:0,Pattern:"bs"},{Color:0,Pattern:"ts"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"bs"},{Color:5,Pattern:"mr"},{Color:0,Pattern:"cr"},{Color:5,Pattern:"bo"},{Color:5,Pattern:"cbo"},{Color:5,Pattern:"bo"},{Color:5,Pattern:"cbo"}]}}
@@ -880,13 +807,12 @@ ali:loot_table
       |   -> Luck 2: 30.56%
       |   -> Luck 3: 42.13%
       |   -> Luck 4: 51.77%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.17
-      |   -> Luck 2: 0.33
-      |   -> Luck 3: 0.5
-      |   -> Luck 4: 0.67
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.17
+      |   -> Luck 2: 1 ~0.33
+      |   -> Luck 3: 1 ~0.5
+      |   -> Luck 4: 1 ~0.67
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {BlockEntityTag:{Patterns:[{Color:14,Pattern:"mr"},{Color:14,Pattern:"flo"},{Color:15,Pattern:"flo"},{Color:15,Pattern:"tts"},{Color:15,Pattern:"tts"},{Color:14,Pattern:"tts"},{Color:15,Pattern:"bts"},{Color:15,Pattern:"bts"},{Color:14,Pattern:"bts"},{Color:14,Pattern:"cbo"},{Color:14,Pattern:"bo"},{Color:15,Pattern:"cbo"}]}}
@@ -897,13 +823,12 @@ ali:loot_table
       |   -> Luck 2: 10.8%
       |   -> Luck 3: 15.76%
       |   -> Luck 4: 20.44%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.056
-      |   -> Luck 2: 0.11
-      |   -> Luck 3: 0.17
-      |   -> Luck 4: 0.22
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.056
+      |   -> Luck 2: 1 ~0.11
+      |   -> Luck 3: 1 ~0.17
+      |   -> Luck 4: 1 ~0.22
     ali:item minecraft:name_tag x1
       | Chance: 0%
       |   -> Bad Luck: 0%
@@ -911,10 +836,9 @@ ali:loot_table
       |   -> Luck 2: 10.8%
       |   -> Luck 3: 15.76%
       |   -> Luck 4: 20.44%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.056
-      |   -> Luck 2: 0.11
-      |   -> Luck 3: 0.17
-      |   -> Luck 4: 0.22
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.056
+      |   -> Luck 2: 1 ~0.11
+      |   -> Luck 3: 1 ~0.17
+      |   -> Luck 4: 1 ~0.22

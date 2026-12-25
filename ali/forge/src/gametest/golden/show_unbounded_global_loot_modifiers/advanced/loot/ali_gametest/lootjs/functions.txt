@@ -12,7 +12,7 @@ ali:loot_table
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Damage:
-      |   -> Damage: U[30%; 90%)
+      |   -> Damage: 30% to 90%  [U[30%; 90%)]
       |   -> Add: False
   ali:item minecraft:diamond x1
     | Chance: 1%

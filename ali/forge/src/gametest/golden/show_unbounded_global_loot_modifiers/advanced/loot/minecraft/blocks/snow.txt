@@ -18,9 +18,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 1
+          |   -> Properties: layers: 1
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
@@ -36,9 +34,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 2
+          |   -> Properties: layers: 2
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2
@@ -54,9 +50,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 3
+          |   -> Properties: layers: 3
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 3
@@ -72,9 +66,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 4
+          |   -> Properties: layers: 4
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 4
@@ -90,9 +82,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 5
+          |   -> Properties: layers: 5
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 5
@@ -108,9 +98,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 6
+          |   -> Properties: layers: 6
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 6
@@ -126,9 +114,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 7
+          |   -> Properties: layers: 7
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 7
@@ -144,9 +130,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 8
+          |   -> Properties: layers: 8
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 8
@@ -159,9 +143,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 1
+          |   -> Properties: layers: 1
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1
@@ -172,9 +154,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 2
+          |   -> Properties: layers: 2
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2
@@ -185,9 +165,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 3
+          |   -> Properties: layers: 3
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 3
@@ -198,9 +176,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 4
+          |   -> Properties: layers: 4
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 4
@@ -211,9 +187,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 5
+          |   -> Properties: layers: 5
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 5
@@ -224,9 +198,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 6
+          |   -> Properties: layers: 6
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 6
@@ -237,9 +209,7 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 7
+          |   -> Properties: layers: 7
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 7

@@ -8,7 +8,7 @@ owner hybrid_aquatic:trout
       | Count: 1
       | ----- Modifiers -----
       | Looting Enchant:
-      |   -> Value: U[1; 2)
+      |   -> Value: 1 to 2  [U[1; 2)]
       | Set Count:
       |   -> Count: 1
       |   -> Add: False

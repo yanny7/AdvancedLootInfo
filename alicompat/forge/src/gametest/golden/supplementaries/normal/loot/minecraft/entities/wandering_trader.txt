@@ -17,8 +17,7 @@ owner minecraft:wandering_trader
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Milk Bucket
+        |       -> Main Hand: Item: Milk Bucket
       ali:item minecraft:potion x1 {Potion:"minecraft:invisibility"}
         | Chance: 8.5%
         |   -> Looting I: 9.5%
@@ -30,8 +29,7 @@ owner minecraft:wandering_trader
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Water Bottle
+        |       -> Main Hand: Item: Water Bottle
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Invisibility
@@ -43,10 +41,8 @@ owner minecraft:wandering_trader
     |   -> Entity Properties:
     |     -> Target: This Entity
     |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: supplementaries:ash_blacklist
+    |       -> Entity Types: Tag: supplementaries:ash_blacklist
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
+    |     -> Entity Flags: Is On Fire: True

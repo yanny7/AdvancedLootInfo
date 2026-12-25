@@ -6,7 +6,7 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:popped_chorus_fruit x0-1
-        | Count: max(0; U[0; 1])
+        | Count: 0 to 1  [max(0; U[0; 1])]
         | ----- Predicates -----
         | Match Tool:
         |   -> Enchantments:
@@ -25,7 +25,7 @@ ali:loot_table
         |         -> Enchantment: Auto Smelt
         |         -> Level: ≥ 1
         |   -> otherwise 100%
-        | Count: max(0; U[0; 1])
+        | Count: 0 to 1  [max(0; U[0; 1])]
         | Average:
         |   -> 0
         |     -> Match Tool:

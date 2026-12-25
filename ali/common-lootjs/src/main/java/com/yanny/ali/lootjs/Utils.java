@@ -347,7 +347,7 @@ public class Utils {
         if (items.length > 1 && chance.each() == null) {
             LootCount each = new LootCount(NumberExpr.div(chance.chance().value(), NumberExpr.constant(items.length)), chance.chance().conditions());
 
-            split = new LootChance(chance.chance(), chance.perRoll(), chance.average(), each);
+            split = new LootChance(chance.chance(), chance.perRoll(), chance.average(), each, chance.rolls());
         }
 
         if (tag != null) {

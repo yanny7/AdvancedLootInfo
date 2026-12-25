@@ -104,7 +104,7 @@ ali:trade
       ali:item minecraft:shears x1 {Damage:0}
         | Set Enchantments:
         |   -> Enchantment: Unbreaking
-        |   -> Levels: 1 to 3  ~1 to 2 (45%)
+        |   -> Levels: 1 to 3
         |     -> 1 (45%)
         |     -> 2 (45%)
         |     -> 3 (10%)

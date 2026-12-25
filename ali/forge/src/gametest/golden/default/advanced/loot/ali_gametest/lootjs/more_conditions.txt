@@ -42,13 +42,11 @@ ali:loot_table
       | ----- Predicates -----
       | Match Player:
       |   -> Predicate:
-      |     -> Entity Flags:
-      |       -> Is Crouching: True
+      |     -> Entity Flags: Is Crouching: True
   lootjs:add_loot
     | Selects all entries
     lootjs:item_stack minecraft:lapis_lazuli x1
-      | Chance: 10%
-      |   -> Fortune LVL: [10%; 30%][min(LVL; 1)]
+      | Chance: 10%  [[10%; 30%][min(LVL; 1)]]
       |   -> Fortune I: 30%
       |   -> Fortune II: 30%
       |   -> Fortune III: 30%

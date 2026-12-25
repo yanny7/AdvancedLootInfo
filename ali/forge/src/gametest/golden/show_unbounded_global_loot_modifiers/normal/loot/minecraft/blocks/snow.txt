@@ -18,9 +18,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 1
+          |   -> Properties: layers: 1
         ali:item minecraft:snowball x2
           | Count: 2
           | ----- Predicates -----
@@ -32,9 +30,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 2
+          |   -> Properties: layers: 2
         ali:item minecraft:snowball x3
           | Count: 3
           | ----- Predicates -----
@@ -46,9 +42,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 3
+          |   -> Properties: layers: 3
         ali:item minecraft:snowball x4
           | Count: 4
           | ----- Predicates -----
@@ -60,9 +54,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 4
+          |   -> Properties: layers: 4
         ali:item minecraft:snowball x5
           | Count: 5
           | ----- Predicates -----
@@ -74,9 +66,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 5
+          |   -> Properties: layers: 5
         ali:item minecraft:snowball x6
           | Count: 6
           | ----- Predicates -----
@@ -88,9 +78,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 6
+          |   -> Properties: layers: 6
         ali:item minecraft:snowball x7
           | Count: 7
           | ----- Predicates -----
@@ -102,9 +90,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 7
+          |   -> Properties: layers: 7
         ali:item minecraft:snowball x8
           | Count: 8
           | ----- Predicates -----
@@ -116,9 +102,7 @@ ali:loot_table
           |       -> Enchantment: Silk Touch
           |       -> Level: ≥ 1
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 8
+          |   -> Properties: layers: 8
       ali:alternatives
         | Selects only first successful entry
         ali:item minecraft:snow x1
@@ -127,63 +111,49 @@ ali:loot_table
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 1
+          |   -> Properties: layers: 1
         ali:item minecraft:snow x2
           | Count: 2
           | ----- Predicates -----
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 2
+          |   -> Properties: layers: 2
         ali:item minecraft:snow x3
           | Count: 3
           | ----- Predicates -----
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 3
+          |   -> Properties: layers: 3
         ali:item minecraft:snow x4
           | Count: 4
           | ----- Predicates -----
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 4
+          |   -> Properties: layers: 4
         ali:item minecraft:snow x5
           | Count: 5
           | ----- Predicates -----
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 5
+          |   -> Properties: layers: 5
         ali:item minecraft:snow x6
           | Count: 6
           | ----- Predicates -----
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 6
+          |   -> Properties: layers: 6
         ali:item minecraft:snow x7
           | Count: 7
           | ----- Predicates -----
           | Entity Properties:
           |   -> Target: This Entity
           | Block State Property:
-          |   -> Block: Snow
-          |   -> Properties:
-          |     -> layers: 7
+          |   -> Properties: layers: 7
         ali:item minecraft:snow_block x1
           | Count: 1
           | ----- Predicates -----

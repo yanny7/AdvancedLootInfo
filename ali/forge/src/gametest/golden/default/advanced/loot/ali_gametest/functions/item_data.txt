@@ -14,7 +14,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 50%)
+      |   -> Damage: 10% to 50%  [U[10%; 50%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Sharpness
@@ -23,7 +23,7 @@ ali:loot_table
       |   -> Name: gametest
       |   -> Attribute: Attack Damage
       |   -> Operation: Addition
-      |   -> Amount: U[1; 5)
+      |   -> Amount: 1 to 5  [U[1; 5)]
       |   -> Equipment Slot: Main Hand
     ali:item minecraft:enchanted_book x1
       | Chance: 11.11%
@@ -86,5 +86,4 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True

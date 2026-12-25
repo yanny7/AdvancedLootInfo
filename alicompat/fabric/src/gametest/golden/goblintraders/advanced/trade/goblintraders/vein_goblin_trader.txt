@@ -1,7 +1,7 @@
 ali:trade
   ali:trade_level
     | Level: 1
-    | Randomly Selects min(U[5; 8]; 4) Of These Trades
+    | Randomly Selects 4  [min(U[5; 8]; 4)] Of These Trades
     ali:items_to_items
       | Uses: 24
       | XP: 4
@@ -32,7 +32,7 @@ ali:trade
       ali:item minecraft:nether_wart x2
   ali:trade_level
     | Level: 2
-    | Randomly Selects min(U[3; 5]; 3) Of These Trades
+    | Randomly Selects 3  [min(U[3; 5]; 3)] Of These Trades
     ali:items_to_items
       | Uses: 12
       | XP: 10
@@ -56,7 +56,7 @@ ali:trade
       ali:item minecraft:red_nether_bricks x1
   ali:trade_level
     | Level: 3
-    | Randomly Selects min(U[3; 4]; 36) Of These Trades
+    | Randomly Selects 3 to 4  [min(U[3; 4]; 36)] Of These Trades
     ali:items_to_items
       | Uses: 1
       | XP: 200
@@ -311,7 +311,7 @@ ali:trade
       ali:item minecraft:potion x1 {Potion:"goblintraders:extended_slow_falling"}
   ali:trade_level
     | Level: 4
-    | Randomly Selects min(U[0; 2]; 6) Of These Trades
+    | Randomly Selects 0 to 2  [min(U[0; 2]; 6)] Of These Trades
     ali:items_to_items
       | Uses: 4
       | XP: 100

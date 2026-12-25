@@ -10,21 +10,18 @@ ali:loot_table
       |   -> Luck 2: 41.49%
       |   -> Luck 3: 36.53%
       |   -> Luck 4: 32.61%
-      | Chance per roll: 25%
-      |   -> luck: 3 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 25%  [3 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 33.33%
       |   -> Luck 1: 20%
       |   -> Luck 2: 16.67%
       |   -> Luck 3: 14.29%
       |   -> Luck 4: 12.5%
-      | Count: max(0; U[1; 3])
-      | Average: 1.5
-      |   -> luck: 6 × 3 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 2
-      |   -> Luck 1: 1.2
-      |   -> Luck 2: 1
-      |   -> Luck 3: 0.86
-      |   -> Luck 4: 0.75
+      | Count: 1 to 3 (2-4x) ~1.5  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~2
+      |   -> Luck 1: 1 to 3 ~1.2
+      |   -> Luck 2: 1 to 3 ~1
+      |   -> Luck 3: 1 to 3 ~0.86
+      |   -> Luck 4: 1 to 3 ~0.75
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -36,21 +33,18 @@ ali:loot_table
       |   -> Luck 2: 29.44%
       |   -> Luck 3: 25.69%
       |   -> Luck 4: 22.78%
-      | Chance per roll: 16.67%
-      |   -> luck: 2 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 16.67%  [2 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 22.22%
       |   -> Luck 1: 13.33%
       |   -> Luck 2: 11.11%
       |   -> Luck 3: 9.52%
       |   -> Luck 4: 8.33%
-      | Count: max(0; U[1; 4])
-      | Average: 1.25
-      |   -> luck: 7.5 × 2 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 1.67
-      |   -> Luck 1: 1
-      |   -> Luck 2: 0.83
-      |   -> Luck 3: 0.71
-      |   -> Luck 4: 0.63
+      | Count: 1 to 4 (2-4x) ~1.25  [max(0; U[1; 4])]
+      |   -> Bad Luck: 1 to 4 ~1.67
+      |   -> Luck 1: 1 to 4 ~1
+      |   -> Luck 2: 1 to 4 ~0.83
+      |   -> Luck 3: 1 to 4 ~0.71
+      |   -> Luck 4: 1 to 4 ~0.63
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -62,21 +56,18 @@ ali:loot_table
       |   -> Luck 2: 29.44%
       |   -> Luck 3: 25.69%
       |   -> Luck 4: 22.78%
-      | Chance per roll: 16.67%
-      |   -> luck: 2 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 16.67%  [2 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 22.22%
       |   -> Luck 1: 13.33%
       |   -> Luck 2: 11.11%
       |   -> Luck 3: 9.52%
       |   -> Luck 4: 8.33%
-      | Count: max(0; U[1; 3])
-      | Average: 1
-      |   -> luck: 6 × 2 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 1.33
-      |   -> Luck 1: 0.8
-      |   -> Luck 2: 0.67
-      |   -> Luck 3: 0.57
-      |   -> Luck 4: 0.5
+      | Count: 1 to 3 (2-4x) ~1  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~1.33
+      |   -> Luck 1: 1 to 3 ~0.8
+      |   -> Luck 2: 1 to 3 ~0.67
+      |   -> Luck 3: 1 to 3 ~0.57
+      |   -> Luck 4: 1 to 3 ~0.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -88,21 +79,18 @@ ali:loot_table
       |   -> Luck 2: 15.67%
       |   -> Luck 3: 13.55%
       |   -> Luck 4: 11.93%
-      | Chance per roll: 8.33%
-      |   -> luck: 1 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8.33%  [1 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 11.11%
       |   -> Luck 1: 6.67%
       |   -> Luck 2: 5.56%
       |   -> Luck 3: 4.76%
       |   -> Luck 4: 4.17%
-      | Count: 1
-      | Average: 0.25
-      |   -> luck: 3 × 1 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.33
-      |   -> Luck 1: 0.2
-      |   -> Luck 2: 0.17
-      |   -> Luck 3: 0.14
-      |   -> Luck 4: 0.13
+      | Count: 1 (2-4x) ~0.25
+      |   -> Bad Luck: 1 ~0.33
+      |   -> Luck 1: 1 ~0.2
+      |   -> Luck 2: 1 ~0.17
+      |   -> Luck 3: 1 ~0.14
+      |   -> Luck 4: 1 ~0.13
     ali:item minecraft:book x1-3
       | Chance: 22.78%
       |   -> Bad Luck: 29.44%
@@ -110,21 +98,18 @@ ali:loot_table
       |   -> Luck 2: 15.67%
       |   -> Luck 3: 13.55%
       |   -> Luck 4: 11.93%
-      | Chance per roll: 8.33%
-      |   -> luck: 1 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8.33%  [1 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 11.11%
       |   -> Luck 1: 6.67%
       |   -> Luck 2: 5.56%
       |   -> Luck 3: 4.76%
       |   -> Luck 4: 4.17%
-      | Count: max(0; U[1; 3])
-      | Average: 0.5
-      |   -> luck: 6 × 1 ÷ (9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.67
-      |   -> Luck 1: 0.4
-      |   -> Luck 2: 0.33
-      |   -> Luck 3: 0.29
-      |   -> Luck 4: 0.25
+      | Count: 1 to 3 (2-4x) ~0.5  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.67
+      |   -> Luck 1: 1 to 3 ~0.4
+      |   -> Luck 2: 1 to 3 ~0.33
+      |   -> Luck 3: 1 to 3 ~0.29
+      |   -> Luck 4: 1 to 3 ~0.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -137,21 +122,18 @@ ali:loot_table
       |   -> Luck 2: 41.49%
       |   -> Luck 3: 46.16%
       |   -> Luck 4: 49.48%
-      | Chance per roll: 8.33%
-      |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8.33%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 13.33%
       |   -> Luck 2: 16.67%
       |   -> Luck 3: 19.05%
       |   -> Luck 4: 20.83%
-      | Count: 1
-      | Average: 0.25
-      |   -> luck: 3 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.4
-      |   -> Luck 2: 0.5
-      |   -> Luck 3: 0.57
-      |   -> Luck 4: 0.63
+      | Count: 1 (2-4x) ~0.25
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.4
+      |   -> Luck 2: 1 ~0.5
+      |   -> Luck 3: 1 ~0.57
+      |   -> Luck 4: 1 ~0.63
     ali:item minecraft:raw_iron x1
       | Quality: 1
       | Chance: 22.78%
@@ -160,21 +142,18 @@ ali:loot_table
       |   -> Luck 2: 41.49%
       |   -> Luck 3: 46.16%
       |   -> Luck 4: 49.48%
-      | Chance per roll: 8.33%
-      |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8.33%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 13.33%
       |   -> Luck 2: 16.67%
       |   -> Luck 3: 19.05%
       |   -> Luck 4: 20.83%
-      | Count: 1
-      | Average: 0.25
-      |   -> luck: 3 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.4
-      |   -> Luck 2: 0.5
-      |   -> Luck 3: 0.57
-      |   -> Luck 4: 0.63
+      | Count: 1 (2-4x) ~0.25
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.4
+      |   -> Luck 2: 1 ~0.5
+      |   -> Luck 3: 1 ~0.57
+      |   -> Luck 4: 1 ~0.63
     ali:item minecraft:raw_copper x1
       | Quality: 1
       | Chance: 22.78%
@@ -183,21 +162,18 @@ ali:loot_table
       |   -> Luck 2: 41.49%
       |   -> Luck 3: 46.16%
       |   -> Luck 4: 49.48%
-      | Chance per roll: 8.33%
-      |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8.33%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 13.33%
       |   -> Luck 2: 16.67%
       |   -> Luck 3: 19.05%
       |   -> Luck 4: 20.83%
-      | Count: 1
-      | Average: 0.25
-      |   -> luck: 3 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 9 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.4
-      |   -> Luck 2: 0.5
-      |   -> Luck 3: 0.57
-      |   -> Luck 4: 0.63
+      | Count: 1 (2-4x) ~0.25
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.4
+      |   -> Luck 2: 1 ~0.5
+      |   -> Luck 3: 1 ~0.57
+      |   -> Luck 4: 1 ~0.63
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 2
@@ -217,33 +193,29 @@ ali:loot_table
       |     -> Luck 3: 36.99%
       |     -> Luck 4: 34.99%
       | Chance per roll:
-      |   -> 25%
+      |   -> 25%  [90 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 90 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 28.04%
       |     -> Luck 1: 22.56%
       |     -> Luck 2: 20.55%
       |     -> Luck 3: 18.87%
       |     -> Luck 4: 17.44%
-      |   -> otherwise 33.46%
-      |     -> luck: 90 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 33.46%  [90 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 36.29%
       |     -> Luck 1: 31.03%
       |     -> Luck 2: 28.94%
       |     -> Luck 3: 27.11%
       |     -> Luck 4: 25.5%
-      | Count: max(0; U[3; 7])
+      | Count: 3 to 7 (1-2x)  [max(0; U[3; 7])]
       | Average:
-      |   -> 1.88
+      |   -> 1.88  [7.5 × 90 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 7.5 × 90 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 2.1
       |     -> Luck 1: 1.69
       |     -> Luck 2: 1.54
       |     -> Luck 3: 1.42
       |     -> Luck 4: 1.31
-      |   -> otherwise 2.51
-      |     -> luck: 7.5 × 90 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 2.51  [7.5 × 90 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 2.72
       |     -> Luck 1: 2.33
       |     -> Luck 2: 2.17
@@ -269,33 +241,29 @@ ali:loot_table
       |     -> Luck 3: 27.45%
       |     -> Luck 4: 25.93%
       | Chance per roll:
-      |   -> 18.06%
+      |   -> 18.06%  [65 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 65 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 20.25%
       |     -> Luck 1: 16.29%
       |     -> Luck 2: 14.84%
       |     -> Luck 3: 13.63%
       |     -> Luck 4: 12.6%
-      |   -> otherwise 24.16%
-      |     -> luck: 65 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 24.16%  [65 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 26.21%
       |     -> Luck 1: 22.41%
       |     -> Luck 2: 20.9%
       |     -> Luck 3: 19.58%
       |     -> Luck 4: 18.41%
-      | Count: max(0; U[1; 3])
+      | Count: 1 to 3 (1-2x)  [max(0; U[1; 3])]
       | Average:
-      |   -> 0.54
+      |   -> 0.54  [3 × 65 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 × 65 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.61
       |     -> Luck 1: 0.49
       |     -> Luck 2: 0.45
       |     -> Luck 3: 0.41
       |     -> Luck 4: 0.38
-      |   -> otherwise 0.72
-      |     -> luck: 3 × 65 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.72  [3 × 65 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.79
       |     -> Luck 1: 0.67
       |     -> Luck 2: 0.63
@@ -312,21 +280,18 @@ ali:loot_table
       |   -> Luck 2: 18.05%
       |   -> Luck 3: 16.63%
       |   -> Luck 4: 15.42%
-      | Chance per roll: 15.28%
-      |   -> luck: 55 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
+      | Chance per roll: 15.28%  [55 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |   -> Bad Luck: 17.13%
       |   -> Luck 1: 13.78%
       |   -> Luck 2: 12.56%
       |   -> Luck 3: 11.53%
       |   -> Luck 4: 10.66%
-      | Count: max(0; U[1; 2])
-      | Average: 0.34
-      |   -> luck: 2.25 × 55 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
-      |   -> Bad Luck: 0.39
-      |   -> Luck 1: 0.31
-      |   -> Luck 2: 0.28
-      |   -> Luck 3: 0.26
-      |   -> Luck 4: 0.24
+      | Count: 1 to 2 (1-2x) ~0.34  [max(0; U[1; 2])]
+      |   -> Bad Luck: 1 to 2 ~0.39
+      |   -> Luck 1: 1 to 2 ~0.31
+      |   -> Luck 2: 1 to 2 ~0.28
+      |   -> Luck 3: 1 to 2 ~0.26
+      |   -> Luck 4: 1 to 2 ~0.24
       | ----- Predicates -----
       | Player carries an Essence of the Bees
       | ----- Modifiers -----
@@ -349,33 +314,29 @@ ali:loot_table
       |     -> Luck 3: 11.01%
       |     -> Luck 4: 10.37%
       | Chance per roll:
-      |   -> 6.94%
+      |   -> 6.94%  [25 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 25 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 7.79%
       |     -> Luck 1: 6.27%
       |     -> Luck 2: 5.71%
       |     -> Luck 3: 5.24%
       |     -> Luck 4: 4.84%
-      |   -> otherwise 9.29%
-      |     -> luck: 25 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 9.29%  [25 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 10.08%
       |     -> Luck 1: 8.62%
       |     -> Luck 2: 8.04%
       |     -> Luck 3: 7.53%
       |     -> Luck 4: 7.08%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.1
+      |   -> 0.1  [1.5 × 25 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 25 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.12
       |     -> Luck 1: 0.094
       |     -> Luck 2: 0.086
       |     -> Luck 3: 0.079
       |     -> Luck 4: 0.073
-      |   -> otherwise 0.14
-      |     -> luck: 1.5 × 25 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.14  [1.5 × 25 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.15
       |     -> Luck 1: 0.13
       |     -> Luck 2: 0.12
@@ -397,33 +358,29 @@ ali:loot_table
       |     -> Luck 3: 8.85%
       |     -> Luck 4: 8.34%
       | Chance per roll:
-      |   -> 5.56%
+      |   -> 5.56%  [20 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 20 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 6.23%
       |     -> Luck 1: 5.01%
       |     -> Luck 2: 4.57%
       |     -> Luck 3: 4.19%
       |     -> Luck 4: 3.88%
-      |   -> otherwise 7.43%
-      |     -> luck: 20 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 7.43%  [20 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 8.06%
       |     -> Luck 1: 6.9%
       |     -> Luck 2: 6.43%
       |     -> Luck 3: 6.02%
       |     -> Luck 4: 5.67%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.083
+      |   -> 0.083  [1.5 × 20 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 20 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.093
       |     -> Luck 1: 0.075
       |     -> Luck 2: 0.068
       |     -> Luck 3: 0.063
       |     -> Luck 4: 0.058
-      |   -> otherwise 0.11
-      |     -> luck: 1.5 × 20 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.11  [1.5 × 20 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.12
       |     -> Luck 1: 0.1
       |     -> Luck 2: 0.096
@@ -464,33 +421,29 @@ ali:loot_table
       |     -> Luck 3: 1.8%
       |     -> Luck 4: 2.11%
       | Chance per roll:
-      |   -> 5.56%
+      |   -> 5.56%  [2000% × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 2000% × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0%
       |     -> Luck 1: 10.03%
       |     -> Luck 2: 13.7%
       |     -> Luck 3: 16.77%
       |     -> Luck 4: 19.38%
-      |   -> otherwise 7.43%
-      |     -> luck: 2000% × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 243 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)))
+      |   -> otherwise 7.43%  [2000% × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 243 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0%
       |     -> Luck 1: 13.79%
       |     -> Luck 2: 19.29%
       |     -> Luck 3: 24.1%
       |     -> Luck 4: 28.33%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.083
+      |   -> 0.083  [1.5 × 20 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 20 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0
       |     -> Luck 1: 0.15
       |     -> Luck 2: 0.21
       |     -> Luck 3: 0.25
       |     -> Luck 4: 0.29
-      |   -> otherwise 0.11
-      |     -> luck: 1.5 × 20 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 243 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.11  [1.5 × 20 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 243 + max(0; 6 + floor(luck)) + 19 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0
       |     -> Luck 1: 0.21
       |     -> Luck 2: 0.29
@@ -510,21 +463,18 @@ ali:loot_table
       |   -> Luck 2: 1.03%
       |   -> Luck 3: 1.25%
       |   -> Luck 4: 1.45%
-      | Chance per roll: 4.44%
-      |   -> luck: 1600% × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 15 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
+      | Chance per roll: 4.44%  [1600% × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 15 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 8.02%
       |   -> Luck 2: 10.96%
       |   -> Luck 3: 13.42%
       |   -> Luck 4: 15.5%
-      | Count: 1
-      | Average: 0.067
-      |   -> luck: 1.5 × 16 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 15 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.12
-      |   -> Luck 2: 0.16
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.23
+      | Count: 1 (1-2x) ~0.067
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.12
+      |   -> Luck 2: 1 ~0.16
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.23
       | ----- Predicates -----
       | Player carries an Essence of the Bees
     ali:item minecraft:netherite_scrap x1
@@ -534,21 +484,18 @@ ali:loot_table
       |   -> Luck 2: 5.08%
       |   -> Luck 3: 4.67%
       |   -> Luck 4: 4.32%
-      | Chance per roll: 4.17%
-      |   -> luck: 15 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
+      | Chance per roll: 4.17%  [15 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |   -> Bad Luck: 4.67%
       |   -> Luck 1: 3.76%
       |   -> Luck 2: 3.42%
       |   -> Luck 3: 3.14%
       |   -> Luck 4: 2.91%
-      | Count: 1
-      | Average: 0.063
-      |   -> luck: 1.5 × 15 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
-      |   -> Bad Luck: 0.07
-      |   -> Luck 1: 0.056
-      |   -> Luck 2: 0.051
-      |   -> Luck 3: 0.047
-      |   -> Luck 4: 0.044
+      | Count: 1 (1-2x) ~0.063
+      |   -> Bad Luck: 1 ~0.07
+      |   -> Luck 1: 1 ~0.056
+      |   -> Luck 2: 1 ~0.051
+      |   -> Luck 3: 1 ~0.047
+      |   -> Luck 4: 1 ~0.044
       | ----- Predicates -----
       | Player carries an Essence of the Bees
     ali:item the_bumblezone:banner_pattern_peace x1
@@ -568,33 +515,29 @@ ali:loot_table
       |     -> Luck 3: 4.03%
       |     -> Luck 4: 4.21%
       | Chance per roll:
-      |   -> 1.67%
+      |   -> 1.67%  [max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 313 + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 313 + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 1.56%
       |     -> Luck 1: 1.75%
       |     -> Luck 2: 1.83%
       |     -> Luck 3: 1.89%
       |     -> Luck 4: 1.94%
-      |   -> otherwise 2.23%
-      |     -> luck: max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 243 + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 2.23%  [max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 243 + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 2.02%
       |     -> Luck 1: 2.41%
       |     -> Luck 2: 2.57%
       |     -> Luck 3: 2.71%
       |     -> Luck 4: 2.83%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.025
+      |   -> 0.025  [1.5 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 313 + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 313 + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.023
       |     -> Luck 1: 0.026
       |     -> Luck 2: 0.027
       |     -> Luck 3: 0.028
       |     -> Luck 4: 0.029
-      |   -> otherwise 0.033
-      |     -> luck: 1.5 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 243 + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.033  [1.5 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 243 + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.03
       |     -> Luck 1: 0.036
       |     -> Luck 2: 0.039
@@ -616,33 +559,29 @@ ali:loot_table
       |     -> Luck 3: 2.69%
       |     -> Luck 4: 2.54%
       | Chance per roll:
-      |   -> 1.67%
+      |   -> 1.67%  [6 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 6 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 1.87%
       |     -> Luck 1: 1.5%
       |     -> Luck 2: 1.37%
       |     -> Luck 3: 1.26%
       |     -> Luck 4: 1.16%
-      |   -> otherwise 2.23%
-      |     -> luck: 6 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 2.23%  [6 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 2.42%
       |     -> Luck 1: 2.07%
       |     -> Luck 2: 1.93%
       |     -> Luck 3: 1.81%
       |     -> Luck 4: 1.7%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.025
+      |   -> 0.025  [1.5 × 6 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 6 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.028
       |     -> Luck 1: 0.023
       |     -> Luck 2: 0.021
       |     -> Luck 3: 0.019
       |     -> Luck 4: 0.017
-      |   -> otherwise 0.033
-      |     -> luck: 1.5 × 6 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.033  [1.5 × 6 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.036
       |     -> Luck 1: 0.031
       |     -> Luck 2: 0.029
@@ -670,33 +609,29 @@ ali:loot_table
       |     -> Luck 3: 2.25%
       |     -> Luck 4: 2.11%
       | Chance per roll:
-      |   -> 1.39%
+      |   -> 1.39%  [5 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 5 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 1.56%
       |     -> Luck 1: 1.25%
       |     -> Luck 2: 1.14%
       |     -> Luck 3: 1.05%
       |     -> Luck 4: 0.97%
-      |   -> otherwise 1.86%
-      |     -> luck: 5 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.86%  [5 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 2.02%
       |     -> Luck 1: 1.72%
       |     -> Luck 2: 1.61%
       |     -> Luck 3: 1.51%
       |     -> Luck 4: 1.42%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.021
+      |   -> 0.021  [1.5 × 5 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 5 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.023
       |     -> Luck 1: 0.019
       |     -> Luck 2: 0.017
       |     -> Luck 3: 0.016
       |     -> Luck 4: 0.015
-      |   -> otherwise 0.028
-      |     -> luck: 1.5 × 5 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.028  [1.5 × 5 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.03
       |     -> Luck 1: 0.026
       |     -> Luck 2: 0.024
@@ -716,21 +651,18 @@ ali:loot_table
       |   -> Luck 2: 3.06%
       |   -> Luck 3: 3.43%
       |   -> Luck 4: 3.75%
-      | Chance per roll: 1.39%
-      |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + 313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)))
+      | Chance per roll: 1.39%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + 313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 0.93%
       |   -> Luck 1: 1.75%
       |   -> Luck 2: 2.05%
       |   -> Luck 3: 2.31%
       |   -> Luck 4: 2.52%
-      | Count: 1
-      | Average: 0.021
-      |   -> luck: 1.5 × max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + 313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.014
-      |   -> Luck 1: 0.026
-      |   -> Luck 2: 0.031
-      |   -> Luck 3: 0.035
-      |   -> Luck 4: 0.038
+      | Count: 1 (1-2x) ~0.021
+      |   -> Bad Luck: 1 ~0.014
+      |   -> Luck 1: 1 ~0.026
+      |   -> Luck 2: 1 ~0.031
+      |   -> Luck 3: 1 ~0.035
+      |   -> Luck 4: 1 ~0.038
       | ----- Predicates -----
       | Player carries an Essence of the Bees
     ali:item the_bumblezone:honey_crystal_shield x1 {Damage:0,ShieldLevel:7}
@@ -749,33 +681,29 @@ ali:loot_table
       |     -> Luck 3: 1.8%
       |     -> Luck 4: 1.69%
       | Chance per roll:
-      |   -> 1.11%
+      |   -> 1.11%  [4 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 4 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 1.25%
       |     -> Luck 1: 1%
       |     -> Luck 2: 0.91%
       |     -> Luck 3: 0.84%
       |     -> Luck 4: 0.78%
-      |   -> otherwise 1.49%
-      |     -> luck: 4 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.49%  [4 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.61%
       |     -> Luck 1: 1.38%
       |     -> Luck 2: 1.29%
       |     -> Luck 3: 1.2%
       |     -> Luck 4: 1.13%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.017
+      |   -> 0.017  [1.5 × 4 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 4 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.019
       |     -> Luck 1: 0.015
       |     -> Luck 2: 0.014
       |     -> Luck 3: 0.013
       |     -> Luck 4: 0.012
-      |   -> otherwise 0.022
-      |     -> luck: 1.5 × 4 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.022  [1.5 × 4 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.024
       |     -> Luck 1: 0.021
       |     -> Luck 2: 0.019
@@ -803,33 +731,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -857,33 +781,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -909,33 +829,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -961,33 +877,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -1013,33 +925,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -1065,33 +973,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -1117,33 +1021,29 @@ ali:loot_table
       |     -> Luck 3: 1.35%
       |     -> Luck 4: 1.27%
       | Chance per roll:
-      |   -> 0.83%
+      |   -> 0.83%  [3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.93%
       |     -> Luck 1: 0.75%
       |     -> Luck 2: 0.68%
       |     -> Luck 3: 0.63%
       |     -> Luck 4: 0.58%
-      |   -> otherwise 1.12%
-      |     -> luck: 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 1.12%  [3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 1.21%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 0.96%
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.013
+      |   -> 0.013  [1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 3 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.014
       |     -> Luck 1: 0.011
       |     -> Luck 2: 0.01
       |     -> Luck 3: 0.0094
       |     -> Luck 4: 0.0087
-      |   -> otherwise 0.017
-      |     -> luck: 1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.017  [1.5 × 3 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.018
       |     -> Luck 1: 0.016
       |     -> Luck 2: 0.014
@@ -1169,33 +1069,29 @@ ali:loot_table
       |     -> Luck 3: 0.9%
       |     -> Luck 4: 0.85%
       | Chance per roll:
-      |   -> 0.56%
+      |   -> 0.56%  [2 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 2 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.62%
       |     -> Luck 1: 0.5%
       |     -> Luck 2: 0.46%
       |     -> Luck 3: 0.42%
       |     -> Luck 4: 0.39%
-      |   -> otherwise 0.74%
-      |     -> luck: 2 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.74%  [2 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.81%
       |     -> Luck 1: 0.69%
       |     -> Luck 2: 0.64%
       |     -> Luck 3: 0.6%
       |     -> Luck 4: 0.57%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.0083
+      |   -> 0.0083  [1.5 × 2 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 2 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.0093
       |     -> Luck 1: 0.0075
       |     -> Luck 2: 0.0068
       |     -> Luck 3: 0.0063
       |     -> Luck 4: 0.0058
-      |   -> otherwise 0.011
-      |     -> luck: 1.5 × 2 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.011  [1.5 × 2 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.012
       |     -> Luck 1: 0.01
       |     -> Luck 2: 0.0096
@@ -1223,33 +1119,29 @@ ali:loot_table
       |     -> Luck 3: 0.45%
       |     -> Luck 4: 0.42%
       | Chance per roll:
-      |   -> 0.28%
+      |   -> 0.28%  [1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.31%
       |     -> Luck 1: 0.25%
       |     -> Luck 2: 0.23%
       |     -> Luck 3: 0.21%
       |     -> Luck 4: 0.19%
-      |   -> otherwise 0.37%
-      |     -> luck: 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.37%  [1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.4%
       |     -> Luck 1: 0.34%
       |     -> Luck 2: 0.32%
       |     -> Luck 3: 0.3%
       |     -> Luck 4: 0.28%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.0042
+      |   -> 0.0042  [1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.0047
       |     -> Luck 1: 0.0038
       |     -> Luck 2: 0.0034
       |     -> Luck 3: 0.0031
       |     -> Luck 4: 0.0029
-      |   -> otherwise 0.0056
-      |     -> luck: 1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.0056  [1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.006
       |     -> Luck 1: 0.0052
       |     -> Luck 2: 0.0048
@@ -1277,33 +1169,29 @@ ali:loot_table
       |     -> Luck 3: 0.45%
       |     -> Luck 4: 0.42%
       | Chance per roll:
-      |   -> 0.28%
+      |   -> 0.28%  [1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.31%
       |     -> Luck 1: 0.25%
       |     -> Luck 2: 0.23%
       |     -> Luck 3: 0.21%
       |     -> Luck 4: 0.19%
-      |   -> otherwise 0.37%
-      |     -> luck: 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.37%  [1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.4%
       |     -> Luck 1: 0.34%
       |     -> Luck 2: 0.32%
       |     -> Luck 3: 0.3%
       |     -> Luck 4: 0.28%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.0042
+      |   -> 0.0042  [1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.0047
       |     -> Luck 1: 0.0038
       |     -> Luck 2: 0.0034
       |     -> Luck 3: 0.0031
       |     -> Luck 4: 0.0029
-      |   -> otherwise 0.0056
-      |     -> luck: 1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.0056  [1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.006
       |     -> Luck 1: 0.0052
       |     -> Luck 2: 0.0048
@@ -1329,33 +1217,29 @@ ali:loot_table
       |     -> Luck 3: 0.45%
       |     -> Luck 4: 0.42%
       | Chance per roll:
-      |   -> 0.28%
+      |   -> 0.28%  [1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.31%
       |     -> Luck 1: 0.25%
       |     -> Luck 2: 0.23%
       |     -> Luck 3: 0.21%
       |     -> Luck 4: 0.19%
-      |   -> otherwise 0.37%
-      |     -> luck: 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.37%  [1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.4%
       |     -> Luck 1: 0.34%
       |     -> Luck 2: 0.32%
       |     -> Luck 3: 0.3%
       |     -> Luck 4: 0.28%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.0042
+      |   -> 0.0042  [1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.0047
       |     -> Luck 1: 0.0038
       |     -> Luck 2: 0.0034
       |     -> Luck 3: 0.0031
       |     -> Luck 4: 0.0029
-      |   -> otherwise 0.0056
-      |     -> luck: 1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.0056  [1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.006
       |     -> Luck 1: 0.0052
       |     -> Luck 2: 0.0048
@@ -1381,33 +1265,29 @@ ali:loot_table
       |     -> Luck 3: 0.45%
       |     -> Luck 4: 0.42%
       | Chance per roll:
-      |   -> 0.28%
+      |   -> 0.28%  [1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.31%
       |     -> Luck 1: 0.25%
       |     -> Luck 2: 0.23%
       |     -> Luck 3: 0.21%
       |     -> Luck 4: 0.19%
-      |   -> otherwise 0.37%
-      |     -> luck: 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.37%  [1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.4%
       |     -> Luck 1: 0.34%
       |     -> Luck 2: 0.32%
       |     -> Luck 3: 0.3%
       |     -> Luck 4: 0.28%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.0042
+      |   -> 0.0042  [1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.0047
       |     -> Luck 1: 0.0038
       |     -> Luck 2: 0.0034
       |     -> Luck 3: 0.0031
       |     -> Luck 4: 0.0029
-      |   -> otherwise 0.0056
-      |     -> luck: 1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.0056  [1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.006
       |     -> Luck 1: 0.0052
       |     -> Luck 2: 0.0048
@@ -1433,33 +1313,29 @@ ali:loot_table
       |     -> Luck 3: 0.45%
       |     -> Luck 4: 0.42%
       | Chance per roll:
-      |   -> 0.28%
+      |   -> 0.28%  [1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.31%
       |     -> Luck 1: 0.25%
       |     -> Luck 2: 0.23%
       |     -> Luck 3: 0.21%
       |     -> Luck 4: 0.19%
-      |   -> otherwise 0.37%
-      |     -> luck: 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.37%  [1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.4%
       |     -> Luck 1: 0.34%
       |     -> Luck 2: 0.32%
       |     -> Luck 3: 0.3%
       |     -> Luck 4: 0.28%
-      | Count: 1
+      | Count: 1 (1-2x)
       | Average:
-      |   -> 0.0042
+      |   -> 0.0042  [1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Player carries an Essence of the Bees
-      |     -> luck: 1.5 × 1 ÷ (313 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)) + 16 × max(0; 1 + floor(luck)) + max(0; 5 + floor(2 × luck)))
       |     -> Bad Luck: 0.0047
       |     -> Luck 1: 0.0038
       |     -> Luck 2: 0.0034
       |     -> Luck 3: 0.0031
       |     -> Luck 4: 0.0029
-      |   -> otherwise 0.0056
-      |     -> luck: 1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))
+      |   -> otherwise 0.0056  [1.5 × 1 ÷ (243 + max(0; 6 + floor(luck)) + 20 × max(0; 1 + floor(luck)))]
       |     -> Bad Luck: 0.006
       |     -> Luck 1: 0.0052
       |     -> Luck 2: 0.0048
@@ -1479,21 +1355,18 @@ ali:loot_table
       |   -> Luck 2: 41%
       |   -> Luck 3: 37.95%
       |   -> Luck 4: 35.31%
-      | Chance per roll: 20%
-      |   -> luck: 5 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 20%  [5 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 22.73%
       |   -> Luck 1: 17.86%
       |   -> Luck 2: 16.13%
       |   -> Luck 3: 14.71%
       |   -> Luck 4: 13.51%
-      | Count: max(0; U[1; 2])
-      | Average: 0.9
-      |   -> luck: 4.5 × 5 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 1.02
-      |   -> Luck 1: 0.8
-      |   -> Luck 2: 0.73
-      |   -> Luck 3: 0.66
-      |   -> Luck 4: 0.61
+      | Count: 1 to 2 (3x) ~0.9  [max(0; U[1; 2])]
+      |   -> Bad Luck: 1 to 2 ~1.02
+      |   -> Luck 1: 1 to 2 ~0.8
+      |   -> Luck 2: 1 to 2 ~0.73
+      |   -> Luck 3: 1 to 2 ~0.66
+      |   -> Luck 4: 1 to 2 ~0.61
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -1506,21 +1379,18 @@ ali:loot_table
       |   -> Luck 2: 41%
       |   -> Luck 3: 44.15%
       |   -> Luck 4: 46.7%
-      | Chance per roll: 12%
-      |   -> luck: max(0; 3 + floor(luck)) ÷ (max(0; 3 + floor(luck)) + 19 + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 12%  [max(0; 3 + floor(luck)) ÷ (max(0; 3 + floor(luck)) + 19 + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 9.09%
       |   -> Luck 1: 14.29%
       |   -> Luck 2: 16.13%
       |   -> Luck 3: 17.65%
       |   -> Luck 4: 18.92%
-      | Count: max(0; U[1; 3])
-      | Average: 0.72
-      |   -> luck: 6 × max(0; 3 + floor(luck)) ÷ (max(0; 3 + floor(luck)) + 19 + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.55
-      |   -> Luck 1: 0.86
-      |   -> Luck 2: 0.97
-      |   -> Luck 3: 1.06
-      |   -> Luck 4: 1.14
+      | Count: 1 to 3 (3x) ~0.72  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.55
+      |   -> Luck 1: 1 to 3 ~0.86
+      |   -> Luck 2: 1 to 3 ~0.97
+      |   -> Luck 3: 1 to 3 ~1.06
+      |   -> Luck 4: 1 to 3 ~1.14
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -1532,21 +1402,18 @@ ali:loot_table
       |   -> Luck 2: 26.31%
       |   -> Luck 3: 24.2%
       |   -> Luck 4: 22.41%
-      | Chance per roll: 12%
-      |   -> luck: 3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 12%  [3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 13.64%
       |   -> Luck 1: 10.71%
       |   -> Luck 2: 9.68%
       |   -> Luck 3: 8.82%
       |   -> Luck 4: 8.11%
-      | Count: max(0; U[1; 4])
-      | Average: 0.9
-      |   -> luck: 7.5 × 3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 1.02
-      |   -> Luck 1: 0.8
-      |   -> Luck 2: 0.73
-      |   -> Luck 3: 0.66
-      |   -> Luck 4: 0.61
+      | Count: 1 to 4 (3x) ~0.9  [max(0; U[1; 4])]
+      |   -> Bad Luck: 1 to 4 ~1.02
+      |   -> Luck 1: 1 to 4 ~0.8
+      |   -> Luck 2: 1 to 4 ~0.73
+      |   -> Luck 3: 1 to 4 ~0.66
+      |   -> Luck 4: 1 to 4 ~0.61
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -1558,21 +1425,18 @@ ali:loot_table
       |   -> Luck 2: 26.31%
       |   -> Luck 3: 24.2%
       |   -> Luck 4: 22.41%
-      | Chance per roll: 12%
-      |   -> luck: 3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 12%  [3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 13.64%
       |   -> Luck 1: 10.71%
       |   -> Luck 2: 9.68%
       |   -> Luck 3: 8.82%
       |   -> Luck 4: 8.11%
-      | Count: max(0; U[1; 4])
-      | Average: 0.9
-      |   -> luck: 7.5 × 3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 1.02
-      |   -> Luck 1: 0.8
-      |   -> Luck 2: 0.73
-      |   -> Luck 3: 0.66
-      |   -> Luck 4: 0.61
+      | Count: 1 to 4 (3x) ~0.9  [max(0; U[1; 4])]
+      |   -> Bad Luck: 1 to 4 ~1.02
+      |   -> Luck 1: 1 to 4 ~0.8
+      |   -> Luck 2: 1 to 4 ~0.73
+      |   -> Luck 3: 1 to 4 ~0.66
+      |   -> Luck 4: 1 to 4 ~0.61
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -1584,21 +1448,18 @@ ali:loot_table
       |   -> Luck 2: 26.31%
       |   -> Luck 3: 24.2%
       |   -> Luck 4: 22.41%
-      | Chance per roll: 12%
-      |   -> luck: 3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 12%  [3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 13.64%
       |   -> Luck 1: 10.71%
       |   -> Luck 2: 9.68%
       |   -> Luck 3: 8.82%
       |   -> Luck 4: 8.11%
-      | Count: max(0; U[1; 3])
-      | Average: 0.72
-      |   -> luck: 6 × 3 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.82
-      |   -> Luck 1: 0.64
-      |   -> Luck 2: 0.58
-      |   -> Luck 3: 0.53
-      |   -> Luck 4: 0.49
+      | Count: 1 to 3 (3x) ~0.72  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.82
+      |   -> Luck 1: 1 to 3 ~0.64
+      |   -> Luck 2: 1 to 3 ~0.58
+      |   -> Luck 3: 1 to 3 ~0.53
+      |   -> Luck 4: 1 to 3 ~0.49
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -1610,21 +1471,18 @@ ali:loot_table
       |   -> Luck 2: 18.13%
       |   -> Luck 3: 16.63%
       |   -> Luck 4: 15.36%
-      | Chance per roll: 8%
-      |   -> luck: 2 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8%  [2 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 9.09%
       |   -> Luck 1: 7.14%
       |   -> Luck 2: 6.45%
       |   -> Luck 3: 5.88%
       |   -> Luck 4: 5.41%
-      | Count: max(0; U[1; 3])
-      | Average: 0.48
-      |   -> luck: 6 × 2 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.55
-      |   -> Luck 1: 0.43
-      |   -> Luck 2: 0.39
-      |   -> Luck 3: 0.35
-      |   -> Luck 4: 0.32
+      | Count: 1 to 3 (3x) ~0.48  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.55
+      |   -> Luck 1: 1 to 3 ~0.43
+      |   -> Luck 2: 1 to 3 ~0.39
+      |   -> Luck 3: 1 to 3 ~0.35
+      |   -> Luck 4: 1 to 3 ~0.32
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -1636,21 +1494,18 @@ ali:loot_table
       |   -> Luck 2: 18.13%
       |   -> Luck 3: 16.63%
       |   -> Luck 4: 15.36%
-      | Chance per roll: 8%
-      |   -> luck: 2 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8%  [2 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 9.09%
       |   -> Luck 1: 7.14%
       |   -> Luck 2: 6.45%
       |   -> Luck 3: 5.88%
       |   -> Luck 4: 5.41%
-      | Count: 1
-      | Average: 0.24
-      |   -> luck: 3 × 2 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.27
-      |   -> Luck 1: 0.21
-      |   -> Luck 2: 0.19
-      |   -> Luck 3: 0.18
-      |   -> Luck 4: 0.16
+      | Count: 1 (3x) ~0.24
+      |   -> Bad Luck: 1 ~0.27
+      |   -> Luck 1: 1 ~0.21
+      |   -> Luck 2: 1 ~0.19
+      |   -> Luck 3: 1 ~0.18
+      |   -> Luck 4: 1 ~0.16
     ali:item minecraft:blue_candle x1
       | Quality: 1
       | Chance: 22.13%
@@ -1659,21 +1514,18 @@ ali:loot_table
       |   -> Luck 2: 33.93%
       |   -> Luck 3: 37.95%
       |   -> Luck 4: 41.19%
-      | Chance per roll: 8%
-      |   -> luck: max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 19 + max(0; 3 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 8%  [max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 19 + max(0; 3 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 10.71%
       |   -> Luck 2: 12.9%
       |   -> Luck 3: 14.71%
       |   -> Luck 4: 16.22%
-      | Count: 1
-      | Average: 0.24
-      |   -> luck: 3 × max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 19 + max(0; 3 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.14
-      |   -> Luck 1: 0.32
-      |   -> Luck 2: 0.39
-      |   -> Luck 3: 0.44
-      |   -> Luck 4: 0.49
+      | Count: 1 (3x) ~0.24
+      |   -> Bad Luck: 1 ~0.14
+      |   -> Luck 1: 1 ~0.32
+      |   -> Luck 2: 1 ~0.39
+      |   -> Luck 3: 1 ~0.44
+      |   -> Luck 4: 1 ~0.49
     ali:item minecraft:chain x1
       | Chance: 11.53%
       |   -> Bad Luck: 13.03%
@@ -1681,21 +1533,18 @@ ali:loot_table
       |   -> Luck 2: 9.37%
       |   -> Luck 3: 8.57%
       |   -> Luck 4: 7.89%
-      | Chance per roll: 4%
-      |   -> luck: 1 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
+      | Chance per roll: 4%  [1 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 3.57%
       |   -> Luck 2: 3.23%
       |   -> Luck 3: 2.94%
       |   -> Luck 4: 2.7%
-      | Count: 1
-      | Average: 0.12
-      |   -> luck: 3 × 1 ÷ (19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)) + max(0; 1 + floor(luck)))
-      |   -> Bad Luck: 0.14
-      |   -> Luck 1: 0.11
-      |   -> Luck 2: 0.097
-      |   -> Luck 3: 0.088
-      |   -> Luck 4: 0.081
+      | Count: 1 (3x) ~0.12
+      |   -> Bad Luck: 1 ~0.14
+      |   -> Luck 1: 1 ~0.11
+      |   -> Luck 2: 1 ~0.097
+      |   -> Luck 3: 1 ~0.088
+      |   -> Luck 4: 1 ~0.081
     ali:item minecraft:flower_pot x1
       | Quality: 1
       | Chance: 11.53%
@@ -1704,18 +1553,15 @@ ali:loot_table
       |   -> Luck 2: 26.31%
       |   -> Luck 3: 31.3%
       |   -> Luck 4: 35.31%
-      | Chance per roll: 4%
-      |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)))
+      | Chance per roll: 4%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)))]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 7.14%
       |   -> Luck 2: 9.68%
       |   -> Luck 3: 11.76%
       |   -> Luck 4: 13.51%
-      | Count: 1
-      | Average: 0.12
-      |   -> luck: 3 × max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + 19 + max(0; 3 + floor(luck)) + max(0; 2 + floor(luck)))
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.21
-      |   -> Luck 2: 0.29
-      |   -> Luck 3: 0.35
-      |   -> Luck 4: 0.41
+      | Count: 1 (3x) ~0.12
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.21
+      |   -> Luck 2: 1 ~0.29
+      |   -> Luck 3: 1 ~0.35
+      |   -> Luck 4: 1 ~0.41

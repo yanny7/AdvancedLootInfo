@@ -16,15 +16,13 @@ owner grimoireofgaia:cyan_flower
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:poppy x1
-      | Chance: 95%
-      |   -> Looting LVL: 100% − (10% + LVL × 1%) + (10% + LVL × 1%) × 50%
+      | Chance: 95%  [100% − (10% + LVL × 1%) + (10% + LVL × 1%) × 50%]
       |   -> Looting I: 94.5%
       |   -> Looting II: 94%
       |   -> Looting III: 93.5%
       | Count: 1
     ali:item minecraft:dandelion x1
-      | Chance: 5%
-      |   -> Looting LVL: 50% × (10% + LVL × 1%)
+      | Chance: 5%  [50% × (10% + LVL × 1%)]
       |   -> Looting I: 5.5%
       |   -> Looting II: 6%
       |   -> Looting III: 6.5%
@@ -37,8 +35,7 @@ owner grimoireofgaia:cyan_flower
     | Selects random entry
     | Rolls: 1
     ali:item grimoireofgaia:mandrake x1
-      | Chance: 6.25%
-      |   -> Looting LVL: 6.25% + LVL × 1%
+      | Chance: 6.25%  [6.25% + LVL × 1%]
       |   -> Looting I: 7.25%
       |   -> Looting II: 8.25%
       |   -> Looting III: 9.25%
@@ -51,5 +48,4 @@ owner grimoireofgaia:cyan_flower
       |   -> Target: Killer
       |   -> Predicate:
       |     -> Entity Equipment:
-      |       -> Main Hand:
-      |         -> Tag: forge:tools/shovels
+      |       -> Main Hand: Tag: forge:tools/shovels

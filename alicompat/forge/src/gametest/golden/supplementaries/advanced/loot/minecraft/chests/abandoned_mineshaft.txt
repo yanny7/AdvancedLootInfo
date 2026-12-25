@@ -29,8 +29,7 @@ ali:loot_table
     ali:item minecraft:bread x1-3
       | Chance: 38.69%
       | Chance per roll: 15.31%
-      | Count: max(0; U[1; 3])
-      | Average: 0.92
+      | Count: 1 to 3 (2-4x) ~0.92  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -38,8 +37,7 @@ ali:loot_table
     ali:item minecraft:glow_berries x3-6
       | Chance: 38.69%
       | Chance per roll: 15.31%
-      | Count: max(0; U[3; 6])
-      | Average: 2.07
+      | Count: 3 to 6 (2-4x) ~2.07  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -47,8 +45,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-5
       | Chance: 27.31%
       | Chance per roll: 10.2%
-      | Count: max(0; U[1; 5])
-      | Average: 0.92
+      | Count: 1 to 5 (2-4x) ~0.92  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -56,8 +53,7 @@ ali:loot_table
     ali:item minecraft:coal x3-8
       | Chance: 27.31%
       | Chance per roll: 10.2%
-      | Count: max(0; U[3; 8])
-      | Average: 1.68
+      | Count: 3 to 8 (2-4x) ~1.68  [max(0; U[3; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
@@ -65,8 +61,7 @@ ali:loot_table
     ali:item minecraft:melon_seeds x2-4
       | Chance: 27.31%
       | Chance per roll: 10.2%
-      | Count: max(0; U[2; 4])
-      | Average: 0.92
+      | Count: 2 to 4 (2-4x) ~0.92  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -74,8 +69,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x2-4
       | Chance: 27.31%
       | Chance per roll: 10.2%
-      | Count: max(0; U[2; 4])
-      | Average: 0.92
+      | Count: 2 to 4 (2-4x) ~0.92  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -83,8 +77,7 @@ ali:loot_table
     ali:item minecraft:beetroot_seeds x2-4
       | Chance: 27.31%
       | Chance per roll: 10.2%
-      | Count: max(0; U[2; 4])
-      | Average: 0.92
+      | Count: 2 to 4 (2-4x) ~0.92  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -92,8 +85,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-3
       | Chance: 14.46%
       | Chance per roll: 5.1%
-      | Count: max(0; U[1; 3])
-      | Average: 0.31
+      | Count: 1 to 3 (2-4x) ~0.31  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -101,8 +93,7 @@ ali:loot_table
     ali:item minecraft:redstone x4-9
       | Chance: 14.46%
       | Chance per roll: 5.1%
-      | Count: max(0; U[4; 9])
-      | Average: 0.99
+      | Count: 4 to 9 (2-4x) ~0.99  [max(0; U[4; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
@@ -110,8 +101,7 @@ ali:loot_table
     ali:item minecraft:lapis_lazuli x4-9
       | Chance: 14.46%
       | Chance per roll: 5.1%
-      | Count: max(0; U[4; 9])
-      | Average: 0.99
+      | Count: 4 to 9 (2-4x) ~0.99  [max(0; U[4; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
@@ -119,8 +109,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-2
       | Chance: 8.88%
       | Chance per roll: 3.06%
-      | Count: max(0; U[1; 2])
-      | Average: 0.14
+      | Count: 1 to 2 (2-4x) ~0.14  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -131,8 +120,7 @@ ali:loot_table
     ali:item minecraft:rail x4-8
       | Chance: 78.4%
       | Chance per roll: 40%
-      | Count: max(0; U[4; 8])
-      | Average: 7.2
+      | Count: 4 to 8 (3x) ~7.2  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -140,8 +128,7 @@ ali:loot_table
     ali:item minecraft:torch x1-16
       | Chance: 65.7%
       | Chance per roll: 30%
-      | Count: max(0; U[1; 16])
-      | Average: 7.65
+      | Count: 1 to 16 (3x) ~7.65  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -149,8 +136,7 @@ ali:loot_table
     ali:item minecraft:powered_rail x1-4
       | Chance: 27.1%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 4])
-      | Average: 0.75
+      | Count: 1 to 4 (3x) ~0.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -158,8 +144,7 @@ ali:loot_table
     ali:item minecraft:detector_rail x1-4
       | Chance: 27.1%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 4])
-      | Average: 0.75
+      | Count: 1 to 4 (3x) ~0.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -167,8 +152,7 @@ ali:loot_table
     ali:item minecraft:activator_rail x1-4
       | Chance: 27.1%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 4])
-      | Average: 0.75
+      | Count: 1 to 4 (3x) ~0.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -185,8 +169,7 @@ ali:loot_table
           | Rolls: 1
           ali:item supplementaries:rope x5-17
             | Chance: 35%
-            | Count: max(0; U[5; 17])
-            | Average: 3.85
+            | Count: 5 to 17 ~3.85  [max(0; U[5; 17])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Probability: 0.35
@@ -206,8 +189,7 @@ ali:loot_table
           | Rolls: 1
           ali:item supplementaries:flax_seeds x1-3
             | Chance: 14%
-            | Count: max(0; U[1; 3])
-            | Average: 0.28
+            | Count: 1 to 3 ~0.28  [max(0; U[1; 3])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Probability: 0.14
@@ -224,8 +206,7 @@ ali:loot_table
         | Selects all entries
         ali:loot_pool
           | Selects random entry
-          | Rolls: 1
-          |   -> luck: max(0; 1 + floor(U[0; 2) × luck))
+          | Rolls: 1  [max(0; 1 + floor(U[0; 2) × luck))]
           |   -> Bad Luck: 0 to 1
           |   -> Luck 1: 1 to 2
           |   -> Luck 2: 1 to 4
@@ -238,13 +219,12 @@ ali:loot_table
             |   -> Luck 2: 2.5%
             |   -> Luck 3: 2.5%
             |   -> Luck 4: 2.5%
-            | Count: 1
-            | Average: 0.025
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.038
-            |   -> Luck 2: 0.063
-            |   -> Luck 3: 0.088
-            |   -> Luck 4: 0.11
+            | Count: 1 (0-8x) ~0.025
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.038
+            |   -> Luck 2: 1 ~0.063
+            |   -> Luck 3: 1 ~0.088
+            |   -> Luck 4: 1 ~0.11
             | ----- Predicates -----
             | Random Chance:
             |   -> Probability: 0.025
@@ -260,8 +240,7 @@ ali:loot_table
           | Rolls: 1
           ali:item supplementaries:bomb x1-3
             | Chance: 12%
-            | Count: max(0; U[1; 3])
-            | Average: 0.24
+            | Count: 1 to 3 ~0.24  [max(0; U[1; 3])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Probability: 0.12

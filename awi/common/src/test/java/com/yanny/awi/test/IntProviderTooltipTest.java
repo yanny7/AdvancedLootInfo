@@ -44,7 +44,7 @@ public class IntProviderTooltipTest {
         TooltipNode node = UTILS.getValueTooltip(UTILS, ClampedInt.of(UniformInt.of(-10, 4), 0, 4)).build(Lang.Branch.HEIGHT);
 
         assertTooltip(node, List.of("Height: 0 to 4  ~0 (73%)"));
-        assertEquals(List.of("Height: clamp(U[−10; 4]; 0; 4)  ~0 (73%)"), lines(node, FORMULAS));
+        assertEquals(List.of("Height: 0 to 4  ~0 (73%)  [clamp(U[−10; 4]; 0; 4)]"), lines(node, FORMULAS));
     }
 
     @Test
@@ -52,7 +52,7 @@ public class IntProviderTooltipTest {
         TooltipNode node = UTILS.getValueTooltip(UTILS, ClampedNormalInt.of(3, 1, 1, 5)).build(Lang.Branch.HEIGHT);
 
         assertTooltip(node, List.of("Height: 1 to 5  ~2 to 3 (34%)"));
-        assertEquals(List.of("Height: trunc(clamp(normal(3; 1); 1; 5))  ~2 to 3 (34%)"), lines(node, FORMULAS));
+        assertEquals(List.of("Height: 1 to 5  ~2 to 3 (34%)  [trunc(clamp(normal(3; 1); 1; 5))]"), lines(node, FORMULAS));
     }
 
     @Test
@@ -74,7 +74,7 @@ public class IntProviderTooltipTest {
         TooltipNode node = UTILS.getValueTooltip(UTILS, UniformFloat.of(0.15f, 0.8f)).build(Lang.Branch.HEIGHT);
 
         assertTooltip(node, List.of("Height: 0.15 to 0.8"));
-        assertEquals(List.of("Height: U[0.15; 0.8)"), lines(node, FORMULAS));
+        assertEquals(List.of("Height: 0.15 to 0.8  [U[0.15; 0.8)]"), lines(node, FORMULAS));
     }
 
     @Test
@@ -90,7 +90,7 @@ public class IntProviderTooltipTest {
                 BiasedToBottomHeight.of(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(16), 1), new ColumnContext(-64, 384), List.of())).build(Lang.Value.HEIGHT);
 
         assertTooltip(node, List.of("Height: −64 to 15  ~−64 (6%)"));
-        assertEquals(List.of("Height: biased(−64; 16)  ~−64 (6%)"), lines(node, FORMULAS));
+        assertEquals(List.of("Height: −64 to 15  ~−64 (6%)  [biased(−64; 16)]"), lines(node, FORMULAS));
     }
 
     private static List<String> lines(TooltipNode node, NumberOptions options) {

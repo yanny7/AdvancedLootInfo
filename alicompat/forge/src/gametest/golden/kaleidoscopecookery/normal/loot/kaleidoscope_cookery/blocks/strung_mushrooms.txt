@@ -10,9 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Survives Explosion
         | Block State Property:
-        |   -> Block: Strung Mushrooms
-        |   -> Properties:
-        |     -> sheared: true
+        |   -> Properties: sheared: true
       ali:item minecraft:brown_mushroom x6
         | Count: 6
         | ----- Predicates -----

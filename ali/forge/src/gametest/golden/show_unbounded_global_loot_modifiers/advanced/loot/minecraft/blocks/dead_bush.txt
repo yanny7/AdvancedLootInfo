@@ -11,8 +11,7 @@ ali:loot_table
         | Can Tool Perform Action:
         |   -> shears_dig
       ali:item minecraft:stick x0-2
-        | Count: max(0; U[0; 2])
-        | Average: 1
+        | Count: 0 to 2 ~1  [max(0; U[0; 2])]
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 0 to 2

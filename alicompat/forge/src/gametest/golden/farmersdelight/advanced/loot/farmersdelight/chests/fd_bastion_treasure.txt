@@ -11,7 +11,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[80%; 100%)
+      |   -> Damage: 80% to 100%  [U[80%; 100%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item farmersdelight:diamond_knife x1 {Damage:0}

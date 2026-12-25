@@ -7,15 +7,15 @@ owner hybrid_aquatic:barreleye
     |     -> + Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 1
-    |       -> Group size: 1 to 2
+    |       -> Weight: 5
+    |       -> Group size: 1
     |       -> Spawn cost: charge 0.1, budget 0.2
     |     -> + Lukewarm Trench
     |     -> + Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 5
-    |       -> Group size: 1
+    |       -> Weight: 1
+    |       -> Group size: 1 to 2
     |       -> Spawn cost: charge 0.1, budget 0.2
   ali:loot_pool
     | Selects random entry

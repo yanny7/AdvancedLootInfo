@@ -18,13 +18,11 @@ ali:loot_table
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Types:
-      |       -> Tag: minecraft:skeletons
+      |     -> Entity Types: Tag: minecraft:skeletons
       |     -> Mob Effects:
       |       -> Poison
       |         -> Amplifier: ≥ 1
-      |     -> Entity Flags:
-      |       -> Is Baby: False
+      |     -> Entity Flags: Is Baby: False
     ali:item minecraft:green_dye x1
       | Chance: 90.33%
       |   -> Looting LVL: (100% − (10% + LVL × 2%)) × 90% + (100% − (10% + LVL × 2%)) × 5% + (10% + LVL × 2%) × 45% + (10% + LVL × 2%) × 3.33%
@@ -70,7 +68,7 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Value Check:
-      |   -> Provider: score(gametest; points)
+      |   -> Provider: any (score "points" (gametest))  [score(gametest; points)]
       |   -> Range: ≥ 5
     ali:item minecraft:blue_dye x1
       | Chance: 90.33%
@@ -101,8 +99,7 @@ ali:loot_table
       | ----- Predicates -----
       | Block State Property:
       |   -> Block: Wheat Crops
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
     ali:item minecraft:magenta_dye x1
       | Chance: 90.33%
       |   -> Looting LVL: (100% − (10% + LVL × 2%)) × 90% + (100% − (10% + LVL × 2%)) × 5% + (10% + LVL × 2%) × 45% + (10% + LVL × 2%) × 3.33%
@@ -209,13 +206,11 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
+      |         -> Entity Types: Tag: minecraft:skeletons
       |         -> Mob Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
-      |         -> Entity Flags:
-      |           -> Is Baby: False
+      |         -> Entity Flags: Is Baby: False
       |     -> Looting LVL: ((100% − (10% + LVL × 2%)) × 50% + (10% + LVL × 2%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
@@ -252,7 +247,7 @@ ali:loot_table
       |     -> Fortune III: 19.33%
       |   -> otherwise 4.83%
       |     -> Value Check:
-      |       -> Provider: score(gametest; points)
+      |       -> Provider: any (score "points" (gametest))  [score(gametest; points)]
       |       -> Range: ≥ 5
       |     -> Looting LVL: ((100% − (10% + LVL × 2%)) × 50% + (10% + LVL × 2%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
@@ -277,8 +272,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Block State Property:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting LVL: ((100% − (10% + LVL × 2%)) × 50% + (10% + LVL × 2%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
@@ -336,8 +330,7 @@ ali:loot_table
       | ----- Predicates -----
       | Table Bonus:
       |   -> Enchantment: Fortune
-      |   -> Values: 10%
-      |     -> Fortune LVL: [10%; 20%; 40%][min(LVL; 2)]
+      |   -> Values: 10%  [[10%; 20%; 40%][min(LVL; 2)]]
       |     -> Fortune I: 20%
       |     -> Fortune II: 40%
       |     -> Fortune III: 40%
@@ -368,13 +361,11 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
+      |         -> Entity Types: Tag: minecraft:skeletons
       |         -> Mob Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
-      |         -> Entity Flags:
-      |           -> Is Baby: False
+      |         -> Entity Flags: Is Baby: False
       |     -> Looting LVL: (10% + LVL × 2%) × 48.33%
       |     -> Looting I: 5.8%
       |     -> Looting II: 6.77%
@@ -411,7 +402,7 @@ ali:loot_table
       |     -> Fortune III: 4.33%
       |   -> otherwise 4.83%
       |     -> Value Check:
-      |       -> Provider: score(gametest; points)
+      |       -> Provider: any (score "points" (gametest))  [score(gametest; points)]
       |       -> Range: ≥ 5
       |     -> Looting LVL: (10% + LVL × 2%) × 48.33%
       |     -> Looting I: 5.8%
@@ -436,8 +427,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Block State Property:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting LVL: (10% + LVL × 2%) × 48.33%
       |     -> Looting I: 5.8%
       |     -> Looting II: 6.77%

@@ -218,25 +218,21 @@ public class GenericTooltipTest {
                 "  -> Entity Type: minecraft:cat",
                 "  -> Distance to Player:",
                 "    -> X: 10",
-                "  -> Location:",
-                "    -> X: ≥ 20",
-                "  -> Stepping on Location:",
-                "    -> X: ≤ 30",
+                "  -> Location: X: ≥ 20",
+                "  -> Stepping on Location: X: ≤ 30",
                 "  -> Mob Effects:",
                 "    -> minecraft:absorption",
                 "      -> Is Ambient: True",
                 "    -> minecraft:blindness",
                 "      -> Is Visible: False",
                 "  -> Nbt: {range:5}",
-                "  -> Entity Flags:",
-                "    -> Is Baby: True",
+                "  -> Entity Flags: Is Baby: True",
                 "  -> Entity Equipment:",
                 "    -> Head:",
                 "      -> Items:",
                 "        -> minecraft:andesite",
                 "        -> minecraft:diorite",
-                "  -> Entity Sub Predicate:",
-                "    -> Variant: minecraft:calico",
+                "  -> Entity Sub Predicate: Variant: minecraft:calico",
                 "  -> Vehicle:",
                 "    -> Team: blue",
                 "  -> Passenger:",
@@ -251,8 +247,7 @@ public class GenericTooltipTest {
     public void testEntityTypePredicateTooltip() {
         assertTooltip(ValueTooltipUtils.getEntityTypePredicateTooltip(UTILS, EntityTypePredicate.of(EntityType.CAT)).build(Lang.Branch.ENTITY_TYPES), List.of("Entity Type: minecraft:cat"));
         assertTooltip(ValueTooltipUtils.getEntityTypePredicateTooltip(UTILS, EntityTypePredicate.of(EntityTypeTags.SKELETONS)).build(Lang.Branch.ENTITY_TYPES), List.of(
-                "Entity Types:",
-                "  -> Tag: minecraft:skeletons"
+                "Entity Types: Tag: minecraft:skeletons"
         ));
     }
 
@@ -334,8 +329,7 @@ public class GenericTooltipTest {
         ).build(Lang.Branch.BLOCK_PREDICATE), List.of(
                 "Block Predicate:",
                 "  -> Block: minecraft:stone",
-                "  -> Properties:",
-                "    -> facing: east",
+                "  -> Properties: facing: east",
                 "  -> Nbt: {test:3.0f}"
         ));
     }
@@ -359,8 +353,7 @@ public class GenericTooltipTest {
         ).build(Lang.Branch.FLUID_PREDICATE), List.of(
                 "Fluid Predicate:",
                 "  -> Tag: minecraft:water",
-                "  -> Properties:",
-                "    -> facing: east"
+                "  -> Properties: facing: east"
         ));
     }
 
@@ -417,18 +410,12 @@ public class GenericTooltipTest {
                 .offhand(ItemPredicate.Builder.item().withCount(MinMaxBounds.Ints.atLeast(32)).build())
                 .build()).build(Lang.Branch.ENTITY_EQUIPMENT), List.of(
                 "Entity Equipment:",
-                "  -> Head:",
-                "    -> Count: 10 to 15",
-                "  -> Chest:",
-                "    -> Count: ≤ 5",
-                "  -> Legs:",
-                "    -> Durability: ≥ 5",
-                "  -> Feet:",
-                "    -> Durability: 1 to 2",
-                "  -> Main Hand:",
-                "    -> Count: 0 to 64",
-                "  -> Offhand:",
-                "    -> Count: ≥ 32"
+                "  -> Head: Count: 10 to 15",
+                "  -> Chest: Count: ≤ 5",
+                "  -> Legs: Durability: ≥ 5",
+                "  -> Feet: Durability: 1 to 2",
+                "  -> Main Hand: Count: 0 to 64",
+                "  -> Offhand: Count: ≥ 32"
         ));
     }
 
@@ -439,8 +426,7 @@ public class GenericTooltipTest {
         compoundTag.putBoolean("healing", true);
 
         assertTooltip(ValueTooltipUtils.getItemPredicateTooltip(UTILS, ItemPredicate.Builder.item().of(ItemTags.AXES).build()).build(Lang.Conditions.MATCH_TOOL), List.of(
-                "Match Tool:",
-                "  -> Tag: minecraft:axes"
+                "Match Tool: Tag: minecraft:axes"
         ));
         assertTooltip(ValueTooltipUtils.getItemPredicateTooltip(UTILS, ItemPredicate.Builder.item()
                 .of(Items.CAKE, Items.NETHERITE_AXE)
@@ -500,12 +486,10 @@ public class GenericTooltipTest {
     @Test
     public void testEntitySubPredicateTooltip() {
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, EntitySubPredicate.variant(FrogVariant.COLD)).build(Lang.Branch.ENTITY_SUB_PREDICATE), List.of(
-                "Entity Sub Predicate:",
-                "  -> Variant: minecraft:cold"
+                "Entity Sub Predicate: Variant: minecraft:cold"
         ));
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, EntitySubPredicate.variant(Objects.requireNonNull(BuiltInRegistries.CAT_VARIANT.get(CatVariant.PERSIAN)))).build(Lang.Branch.ENTITY_SUB_PREDICATE), List.of(
-                "Entity Sub Predicate:",
-                "  -> Variant: minecraft:persian"
+                "Entity Sub Predicate: Variant: minecraft:persian"
         ));
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, new LighthingBoltPredicate(MinMaxBounds.Ints.atLeast(2), EntityPredicate.Builder.entity().team("blue").build())).build(Lang.Branch.ENTITY_SUB_PREDICATE), List.of(
                 "Entity Sub Predicate:",
@@ -514,8 +498,7 @@ public class GenericTooltipTest {
                 "    -> Team: blue"
         ));
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, FishingHookPredicate.inOpenWater(true)).build(Lang.Branch.ENTITY_SUB_PREDICATE), List.of(
-                "Entity Sub Predicate:",
-                "  -> Is In Open Water: True"
+                "Entity Sub Predicate: Is In Open Water: True"
         ));
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, PlayerPredicate.Builder.player()
                 .setLevel(MinMaxBounds.Ints.atLeast(3))
@@ -552,12 +535,10 @@ public class GenericTooltipTest {
                 "        -> test: false"
         ));
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, SlimePredicate.sized(MinMaxBounds.Ints.atLeast(1))).build(Lang.Branch.ENTITY_SUB_PREDICATE), List.of(
-                "Entity Sub Predicate:",
-                "  -> Size: ≥ 1"
+                "Entity Sub Predicate: Size: ≥ 1"
         ));
         assertTooltip(ValueTooltipUtils.getEntitySubPredicateTooltip(UTILS, EntitySubPredicate.Types.FROG.createPredicate(FrogVariant.COLD)).build(Lang.Branch.ENTITY_SUB_PREDICATE), List.of(
-                "Entity Sub Predicate:",
-                "  -> Variant: minecraft:cold"
+                "Entity Sub Predicate: Variant: minecraft:cold"
         ));
     }
 

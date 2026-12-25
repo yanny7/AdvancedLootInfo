@@ -5,28 +5,22 @@ ali:loot_table
     | Rolls: 1 to 4
     ali:item the_bumblezone:bee_stinger x1-4
       | Chance: 48.28%
-      | Count: 1 to 4
-      | Average: 1.54
+      | Count: 1 to 4 (1-4x) ~1.54
     ali:item the_bumblezone:bee_bread x2-6
       | Chance: 44.52%
-      | Count: 2 to 6
-      | Average: 2.22
+      | Count: 2 to 6 (1-4x) ~2.22
     ali:item the_bumblezone:carvable_wax x2-6
       | Chance: 38.49%
-      | Count: 2 to 6
-      | Average: 1.85
+      | Count: 2 to 6 (1-4x) ~1.85
     ali:item the_bumblezone:pollen_puff x3-6
       | Chance: 27.28%
-      | Count: 3 to 6
-      | Average: 1.39
+      | Count: 3 to 6 (1-4x) ~1.39
     ali:item the_bumblezone:bee_soup x1-2
       | Chance: 27.28%
-      | Count: 1 to 2
-      | Average: 0.46
+      | Count: 1 to 2 (1-4x) ~0.46
     ali:item the_bumblezone:honeycomb_brood_block x1-3
       | Chance: 14.51%
-      | Count: 1 to 3
-      | Average: 0.31
+      | Count: 1 to 3 (1-4x) ~0.31
     ali:reference
       | Selects all entries
       | Chance: 8.92%
@@ -38,8 +32,7 @@ ali:loot_table
           ali:item #minecraft:flowers x1
             | Chance: 8.92%
             | Chance per item: 0.39%
-            | Count: 1
-            | Average: 0.093
+            | Count: 1 (1-4x) ~0.093
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
@@ -48,68 +41,58 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:honey_bottle x3-6
       | Chance: 44.44%
-      | Count: 3 to 6
-      | Average: 2.25
+      | Count: 3 to 6 (1-2x) ~2.25
     ali:item minecraft:honey_block x1-3
       | Chance: 30.86%
-      | Count: 1 to 3
-      | Average: 0.67
+      | Count: 1 to 3 (1-2x) ~0.67
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
       | Chance: 10.84%
-      | Count: 1
-      | Average: 0.11
+      | Count: 1 (1-2x) ~0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_leggings x1 {Damage:0,display:{color:16701501}}
       | Chance: 10.84%
-      | Count: 1
-      | Average: 0.11
+      | Count: 1 (1-2x) ~0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_chestplate x1 {Damage:0,display:{color:16701501}}
       | Chance: 10.84%
-      | Count: 1
-      | Average: 0.11
+      | Count: 1 (1-2x) ~0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_helmet x1 {Damage:0,display:{color:16701501}}
       | Chance: 10.84%
-      | Count: 1
-      | Average: 0.11
+      | Count: 1 (1-2x) ~0.11
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
       | Chance: 5.49%
-      | Count: 1
-      | Average: 0.056
+      | Count: 1 (1-2x) ~0.056
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_leggings x1 {Damage:0,display:{color:16701501}}
       | Chance: 5.49%
-      | Count: 1
-      | Average: 0.056
+      | Count: 1 (1-2x) ~0.056
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_chestplate x1 {Damage:0,display:{color:16701501}}
       | Chance: 5.49%
-      | Count: 1
-      | Average: 0.056
+      | Count: 1 (1-2x) ~0.056
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
       |   -> Tag: {display:{color:16701501}}
     ali:item minecraft:leather_helmet x1 {Damage:0,display:{color:16701501}}
       | Chance: 5.49%
-      | Count: 1
-      | Average: 0.056
+      | Count: 1 (1-2x) ~0.056
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
@@ -129,13 +112,12 @@ ali:loot_table
       |   -> Luck 2: 12.89%
       |   -> Luck 3: 18.7%
       |   -> Luck 4: 24.12%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.067
-      |   -> Luck 2: 0.13
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.27
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.067
+      |   -> Luck 2: 1 ~0.13
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.27
     ali:item minecraft:leather_boots x1 {Damage:0,display:{color:16701501}}
       | Chance: 0%
       |   -> Bad Luck: 0%
@@ -143,13 +125,12 @@ ali:loot_table
       |   -> Luck 2: 12.89%
       |   -> Luck 3: 18.7%
       |   -> Luck 4: 24.12%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.067
-      |   -> Luck 2: 0.13
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.27
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.067
+      |   -> Luck 2: 1 ~0.13
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.27
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
@@ -161,13 +142,12 @@ ali:loot_table
       |   -> Luck 2: 12.89%
       |   -> Luck 3: 18.7%
       |   -> Luck 4: 24.12%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.067
-      |   -> Luck 2: 0.13
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.27
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.067
+      |   -> Luck 2: 1 ~0.13
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.27
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
@@ -179,13 +159,12 @@ ali:loot_table
       |   -> Luck 2: 12.89%
       |   -> Luck 3: 18.7%
       |   -> Luck 4: 24.12%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.067
-      |   -> Luck 2: 0.13
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.27
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.067
+      |   -> Luck 2: 1 ~0.13
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.27
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:
@@ -197,13 +176,12 @@ ali:loot_table
       |   -> Luck 2: 12.89%
       |   -> Luck 3: 18.7%
       |   -> Luck 4: 24.12%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.067
-      |   -> Luck 2: 0.13
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.27
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.067
+      |   -> Luck 2: 1 ~0.13
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.27
       | ----- Modifiers -----
       | Enchant Randomly:
       | Set Nbt:

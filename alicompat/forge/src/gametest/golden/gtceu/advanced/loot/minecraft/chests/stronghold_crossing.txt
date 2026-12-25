@@ -10,21 +10,18 @@ ali:loot_table
       |   -> Luck 2: 26.06%
       |   -> Luck 3: 25.02%
       |   -> Luck 4: 24.07%
-      | Chance per roll: 12.93%
-      |   -> luck: 15 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 12.93%  [15 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 13.64%
       |   -> Luck 1: 12.3%
       |   -> Luck 2: 11.72%
       |   -> Luck 3: 11.19%
       |   -> Luck 4: 10.71%
-      | Count: max(0; U[1; 3])
-      | Average: 0.65
-      |   -> luck: 5 × 15 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.68
-      |   -> Luck 1: 0.61
-      |   -> Luck 2: 0.59
-      |   -> Luck 3: 0.56
-      |   -> Luck 4: 0.54
+      | Count: 1 to 3 (1-4x) ~0.65  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.68
+      |   -> Luck 1: 1 to 3 ~0.61
+      |   -> Luck 2: 1 to 3 ~0.59
+      |   -> Luck 3: 1 to 3 ~0.56
+      |   -> Luck 4: 1 to 3 ~0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -36,21 +33,18 @@ ali:loot_table
       |   -> Luck 2: 26.06%
       |   -> Luck 3: 25.02%
       |   -> Luck 4: 24.07%
-      | Chance per roll: 12.93%
-      |   -> luck: 15 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 12.93%  [15 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 13.64%
       |   -> Luck 1: 12.3%
       |   -> Luck 2: 11.72%
       |   -> Luck 3: 11.19%
       |   -> Luck 4: 10.71%
-      | Count: max(0; U[1; 3])
-      | Average: 0.65
-      |   -> luck: 5 × 15 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.68
-      |   -> Luck 1: 0.61
-      |   -> Luck 2: 0.59
-      |   -> Luck 3: 0.56
-      |   -> Luck 4: 0.54
+      | Count: 1 to 3 (1-4x) ~0.65  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.68
+      |   -> Luck 1: 1 to 3 ~0.61
+      |   -> Luck 2: 1 to 3 ~0.59
+      |   -> Luck 3: 1 to 3 ~0.56
+      |   -> Luck 4: 1 to 3 ~0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -63,21 +57,18 @@ ali:loot_table
       |   -> Luck 2: 24.51%
       |   -> Luck 3: 25.02%
       |   -> Luck 4: 25.49%
-      | Chance per roll: 10.34%
-      |   -> luck: max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 10.34%  [max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 10%
       |   -> Luck 1: 10.66%
       |   -> Luck 2: 10.94%
       |   -> Luck 3: 11.19%
       |   -> Luck 4: 11.43%
-      | Count: min(U[8; 16]; 64)
-      | Average: 3.1
-      |   -> luck: 30 × max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 3
-      |   -> Luck 1: 3.2
-      |   -> Luck 2: 3.28
-      |   -> Luck 3: 3.36
-      |   -> Luck 4: 3.43
+      | Count: 8 to 16 (1-4x) ~3.1  [min(U[8; 16]; 64)]
+      |   -> Bad Luck: 8 to 16 ~3
+      |   -> Luck 1: 8 to 16 ~3.2
+      |   -> Luck 2: 8 to 16 ~3.28
+      |   -> Luck 3: 8 to 16 ~3.36
+      |   -> Luck 4: 8 to 16 ~3.43
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -92,21 +83,18 @@ ali:loot_table
       |   -> Luck 2: 24.51%
       |   -> Luck 3: 25.02%
       |   -> Luck 4: 25.49%
-      | Chance per roll: 10.34%
-      |   -> luck: max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 10.34%  [max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 10%
       |   -> Luck 1: 10.66%
       |   -> Luck 2: 10.94%
       |   -> Luck 3: 11.19%
       |   -> Luck 4: 11.43%
-      | Count: min(U[8; 16]; 64)
-      | Average: 3.1
-      |   -> luck: 30 × max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 3
-      |   -> Luck 1: 3.2
-      |   -> Luck 2: 3.28
-      |   -> Luck 3: 3.36
-      |   -> Luck 4: 3.43
+      | Count: 8 to 16 (1-4x) ~3.1  [min(U[8; 16]; 64)]
+      |   -> Bad Luck: 8 to 16 ~3
+      |   -> Luck 1: 8 to 16 ~3.2
+      |   -> Luck 2: 8 to 16 ~3.28
+      |   -> Luck 3: 8 to 16 ~3.36
+      |   -> Luck 4: 8 to 16 ~3.43
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -121,21 +109,18 @@ ali:loot_table
       |   -> Luck 2: 24.51%
       |   -> Luck 3: 25.02%
       |   -> Luck 4: 25.49%
-      | Chance per roll: 10.34%
-      |   -> luck: max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 10.34%  [max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 10%
       |   -> Luck 1: 10.66%
       |   -> Luck 2: 10.94%
       |   -> Luck 3: 11.19%
       |   -> Luck 4: 11.43%
-      | Count: min(U[4; 8]; 64)
-      | Average: 1.55
-      |   -> luck: 15 × max(0; 12 + floor(luck)) ÷ (max(0; 12 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 1.5
-      |   -> Luck 1: 1.6
-      |   -> Luck 2: 1.64
-      |   -> Luck 3: 1.68
-      |   -> Luck 4: 1.71
+      | Count: 4 to 8 (1-4x) ~1.55  [min(U[4; 8]; 64)]
+      |   -> Bad Luck: 4 to 8 ~1.5
+      |   -> Luck 1: 4 to 8 ~1.6
+      |   -> Luck 2: 4 to 8 ~1.64
+      |   -> Luck 3: 4 to 8 ~1.68
+      |   -> Luck 4: 4 to 8 ~1.71
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -149,21 +134,18 @@ ali:loot_table
       |   -> Luck 2: 18.06%
       |   -> Luck 3: 17.32%
       |   -> Luck 4: 16.63%
-      | Chance per roll: 8.62%
-      |   -> luck: 10 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 8.62%  [10 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 9.09%
       |   -> Luck 1: 8.2%
       |   -> Luck 2: 7.81%
       |   -> Luck 3: 7.46%
       |   -> Luck 4: 7.14%
-      | Count: max(0; U[1; 5])
-      | Average: 0.65
-      |   -> luck: 7.5 × 10 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.68
-      |   -> Luck 1: 0.61
-      |   -> Luck 2: 0.59
-      |   -> Luck 3: 0.56
-      |   -> Luck 4: 0.54
+      | Count: 1 to 5 (1-4x) ~0.65  [max(0; U[1; 5])]
+      |   -> Bad Luck: 1 to 5 ~0.68
+      |   -> Luck 1: 1 to 5 ~0.61
+      |   -> Luck 2: 1 to 5 ~0.59
+      |   -> Luck 3: 1 to 5 ~0.56
+      |   -> Luck 4: 1 to 5 ~0.54
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -175,21 +157,18 @@ ali:loot_table
       |   -> Luck 2: 18.06%
       |   -> Luck 3: 17.32%
       |   -> Luck 4: 16.63%
-      | Chance per roll: 8.62%
-      |   -> luck: 10 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 8.62%  [10 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 9.09%
       |   -> Luck 1: 8.2%
       |   -> Luck 2: 7.81%
       |   -> Luck 3: 7.46%
       |   -> Luck 4: 7.14%
-      | Count: max(0; U[3; 8])
-      | Average: 1.19
-      |   -> luck: 13.75 × 10 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 1.25
-      |   -> Luck 1: 1.13
-      |   -> Luck 2: 1.07
-      |   -> Luck 3: 1.03
-      |   -> Luck 4: 0.98
+      | Count: 3 to 8 (1-4x) ~1.19  [max(0; U[3; 8])]
+      |   -> Bad Luck: 3 to 8 ~1.25
+      |   -> Luck 1: 3 to 8 ~1.13
+      |   -> Luck 2: 3 to 8 ~1.07
+      |   -> Luck 3: 3 to 8 ~1.03
+      |   -> Luck 4: 3 to 8 ~0.98
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
@@ -202,21 +181,18 @@ ali:loot_table
       |   -> Luck 2: 14.68%
       |   -> Luck 3: 15.7%
       |   -> Luck 4: 16.63%
-      | Chance per roll: 5.17%
-      |   -> luck: max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 5.17%  [max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 5.74%
       |   -> Luck 2: 6.25%
       |   -> Luck 3: 6.72%
       |   -> Luck 4: 7.14%
-      | Count: min(U[4; 8]; 64)
-      | Average: 0.78
-      |   -> luck: 15 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.68
-      |   -> Luck 1: 0.86
-      |   -> Luck 2: 0.94
-      |   -> Luck 3: 1.01
-      |   -> Luck 4: 1.07
+      | Count: 4 to 8 (1-4x) ~0.78  [min(U[4; 8]; 64)]
+      |   -> Bad Luck: 4 to 8 ~0.68
+      |   -> Luck 1: 4 to 8 ~0.86
+      |   -> Luck 2: 4 to 8 ~0.94
+      |   -> Luck 3: 4 to 8 ~1.01
+      |   -> Luck 4: 4 to 8 ~1.07
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -231,21 +207,18 @@ ali:loot_table
       |   -> Luck 2: 14.68%
       |   -> Luck 3: 15.7%
       |   -> Luck 4: 16.63%
-      | Chance per roll: 5.17%
-      |   -> luck: max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 5.17%  [max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 5.74%
       |   -> Luck 2: 6.25%
       |   -> Luck 3: 6.72%
       |   -> Luck 4: 7.14%
-      | Count: min(U[4; 8]; 64)
-      | Average: 0.78
-      |   -> luck: 15 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.68
-      |   -> Luck 1: 0.86
-      |   -> Luck 2: 0.94
-      |   -> Luck 3: 1.01
-      |   -> Luck 4: 1.07
+      | Count: 4 to 8 (1-4x) ~0.78  [min(U[4; 8]; 64)]
+      |   -> Bad Luck: 4 to 8 ~0.68
+      |   -> Luck 1: 4 to 8 ~0.86
+      |   -> Luck 2: 4 to 8 ~0.94
+      |   -> Luck 3: 4 to 8 ~1.01
+      |   -> Luck 4: 4 to 8 ~1.07
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -260,21 +233,18 @@ ali:loot_table
       |   -> Luck 2: 14.68%
       |   -> Luck 3: 15.7%
       |   -> Luck 4: 16.63%
-      | Chance per roll: 5.17%
-      |   -> luck: max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 5.17%  [max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 5.74%
       |   -> Luck 2: 6.25%
       |   -> Luck 3: 6.72%
       |   -> Luck 4: 7.14%
-      | Count: min(U[2; 4]; 64)
-      | Average: 0.39
-      |   -> luck: 7.5 × max(0; 6 + floor(luck)) ÷ (max(0; 6 + floor(luck)) + 62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.34
-      |   -> Luck 1: 0.43
-      |   -> Luck 2: 0.47
-      |   -> Luck 3: 0.5
-      |   -> Luck 4: 0.54
+      | Count: 2 to 4 (1-4x) ~0.39  [min(U[2; 4]; 64)]
+      |   -> Bad Luck: 2 to 4 ~0.34
+      |   -> Luck 1: 2 to 4 ~0.43
+      |   -> Luck 2: 2 to 4 ~0.47
+      |   -> Luck 3: 2 to 4 ~0.5
+      |   -> Luck 4: 2 to 4 ~0.54
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:
@@ -288,21 +258,18 @@ ali:loot_table
       |   -> Luck 2: 9.39%
       |   -> Luck 3: 8.99%
       |   -> Luck 4: 8.62%
-      | Chance per roll: 4.31%
-      |   -> luck: 5 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 4.31%  [5 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 4.1%
       |   -> Luck 2: 3.91%
       |   -> Luck 3: 3.73%
       |   -> Luck 4: 3.57%
-      | Count: max(0; U[1; 3])
-      | Average: 0.22
-      |   -> luck: 5 × 5 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.23
-      |   -> Luck 1: 0.2
-      |   -> Luck 2: 0.2
-      |   -> Luck 3: 0.19
-      |   -> Luck 4: 0.18
+      | Count: 1 to 3 (1-4x) ~0.22  [max(0; U[1; 3])]
+      |   -> Bad Luck: 1 to 3 ~0.23
+      |   -> Luck 1: 1 to 3 ~0.2
+      |   -> Luck 2: 1 to 3 ~0.2
+      |   -> Luck 3: 1 to 3 ~0.19
+      |   -> Luck 4: 1 to 3 ~0.18
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -314,21 +281,18 @@ ali:loot_table
       |   -> Luck 2: 9.39%
       |   -> Luck 3: 8.99%
       |   -> Luck 4: 8.62%
-      | Chance per roll: 4.31%
-      |   -> luck: 5 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 4.31%  [5 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 4.1%
       |   -> Luck 2: 3.91%
       |   -> Luck 3: 3.73%
       |   -> Luck 4: 3.57%
-      | Count: max(0; U[4; 9])
-      | Average: 0.7
-      |   -> luck: 16.25 × 5 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.74
-      |   -> Luck 1: 0.67
-      |   -> Luck 2: 0.63
-      |   -> Luck 3: 0.61
-      |   -> Luck 4: 0.58
+      | Count: 4 to 9 (1-4x) ~0.7  [max(0; U[4; 9])]
+      |   -> Bad Luck: 4 to 9 ~0.74
+      |   -> Luck 1: 4 to 9 ~0.67
+      |   -> Luck 2: 4 to 9 ~0.63
+      |   -> Luck 3: 4 to 9 ~0.61
+      |   -> Luck 4: 4 to 9 ~0.58
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
@@ -340,21 +304,18 @@ ali:loot_table
       |   -> Luck 2: 1.94%
       |   -> Luck 3: 1.85%
       |   -> Luck 4: 1.77%
-      | Chance per roll: 0.86%
-      |   -> luck: 1 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 0.86%  [1 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 0.91%
       |   -> Luck 1: 0.82%
       |   -> Luck 2: 0.78%
       |   -> Luck 3: 0.75%
       |   -> Luck 4: 0.71%
-      | Count: 1
-      | Average: 0.022
-      |   -> luck: 2.5 × 1 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.023
-      |   -> Luck 1: 0.02
-      |   -> Luck 2: 0.02
-      |   -> Luck 3: 0.019
-      |   -> Luck 4: 0.018
+      | Count: 1 (1-4x) ~0.022
+      |   -> Bad Luck: 1 ~0.023
+      |   -> Luck 1: 1 ~0.02
+      |   -> Luck 2: 1 ~0.02
+      |   -> Luck 3: 1 ~0.019
+      |   -> Luck 4: 1 ~0.018
     ali:item minecraft:enchanted_book x1
       | Chance: 2.14%
       |   -> Bad Luck: 2.25%
@@ -362,21 +323,18 @@ ali:loot_table
       |   -> Luck 2: 1.94%
       |   -> Luck 3: 1.85%
       |   -> Luck 4: 1.77%
-      | Chance per roll: 0.86%
-      |   -> luck: 1 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
+      | Chance per roll: 0.86%  [1 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))]
       |   -> Bad Luck: 0.91%
       |   -> Luck 1: 0.82%
       |   -> Luck 2: 0.78%
       |   -> Luck 3: 0.75%
       |   -> Luck 4: 0.71%
-      | Count: 1
-      | Average: 0.022
-      |   -> luck: 2.5 × 1 ÷ (62 + max(0; 6 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 12 + floor(luck)) + max(0; 6 + floor(luck)) + max(0; 6 + floor(luck)))
-      |   -> Bad Luck: 0.023
-      |   -> Luck 1: 0.02
-      |   -> Luck 2: 0.02
-      |   -> Luck 3: 0.019
-      |   -> Luck 4: 0.018
+      | Count: 1 (1-4x) ~0.022
+      |   -> Bad Luck: 1 ~0.023
+      |   -> Luck 1: 1 ~0.02
+      |   -> Luck 2: 1 ~0.02
+      |   -> Luck 3: 1 ~0.019
+      |   -> Luck 4: 1 ~0.018
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

@@ -8,7 +8,7 @@ owner hybrid_aquatic:sea_urchin
       | Count: 1
       | ----- Modifiers -----
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
@@ -16,11 +16,10 @@ owner hybrid_aquatic:sea_urchin
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:uni x0-3
-      | Count: max(0; U[0; 3])
-      | Average: 1.5
+      | Count: 0 to 3 ~1.5  [max(0; U[0; 3])]
       | ----- Modifiers -----
       | Looting Enchant:
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
       | Set Count:
       |   -> Count: 0 to 3
       |   -> Add: False

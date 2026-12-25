@@ -51,6 +51,7 @@ import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
@@ -96,7 +97,8 @@ import static org.mockito.Mockito.mock;
         EntryWeightTest.class,
         ChanceModelTest.class,
         ChanceEvaluatorTest.class,
-        ModificationTest.class
+        ModificationTest.class,
+        CurrentBlockTest.class
 })
 public class TooltipTestSuite {
     public static IServerUtils UTILS;
@@ -297,6 +299,11 @@ public class TooltipTestSuite {
             @Override
             public LootTable getLootTable(ResourceLocation location) {
                 return PluginManager.getInstance().serverRegistry.getLootTable(location);
+            }
+
+            @Override
+            public boolean isCurrentBlock(Block block) {
+                return PluginManager.getInstance().serverRegistry.isCurrentBlock(block);
             }
 
             @Override

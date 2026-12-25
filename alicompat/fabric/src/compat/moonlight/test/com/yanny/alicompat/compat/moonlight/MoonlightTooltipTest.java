@@ -42,8 +42,7 @@ public class MoonlightTooltipTest {
         assertTooltip(UTILS.getConditionTooltip(UTILS, condition(new ResourceLocation("minecraft:furnace"), Blocks.FURNACE, properties)).build(), List.of(
                 "Optional Block State Property:",
                 "  -> Block: minecraft:furnace",
-                "  -> Properties:",
-                "    -> lit: true"
+                "  -> Properties: lit: true"
         ));
     }
 

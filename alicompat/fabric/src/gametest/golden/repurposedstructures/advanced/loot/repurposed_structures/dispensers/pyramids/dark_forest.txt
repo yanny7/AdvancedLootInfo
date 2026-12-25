@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x2-4 {Potion:"minecraft:strong_harming"}
       | Chance: 81.25%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
-      | Average: 3.75
+      | Count: 2 to 4 (2-3x) ~3.75  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -17,8 +16,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x2-4 {Potion:"minecraft:strong_poison"}
       | Chance: 81.25%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
-      | Average: 3.75
+      | Count: 2 to 4 (2-3x) ~3.75  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4

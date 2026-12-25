@@ -15,22 +15,21 @@ owner hybrid_aquatic:lantern_shark
     |     -> + Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:shark
-    |       -> Weight: 2
+    |       -> Weight: 5
     |       -> Group size: 1 to 2
     |       -> Spawn cost: charge 0.1, budget 0.4
     |     -> + Lukewarm Trench
     |     -> + Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:shark
-    |       -> Weight: 5
+    |       -> Weight: 2
     |       -> Group size: 1 to 2
     |       -> Spawn cost: charge 0.1, budget 0.4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:raw_fish_meat x0-3
-      | Count: max(0; U[0; 3])
-      | Average: 1.5
+      | Count: 0 to 3 ~1.5  [max(0; U[0; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 3

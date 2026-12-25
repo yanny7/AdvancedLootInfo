@@ -7,8 +7,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:stone_axe x1 {Damage:0}
         | Chance: 20.8%
-        | Count: 1
-        | Average: 0.23
+        | Count: 1 (2-8x) ~0.23
       ali:item minecraft:stone_axe x1 {Damage:0}
         | Chance: 11.78%
         | Count: 1
@@ -18,20 +17,16 @@ ali:loot_table
         |   -> Max Rarity: apotheosis:rare
     ali:item minecraft:coal x1-4
       | Chance: 84.22%
-      | Count: 1 to 4
-      | Average: 4.46
+      | Count: 1 to 4 (2-8x) ~4.46
     ali:item minecraft:wheat x2-3
       | Chance: 84.22%
-      | Count: 2 to 3
-      | Average: 4.46
+      | Count: 2 to 3 (2-8x) ~4.46
     ali:item minecraft:rotten_flesh x1
       | Chance: 59.64%
-      | Count: 1
-      | Average: 0.89
+      | Count: 1 (2-8x) ~0.89
     ali:item minecraft:emerald x1
       | Chance: 16.41%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (2-8x) ~0.18
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

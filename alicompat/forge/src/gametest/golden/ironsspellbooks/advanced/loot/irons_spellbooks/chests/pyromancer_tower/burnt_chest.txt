@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:gunpowder x7-16
-      | Count: max(0; U[7; 16])
-      | Average: 11.5
+      | Count: 7 to 16 ~11.5  [max(0; U[7; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 7 to 16
@@ -14,8 +13,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:charcoal x7-16
-      | Count: max(0; U[7; 16])
-      | Average: 11.5
+      | Count: 7 to 16 ~11.5  [max(0; U[7; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 7 to 16
@@ -41,7 +39,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.6; 1)
+      |   -> Quality: 0.6 to 1  [U[0.6; 1)]
       |   -> Applicable Spells:
       |     -> School: Fire
       |     -> Force: False

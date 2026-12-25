@@ -8,25 +8,19 @@ ali:loot_table
       | Chance: 44.44%
     ali:item the_bumblezone:bee_bread x1-2
       | Chance: 16.05%
-      | Count: 1 to 2
-      | Average: 0.25
+      | Count: 1 to 2 (1-2x) ~0.25
     ali:item minecraft:bread x1-3
       | Chance: 16.05%
-      | Count: 1 to 3
-      | Average: 0.33
+      | Count: 1 to 3 (1-2x) ~0.33
     ali:item minecraft:cookie x1-3
       | Chance: 16.05%
-      | Count: 1 to 3
-      | Average: 0.33
+      | Count: 1 to 3 (1-2x) ~0.33
     ali:item minecraft:sweet_berries x1-3
       | Chance: 16.05%
-      | Count: 1 to 3
-      | Average: 0.33
+      | Count: 1 to 3 (1-2x) ~0.33
     ali:item the_bumblezone:bee_soup x1
       | Chance: 16.05%
-      | Count: 1
-      | Average: 0.17
+      | Count: 1 (1-2x) ~0.17
     ali:item minecraft:pumpkin_pie x1
       | Chance: 16.05%
-      | Count: 1
-      | Average: 0.17
+      | Count: 1 (1-2x) ~0.17

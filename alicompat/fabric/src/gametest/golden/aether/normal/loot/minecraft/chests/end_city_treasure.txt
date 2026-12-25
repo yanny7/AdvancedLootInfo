@@ -11,7 +11,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 10.11%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -40,7 +40,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 10.11%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -69,7 +69,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 10.11%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -98,7 +98,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 10.11%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -121,120 +121,101 @@ ali:loot_table
         |   -> Treasure: True
     ali:item minecraft:gold_ingot x2-7
       | Chance: 52.25%
-      | Count: 2 to 7
-      | Average: 3.18
+      | Count: 2 to 7 (2-6x) ~3.18
     ali:item minecraft:iron_ingot x4-8
       | Chance: 38.43%
-      | Count: 4 to 8
-      | Average: 2.82
+      | Count: 4 to 8 (2-6x) ~2.82
     ali:item minecraft:diamond x2-7
       | Chance: 21.24%
-      | Count: 2 to 7
-      | Average: 1.06
+      | Count: 2 to 7 (2-6x) ~1.06
     ali:item minecraft:beetroot_seeds x1-10
       | Chance: 21.24%
-      | Count: 1 to 10
-      | Average: 1.29
+      | Count: 1 to 10 (2-6x) ~1.29
     ali:item minecraft:saddle x1
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
     ali:item minecraft:diamond_sword x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_boots x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_chestplate x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_leggings x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_helmet x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_pickaxe x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:diamond_shovel x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_sword x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_pickaxe x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:iron_shovel x1 {Damage:0}
       | Chance: 13.28%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
       |   -> Treasure: True
     ali:item minecraft:emerald x2-6
       | Chance: 9.03%
-      | Count: 2 to 6
-      | Average: 0.38
+      | Count: 2 to 6 (2-6x) ~0.38
     ali:item minecraft:iron_horse_armor x1
       | Chance: 4.61%
-      | Count: 1
-      | Average: 0.047
+      | Count: 1 (2-6x) ~0.047
     ali:item minecraft:golden_horse_armor x1
       | Chance: 4.61%
-      | Count: 1
-      | Average: 0.047
+      | Count: 1 (2-6x) ~0.047
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 4.61%
-      | Count: 1
-      | Average: 0.047
+      | Count: 1 (2-6x) ~0.047
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

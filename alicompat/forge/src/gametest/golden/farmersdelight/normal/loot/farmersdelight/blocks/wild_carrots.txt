@@ -12,12 +12,8 @@ ali:loot_table
         |   -> shears_harvest
       ali:item minecraft:carrot x1-7
         | Count: 1
-        |   -> Fortune I: 1 to 3
-        |   -> Fortune II: 1 to 5
-        |   -> Fortune III: 1 to 7
-        | Average: 1
-        |   -> Fortune I: 2
-        |   -> Fortune II: 3
-        |   -> Fortune III: 4
+        |   -> Fortune I: 1 to 3 ~2
+        |   -> Fortune II: 1 to 5 ~3
+        |   -> Fortune III: 1 to 7 ~4
         | ----- Modifiers -----
         | Explosion Decay

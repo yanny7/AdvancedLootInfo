@@ -79,7 +79,7 @@ public class LootDataCapture {
 
     @NotNull
     private static GoldenRenderer renderer(boolean isAdvanced, AliConfig config) {
-        return new GoldenRenderer(isAdvanced, new NumberOptions(isAdvanced, config.showCharts, Locale.ROOT)) {
+        return new GoldenRenderer(isAdvanced, new NumberOptions(isAdvanced, config.showCharts, Locale.ROOT, false)) {
             @Override
             protected String describe(ICoreDataNode<?> node) {
                 return node instanceof IItemNode itemNode ? itemToString(itemNode) : null;

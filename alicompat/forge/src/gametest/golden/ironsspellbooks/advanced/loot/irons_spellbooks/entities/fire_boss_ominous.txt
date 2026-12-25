@@ -7,7 +7,6 @@ owner irons_spellbooks:fire_boss
     | Selects random entry
     | Rolls: 4
     ali:item irons_spellbooks:blank_rune x1
-      | Count: 1
-      | Average: 4
+      | Count: 1 (4x) ~4
       | ----- Predicates -----
       | Killed by player

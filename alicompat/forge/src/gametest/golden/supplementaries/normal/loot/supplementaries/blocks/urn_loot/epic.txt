@@ -5,23 +5,19 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:emerald x10-64
       | Chance: 16.67%
-      | Count: 10 to 64
-      | Average: 6.17
+      | Count: 10 to 64 ~6.17
     ali:item minecraft:diamond x5-8
       | Chance: 16.67%
-      | Count: 5 to 8
-      | Average: 1.08
+      | Count: 5 to 8 ~1.08
     ali:item supplementaries:bomb_blue x1
       | Chance: 16.67%
       | Count: 1
     ali:item minecraft:ender_pearl x1-4
       | Chance: 16.67%
-      | Count: 1 to 4
-      | Average: 0.42
+      | Count: 1 to 4 ~0.42
     ali:item minecraft:slime_ball x4-12
       | Chance: 16.67%
-      | Count: 4 to 12
-      | Average: 1.33
+      | Count: 4 to 12 ~1.33
     ali:item minecraft:diamond_helmet x1 {Damage:0}
       | Chance: 8.33%
       | Count: 1

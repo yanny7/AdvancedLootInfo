@@ -9,13 +9,9 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 0
+        |   -> Properties: age: 0
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -25,13 +21,9 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 1
+        |   -> Properties: age: 1
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -41,13 +33,9 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 2
+        |   -> Properties: age: 2
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -57,13 +45,9 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
@@ -73,13 +57,9 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 4
+        |   -> Properties: age: 4
         | Block State Property:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 1
