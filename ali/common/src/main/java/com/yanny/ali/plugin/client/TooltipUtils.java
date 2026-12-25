@@ -33,10 +33,10 @@ public class TooltipUtils {
         AliClientRegistry registry = PluginManager.getInstance().clientRegistry;
 
         if (registry == null) {
-            return NumberOptions.client(false);
+            return NumberOptions.client(false, false);
         }
 
-        return NumberOptions.client(registry.getConfiguration().showCharts);
+        return NumberOptions.client(registry.getConfiguration().showCharts, false);
     }
 
     @NotNull

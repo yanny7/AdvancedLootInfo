@@ -144,7 +144,7 @@ public class TooltipNode {
         MutableComponent currentLine = indent(indentLevel);
         boolean isBranching = is(FLAG_ARRAY) || !children.isEmpty() || (hasOwnLine() && indentLevel > 0);
         NumberView view = numberView(options);
-        Component numberValue = view != null ? view.value(style, options.locale()) : intervalsValue(style, options.locale());
+        Component numberValue = view != null ? view.value(style, options.locale(), options.showMostLikely()) : intervalsValue(style, options.locale());
 
         if (indentLevel > 0 && isBranching) {
             currentLine.append(Component.literal("-> ").withStyle(style.branch()));
@@ -269,7 +269,7 @@ public class TooltipNode {
     @NotNull
     private List<TooltipLine> numberLines(NumberView view, int indentLevel, boolean isAdvanced, TooltipStyle style, NumberOptions options) {
         try {
-            return view.lines(indentLevel, style, options.locale(), (index, indent) -> {
+            return view.lines(indentLevel, style, options.locale(), options.showMostLikely(), (index, indent) -> {
                 if (index < 0 || index >= children.size()) {
                     return List.of();
                 }

@@ -4,7 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     lootjs:item_stack minecraft:arrow x2-3
-      | Count: 2 to 3  ~3 (67%)  [clamp(max(0; U[2; 4]); 0; 3)]
+      | Count: 2 to 3  [clamp(max(0; U[2; 4]); 0; 3)]
       |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
       | ----- Modifiers -----
       | Set Count:
@@ -17,7 +17,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     lootjs:item_stack minecraft:gold_ingot x2-3
-      | Count: 2 to 3  ~3 (67%)  [clamp(max(0; U[2; 4]); 0; 3)]
+      | Count: 2 to 3  [clamp(max(0; U[2; 4]); 0; 3)]
       |   [chart 0..1 2-3 base=true modes=[false, true] heights=0.5000,1.0000]
       | ----- Modifiers -----
       | Limit Count:

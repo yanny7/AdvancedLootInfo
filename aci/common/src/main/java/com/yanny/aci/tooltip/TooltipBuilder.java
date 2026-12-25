@@ -218,7 +218,23 @@ public class TooltipBuilder {
 
     public TooltipBuilder tabulated() {
         if (number != null) {
-            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), true);
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), true, number.rolls(), number.average());
+        }
+
+        return this;
+    }
+
+    public TooltipBuilder rolls(@Nullable NumberExpr rolls) {
+        if (number != null) {
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), number.tabulated(), rolls, number.average());
+        }
+
+        return this;
+    }
+
+    public TooltipBuilder average(@Nullable NumberExpr average) {
+        if (number != null) {
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), number.tabulated(), number.rolls(), average);
         }
 
         return this;

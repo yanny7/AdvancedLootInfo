@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:book x1-3
       | Chance: 89.2%
       | Chance per roll: 38.46%
-      | Count: 1 to 3  [max(0; U[1; 3])]
-      | Average: 4.62
+      | Count: 1 to 3 (2-10x) ~4.62  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:paper x2-7
       | Chance: 89.2%
       | Chance per roll: 38.46%
-      | Count: 2 to 7  [max(0; U[2; 7])]
-      | Average: 10.38
+      | Count: 2 to 7 (2-10x) ~10.38  [max(0; U[2; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:enchanted_book x1
       | Chance: 67.82%
       | Chance per roll: 19.23%
-      | Count: 1
-      | Average: 1.15
+      | Count: 1 (2-10x) ~1.15
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
@@ -33,13 +30,11 @@ ali:loot_table
     ali:item minecraft:map x1
       | Chance: 10.89%
       | Chance per roll: 1.92%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-10x) ~0.12
     ali:item minecraft:compass x1
       | Chance: 10.89%
       | Chance per roll: 1.92%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-10x) ~0.12
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

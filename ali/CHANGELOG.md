@@ -17,6 +17,8 @@
 - Fixed global loot modifiers of some mods shown on no page or on every page
 - Fixed a LootJS version ALI cannot read crashing the game
 - Mobs sharing a loot table each get their own page
+- Count shows the number of rolls and the average instead of a separate Average row
+- Numbers no longer show their most likely value
 
 ## [3.0.0]
 

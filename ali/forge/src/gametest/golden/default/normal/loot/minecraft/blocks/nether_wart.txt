@@ -5,26 +5,20 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:nether_wart x1-7
       | Count:
-      |   -> 1 to 4
+      |   -> 1 to 4 ~3
       |     -> Block State Property:
       |       -> Block: Nether Wart
       |       -> Properties: age: 3
-      |     -> Fortune I: 1 to 5
-      |     -> Fortune II: 1 to 6
-      |     -> Fortune III: 1 to 7
-      |   -> otherwise 2 to 4
+      |     -> Fortune I: 1 to 5 ~3.5
+      |     -> Fortune II: 1 to 6 ~4
+      |     -> Fortune III: 1 to 7 ~4.5
+      |   -> otherwise 2 to 4 ~3
       |     -> Block State Property:
       |       -> Block: Nether Wart
       |       -> Properties: age: 3
-      |   -> otherwise 1
-      | Average:
-      |   -> 3
-      |     -> Block State Property:
-      |       -> Block: Nether Wart
-      |       -> Properties: age: 3
-      |     -> Fortune I: 3.5
-      |     -> Fortune II: 4
-      |     -> Fortune III: 4.5
+      |     -> Fortune I: 2 to 4 ~3.5
+      |     -> Fortune II: 2 to 4 ~4
+      |     -> Fortune III: 2 to 4 ~4.5
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:

@@ -5,6 +5,8 @@
 - Added `mergeable` to tooltip builders, showing a header and its only child on one line
 - Advanced tooltips show the value of a number before its formula
 - The formula of a number that depends on one enchantment shows its level instead of a separate row
+- Added `TooltipBuilder.rolls` and `TooltipBuilder.average` to number tooltips
+- Added `NumberOptions.showMostLikely` to hide the most likely value of a number
 
 ## [1.7.0]
 

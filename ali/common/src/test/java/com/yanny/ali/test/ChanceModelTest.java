@@ -323,14 +323,12 @@ public class ChanceModelTest {
 
         assertSummary(table, Items.BONE, false,
                 "Chance: 90.89%",
-                "Count: 1 to 2",
-                "Average: 2.48"
+                "Count: 1 to 2 (3x) ~2.48"
         );
         assertSummary(table, Items.BONE, true,
                 "Chance: 90.89%",
                 "Chance per roll: 55%",
-                "Count: 1 to 2",
-                "Average: 2.48"
+                "Count: 1 to 2 (3x) ~2.48"
         );
     }
 
@@ -342,8 +340,7 @@ public class ChanceModelTest {
 
         assertSummary(table, Items.BONE, false,
                 "Chance: 75.21%",
-                "Count: 1 to 2",
-                "Average: 1.65"
+                "Count: 1 to 2 (1-3x) ~1.65"
         );
     }
 
@@ -356,8 +353,7 @@ public class ChanceModelTest {
         assertSummary(table, Items.BONE, true,
                 "Chance: 47.8%",
                 "Chance per roll: 30%",
-                "Count: 1",
-                "Average: 0.6"
+                "Count: 1 (0-4x) ~0.6"
         );
     }
 
@@ -377,7 +373,7 @@ public class ChanceModelTest {
                 "  -> 50%",
                 "    -> Killed by player",
                 "  -> otherwise 60%",
-                "Count: 1",
+                "Count: 1 (3x)",
                 "Average:",
                 "  -> 1.5",
                 "    -> Killed by player",
@@ -399,13 +395,12 @@ public class ChanceModelTest {
                 "  -> Luck 3: 95.9%",
                 "  -> Luck 4: 98.15%",
                 "Chance per roll: 55%",
-                "Count: 1",
-                "Average: 0.55",
-                "  -> Bad Luck: 0",
-                "  -> Luck 1: 1.1",
-                "  -> Luck 2: 1.65",
-                "  -> Luck 3: 2.2",
-                "  -> Luck 4: 2.75"
+                "Count: 1 (0-5x) ~0.55",
+                "  -> Bad Luck: 1 ~0",
+                "  -> Luck 1: 1 ~1.1",
+                "  -> Luck 2: 1 ~1.65",
+                "  -> Luck 3: 1 ~2.2",
+                "  -> Luck 4: 1 ~2.75"
         );
     }
 
@@ -418,8 +413,7 @@ public class ChanceModelTest {
         assertSummary(table, Items.BONE, true,
                 "Chance: 35.19%",
                 "Chance per roll: 16.67%",
-                "Count: 1",
-                "Average: 0.5"
+                "Count: 1 (3x) ~0.5"
         );
     }
 
@@ -434,8 +428,7 @@ public class ChanceModelTest {
         assertSummary(table, Items.DIAMOND, true,
                 "Chance: 13.09%",
                 "Chance per roll: 6.78%",
-                "Count: 1",
-                "Average: 0.15"
+                "Count: 1 (6x) ~0.15"
         );
     }
 
@@ -449,8 +442,7 @@ public class ChanceModelTest {
 
         assertSummary(table, Items.DIAMOND, true,
                 "Chance: 6.78%",
-                "Count: 1",
-                "Average: 0.075"
+                "Count: 1 (3x) ~0.075"
         );
     }
 
@@ -464,8 +456,7 @@ public class ChanceModelTest {
                 "Chance: 75%",
                 "Chance per item: 43.75%",
                 "Chance per roll: 50%",
-                "Count: 1",
-                "Average: 1"
+                "Count: 1 (2x) ~1"
         );
     }
 
@@ -478,13 +469,9 @@ public class ChanceModelTest {
         assertSummary(table, Items.GOLD_INGOT, false,
                 "Chance: 43.75%",
                 "Count:",
-                "  -> 4",
+                "  -> 4 (2x) ~2",
                 "    -> Killed by player",
-                "  -> otherwise 1",
-                "Average:",
-                "  -> 2",
-                "    -> Killed by player",
-                "  -> otherwise 0.5"
+                "  -> otherwise 1 (2x) ~0.5"
         );
     }
 
@@ -498,9 +485,9 @@ public class ChanceModelTest {
         assertSummary(table, Items.REDSTONE, false,
                 "Chance: 43.75%",
                 "Count:",
-                "  -> 3",
+                "  -> 3 (2x)",
                 "    -> Killed by player",
-                "  -> otherwise 1",
+                "  -> otherwise 1 (2x)",
                 "Average: 1.5"
         );
     }
@@ -514,14 +501,10 @@ public class ChanceModelTest {
 
         assertSummary(table, Items.EMERALD, false,
                 "Chance: 50%",
-                "Count: 1 to 3",
-                "  -> Looting I: 1 to 4  ~2 to 3 (33%)",
-                "  -> Looting II: 1 to 5  ~3 (33%)",
-                "  -> Looting III: 1 to 6  ~3 to 4 (28%)",
-                "Average: 1",
-                "  -> Looting I: 1.25",
-                "  -> Looting II: 1.5",
-                "  -> Looting III: 1.75"
+                "Count: 1 to 3 ~1",
+                "  -> Looting I: 1 to 4  ~2 to 3 (33%) ~1.25",
+                "  -> Looting II: 1 to 5  ~3 (33%) ~1.5",
+                "  -> Looting III: 1 to 6  ~3 to 4 (28%) ~1.75"
         );
     }
 
@@ -533,8 +516,7 @@ public class ChanceModelTest {
 
         assertSummary(table, Items.WATER_BUCKET, false,
                 "Chance: 75%",
-                "Count: 1",
-                "Average: 1"
+                "Count: 1 (2x) ~1"
         );
     }
 
