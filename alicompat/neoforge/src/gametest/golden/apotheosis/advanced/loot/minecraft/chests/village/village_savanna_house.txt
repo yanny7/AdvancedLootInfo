@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 71.69%
       | Chance per roll: 21.74%
-      | Count: max(0; U[1; 4])
-      | Average: 2.99
+      | Count: 1 to 4 (3-8x) ~2.99  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:wheat_seeds x1-5
       | Chance: 71.69%
       | Chance per roll: 21.74%
-      | Count: max(0; U[1; 5])
-      | Average: 3.59
+      | Count: 1 to 5 (3-8x) ~3.59  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:acacia_sapling x1-2
       | Chance: 71.69%
       | Chance per roll: 21.74%
-      | Count: max(0; U[1; 2])
-      | Average: 1.79
+      | Count: 1 to 2 (3-8x) ~1.79  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -33,18 +30,15 @@ ali:loot_table
     ali:item minecraft:short_grass x1
       | Chance: 45.86%
       | Chance per roll: 10.87%
-      | Count: 1
-      | Average: 0.6
+      | Count: 1 (3-8x) ~0.6
     ali:item minecraft:tall_grass x1
       | Chance: 45.86%
       | Chance per roll: 10.87%
-      | Count: 1
-      | Average: 0.6
+      | Count: 1 (3-8x) ~0.6
     ali:item minecraft:emerald x1-4
       | Chance: 21.46%
       | Chance per roll: 4.35%
-      | Count: max(0; U[1; 4])
-      | Average: 0.6
+      | Count: 1 to 4 (3-8x) ~0.6  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -52,8 +46,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x1-3
       | Chance: 11.32%
       | Chance per roll: 2.17%
-      | Count: max(0; U[1; 3])
-      | Average: 0.24
+      | Count: 1 to 3 (3-8x) ~0.24  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -61,13 +54,11 @@ ali:loot_table
     ali:item minecraft:saddle x1
       | Chance: 11.32%
       | Chance per roll: 2.17%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (3-8x) ~0.12
     ali:item minecraft:torch x1-2
       | Chance: 11.32%
       | Chance per roll: 2.17%
-      | Count: max(0; U[1; 2])
-      | Average: 0.18
+      | Count: 1 to 2 (3-8x) ~0.18  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -75,8 +66,7 @@ ali:loot_table
     ali:item minecraft:bucket x1
       | Chance: 11.32%
       | Chance per roll: 2.17%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (3-8x) ~0.12
   ali:empty
     | Chance: 35%
     | Count: 1

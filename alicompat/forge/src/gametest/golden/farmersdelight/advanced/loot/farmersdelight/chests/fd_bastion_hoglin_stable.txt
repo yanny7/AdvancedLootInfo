@@ -16,7 +16,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[15%; 80%)
+      |   -> Damage: 15% to 80%  [U[15%; 80%)]
       |   -> Add: False
       | Enchant Randomly:
   ali:loot_pool
@@ -25,8 +25,7 @@ ali:loot_table
     ali:item farmersdelight:ham x2-5
       | Chance: 62.5%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 5])
-      | Average: 2.63
+      | Count: 2 to 5 (1-2x) ~2.63  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -34,8 +33,7 @@ ali:loot_table
     ali:item farmersdelight:smoked_ham x2-5
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 5])
-      | Average: 1.31
+      | Count: 2 to 5 (1-2x) ~1.31  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5

@@ -8,6 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Wooden Post
-      |   -> Properties:
-      |     -> horizontal_offset: none
+      |   -> Properties: horizontal_offset: none

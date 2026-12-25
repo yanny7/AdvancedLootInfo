@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:cooked_porkchop x1-3
       | Chance: 41.79%
       | Chance per roll: 9.62%
-      | Count: max(0; U[1; 3])
-      | Average: 1.06
+      | Count: 1 to 3 (3-8x) ~1.06  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:porkchop x1-3
       | Chance: 41.79%
       | Chance per roll: 9.62%
-      | Count: max(0; U[1; 3])
-      | Average: 1.06
+      | Count: 1 to 3 (3-8x) ~1.06  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x4-12
       | Chance: 35.01%
       | Chance per roll: 7.69%
-      | Count: max(0; U[4; 12])
-      | Average: 3.38
+      | Count: 4 to 12 (3-8x) ~3.38  [max(0; U[4; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-3
       | Chance: 35.01%
       | Chance per roll: 7.69%
-      | Count: max(0; U[1; 3])
-      | Average: 0.85
+      | Count: 1 to 3 (3-8x) ~0.85  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-5
       | Chance: 30.09%
       | Chance per roll: 6.41%
-      | Count: max(0; U[1; 5])
-      | Average: 1.06
+      | Count: 1 to 5 (3-8x) ~1.06  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -51,68 +46,55 @@ ali:loot_table
     ali:item minecraft:iron_pickaxe x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:iron_sword x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:iron_chestplate x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:iron_helmet x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:iron_leggings x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:iron_boots x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:golden_pickaxe x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:golden_sword x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:golden_chestplate x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:golden_helmet x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:golden_leggings x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:golden_boots x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:obsidian x3-7
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: max(0; U[3; 7])
-      | Average: 0.88
+      | Count: 3 to 7 (3-8x) ~0.88  [max(0; U[3; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
@@ -120,8 +102,7 @@ ali:loot_table
     ali:item minecraft:crying_obsidian x3-7
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: max(0; U[3; 7])
-      | Average: 0.88
+      | Count: 3 to 7 (3-8x) ~0.88  [max(0; U[3; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
@@ -129,8 +110,7 @@ ali:loot_table
     ali:item minecraft:crimson_fungus x3-7
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: max(0; U[3; 7])
-      | Average: 0.88
+      | Count: 3 to 7 (3-8x) ~0.88  [max(0; U[3; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
@@ -138,13 +118,11 @@ ali:loot_table
     ali:item minecraft:saddle x1
       | Chance: 16.27%
       | Chance per roll: 3.21%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3-8x) ~0.18
     ali:item minecraft:diamond x1-3
       | Chance: 13.23%
       | Chance per roll: 2.56%
-      | Count: max(0; U[1; 3])
-      | Average: 0.28
+      | Count: 1 to 3 (3-8x) ~0.28  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -152,28 +130,23 @@ ali:loot_table
     ali:item minecraft:golden_horse_armor x1
       | Chance: 10.08%
       | Chance per roll: 1.92%
-      | Count: 1
-      | Average: 0.11
+      | Count: 1 (3-8x) ~0.11
     ali:item minecraft:iron_horse_armor x1
       | Chance: 6.83%
       | Chance per roll: 1.28%
-      | Count: 1
-      | Average: 0.071
+      | Count: 1 (3-8x) ~0.071
     ali:item minecraft:netherite_scrap x1
       | Chance: 3.47%
       | Chance per roll: 0.64%
-      | Count: 1
-      | Average: 0.035
+      | Count: 1 (3-8x) ~0.035
     ali:item minecraft:netherite_ingot x1
       | Chance: 3.47%
       | Chance per roll: 0.64%
-      | Count: 1
-      | Average: 0.035
+      | Count: 1 (3-8x) ~0.035
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 3.47%
       | Chance per roll: 0.64%
-      | Count: 1
-      | Average: 0.035
+      | Count: 1 (3-8x) ~0.035
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -184,97 +157,80 @@ ali:loot_table
         | Rolls: 3 to 8
         ali:item minecraft:bread x1-3
           | Chance: 59.85%
-          | Count: max(0; U[1; 3])
-          | Average: 1.76
+          | Count: 1 to 3 (3-8x) ~1.76  [max(0; U[1; 3])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:apple x1-3
           | Chance: 59.85%
-          | Count: max(0; U[1; 3])
-          | Average: 1.76
+          | Count: 1 to 3 (3-8x) ~1.76  [max(0; U[1; 3])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:iron_ingot x1-5
           | Chance: 45.13%
-          | Count: max(0; U[1; 5])
-          | Average: 1.76
+          | Count: 1 to 5 (3-8x) ~1.76  [max(0; U[1; 5])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 5
           |   -> Add: False
         ali:item minecraft:gold_ingot x1-3
           | Chance: 25.64%
-          | Count: max(0; U[1; 3])
-          | Average: 0.59
+          | Count: 1 to 3 (3-8x) ~0.59  [max(0; U[1; 3])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:iron_pickaxe x1
           | Chance: 25.64%
-          | Count: 1
-          | Average: 0.29
+          | Count: 1 (3-8x) ~0.29
         ali:item minecraft:iron_sword x1
           | Chance: 25.64%
-          | Count: 1
-          | Average: 0.29
+          | Count: 1 (3-8x) ~0.29
         ali:item minecraft:iron_chestplate x1
           | Chance: 25.64%
-          | Count: 1
-          | Average: 0.29
+          | Count: 1 (3-8x) ~0.29
         ali:item minecraft:iron_helmet x1
           | Chance: 25.64%
-          | Count: 1
-          | Average: 0.29
+          | Count: 1 (3-8x) ~0.29
         ali:item minecraft:iron_leggings x1
           | Chance: 25.64%
-          | Count: 1
-          | Average: 0.29
+          | Count: 1 (3-8x) ~0.29
         ali:item minecraft:iron_boots x1
           | Chance: 25.64%
-          | Count: 1
-          | Average: 0.29
+          | Count: 1 (3-8x) ~0.29
         ali:item minecraft:obsidian x3-7
           | Chance: 25.64%
-          | Count: max(0; U[3; 7])
-          | Average: 1.46
+          | Count: 3 to 7 (3-8x) ~1.46  [max(0; U[3; 7])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 3 to 7
           |   -> Add: False
         ali:item minecraft:oak_sapling x3-7
           | Chance: 25.64%
-          | Count: max(0; U[3; 7])
-          | Average: 1.46
+          | Count: 3 to 7 (3-8x) ~1.46  [max(0; U[3; 7])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 3 to 7
           |   -> Add: False
         ali:item minecraft:diamond x1-3
           | Chance: 16.21%
-          | Count: max(0; U[1; 3])
-          | Average: 0.35
+          | Count: 1 to 3 (3-8x) ~0.35  [max(0; U[1; 3])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 1 to 3
           |   -> Add: False
         ali:item minecraft:saddle x1
           | Chance: 16.21%
-          | Count: 1
-          | Average: 0.18
+          | Count: 1 (3-8x) ~0.18
         ali:item minecraft:iron_horse_armor x1
           | Chance: 5.7%
-          | Count: 1
-          | Average: 0.059
+          | Count: 1 (3-8x) ~0.059
         ali:item minecraft:golden_horse_armor x1
           | Chance: 5.7%
-          | Count: 1
-          | Average: 0.059
+          | Count: 1 (3-8x) ~0.059
         ali:item minecraft:diamond_horse_armor x1
           | Chance: 5.7%
-          | Count: 1
-          | Average: 0.059
+          | Count: 1 (3-8x) ~0.059

@@ -46,7 +46,13 @@ final class NumberView {
     }
 
     private record Row(int depth, @Nullable NumberText name, @Nullable NumberText label, @Nullable NumberText value, @Nullable NumberText mode,
-                       int condition, int color) {
+                       @Nullable NumberText formula, @Nullable NumberText rolls, @Nullable NumberText average, int condition, int color) {
+        Row withColor(int color) {
+            return new Row(depth, name, label, value, mode, formula, rolls, average, condition, color);
+        }
+    }
+
+    private record Text(NumberText value, @Nullable NumberText mode, @Nullable NumberText formula) {
     }
 
     private record ChartData(List<SeriesData> series, int columnWidth) {
@@ -80,7 +86,7 @@ final class NumberView {
     }
 
     @NotNull
-    Component value(TooltipStyle style, Locale locale) {
+    Component value(TooltipStyle style, Locale locale, boolean showMostLikely) {
         if (error) {
             return NumberText.key(CoreLang.Numbers.UNKNOWN.singular()).toComponent(locale).withStyle(style.error());
         }
@@ -88,11 +94,11 @@ final class NumberView {
             return Component.empty();
         }
 
-        return value(main, style, locale);
+        return value(main, style, locale, showMostLikely);
     }
 
     @NotNull
-    List<TooltipLine> lines(int indent, TooltipStyle style, Locale locale, BiFunction<Integer, Integer, List<TooltipLine>> condition) {
+    List<TooltipLine> lines(int indent, TooltipStyle style, Locale locale, boolean showMostLikely, BiFunction<Integer, Integer, List<TooltipLine>> condition) {
         List<TooltipLine> lines = new ArrayList<>();
 
         for (Row row : rows) {
@@ -107,12 +113,12 @@ final class NumberView {
                 if (row.label != null) {
                     Component level = row.label.toComponent(locale).withStyle(labelStyle);
 
-                    line.append(Component.translatable(CoreLang.Numbers.LEVEL_ROW.singular(), name, level, value(row, style, locale)).withStyle(style.text()));
+                    line.append(Component.translatable(CoreLang.Numbers.LEVEL_ROW.singular(), name, level, value(row, style, locale, showMostLikely)).withStyle(style.text()));
                 } else {
-                    line.append(Component.translatable(CoreLang.Numbers.VAR_ROW.singular(), name, value(row, style, locale)).withStyle(style.text()));
+                    line.append(Component.translatable(CoreLang.Numbers.VAR_ROW.singular(), name, value(row, style, locale, showMostLikely)).withStyle(style.text()));
                 }
             } else {
-                line.append(value(row, style, locale));
+                line.append(value(row, style, locale, showMostLikely));
             }
 
             lines.add(TooltipLine.text(line));
@@ -149,11 +155,20 @@ final class NumberView {
     }
 
     @NotNull
-    private static Component value(Row row, TooltipStyle style, Locale locale) {
+    private static Component value(Row row, TooltipStyle style, Locale locale, boolean showMostLikely) {
         MutableComponent value = row.value != null ? row.value.toComponent(locale).withStyle(style.value()) : Component.empty();
 
-        if (row.mode != null) {
+        if (showMostLikely && row.mode != null) {
             value.append(Component.literal("  ")).append(row.mode.toComponent(locale).withStyle(style.secondary()));
+        }
+        if (row.rolls != null) {
+            value.append(Component.literal(" ")).append(row.rolls.toComponent(locale).withStyle(style.secondary()));
+        }
+        if (row.average != null) {
+            value.append(Component.literal(" ")).append(NumberText.key(CoreLang.Numbers.AVERAGE.singular(), row.average).toComponent(locale).withStyle(style.secondary()));
+        }
+        if (row.formula != null) {
+            value.append(Component.literal("  ")).append(NumberText.key(CoreLang.Numbers.FORMULA.singular(), row.formula).toComponent(locale).withStyle(style.secondary()));
         }
 
         return value;
@@ -171,35 +186,41 @@ final class NumberView {
     @NotNull
     private static NumberView build(TooltipNumber number, boolean showFormulas, boolean showCharts) {
         NumberExpr expr = number.expr();
+        NumberExpr average = number.average();
+        NumberText rolls = number.rolls() != null ? rolls(number.rolls()) : null;
         List<Row> rows = new ArrayList<>();
 
-        if (expr instanceof NumberExpr.Cond(List<NumberExpr.Branch> branches, NumberExpr otherwise)) {
-            for (int i = 0; i < branches.size(); i++) {
-                NumberExpr.Branch branch = branches.get(i);
+        if (expr instanceof NumberExpr.Cond c) {
+            for (int i = 0; i < c.branches().size(); i++) {
+                NumberExpr.Branch branch = c.branches().get(i);
 
-                block(rows, branch.value(), number, showFormulas, 1, branch.condition(), null, i > 0);
+                block(rows, branch.value(), number, rolls, branchAverage(average, c, i), showFormulas, branch.condition(), i > 0);
             }
 
-            block(rows, otherwise, number, showFormulas, 1, -1, null, true);
+            block(rows, c.otherwise(), number, rolls, branchAverage(average, c, c.branches().size()), showFormulas, -1, true);
             return new NumberView(null, rows, null, false);
         }
         if (expr instanceof NumberExpr.Weighted w) {
             double total = w.totalWeight();
             NumberFormatter.Formatted formatted = format(unbound(expr), false, number);
 
-            w.entries().forEach((e) -> block(rows, e.value(), number, showFormulas, 1, -1, NumberFormatter.number(e.weight() / total, true), false));
+            w.entries().forEach((e) -> entry(rows, e.value(), number, showFormulas, NumberFormatter.number(e.weight() / total, true)));
 
-            Row main = new Row(0, null, null, formatted.value(), formatted.mode(), -1, NO_COLOR);
+            if (average != null && !steppedVars(average).isEmpty()) {
+                levelRows(rows, expr, average, number, false, 1, false, new ArrayList<>());
+            }
+
+            Row main = new Row(0, null, null, formatted.value(), formatted.mode(), null, rolls, average(expr, average, number), -1, NO_COLOR);
 
             return new NumberView(main, rows, showCharts ? chart(List.of(unbound(expr)), true, number) : null, false);
         }
 
         List<NumberExpr> levels = new ArrayList<>();
-        NumberFormatter.Formatted formatted = format(unbound(expr), showFormulas, number);
+        Text text = text(expr, showFormulas, number);
 
-        levelRows(rows, expr, number, showFormulas, 1, showCharts, levels);
+        levelRows(rows, expr, average, number, showFormulas, 1, showCharts, levels);
 
-        Row main = new Row(0, null, null, formatted.value(), formatted.mode(), -1, NO_COLOR);
+        Row main = new Row(0, null, null, text.value(), text.mode(), text.formula(), rolls, average(expr, average, number), -1, NO_COLOR);
         List<NumberExpr> series = new ArrayList<>();
         boolean hasBase = steppedVars(expr).stream().allMatch(NumberView::containsZero);
 
@@ -212,43 +233,97 @@ final class NumberView {
         ChartData chart = showCharts ? chart(series, hasBase, number) : null;
 
         if (chart == null) {
-            rows.replaceAll((r) -> new Row(r.depth, r.name, r.label, r.value, r.mode, r.condition, NO_COLOR));
+            rows.replaceAll((r) -> r.withColor(NO_COLOR));
         }
 
         return new NumberView(main, rows, chart, false);
     }
 
-    private static void block(List<Row> rows, NumberExpr value, TooltipNumber number, boolean showFormulas, int depth, int condition,
-                              @Nullable NumberText probability, boolean otherwise) {
-        NumberFormatter.Formatted formatted = format(unbound(value), showFormulas, number);
-        NumberText text = formatted.value();
+    private static void block(List<Row> rows, NumberExpr value, TooltipNumber number, @Nullable NumberText rolls, @Nullable NumberExpr average,
+                              boolean showFormulas, int condition, boolean otherwise) {
+        Text formatted = text(value, showFormulas, number);
+        NumberText text = otherwise ? NumberText.key(CoreLang.Numbers.OTHERWISE.singular(), formatted.value()) : formatted.value();
 
-        if (probability != null) {
-            text = NumberText.key(CoreLang.Numbers.WEIGHTED_ENTRY.singular(), text, probability);
-        }
-        if (otherwise) {
-            text = NumberText.key(CoreLang.Numbers.OTHERWISE.singular(), text);
-        }
-
-        rows.add(new Row(depth, null, null, text, formatted.mode(), condition, NO_COLOR));
-        levelRows(rows, value, number, showFormulas, depth + 1, false, new ArrayList<>());
+        rows.add(new Row(1, null, null, text, formatted.mode(), formatted.formula(), rolls, average(value, average, number), condition, NO_COLOR));
+        levelRows(rows, value, average, number, showFormulas, 2, false, new ArrayList<>());
     }
 
-    private static void levelRows(List<Row> rows, NumberExpr expr, TooltipNumber number, boolean showFormulas, int depth, boolean colored,
-                                  List<NumberExpr> levels) {
+    private static void entry(List<Row> rows, NumberExpr value, TooltipNumber number, boolean showFormulas, NumberText probability) {
+        Text formatted = text(value, showFormulas, number);
+        NumberText text = NumberText.key(CoreLang.Numbers.WEIGHTED_ENTRY.singular(), formatted.value(), probability);
+
+        rows.add(new Row(1, null, null, text, formatted.mode(), formatted.formula(), null, null, -1, NO_COLOR));
+        levelRows(rows, value, null, number, showFormulas, 2, false, new ArrayList<>());
+    }
+
+    @Nullable
+    private static NumberExpr branchAverage(@Nullable NumberExpr average, NumberExpr.Cond count, int branch) {
+        if (!(average instanceof NumberExpr.Cond c)) {
+            return average;
+        }
+        if (c.branches().size() != count.branches().size()) {
+            return null;
+        }
+
+        return branch < c.branches().size() ? c.branches().get(branch).value() : c.otherwise();
+    }
+
+    @NotNull
+    private static NumberText rolls(NumberExpr expr) {
+        NumberInterval bounds = NumberFormatter.slotBounds(expr);
+
+        if (!bounds.isUnknown() && !bounds.isPoint() && Double.isFinite(bounds.lo()) && Double.isFinite(bounds.hi())) {
+            return NumberText.key(CoreLang.Numbers.ROLLS_RANGE.singular(), NumberText.num(bounds.lo()), NumberText.num(bounds.hi()));
+        }
+
+        return NumberText.key(CoreLang.Numbers.ROLLS.singular(), NumberFormatter.interval(bounds, false));
+    }
+
+    @Nullable
+    private static NumberText average(NumberExpr count, @Nullable NumberExpr average, TooltipNumber number) {
+        if (average == null) {
+            return null;
+        }
+
+        NumberInterval countBounds = NumberFormatter.slotBounds(limited(unbound(count), number.limit()));
+        NumberInterval averageBounds = NumberFormatter.slotBounds(unbound(average));
+
+        if (number.rolls() == null && countBounds.isPoint() && averageBounds.isPoint() && Math.abs(countBounds.lo() - averageBounds.lo()) < TIE) {
+            return null;
+        }
+
+        return plain(average);
+    }
+
+    @NotNull
+    private static NumberText plain(NumberExpr expr) {
+        return NumberFormatter.format(unbound(expr), false, false).value();
+    }
+
+    private static void levelRows(List<Row> rows, NumberExpr expr, @Nullable NumberExpr average, TooltipNumber number, boolean showFormulas, int depth,
+                                  boolean colored, List<NumberExpr> levels) {
         List<NumberExpr.Var> vars = steppedVars(expr);
+        List<NumberExpr.Var> allVars = new ArrayList<>(vars);
 
-        for (NumberExpr.Var var : vars) {
+        if (average != null) {
+            steppedVars(average).stream().filter((v) -> !allVars.contains(v)).forEach(allVars::add);
+        }
+
+        for (NumberExpr.Var var : allVars) {
             NumberExpr single = expr;
+            NumberExpr singleAverage = average;
+            boolean own = vars.contains(var);
 
-            for (NumberExpr.Var other : vars) {
+            for (NumberExpr.Var other : allVars) {
                 if (!other.equals(var) && containsZero(other)) {
                     single = single.bind(other, 0);
+                    singleAverage = singleAverage != null ? singleAverage.bind(other, 0) : null;
                 }
             }
 
-            if (showFormulas && !number.tabulated()) {
-                rows.add(new Row(depth, rowName(var, 0), rowLabel(var, 0), NumberFormatter.format(single, true, number.percent()).value(), null, -1, NO_COLOR));
+            if (own && showFormulas && !number.tabulated() && vars.size() > 1) {
+                rows.add(new Row(depth, rowName(var, 0), rowLabel(var, 0), NumberFormatter.format(single, true, number.percent()).value(), null, null, null, null, -1,
+                        NO_COLOR));
             }
 
             int min = (int) Math.max(Math.ceil(var.min()), -MAX_LEVEL_ROWS);
@@ -261,10 +336,14 @@ final class NumberView {
 
                 NumberExpr bound = single.bind(var, value);
                 NumberFormatter.Formatted formatted = format(bound, false, number);
-                int color = colored ? levels.size() : NO_COLOR;
+                NumberText rowAverage = singleAverage != null ? average(bound, singleAverage.bind(var, value), number) : null;
+                int color = colored && own ? levels.size() : NO_COLOR;
 
-                levels.add(bound);
-                rows.add(new Row(depth, rowName(var, value), rowLabel(var, value), formatted.value(), formatted.mode(), -1, color));
+                if (own) {
+                    levels.add(bound);
+                }
+
+                rows.add(new Row(depth, rowName(var, value), rowLabel(var, value), formatted.value(), formatted.mode(), null, null, rowAverage, -1, color));
             }
         }
     }
@@ -319,6 +398,25 @@ final class NumberView {
     @NotNull
     private static NumberFormatter.Formatted format(NumberExpr expr, boolean showFormulas, TooltipNumber number) {
         return NumberFormatter.format(expr, showFormulas, number.percent(), number.limit());
+    }
+
+    @NotNull
+    private static Text text(NumberExpr expr, boolean showFormulas, TooltipNumber number) {
+        NumberExpr unbound = unbound(expr);
+        NumberExpr shown = !number.tabulated() && steppedVars(expr).size() == 1 ? expr : unbound;
+        NumberFormatter.Formatted range = format(unbound, false, number);
+
+        if (!showFormulas || shown.isSimple()) {
+            return new Text(range.value(), range.mode(), null);
+        }
+
+        NumberText formula = format(shown, true, number).value();
+
+        if (unbound.bounds().isUnknown()) {
+            return new Text(formula, range.mode(), null);
+        }
+
+        return new Text(range.value(), range.mode(), formula);
     }
 
     @Nullable

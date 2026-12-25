@@ -12,24 +12,21 @@ ali:loot_table
           | Rolls: 4
           ali:item minecraft:coal x1-16
             | Chance: 80.25%
-            | Count: max(0; U[1; 16])
-            | Average: 11.33
+            | Count: 1 to 16 (4x) ~11.33  [max(0; U[1; 16])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item twilightforest:torchberries x1-16
             | Chance: 80.25%
-            | Count: max(0; U[1; 16])
-            | Average: 11.33
+            | Count: 1 to 16 (4x) ~11.33  [max(0; U[1; 16])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 16
             |   -> Add: False
           ali:item minecraft:emerald x1-6
             | Chance: 80.25%
-            | Count: max(0; U[1; 6])
-            | Average: 4.67
+            | Count: 1 to 6 (4x) ~4.67  [max(0; U[1; 6])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 6
@@ -39,16 +36,14 @@ ali:loot_table
           | Rolls: 2
           ali:item twilightforest:trollsteinn x1-6
             | Chance: 75%
-            | Count: max(0; U[1; 6])
-            | Average: 3.5
+            | Count: 1 to 6 (2x) ~3.5  [max(0; U[1; 6])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 6
             |   -> Add: False
           ali:item minecraft:obsidian x1-6
             | Chance: 75%
-            | Count: max(0; U[1; 6])
-            | Average: 3.5
+            | Count: 1 to 6 (2x) ~3.5  [max(0; U[1; 6])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 6

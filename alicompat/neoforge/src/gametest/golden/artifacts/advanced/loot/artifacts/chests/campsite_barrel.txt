@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:cod x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -16,8 +15,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:salmon x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -27,8 +25,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:rotten_flesh x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -38,8 +35,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:bone x2-10
       | Chance: 3.5%
-      | Count: max(0; U[2; 10])
-      | Average: 0.21
+      | Count: 2 to 10 ~0.21  [max(0; U[2; 10])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -49,8 +45,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:paper x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -60,8 +55,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:sugar_cane x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -71,8 +65,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:wheat x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -82,8 +75,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:book x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -93,8 +85,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:sugar x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -104,8 +95,7 @@ ali:loot_table
       |   -> Add: False
     ali:item minecraft:coal x4-16
       | Chance: 3.5%
-      | Count: max(0; U[4; 16])
-      | Average: 0.35
+      | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Chance: 0.7
@@ -123,8 +113,7 @@ ali:loot_table
           | Rolls: 3
           ali:item minecraft:gunpowder x1-5
             | Chance: 3.47%
-            | Count: max(0; U[1; 5])
-            | Average: 0.25
+            | Count: 1 to 5 (3x) ~0.25  [max(0; U[1; 5])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -134,8 +123,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:tnt x1
             | Chance: 1.71%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (3x) ~0.021
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -144,8 +132,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:sand x8-40
             | Chance: 2.33%
-            | Count: max(0; U[8; 40])
-            | Average: 0.56
+            | Count: 8 to 40 ~0.56  [max(0; U[8; 40])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -155,8 +142,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:red_sand x8-40
             | Chance: 1.17%
-            | Count: max(0; U[8; 40])
-            | Average: 0.28
+            | Count: 8 to 40 ~0.28  [max(0; U[8; 40])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -174,8 +160,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:cobweb x3-8
             | Chance: 3.5%
-            | Count: max(0; U[3; 8])
-            | Average: 0.19
+            | Count: 3 to 8 ~0.19  [max(0; U[3; 8])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -188,8 +173,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:string x6-16
             | Chance: 3.5%
-            | Count: max(0; U[6; 16])
-            | Average: 0.38
+            | Count: 6 to 16 ~0.38  [max(0; U[6; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -207,8 +191,7 @@ ali:loot_table
           | Rolls: 2
           ali:item minecraft:raw_gold x4-20
             | Chance: 1.94%
-            | Count: max(0; U[4; 20])
-            | Average: 0.28
+            | Count: 4 to 20 (2x) ~0.28  [max(0; U[4; 20])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -218,8 +201,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:raw_iron x4-20
             | Chance: 1.94%
-            | Count: max(0; U[4; 20])
-            | Average: 0.28
+            | Count: 4 to 20 (2x) ~0.28  [max(0; U[4; 20])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -229,8 +211,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:raw_copper x4-20
             | Chance: 1.94%
-            | Count: max(0; U[4; 20])
-            | Average: 0.28
+            | Count: 4 to 20 (2x) ~0.28  [max(0; U[4; 20])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -243,8 +224,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:raw_gold_block x2-8
             | Chance: 1.17%
-            | Count: max(0; U[2; 8])
-            | Average: 0.058
+            | Count: 2 to 8 ~0.058  [max(0; U[2; 8])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -254,8 +234,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:raw_iron_block x2-8
             | Chance: 1.17%
-            | Count: max(0; U[2; 8])
-            | Average: 0.058
+            | Count: 2 to 8 ~0.058  [max(0; U[2; 8])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -265,8 +244,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:raw_copper_block x2-8
             | Chance: 1.17%
-            | Count: max(0; U[2; 8])
-            | Average: 0.058
+            | Count: 2 to 8 ~0.058  [max(0; U[2; 8])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -284,8 +262,7 @@ ali:loot_table
           | Rolls: 2
           ali:item minecraft:gold_ingot x4-16
             | Chance: 1.94%
-            | Count: max(0; U[4; 16])
-            | Average: 0.23
+            | Count: 4 to 16 (2x) ~0.23  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -295,8 +272,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:iron_ingot x4-16
             | Chance: 1.94%
-            | Count: max(0; U[4; 16])
-            | Average: 0.23
+            | Count: 4 to 16 (2x) ~0.23  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -306,8 +282,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:copper_ingot x4-16
             | Chance: 1.94%
-            | Count: max(0; U[4; 16])
-            | Average: 0.23
+            | Count: 4 to 16 (2x) ~0.23  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -320,8 +295,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:gold_block x1-6
             | Chance: 1.17%
-            | Count: max(0; U[1; 6])
-            | Average: 0.041
+            | Count: 1 to 6 ~0.041  [max(0; U[1; 6])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -331,8 +305,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:iron_block x1-6
             | Chance: 1.17%
-            | Count: max(0; U[1; 6])
-            | Average: 0.041
+            | Count: 1 to 6 ~0.041  [max(0; U[1; 6])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -342,8 +315,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:copper_block x4-16
             | Chance: 1.17%
-            | Count: max(0; U[4; 16])
-            | Average: 0.12
+            | Count: 4 to 16 ~0.12  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -361,8 +333,7 @@ ali:loot_table
           | Rolls: 3
           ali:item minecraft:amethyst_shard x1-8
             | Chance: 3.28%
-            | Count: max(0; U[1; 8])
-            | Average: 0.28
+            | Count: 1 to 8 (3x) ~0.28  [max(0; U[1; 8])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -372,8 +343,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:diamond x1-4
             | Chance: 1.71%
-            | Count: max(0; U[1; 4])
-            | Average: 0.052
+            | Count: 1 to 4 (3x) ~0.052  [max(0; U[1; 4])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -383,8 +353,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:emerald x1-4
             | Chance: 1.71%
-            | Count: max(0; U[1; 4])
-            | Average: 0.052
+            | Count: 1 to 4 (3x) ~0.052  [max(0; U[1; 4])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -402,8 +371,7 @@ ali:loot_table
           | Rolls: 2
           ali:item minecraft:potato x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -413,8 +381,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:carrot x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -424,8 +391,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:beetroot x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -435,8 +401,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:wheat x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -446,8 +411,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:melon_slice x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -457,8 +421,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:pumpkin x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -468,8 +431,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:apple x2-12
             | Chance: 0.93%
-            | Count: max(0; U[2; 12])
-            | Average: 0.07
+            | Count: 2 to 12 (2x) ~0.07  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -487,8 +449,7 @@ ali:loot_table
           | Rolls: 3
           ali:item minecraft:bread x2-12
             | Chance: 1.47%
-            | Count: max(0; U[2; 12])
-            | Average: 0.12
+            | Count: 2 to 12 (3x) ~0.12  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -498,8 +459,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:pumpkin_pie x2-12
             | Chance: 1.47%
-            | Count: max(0; U[2; 12])
-            | Average: 0.12
+            | Count: 2 to 12 (3x) ~0.12  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -509,15 +469,13 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:cake x1
             | Chance: 1.47%
-            | Count: 1
-            | Average: 0.017
+            | Count: 1 (3x) ~0.017
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
           ali:item minecraft:cookie x2-12
             | Chance: 1.47%
-            | Count: max(0; U[2; 12])
-            | Average: 0.12
+            | Count: 2 to 12 (3x) ~0.12  [max(0; U[2; 12])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -527,8 +485,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:mushroom_stew x1-4
             | Chance: 1.47%
-            | Count: max(0; U[1; 4])
-            | Average: 0.044
+            | Count: 1 to 4 (3x) ~0.044  [max(0; U[1; 4])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -538,8 +495,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:rabbit_stew x1-4
             | Chance: 1.47%
-            | Count: max(0; U[1; 4])
-            | Average: 0.044
+            | Count: 1 to 4 (3x) ~0.044  [max(0; U[1; 4])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -557,8 +513,7 @@ ali:loot_table
           | Rolls: 3
           ali:item minecraft:cobblestone x16-64
             | Chance: 3.06%
-            | Count: max(0; U[16; 64])
-            | Average: 2.1
+            | Count: 16 to 64 (3x) ~2.1  [max(0; U[16; 64])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -568,8 +523,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:cobbled_deepslate x16-64
             | Chance: 3.06%
-            | Count: max(0; U[16; 64])
-            | Average: 2.1
+            | Count: 16 to 64 (3x) ~2.1  [max(0; U[16; 64])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -587,8 +541,7 @@ ali:loot_table
           | Rolls: 4
           ali:item minecraft:rail x4-16
             | Chance: 3.28%
-            | Count: max(0; U[4; 16])
-            | Average: 0.7
+            | Count: 4 to 16 (4x) ~0.7  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -598,8 +551,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:powered_rail x4-16
             | Chance: 2.39%
-            | Count: max(0; U[4; 16])
-            | Average: 0.35
+            | Count: 4 to 16 (4x) ~0.35  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -609,8 +561,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:activator_rail x2-5
             | Chance: 1.45%
-            | Count: max(0; U[2; 5])
-            | Average: 0.061
+            | Count: 2 to 5 (4x) ~0.061  [max(0; U[2; 5])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -620,8 +571,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:detector_rail x2-5
             | Chance: 1.45%
-            | Count: max(0; U[2; 5])
-            | Average: 0.061
+            | Count: 2 to 5 (4x) ~0.061  [max(0; U[2; 5])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -639,29 +589,25 @@ ali:loot_table
           | Rolls: 5
           ali:item minecraft:minecart x1
             | Chance: 3.45%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (5x) ~0.1
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
           ali:item minecraft:chest_minecart x1
             | Chance: 1.88%
-            | Count: 1
-            | Average: 0.025
+            | Count: 1 (5x) ~0.025
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
           ali:item minecraft:furnace_minecart x1
             | Chance: 1.88%
-            | Count: 1
-            | Average: 0.025
+            | Count: 1 (5x) ~0.025
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
           ali:item minecraft:hopper_minecart x1
             | Chance: 1.88%
-            | Count: 1
-            | Average: 0.025
+            | Count: 1 (5x) ~0.025
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7
@@ -670,8 +616,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:rail x4-16
             | Chance: 3.5%
-            | Count: max(0; U[4; 16])
-            | Average: 0.35
+            | Count: 4 to 16 ~0.35  [max(0; U[4; 16])]
             | ----- Predicates -----
             | Random Chance:
             |   -> Chance: 0.7

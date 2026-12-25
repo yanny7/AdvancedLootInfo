@@ -11,5 +11,5 @@ ali:loot_table
     | Enchant Randomly:
     |   -> Only Compatible: True
     | Set Damage:
-    |   -> Damage: U[30%; 90%)
+    |   -> Damage: 30% to 90%  [U[30%; 90%)]
     |   -> Add: False

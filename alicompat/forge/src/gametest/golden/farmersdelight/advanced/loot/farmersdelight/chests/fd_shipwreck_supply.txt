@@ -6,8 +6,7 @@ ali:loot_table
     ali:item farmersdelight:tomato_seeds x2-4
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 4])
-      | Average: 1.13
+      | Count: 2 to 4 (1-2x) ~1.13  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item farmersdelight:cabbage_seeds x2-4
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 4])
-      | Average: 1.13
+      | Count: 2 to 4 (1-2x) ~1.13  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item farmersdelight:onion x2-4
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 4])
-      | Average: 1.13
+      | Count: 2 to 4 (1-2x) ~1.13  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item farmersdelight:rice x2-4
       | Chance: 34.38%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 4])
-      | Average: 1.13
+      | Count: 2 to 4 (1-2x) ~1.13  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -45,8 +41,7 @@ ali:loot_table
     ali:item farmersdelight:rope x4-12
       | Chance: 83.95%
       | Chance per roll: 66.67%
-      | Count: max(0; U[4; 12])
-      | Average: 10.67
+      | Count: 4 to 12 (1-3x) ~10.67  [max(0; U[4; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12

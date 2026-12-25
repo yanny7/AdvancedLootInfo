@@ -119,7 +119,7 @@ public class ValueTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getStatePropertiesPredicateTooltip(IServerUtils utils, StatePropertiesPredicate propertiesPredicate) {
-        return utils.getValueTooltip(utils, propertiesPredicate.properties());
+        return utils.getValueTooltip(utils, propertiesPredicate.properties()).mergeable();
     }
 
     @NotNull
@@ -160,7 +160,7 @@ public class ValueTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getEntityTypePredicateTooltip(IServerUtils utils, EntityTypePredicate entityTypePredicate) {
-        return utils.getValueTooltip(utils, entityTypePredicate.types());
+        return utils.getValueTooltip(utils, entityTypePredicate.types()).mergeable();
     }
 
     @NotNull
@@ -186,7 +186,7 @@ public class ValueTooltipUtils {
             b.add(utils.getValueTooltip(utils, locationPredicate.block()).build(Lang.Branch.BLOCK_PREDICATE));
             b.add(utils.getValueTooltip(utils, locationPredicate.fluid()).build(Lang.Branch.FLUID_PREDICATE));
             b.add(utils.getValueTooltip(utils, locationPredicate.canSeeSky()).build(Lang.Value.CAN_SEE_SKY));
-        });
+        }).mergeable();
     }
 
     @NotNull
@@ -195,7 +195,7 @@ public class ValueTooltipUtils {
             b.add(utils.getValueTooltip(utils, positionPredicate.x()).build(Lang.Value.X));
             b.add(utils.getValueTooltip(utils, positionPredicate.y()).build(Lang.Value.Y));
             b.add(utils.getValueTooltip(utils, positionPredicate.z()).build(Lang.Value.Z));
-        });
+        }).mergeable();
     }
 
     @NotNull
@@ -240,7 +240,7 @@ public class ValueTooltipUtils {
             b.add(utils.getValueTooltip(utils, predicate.isSprinting()).build(Lang.Value.IS_SPRINTING));
             b.add(utils.getValueTooltip(utils, predicate.isSwimming()).build(Lang.Value.IS_SWIMMING));
             b.add(utils.getValueTooltip(utils, predicate.isFlying()).build(Lang.Value.IS_FLYING));
-        });
+        }).mergeable();
     }
 
     @NotNull
@@ -263,7 +263,7 @@ public class ValueTooltipUtils {
             b.add(utils.getValueTooltip(utils, itemPredicate.count()).build(Lang.Value.COUNT));
             b.add(utils.getValueTooltip(utils, itemPredicate.components()).build(Lang.Branch.COMPONENTS));
             b.add(getMapTooltip(utils, itemPredicate.subPredicates(), Comparator.comparing(BuiltInRegistries.ITEM_SUB_PREDICATE_TYPE::getKey), GenericTooltipUtils::getItemSubPredicateEntryTooltip).build(Lang.Branch.ITEM_PREDICATES));
-        });
+        }).mergeable();
     }
 
     @NotNull
@@ -440,7 +440,7 @@ public class ValueTooltipUtils {
     @NotNull
     public static TooltipBuilder getDataComponentPredicateTooltip(IServerUtils utils, DataComponentPredicate dataComponentPredicate) {
         if (dataComponentPredicate != DataComponentPredicate.EMPTY) {
-            return utils.getValueTooltip(utils, dataComponentPredicate.expectedComponents);
+            return utils.getValueTooltip(utils, dataComponentPredicate.expectedComponents).mergeable();
         } else {
             return TooltipBuilder.empty();
         }

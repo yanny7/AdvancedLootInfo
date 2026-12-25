@@ -107,10 +107,8 @@ public class PlacementModifierTooltipTest {
         assertTooltip(PlacementModifierTooltipUtils.getHeightRangePlacementTooltip(UTILS, HeightRangePlacement.of(UniformHeight.of(VerticalAnchor.absolute(0), VerticalAnchor.absolute(10)))).build(), List.of(
                 "Height Range Placement:",
                 "  -> Uniform:",
-                "    -> Min:",
-                "      -> Absolute Y: 0",
-                "    -> Max:",
-                "      -> Absolute Y: 10"
+                "    -> Min: Absolute Y: 0",
+                "    -> Max: Absolute Y: 10"
         ));
     }
 

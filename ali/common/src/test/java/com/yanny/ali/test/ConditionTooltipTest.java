@@ -72,8 +72,7 @@ public class ConditionTooltipTest {
                 .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(BlockStateProperties.FACING, Direction.EAST)).build()).build(), List.of(
                 "Block State Property:",
                 "  -> Block: minecraft:bamboo",
-                "  -> Properties:",
-                "    -> facing: east"
+                "  -> Properties: facing: east"
         ));
     }
 
@@ -125,8 +124,7 @@ public class ConditionTooltipTest {
             "  -> Target: Attacker",
             "  -> Predicate:",
             "    -> Entity Equipment:",
-            "      -> Main Hand:",
-            "        -> Item: minecraft:trident",
+            "      -> Main Hand: Item: minecraft:trident",
             "    -> Team: blue"
         ));
     }
@@ -182,16 +180,14 @@ public class ConditionTooltipTest {
                 new BlockPos(2, 4, 6)
         ).build()).build(), List.of(
                 "Location Check:",
-                "  -> Location:",
-                "    -> Smokey: True",
+                "  -> Location: Smokey: True",
                 "  -> Offset: [X: 2, Y: 4, Z: 6]"
         ));
         assertTooltip(ConditionTooltipUtils.getLocationCheckTooltip(UTILS, (LocationCheck) LocationCheck.checkLocation(
                 LocationPredicate.Builder.location().setSmokey(true)
         ).build()).build(), List.of(
                 "Location Check:",
-                "  -> Location:",
-                "    -> Smokey: True"
+                "  -> Location: Smokey: True"
         ));
     }
 

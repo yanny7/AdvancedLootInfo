@@ -7,9 +7,7 @@ ali:loot_table
       | Count:
       |   -> 3
       |     -> Block State Property:
-      |       -> Block: Mendosteen
-      |       -> Properties:
-      |         -> age: 2
+      |       -> Properties: age: 2
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -17,6 +15,4 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Mendosteen
-      |       -> Properties:
-      |         -> age: 2
+      |       -> Properties: age: 2

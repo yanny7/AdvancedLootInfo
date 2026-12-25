@@ -40,6 +40,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.enchantment.LevelBasedValue;
 import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.LootTable;
@@ -107,6 +108,10 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     private final Set<ResourceLocation> lootTableReferences = new HashSet<>();
 
     private final LootContext lootContext;
+    private final Set<Block> modifierBlocks = new HashSet<>();
+    @Nullable
+    private Block currentBlock;
+    private boolean buildingModifiers;
 
     public AliServerRegistry(AliCommonRegistry utils, ServerLevel level) {
         super(utils, level);
@@ -130,30 +135,45 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
         lootTableMap.put(resourceLocation, lootTable);
     }
 
+    public void setCurrentBlock(@Nullable Block block) {
+        currentBlock = block;
+    }
+
+    public void clearCurrentBlock() {
+        currentBlock = null;
+    }
+
     @Override
     public void clearCaches() {
         super.clearCaches();
         lootTableMap.clear();
         hitMap.clear();
+        modifierBlocks.clear();
+        clearCurrentBlock();
     }
 
     @NotNull
     public List<ILootModifier<?>> buildLootModifiers() {
-        List<ILootModifier<?>> modifiers = new ArrayList<>();
-
-        for (Function<IServerUtils, List<ILootModifier<?>>> getter : lootModifierGetters) {
-            modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
-        }
-
-        return modifiers;
+        return buildModifiers(lootModifierGetters);
     }
 
     @NotNull
     public List<IPageLootModifier> buildPageLootModifiers() {
-        List<IPageLootModifier> modifiers = new ArrayList<>();
+        return buildModifiers(pageLootModifierGetters);
+    }
 
-        for (Function<IServerUtils, List<IPageLootModifier>> getter : pageLootModifierGetters) {
-            modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
+    @NotNull
+    private <T> List<T> buildModifiers(List<Function<IServerUtils, List<T>>> getters) {
+        List<T> modifiers = new ArrayList<>();
+
+        buildingModifiers = true;
+
+        try {
+            for (Function<IServerUtils, List<T>> getter : getters) {
+                modifiers.addAll(attempt("loot modifier getter", getter, () -> getter.apply(this), List::of));
+            }
+        } finally {
+            buildingModifiers = false;
         }
 
         return modifiers;
@@ -627,6 +647,16 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
             entry.ifPresent(e -> hitMap.compute(e.getKey(), (k, v) -> v == null ? 1 : v + 1));
         });
         return either.map(lootTableMap::get, lootTable -> lootTable);
+    }
+
+    @Override
+    public boolean isCurrentBlock(Block block) {
+        if (buildingModifiers) {
+            modifierBlocks.add(block);
+            return false;
+        }
+
+        return block == currentBlock && !modifierBlocks.contains(block);
     }
 
     @NotNull

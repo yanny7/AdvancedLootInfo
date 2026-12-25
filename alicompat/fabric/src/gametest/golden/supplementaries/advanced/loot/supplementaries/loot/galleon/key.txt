@@ -13,8 +13,7 @@ ali:loot_table
     ali:item minecraft:string x1-4
       | Chance: 85.42%
       | Chance per roll: 50%
-      | Count: max(0; U[1; 4])
-      | Average: 3.75
+      | Count: 1 to 4 (2-4x) ~3.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -22,8 +21,7 @@ ali:loot_table
     ali:item minecraft:cobweb x1-2
       | Chance: 85.42%
       | Chance per roll: 50%
-      | Count: max(0; U[1; 2])
-      | Average: 2.25
+      | Count: 1 to 2 (2-4x) ~2.25  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

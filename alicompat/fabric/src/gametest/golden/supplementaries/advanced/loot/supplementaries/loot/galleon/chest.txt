@@ -8,8 +8,7 @@ ali:loot_table
       | Chance: 27.27%
     ali:item minecraft:fire_charge x1-2
       | Chance: 27.27%
-      | Count: max(0; U[1; 2])
-      | Average: 0.41
+      | Count: 1 to 2 ~0.41  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -27,7 +26,7 @@ ali:loot_table
       | Enchant Randomly:
       |   -> Only Compatible: True
       | Set Damage:
-      |   -> Damage: U[30%; 90%)
+      |   -> Damage: 30% to 90%  [U[30%; 90%)]
       |   -> Add: False
     ali:item supplementaries:globe x1
       | Chance: 9.09%
@@ -54,7 +53,7 @@ ali:loot_table
       |   -> 9.68%
       |     -> Data Conditions
       |   -> otherwise 12.5%
-      | Count: max(0; U[1; 2])
+      | Count: 1 to 2 (2-4x)  [max(0; U[1; 2])]
       | Average:
       |   -> 0.44
       |     -> Data Conditions
@@ -72,7 +71,7 @@ ali:loot_table
       |   -> 9.68%
       |     -> Data Conditions
       |   -> otherwise 12.5%
-      | Count: max(0; U[1; 3])
+      | Count: 1 to 3 (2-4x)  [max(0; U[1; 3])]
       | Average:
       |   -> 0.58
       |     -> Data Conditions
@@ -90,7 +89,7 @@ ali:loot_table
       |   -> 9.68%
       |     -> Data Conditions
       |   -> otherwise 12.5%
-      | Count: max(0; U[1; 3])
+      | Count: 1 to 3 (2-4x)  [max(0; U[1; 3])]
       | Average:
       |   -> 0.58
       |     -> Data Conditions
@@ -108,7 +107,7 @@ ali:loot_table
       |   -> 9.68%
       |     -> Data Conditions
       |   -> otherwise 12.5%
-      | Count: max(0; U[1; 3])
+      | Count: 1 to 3 (2-4x)  [max(0; U[1; 3])]
       | Average:
       |   -> 0.58
       |     -> Data Conditions
@@ -120,8 +119,7 @@ ali:loot_table
     ali:item supplementaries:candy x2-4
       | Chance: 26.06%
       | Chance per roll: 9.68%
-      | Count: max(0; U[2; 4])
-      | Average: 0.87
+      | Count: 2 to 4 (2-4x) ~0.87  [max(0; U[2; 4])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -137,7 +135,7 @@ ali:loot_table
       |   -> 6.45%
       |     -> Data Conditions
       |   -> otherwise 8.33%
-      | Count: 1
+      | Count: 1 (2-4x)
       | Average:
       |   -> 0.19
       |     -> Data Conditions
@@ -151,7 +149,7 @@ ali:loot_table
       |   -> 6.45%
       |     -> Data Conditions
       |   -> otherwise 8.33%
-      | Count: 1
+      | Count: 1 (2-4x)
       | Average:
       |   -> 0.19
       |     -> Data Conditions
@@ -159,8 +157,7 @@ ali:loot_table
     ali:item supplementaries:bomb x1-2
       | Chance: 18.01%
       | Chance per roll: 6.45%
-      | Count: max(0; U[1; 2])
-      | Average: 0.29
+      | Count: 1 to 2 (2-4x) ~0.29  [max(0; U[1; 2])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -170,8 +167,7 @@ ali:loot_table
     ali:item supplementaries:cannonball x1-2
       | Chance: 18.01%
       | Chance per roll: 6.45%
-      | Count: max(0; U[1; 2])
-      | Average: 0.29
+      | Count: 1 to 2 (2-4x) ~0.29  [max(0; U[1; 2])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -194,8 +190,7 @@ ali:loot_table
     ali:item supplementaries:rope x2-5
       | Chance: 49.28%
       | Chance per roll: 14.29%
-      | Count: max(0; U[2; 5])
-      | Average: 2.25
+      | Count: 2 to 5 (3-6x) ~2.25  [max(0; U[2; 5])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -211,7 +206,7 @@ ali:loot_table
       |   -> 11.43%
       |     -> Data Conditions
       |   -> otherwise 13.79%
-      | Count: max(0; U[3; 6])
+      | Count: 3 to 6 (3-6x)  [max(0; U[3; 6])]
       | Average:
       |   -> 2.31
       |     -> Data Conditions
@@ -229,7 +224,7 @@ ali:loot_table
       |   -> 8.57%
       |     -> Data Conditions
       |   -> otherwise 10.34%
-      | Count: max(0; U[2; 4])
+      | Count: 2 to 4 (3-6x)  [max(0; U[2; 4])]
       | Average:
       |   -> 1.16
       |     -> Data Conditions
@@ -247,7 +242,7 @@ ali:loot_table
       |   -> 8.57%
       |     -> Data Conditions
       |   -> otherwise 10.34%
-      | Count: max(0; U[3; 6])
+      | Count: 3 to 6 (3-6x)  [max(0; U[3; 6])]
       | Average:
       |   -> 1.74
       |     -> Data Conditions
@@ -265,7 +260,7 @@ ali:loot_table
       |   -> 7.14%
       |     -> Data Conditions
       |   -> otherwise 8.62%
-      | Count: max(0; U[2; 5])
+      | Count: 2 to 5 (3-6x)  [max(0; U[2; 5])]
       | Average:
       |   -> 1.13
       |     -> Data Conditions
@@ -283,7 +278,7 @@ ali:loot_table
       |   -> 5.71%
       |     -> Data Conditions
       |   -> otherwise 6.9%
-      | Count: max(0; U[2; 5])
+      | Count: 2 to 5 (3-6x)  [max(0; U[2; 5])]
       | Average:
       |   -> 0.9
       |     -> Data Conditions
@@ -301,7 +296,7 @@ ali:loot_table
       |   -> 5.71%
       |     -> Data Conditions
       |   -> otherwise 6.9%
-      | Count: max(0; U[1; 3])
+      | Count: 1 to 3 (3-6x)  [max(0; U[1; 3])]
       | Average:
       |   -> 0.51
       |     -> Data Conditions
@@ -319,7 +314,7 @@ ali:loot_table
       |   -> 4.29%
       |     -> Data Conditions
       |   -> otherwise 5.17%
-      | Count: 1
+      | Count: 1 (3-6x)
       | Average:
       |   -> 0.19
       |     -> Data Conditions
@@ -333,7 +328,7 @@ ali:loot_table
       |   -> 4.29%
       |     -> Data Conditions
       |   -> otherwise 5.17%
-      | Count: max(0; U[2; 5])
+      | Count: 2 to 5 (3-6x)  [max(0; U[2; 5])]
       | Average:
       |   -> 0.68
       |     -> Data Conditions
@@ -351,7 +346,7 @@ ali:loot_table
       |   -> 2.86%
       |     -> Data Conditions
       |   -> otherwise 3.45%
-      | Count: 1
+      | Count: 1 (3-6x)
       | Average:
       |   -> 0.13
       |     -> Data Conditions
@@ -365,7 +360,7 @@ ali:loot_table
       |   -> 2.86%
       |     -> Data Conditions
       |   -> otherwise 3.45%
-      | Count: 1
+      | Count: 1 (3-6x)
       | Average:
       |   -> 0.13
       |     -> Data Conditions
@@ -373,7 +368,6 @@ ali:loot_table
     ali:item supplementaries:flax_seeds x1
       | Chance: 12.18%
       | Chance per roll: 2.86%
-      | Count: 1
-      | Average: 0.13
+      | Count: 1 (3-6x) ~0.13
       | ----- Predicates -----
       | Data Conditions

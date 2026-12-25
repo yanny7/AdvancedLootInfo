@@ -7,15 +7,12 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Tall Deepturf
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower
       | Location Check:
       |   -> Location:
       |     -> Block Predicate:
       |       -> Block: Tall Deepturf
-      |       -> Properties:
-      |         -> half: upper
+      |       -> Properties: half: upper
       |   -> Offset: [X: 0, Y: 1, Z: 0]
       | Match Tool:
       |   -> Item: Shears
@@ -26,15 +23,12 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Tall Deepturf
-      |   -> Properties:
-      |     -> half: upper
+      |   -> Properties: half: upper
       | Location Check:
       |   -> Location:
       |     -> Block Predicate:
       |       -> Block: Tall Deepturf
-      |       -> Properties:
-      |         -> half: lower
+      |       -> Properties: half: lower
       |   -> Offset: [X: 0, Y: -1, Z: 0]
       | Match Tool:
       |   -> Item: Shears

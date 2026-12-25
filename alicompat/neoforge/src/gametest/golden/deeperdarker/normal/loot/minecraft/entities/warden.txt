@@ -7,7 +7,6 @@ owner minecraft:warden
     ali:item minecraft:sculk_catalyst x1
       | Count: 1
   ali:item deeperdarker:warden_carapace x1-3
-    | Count: 1 to 3
-    | Average: 2
+    | Count: 1 to 3 ~2
   ali:item deeperdarker:heart_of_the_deep x1
     | Count: 1

@@ -20,8 +20,7 @@ ali:loot_table
       |   -> Potion: Potion of Mana
     ali:item minecraft:tipped_arrow x2-5 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
       | Chance: 25%
-      | Count: 2 to 5
-      | Average: 0.88
+      | Count: 2 to 5 ~0.88
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
@@ -30,20 +29,16 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:bone x1
       | Chance: 75%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
     ali:item minecraft:gold_ingot x2-5
       | Chance: 51%
-      | Count: 2 to 5
-      | Average: 2.1
+      | Count: 2 to 5 (2x) ~2.1
     ali:item minecraft:diamond x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:emerald x1-3
       | Chance: 19%
-      | Count: 1 to 3
-      | Average: 0.4
+      | Count: 1 to 3 (2x) ~0.4
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
@@ -52,8 +47,7 @@ ali:loot_table
       | Chance: 88.89%
     ali:item irons_spellbooks:scroll x1
       | Chance: 55.56%
-      | Count: 1
-      | Average: 0.67
+      | Count: 1 (2x) ~0.67
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.2 to 0.8
@@ -64,8 +58,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x1-16
       | Chance: 25%
-      | Count: 1 to 16
-      | Average: 2.13
+      | Count: 1 to 16 ~2.13
     ali:reference
       | Selects all entries
       | Chance: 25%
@@ -76,20 +69,16 @@ ali:loot_table
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1-2
             | Chance: 12.2%
-            | Count: 1 to 2
-            | Average: 0.18
+            | Count: 1 to 2 ~0.18
           ali:item irons_spellbooks:common_ink x1-2
             | Chance: 7.32%
-            | Count: 1 to 2
-            | Average: 0.11
+            | Count: 1 to 2 ~0.11
           ali:item irons_spellbooks:rare_ink x1-2
             | Chance: 3.66%
-            | Count: 1 to 2
-            | Average: 0.055
+            | Count: 1 to 2 ~0.055
           ali:item irons_spellbooks:epic_ink x1-2
             | Chance: 1.83%
-            | Count: 1 to 2
-            | Average: 0.027
+            | Count: 1 to 2 ~0.027
     ali:reference
       | Selects all entries
       | Chance: 25%

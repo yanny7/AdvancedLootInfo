@@ -45,34 +45,22 @@ owner occultism:wild_horde_drowned
     | Rolls: 1 to 2
     ali:item minecraft:prismarine_shard x1-4
       | Chance: 62.5%
-      | Count: 1
-      |   -> Looting I: 2
-      |   -> Looting II: 3
-      |   -> Looting III: 4
-      | Average: 0.75
-      |   -> Looting I: 1.5
-      |   -> Looting II: 2.25
-      |   -> Looting III: 3
+      | Count: 1 (1-2x) ~0.75
+      |   -> Looting I: 2 ~1.5
+      |   -> Looting II: 3 ~2.25
+      |   -> Looting III: 4 ~3
     ali:item minecraft:copper_ingot x1-4
       | Chance: 34.38%
-      | Count: 1
-      |   -> Looting I: 2
-      |   -> Looting II: 3
-      |   -> Looting III: 4
-      | Average: 0.38
-      |   -> Looting I: 0.75
-      |   -> Looting II: 1.13
-      |   -> Looting III: 1.5
+      | Count: 1 (1-2x) ~0.38
+      |   -> Looting I: 2 ~0.75
+      |   -> Looting II: 3 ~1.13
+      |   -> Looting III: 4 ~1.5
     ali:empty
       | Drops nothing
       | Chance: 23.61%
     ali:item minecraft:prismarine_crystals x1-4
       | Chance: 12.15%
-      | Count: 1
-      |   -> Looting I: 2
-      |   -> Looting II: 3
-      |   -> Looting III: 4
-      | Average: 0.12
-      |   -> Looting I: 0.25
-      |   -> Looting II: 0.37
-      |   -> Looting III: 0.5
+      | Count: 1 (1-2x) ~0.12
+      |   -> Looting I: 2 ~0.25
+      |   -> Looting II: 3 ~0.37
+      |   -> Looting III: 4 ~0.5

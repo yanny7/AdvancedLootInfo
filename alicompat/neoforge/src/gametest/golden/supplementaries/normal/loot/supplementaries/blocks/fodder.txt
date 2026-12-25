@@ -8,6 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Fodder
-      |   -> Properties:
-      |     -> layers: 16
+      |   -> Properties: layers: 16

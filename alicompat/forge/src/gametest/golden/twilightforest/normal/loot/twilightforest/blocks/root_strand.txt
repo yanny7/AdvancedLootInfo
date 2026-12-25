@@ -11,7 +11,6 @@ ali:loot_table
         | Match Tool:
         |   -> Tag: forge:shears
       ali:item minecraft:stick x1-3
-        | Count: 1 to 3
-        | Average: 2
+        | Count: 1 to 3 ~2
         | ----- Modifiers -----
         | Explosion Decay

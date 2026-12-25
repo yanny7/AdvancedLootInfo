@@ -12,6 +12,4 @@ ali:loot_table
       |       -> Enchantment: Silk Touch
       |       -> Level: ≥ 1
       | Block State Property:
-      |   -> Block: Ice Spider Egg
-      |   -> Properties:
-      |     -> frosted: false
+      |   -> Properties: frosted: false

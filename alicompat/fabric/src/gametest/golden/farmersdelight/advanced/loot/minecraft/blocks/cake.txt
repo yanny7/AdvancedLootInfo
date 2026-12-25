@@ -11,9 +11,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 0
+      |     -> Properties: bites: 0
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 7
@@ -29,9 +27,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 1
+      |     -> Properties: bites: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6
@@ -47,9 +43,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 2
+      |     -> Properties: bites: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5
@@ -65,9 +59,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 3
+      |     -> Properties: bites: 3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4
@@ -83,9 +75,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 4
+      |     -> Properties: bites: 4
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3
@@ -101,9 +91,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 5
+      |     -> Properties: bites: 5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
@@ -119,9 +107,7 @@ ali:loot_table
       |     -> Items:
       |       -> Tag: Knives
       |   -> Block State Property:
-      |     -> Block: Cake
-      |     -> Properties:
-      |       -> bites: 6
+      |     -> Properties: bites: 6
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

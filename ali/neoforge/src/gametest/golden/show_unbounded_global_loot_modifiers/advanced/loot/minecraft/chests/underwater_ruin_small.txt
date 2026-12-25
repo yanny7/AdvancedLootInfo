@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:coal x1-4
       | Chance: 84.22%
       | Chance per roll: 35.71%
-      | Count: max(0; U[1; 4])
-      | Average: 4.46
+      | Count: 1 to 4 (2-8x) ~4.46  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:wheat x2-3
       | Chance: 84.22%
       | Chance per roll: 35.71%
-      | Count: max(0; U[2; 3])
-      | Average: 4.46
+      | Count: 2 to 3 (2-8x) ~4.46  [max(0; U[2; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -24,18 +22,15 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1
       | Chance: 59.64%
       | Chance per roll: 17.86%
-      | Count: 1
-      | Average: 0.89
+      | Count: 1 (2-8x) ~0.89
     ali:item minecraft:stone_axe x1
       | Chance: 30.2%
       | Chance per roll: 7.14%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-8x) ~0.36
     ali:item minecraft:emerald x1
       | Chance: 16.41%
       | Chance per roll: 3.57%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (2-8x) ~0.18
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

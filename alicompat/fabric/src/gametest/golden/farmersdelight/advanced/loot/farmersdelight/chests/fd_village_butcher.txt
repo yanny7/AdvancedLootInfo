@@ -18,8 +18,7 @@ ali:loot_table
     ali:item farmersdelight:minced_beef x2-6
       | Chance: 37.19%
       | Chance per roll: 27.27%
-      | Count: max(0; U[2; 6])
-      | Average: 1.64
+      | Count: 2 to 6 (1-2x) ~1.64  [max(0; U[2; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -27,8 +26,7 @@ ali:loot_table
     ali:item farmersdelight:bacon x2-6
       | Chance: 37.19%
       | Chance per roll: 27.27%
-      | Count: max(0; U[2; 6])
-      | Average: 1.64
+      | Count: 2 to 6 (1-2x) ~1.64  [max(0; U[2; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -36,8 +34,7 @@ ali:loot_table
     ali:item farmersdelight:mutton_chops x2-6
       | Chance: 37.19%
       | Chance per roll: 27.27%
-      | Count: max(0; U[2; 6])
-      | Average: 1.64
+      | Count: 2 to 6 (1-2x) ~1.64  [max(0; U[2; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -45,8 +42,7 @@ ali:loot_table
     ali:item farmersdelight:ham x1
       | Chance: 13.22%
       | Chance per roll: 9.09%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (1-2x) ~0.14
     ali:empty
       | Drops nothing
       | Chance: 13.22%

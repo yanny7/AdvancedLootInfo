@@ -27,8 +27,8 @@ before and after, so nothing broke.
 
 ## Step 0 — find the source commit
 
-Work from the lower branch's sibling checkout (`../ali_<version>`, see the root `CLAUDE.md`'s "Sibling
-checkouts" if unsure of the path), never by re-reading a changelog line alone:
+Work from the lower branch's sibling checkout (`../ali_<version>`; `ls ..` and each checkout's
+`minecraft_version` settle which one if unsure of the path), never by re-reading a changelog line alone:
 
 ```bash
 cd ../ali_<lower>

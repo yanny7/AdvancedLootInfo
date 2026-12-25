@@ -32,8 +32,7 @@ public class EntitySubPredicateTooltipTest {
     @Test
     public void testLightningBoltPredicateTooltip() {
         assertTooltip(EntitySubPredicateTooltipUtils.getLightningBoltPredicateTooltip(UTILS, LightningBoltPredicate.blockSetOnFire(MinMaxBounds.Ints.atMost(5))).build(), List.of(
-                "Lightning Bolt:",
-                "  -> Blocks On Fire: ≤ 5"
+                "Lightning Bolt: Blocks On Fire: ≤ 5"
         ));
         assertTooltip(EntitySubPredicateTooltipUtils.getLightningBoltPredicateTooltip(UTILS,
                 new LightningBoltPredicate(MinMaxBounds.Ints.between(1, 5), Optional.of(EntityPredicate.Builder.entity().team("blue").build()))).build(), List.of(
@@ -50,8 +49,7 @@ public class EntitySubPredicateTooltipTest {
                 "Fishing Hook:"
         ));
         assertTooltip(EntitySubPredicateTooltipUtils.getFishingHookPredicateTooltip(UTILS, FishingHookPredicate.inOpenWater(true)).build(), List.of(
-                "Fishing Hook:",
-                "  -> Is In Open Water: True"
+                "Fishing Hook: Is In Open Water: True"
         ));
     }
 
@@ -91,8 +89,7 @@ public class EntitySubPredicateTooltipTest {
     @Test
     public void testSlimePredicateTooltip() {
         assertTooltip(EntitySubPredicateTooltipUtils.getSlimePredicateTooltip(UTILS, SlimePredicate.sized(MinMaxBounds.Ints.between(0, 2))).build(), List.of(
-                "Slime:",
-                "  -> Size: 0 to 2"
+                "Slime: Size: 0 to 2"
         ));
     }
 

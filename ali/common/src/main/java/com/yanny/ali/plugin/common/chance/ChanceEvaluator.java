@@ -57,7 +57,16 @@ public final class ChanceEvaluator {
             average = result(target, Measure.AVERAGE, multiplicity);
         }
 
-        return new LootChance(chance, perRoll != null && chance.value().equals(perRoll.value()) ? null : perRoll, average, each);
+        return new LootChance(chance, perRoll != null && chance.value().equals(perRoll.value()) ? null : perRoll, average, each, rolls(info));
+    }
+
+    @Nullable
+    private static NumberExpr rolls(TargetInfo info) {
+        if (info.isSingleRoll()) {
+            return null;
+        }
+
+        return NumberExpr.mul(info.pools().stream().map((p) -> p.rolls().value()).toArray(NumberExpr[]::new));
     }
 
     private static boolean repeats(LootCount chance, LootCount count) {

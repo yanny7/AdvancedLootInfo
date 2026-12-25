@@ -202,7 +202,7 @@ public abstract class AbstractLootModifier<T> implements ILootModifier<T> {
 
     @NotNull
     private static LootChance eachAdded(LootModel.Leaf leaf, LootChance chance) {
-        return leaf.multiplicity() > 1 ? new LootChance(chance.chance(), chance.perRoll(), chance.average(), chance.chance()) : chance;
+        return leaf.multiplicity() > 1 ? new LootChance(chance.chance(), chance.perRoll(), chance.average(), chance.chance(), chance.rolls()) : chance;
     }
 
     @NotNull

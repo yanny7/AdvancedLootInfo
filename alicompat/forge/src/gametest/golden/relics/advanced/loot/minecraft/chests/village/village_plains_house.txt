@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:potato x1-7
       | Chance: 74.22%
       | Chance per roll: 23.26%
-      | Count: max(0; U[1; 7])
-      | Average: 5.12
+      | Count: 1 to 7 (3-8x) ~5.12  [max(0; U[1; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 74.22%
       | Chance per roll: 23.26%
-      | Count: max(0; U[1; 4])
-      | Average: 3.2
+      | Count: 1 to 4 (3-8x) ~3.2  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:apple x1-5
       | Chance: 74.22%
       | Chance per roll: 23.26%
-      | Count: max(0; U[1; 5])
-      | Average: 3.84
+      | Count: 1 to 5 (3-8x) ~3.84  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:oak_sapling x1-2
       | Chance: 48.2%
       | Chance per roll: 11.63%
-      | Count: max(0; U[1; 2])
-      | Average: 0.96
+      | Count: 1 to 2 (3-8x) ~0.96  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -42,13 +38,11 @@ ali:loot_table
     ali:item minecraft:dandelion x1
       | Chance: 22.79%
       | Chance per roll: 4.65%
-      | Count: 1
-      | Average: 0.26
+      | Count: 1 (3-8x) ~0.26
     ali:item minecraft:emerald x1-4
       | Chance: 22.79%
       | Chance per roll: 4.65%
-      | Count: max(0; U[1; 4])
-      | Average: 0.64
+      | Count: 1 to 4 (3-8x) ~0.64  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -56,8 +50,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x1-3
       | Chance: 12.07%
       | Chance per roll: 2.33%
-      | Count: max(0; U[1; 3])
-      | Average: 0.26
+      | Count: 1 to 3 (3-8x) ~0.26  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -65,18 +58,15 @@ ali:loot_table
     ali:item minecraft:poppy x1
       | Chance: 12.07%
       | Chance per roll: 2.33%
-      | Count: 1
-      | Average: 0.13
+      | Count: 1 (3-8x) ~0.13
     ali:item minecraft:book x1
       | Chance: 12.07%
       | Chance per roll: 2.33%
-      | Count: 1
-      | Average: 0.13
+      | Count: 1 (3-8x) ~0.13
     ali:item minecraft:feather x1
       | Chance: 12.07%
       | Chance per roll: 2.33%
-      | Count: 1
-      | Average: 0.13
+      | Count: 1 (3-8x) ~0.13
   ali:item relics:arrow_quiver x1
     | Chance: 2.5%
     | Count: 1

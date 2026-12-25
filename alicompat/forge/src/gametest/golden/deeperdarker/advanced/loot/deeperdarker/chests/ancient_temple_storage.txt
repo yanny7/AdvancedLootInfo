@@ -6,8 +6,7 @@ ali:loot_table
     ali:item deeperdarker:sculk_stone x1-6
       | Chance: 47.91%
       | Chance per roll: 15.24%
-      | Count: max(0; U[1; 6])
-      | Average: 2.13
+      | Count: 1 to 6 (3-5x) ~2.13  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:cobblestone x2-8
       | Chance: 47.91%
       | Chance per roll: 15.24%
-      | Count: max(0; U[2; 8])
-      | Average: 3.05
+      | Count: 2 to 8 (3-5x) ~3.05  [max(0; U[2; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item deeperdarker:echo_log x2-8
       | Chance: 40.72%
       | Chance per roll: 12.38%
-      | Count: max(0; U[2; 8])
-      | Average: 2.48
+      | Count: 2 to 8 (3-5x) ~2.48  [max(0; U[2; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:amethyst_shard x3-6
       | Chance: 35.51%
       | Chance per roll: 10.48%
-      | Count: max(0; U[3; 6])
-      | Average: 1.89
+      | Count: 3 to 6 (3-5x) ~1.89  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item minecraft:redstone x3-6
       | Chance: 32.77%
       | Chance per roll: 9.52%
-      | Count: max(0; U[3; 6])
-      | Average: 1.71
+      | Count: 3 to 6 (3-5x) ~1.71  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -51,8 +46,7 @@ ali:loot_table
     ali:item minecraft:lapis_lazuli x1-8
       | Chance: 32.77%
       | Chance per roll: 9.52%
-      | Count: max(0; U[1; 8])
-      | Average: 1.71
+      | Count: 1 to 8 (3-5x) ~1.71  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -60,8 +54,7 @@ ali:loot_table
     ali:item minecraft:raw_iron x1-10
       | Chance: 27.01%
       | Chance per roll: 7.62%
-      | Count: max(0; U[1; 10])
-      | Average: 1.68
+      | Count: 1 to 10 (3-5x) ~1.68  [max(0; U[1; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -69,8 +62,7 @@ ali:loot_table
     ali:item minecraft:raw_copper x1-10
       | Chance: 27.01%
       | Chance per roll: 7.62%
-      | Count: max(0; U[1; 10])
-      | Average: 1.68
+      | Count: 1 to 10 (3-5x) ~1.68  [max(0; U[1; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -78,8 +70,7 @@ ali:loot_table
     ali:item minecraft:raw_gold x1-10
       | Chance: 24%
       | Chance per roll: 6.67%
-      | Count: max(0; U[1; 10])
-      | Average: 1.47
+      | Count: 1 to 10 (3-5x) ~1.47  [max(0; U[1; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -87,8 +78,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-4
       | Chance: 10.92%
       | Chance per roll: 2.86%
-      | Count: max(0; U[1; 4])
-      | Average: 0.29
+      | Count: 1 to 4 (3-5x) ~0.29  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -96,8 +86,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-4
       | Chance: 10.92%
       | Chance per roll: 2.86%
-      | Count: max(0; U[1; 4])
-      | Average: 0.29
+      | Count: 1 to 4 (3-5x) ~0.29  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

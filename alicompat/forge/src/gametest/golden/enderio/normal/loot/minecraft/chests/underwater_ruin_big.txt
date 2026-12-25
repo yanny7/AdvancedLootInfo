@@ -5,20 +5,16 @@ ali:loot_table
     | Rolls: 2 to 8
     ali:item minecraft:coal x1-4
       | Chance: 81.01%
-      | Count: 1 to 4
-      | Average: 4.03
+      | Count: 1 to 4 (2-8x) ~4.03
     ali:item minecraft:gold_nugget x1-3
       | Chance: 81.01%
-      | Count: 1 to 3
-      | Average: 3.23
+      | Count: 1 to 3 (2-8x) ~3.23
     ali:item minecraft:wheat x2-3
       | Chance: 81.01%
-      | Count: 2 to 3
-      | Average: 4.03
+      | Count: 2 to 3 (2-8x) ~4.03
     ali:item minecraft:emerald x1
       | Chance: 14.94%
-      | Count: 1
-      | Average: 0.16
+      | Count: 1 (2-8x) ~0.16
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -102,8 +98,7 @@ ali:loot_table
         | Rolls: 1 to 3
         ali:item enderio:wood_gear x1
           | Chance: 53.25%
-          | Count: 1
-          | Average: 0.67
+          | Count: 1 (1-3x) ~0.67
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -146,8 +141,7 @@ ali:loot_table
           |     -> minecraft:chests/woodland_mansion
         ali:item minecraft:ender_pearl x1
           | Chance: 31.82%
-          | Count: 1
-          | Average: 0.36
+          | Count: 1 (1-3x) ~0.36
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -190,8 +184,7 @@ ali:loot_table
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:dark_steel_ingot x1-3
           | Chance: 26.49%
-          | Count: 1 to 3
-          | Average: 0.58
+          | Count: 1 to 3 (1-3x) ~0.58
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -234,8 +227,7 @@ ali:loot_table
           |     -> minecraft:chests/woodland_mansion
         ali:item enderio:loot_capacitor x1
           | Chance: 15.86%
-          | Count: 1
-          | Average: 0.17
+          | Count: 1 (1-3x) ~0.17
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -281,8 +273,7 @@ ali:loot_table
           |   -> Range: 1 to 4
         ali:item enderio:dark_steel_sword x1 {Damage:0}
           | Chance: 10.56%
-          | Count: 1
-          | Average: 0.11
+          | Count: 1 (1-3x) ~0.11
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

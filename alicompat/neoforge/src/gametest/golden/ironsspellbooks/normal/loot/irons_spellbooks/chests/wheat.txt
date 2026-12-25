@@ -10,9 +10,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 12
     ali:item minecraft:wheat x1-4
-      | Count: 1 to 4
-      | Average: 25
+      | Count: 1 to 4 (12x) ~25
     ali:item minecraft:hay_block x1
       | Chance: 88.78%
-      | Count: 1
-      | Average: 2
+      | Count: 1 (12x) ~2

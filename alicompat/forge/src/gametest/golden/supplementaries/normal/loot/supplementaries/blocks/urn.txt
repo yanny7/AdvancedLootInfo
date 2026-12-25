@@ -41,18 +41,15 @@ ali:loot_table
                   |   -> Luck 2: 24.19%
                   |   -> Luck 3: 21.77%
                   |   -> Luck 4: 19.35%
-                  | Count: 2 to 8
-                  | Average: 1.45
-                  |   -> Bad Luck: 1.51
-                  |   -> Luck 1: 1.33
-                  |   -> Luck 2: 1.21
-                  |   -> Luck 3: 1.09
-                  |   -> Luck 4: 0.97
+                  | Count: 2 to 8 ~1.45
+                  |   -> Bad Luck: 2 to 8 ~1.51
+                  |   -> Luck 1: 2 to 8 ~1.33
+                  |   -> Luck 2: 2 to 8 ~1.21
+                  |   -> Luck 3: 2 to 8 ~1.09
+                  |   -> Luck 4: 2 to 8 ~0.97
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:bone x2-6
                   | Chance: 14.52%
                   |   -> Bad Luck: 15.12%
@@ -60,18 +57,15 @@ ali:loot_table
                   |   -> Luck 2: 12.1%
                   |   -> Luck 3: 10.89%
                   |   -> Luck 4: 9.68%
-                  | Count: 2 to 6
-                  | Average: 0.58
-                  |   -> Bad Luck: 0.6
-                  |   -> Luck 1: 0.53
-                  |   -> Luck 2: 0.48
-                  |   -> Luck 3: 0.44
-                  |   -> Luck 4: 0.39
+                  | Count: 2 to 6 ~0.58
+                  |   -> Bad Luck: 2 to 6 ~0.6
+                  |   -> Luck 1: 2 to 6 ~0.53
+                  |   -> Luck 2: 2 to 6 ~0.48
+                  |   -> Luck 3: 2 to 6 ~0.44
+                  |   -> Luck 4: 2 to 6 ~0.39
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:torch x4-12
                   | Chance: 9.68%
                   |   -> Bad Luck: 10.08%
@@ -79,18 +73,15 @@ ali:loot_table
                   |   -> Luck 2: 8.06%
                   |   -> Luck 3: 7.26%
                   |   -> Luck 4: 6.45%
-                  | Count: 4 to 12
-                  | Average: 0.77
-                  |   -> Bad Luck: 0.81
-                  |   -> Luck 1: 0.71
-                  |   -> Luck 2: 0.65
-                  |   -> Luck 3: 0.58
-                  |   -> Luck 4: 0.52
+                  | Count: 4 to 12 ~0.77
+                  |   -> Bad Luck: 4 to 12 ~0.81
+                  |   -> Luck 1: 4 to 12 ~0.71
+                  |   -> Luck 2: 4 to 12 ~0.65
+                  |   -> Luck 3: 4 to 12 ~0.58
+                  |   -> Luck 4: 4 to 12 ~0.52
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item supplementaries:flax_seeds x1-2
                   | Chance: 6.77%
                   |   -> Bad Luck: 7.06%
@@ -98,18 +89,15 @@ ali:loot_table
                   |   -> Luck 2: 5.65%
                   |   -> Luck 3: 5.08%
                   |   -> Luck 4: 4.52%
-                  | Count: 1 to 2
-                  | Average: 0.1
-                  |   -> Bad Luck: 0.11
-                  |   -> Luck 1: 0.093
-                  |   -> Luck 2: 0.085
-                  |   -> Luck 3: 0.076
-                  |   -> Luck 4: 0.068
+                  | Count: 1 to 2 ~0.1
+                  |   -> Bad Luck: 1 to 2 ~0.11
+                  |   -> Luck 1: 1 to 2 ~0.093
+                  |   -> Luck 2: 1 to 2 ~0.085
+                  |   -> Luck 3: 1 to 2 ~0.076
+                  |   -> Luck 4: 1 to 2 ~0.068
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
           ali:reference
             | Selects all entries
             | Quality: -2
@@ -131,18 +119,15 @@ ali:loot_table
                   |   -> Luck 2: 5.32%
                   |   -> Luck 3: 4.94%
                   |   -> Luck 4: 4.56%
-                  | Count: 2 to 6
-                  | Average: 0.24
-                  |   -> Bad Luck: 0.25
-                  |   -> Luck 1: 0.23
-                  |   -> Luck 2: 0.21
-                  |   -> Luck 3: 0.2
-                  |   -> Luck 4: 0.18
+                  | Count: 2 to 6 ~0.24
+                  |   -> Bad Luck: 2 to 6 ~0.25
+                  |   -> Luck 1: 2 to 6 ~0.23
+                  |   -> Luck 2: 2 to 6 ~0.21
+                  |   -> Luck 3: 2 to 6 ~0.2
+                  |   -> Luck 4: 2 to 6 ~0.18
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item supplementaries:ash x2-6
                   | Chance: 4.05%
                   |   -> Bad Luck: 4.14%
@@ -150,18 +135,15 @@ ali:loot_table
                   |   -> Luck 2: 3.54%
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
-                  | Count: 2 to 6
-                  | Average: 0.16
-                  |   -> Bad Luck: 0.17
-                  |   -> Luck 1: 0.15
-                  |   -> Luck 2: 0.14
-                  |   -> Luck 3: 0.13
-                  |   -> Luck 4: 0.12
+                  | Count: 2 to 6 ~0.16
+                  |   -> Bad Luck: 2 to 6 ~0.17
+                  |   -> Luck 1: 2 to 6 ~0.15
+                  |   -> Luck 2: 2 to 6 ~0.14
+                  |   -> Luck 3: 2 to 6 ~0.13
+                  |   -> Luck 4: 2 to 6 ~0.12
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:iron_nugget x8-32
                   | Chance: 4.05%
                   |   -> Bad Luck: 4.14%
@@ -169,18 +151,15 @@ ali:loot_table
                   |   -> Luck 2: 3.54%
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
-                  | Count: 8 to 32
-                  | Average: 0.81
-                  |   -> Bad Luck: 0.83
-                  |   -> Luck 1: 0.76
-                  |   -> Luck 2: 0.71
-                  |   -> Luck 3: 0.66
-                  |   -> Luck 4: 0.61
+                  | Count: 8 to 32 ~0.81
+                  |   -> Bad Luck: 8 to 32 ~0.83
+                  |   -> Luck 1: 8 to 32 ~0.76
+                  |   -> Luck 2: 8 to 32 ~0.71
+                  |   -> Luck 3: 8 to 32 ~0.66
+                  |   -> Luck 4: 8 to 32 ~0.61
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:gold_nugget x8-32
                   | Chance: 4.05%
                   |   -> Bad Luck: 4.14%
@@ -188,18 +167,15 @@ ali:loot_table
                   |   -> Luck 2: 3.54%
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
-                  | Count: 8 to 32
-                  | Average: 0.81
-                  |   -> Bad Luck: 0.83
-                  |   -> Luck 1: 0.76
-                  |   -> Luck 2: 0.71
-                  |   -> Luck 3: 0.66
-                  |   -> Luck 4: 0.61
+                  | Count: 8 to 32 ~0.81
+                  |   -> Bad Luck: 8 to 32 ~0.83
+                  |   -> Luck 1: 8 to 32 ~0.76
+                  |   -> Luck 2: 8 to 32 ~0.71
+                  |   -> Luck 3: 8 to 32 ~0.66
+                  |   -> Luck 4: 8 to 32 ~0.61
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item supplementaries:flax_seeds x1-4
                   | Chance: 4.05%
                   |   -> Bad Luck: 4.14%
@@ -207,18 +183,15 @@ ali:loot_table
                   |   -> Luck 2: 3.54%
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
-                  | Count: 1 to 4
-                  | Average: 0.1
-                  |   -> Bad Luck: 0.1
-                  |   -> Luck 1: 0.095
-                  |   -> Luck 2: 0.089
-                  |   -> Luck 3: 0.082
-                  |   -> Luck 4: 0.076
+                  | Count: 1 to 4 ~0.1
+                  |   -> Bad Luck: 1 to 4 ~0.1
+                  |   -> Luck 1: 1 to 4 ~0.095
+                  |   -> Luck 2: 1 to 4 ~0.089
+                  |   -> Luck 3: 1 to 4 ~0.082
+                  |   -> Luck 4: 1 to 4 ~0.076
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:bone x2-4
                   | Chance: 4.05%
                   |   -> Bad Luck: 4.14%
@@ -226,18 +199,15 @@ ali:loot_table
                   |   -> Luck 2: 3.54%
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
-                  | Count: 2 to 4
-                  | Average: 0.12
-                  |   -> Bad Luck: 0.12
-                  |   -> Luck 1: 0.11
-                  |   -> Luck 2: 0.11
-                  |   -> Luck 3: 0.099
-                  |   -> Luck 4: 0.091
+                  | Count: 2 to 4 ~0.12
+                  |   -> Bad Luck: 2 to 4 ~0.12
+                  |   -> Luck 1: 2 to 4 ~0.11
+                  |   -> Luck 2: 2 to 4 ~0.11
+                  |   -> Luck 3: 2 to 4 ~0.099
+                  |   -> Luck 4: 2 to 4 ~0.091
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item supplementaries:antique_ink x1-3
                   | Chance: 4.05%
                   |   -> Bad Luck: 4.14%
@@ -245,18 +215,15 @@ ali:loot_table
                   |   -> Luck 2: 3.54%
                   |   -> Luck 3: 3.29%
                   |   -> Luck 4: 3.04%
-                  | Count: 1 to 3
-                  | Average: 0.081
-                  |   -> Bad Luck: 0.083
-                  |   -> Luck 1: 0.076
-                  |   -> Luck 2: 0.071
-                  |   -> Luck 3: 0.066
-                  |   -> Luck 4: 0.061
+                  | Count: 1 to 3 ~0.081
+                  |   -> Bad Luck: 1 to 3 ~0.083
+                  |   -> Luck 1: 1 to 3 ~0.076
+                  |   -> Luck 2: 1 to 3 ~0.071
+                  |   -> Luck 3: 1 to 3 ~0.066
+                  |   -> Luck 4: 1 to 3 ~0.061
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:skeleton_skull x1
                   | Chance: 0.81%
                   |   -> Bad Luck: 0.83%
@@ -267,9 +234,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:zombie_head x1
                   | Chance: 0.81%
                   |   -> Bad Luck: 0.83%
@@ -280,9 +245,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
           ali:reference
             | Selects all entries
             | Quality: 2
@@ -304,18 +267,15 @@ ali:loot_table
                   |   -> Luck 2: 1.53%
                   |   -> Luck 3: 1.81%
                   |   -> Luck 4: 2.08%
-                  | Count: 2 to 8
-                  | Average: 0.049
-                  |   -> Bad Luck: 0.033
-                  |   -> Luck 1: 0.063
-                  |   -> Luck 2: 0.076
-                  |   -> Luck 3: 0.09
-                  |   -> Luck 4: 0.1
+                  | Count: 2 to 8 ~0.049
+                  |   -> Bad Luck: 2 to 8 ~0.033
+                  |   -> Luck 1: 2 to 8 ~0.063
+                  |   -> Luck 2: 2 to 8 ~0.076
+                  |   -> Luck 3: 2 to 8 ~0.09
+                  |   -> Luck 4: 2 to 8 ~0.1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:amethyst_shard x4-16
                   | Chance: 0.78%
                   |   -> Bad Luck: 0.53%
@@ -323,18 +283,15 @@ ali:loot_table
                   |   -> Luck 2: 1.22%
                   |   -> Luck 3: 1.44%
                   |   -> Luck 4: 1.67%
-                  | Count: 4 to 16
-                  | Average: 0.078
-                  |   -> Bad Luck: 0.053
-                  |   -> Luck 1: 0.1
-                  |   -> Luck 2: 0.12
-                  |   -> Luck 3: 0.14
-                  |   -> Luck 4: 0.17
+                  | Count: 4 to 16 ~0.078
+                  |   -> Bad Luck: 4 to 16 ~0.053
+                  |   -> Luck 1: 4 to 16 ~0.1
+                  |   -> Luck 2: 4 to 16 ~0.12
+                  |   -> Luck 3: 4 to 16 ~0.14
+                  |   -> Luck 4: 4 to 16 ~0.17
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:iron_helmet x1 {Damage:0}
                   | Chance: 0.65%
                   |   -> Bad Luck: 0.45%
@@ -345,9 +302,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                   | ----- Modifiers -----
                   | Enchant With Levels:
                   |   -> Levels: 15 to 35
@@ -367,9 +322,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                   | ----- Modifiers -----
                   | Enchant With Levels:
                   |   -> Levels: 15 to 35
@@ -386,18 +339,15 @@ ali:loot_table
                   |   -> Luck 2: 1.02%
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
-                  | Count: 3 to 8
-                  | Average: 0.036
-                  |   -> Bad Luck: 0.024
-                  |   -> Luck 1: 0.046
-                  |   -> Luck 2: 0.056
-                  |   -> Luck 3: 0.066
-                  |   -> Luck 4: 0.076
+                  | Count: 3 to 8 ~0.036
+                  |   -> Bad Luck: 3 to 8 ~0.024
+                  |   -> Luck 1: 3 to 8 ~0.046
+                  |   -> Luck 2: 3 to 8 ~0.056
+                  |   -> Luck 3: 3 to 8 ~0.066
+                  |   -> Luck 4: 3 to 8 ~0.076
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:raw_copper x3-8
                   | Chance: 0.65%
                   |   -> Bad Luck: 0.45%
@@ -405,18 +355,15 @@ ali:loot_table
                   |   -> Luck 2: 1.02%
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
-                  | Count: 3 to 8
-                  | Average: 0.036
-                  |   -> Bad Luck: 0.024
-                  |   -> Luck 1: 0.046
-                  |   -> Luck 2: 0.056
-                  |   -> Luck 3: 0.066
-                  |   -> Luck 4: 0.076
+                  | Count: 3 to 8 ~0.036
+                  |   -> Bad Luck: 3 to 8 ~0.024
+                  |   -> Luck 1: 3 to 8 ~0.046
+                  |   -> Luck 2: 3 to 8 ~0.056
+                  |   -> Luck 3: 3 to 8 ~0.066
+                  |   -> Luck 4: 3 to 8 ~0.076
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:raw_gold x3-8
                   | Chance: 0.65%
                   |   -> Bad Luck: 0.45%
@@ -424,18 +371,15 @@ ali:loot_table
                   |   -> Luck 2: 1.02%
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
-                  | Count: 3 to 8
-                  | Average: 0.036
-                  |   -> Bad Luck: 0.024
-                  |   -> Luck 1: 0.046
-                  |   -> Luck 2: 0.056
-                  |   -> Luck 3: 0.066
-                  |   -> Luck 4: 0.076
+                  | Count: 3 to 8 ~0.036
+                  |   -> Bad Luck: 3 to 8 ~0.024
+                  |   -> Luck 1: 3 to 8 ~0.046
+                  |   -> Luck 2: 3 to 8 ~0.056
+                  |   -> Luck 3: 3 to 8 ~0.066
+                  |   -> Luck 4: 3 to 8 ~0.076
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:lapis_lazuli x4-12
                   | Chance: 0.65%
                   |   -> Bad Luck: 0.45%
@@ -443,18 +387,15 @@ ali:loot_table
                   |   -> Luck 2: 1.02%
                   |   -> Luck 3: 1.2%
                   |   -> Luck 4: 1.39%
-                  | Count: 4 to 12
-                  | Average: 0.052
-                  |   -> Bad Luck: 0.036
-                  |   -> Luck 1: 0.067
-                  |   -> Luck 2: 0.081
-                  |   -> Luck 3: 0.096
-                  |   -> Luck 4: 0.11
+                  | Count: 4 to 12 ~0.052
+                  |   -> Bad Luck: 4 to 12 ~0.036
+                  |   -> Luck 1: 4 to 12 ~0.067
+                  |   -> Luck 2: 4 to 12 ~0.081
+                  |   -> Luck 3: 4 to 12 ~0.096
+                  |   -> Luck 4: 4 to 12 ~0.11
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item supplementaries:bomb x2-5
                   | Chance: 0.45%
                   |   -> Bad Luck: 0.31%
@@ -462,18 +403,15 @@ ali:loot_table
                   |   -> Luck 2: 0.71%
                   |   -> Luck 3: 0.84%
                   |   -> Luck 4: 0.97%
-                  | Count: 2 to 5
-                  | Average: 0.016
-                  |   -> Bad Luck: 0.011
-                  |   -> Luck 1: 0.02
-                  |   -> Luck 2: 0.025
-                  |   -> Luck 3: 0.029
-                  |   -> Luck 4: 0.034
+                  | Count: 2 to 5 ~0.016
+                  |   -> Bad Luck: 2 to 5 ~0.011
+                  |   -> Luck 1: 2 to 5 ~0.02
+                  |   -> Luck 2: 2 to 5 ~0.025
+                  |   -> Luck 3: 2 to 5 ~0.029
+                  |   -> Luck 4: 2 to 5 ~0.034
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:diamond x1-4
                   | Chance: 0.32%
                   |   -> Bad Luck: 0.22%
@@ -481,18 +419,15 @@ ali:loot_table
                   |   -> Luck 2: 0.51%
                   |   -> Luck 3: 0.6%
                   |   -> Luck 4: 0.69%
-                  | Count: 1 to 4
-                  | Average: 0.0081
-                  |   -> Bad Luck: 0.0056
-                  |   -> Luck 1: 0.01
-                  |   -> Luck 2: 0.013
-                  |   -> Luck 3: 0.015
-                  |   -> Luck 4: 0.017
+                  | Count: 1 to 4 ~0.0081
+                  |   -> Bad Luck: 1 to 4 ~0.0056
+                  |   -> Luck 1: 1 to 4 ~0.01
+                  |   -> Luck 2: 1 to 4 ~0.013
+                  |   -> Luck 3: 1 to 4 ~0.015
+                  |   -> Luck 4: 1 to 4 ~0.017
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:bundle x1
                   | Chance: 0.32%
                   |   -> Bad Luck: 0.22%
@@ -503,9 +438,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:skeleton_skull x1
                   | Chance: 0.13%
                   |   -> Bad Luck: 0.089%
@@ -516,9 +449,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:zombie_head x1
                   | Chance: 0.13%
                   |   -> Bad Luck: 0.089%
@@ -529,9 +460,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
           ali:reference
             | Selects all entries
             | Quality: 5
@@ -553,18 +482,15 @@ ali:loot_table
                   |   -> Luck 2: 1.83%
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
-                  | Count: 10 to 64
-                  | Average: 0.062
-                  |   -> Bad Luck: 0
-                  |   -> Luck 1: 0.37
-                  |   -> Luck 2: 0.68
-                  |   -> Luck 3: 0.99
-                  |   -> Luck 4: 1.29
+                  | Count: 10 to 64 ~0.062
+                  |   -> Bad Luck: 10 to 64 ~0
+                  |   -> Luck 1: 10 to 64 ~0.37
+                  |   -> Luck 2: 10 to 64 ~0.68
+                  |   -> Luck 3: 10 to 64 ~0.99
+                  |   -> Luck 4: 10 to 64 ~1.29
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:diamond x5-8
                   | Chance: 0.17%
                   |   -> Bad Luck: 0%
@@ -572,18 +498,15 @@ ali:loot_table
                   |   -> Luck 2: 1.83%
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
-                  | Count: 5 to 8
-                  | Average: 0.011
-                  |   -> Bad Luck: 0
-                  |   -> Luck 1: 0.065
-                  |   -> Luck 2: 0.12
-                  |   -> Luck 3: 0.17
-                  |   -> Luck 4: 0.23
+                  | Count: 5 to 8 ~0.011
+                  |   -> Bad Luck: 5 to 8 ~0
+                  |   -> Luck 1: 5 to 8 ~0.065
+                  |   -> Luck 2: 5 to 8 ~0.12
+                  |   -> Luck 3: 5 to 8 ~0.17
+                  |   -> Luck 4: 5 to 8 ~0.23
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item supplementaries:bomb_blue x1
                   | Chance: 0.17%
                   |   -> Bad Luck: 0%
@@ -594,9 +517,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:ender_pearl x1-4
                   | Chance: 0.17%
                   |   -> Bad Luck: 0%
@@ -604,18 +525,15 @@ ali:loot_table
                   |   -> Luck 2: 1.83%
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
-                  | Count: 1 to 4
-                  | Average: 0.0042
-                  |   -> Bad Luck: 0
-                  |   -> Luck 1: 0.025
-                  |   -> Luck 2: 0.046
-                  |   -> Luck 3: 0.067
-                  |   -> Luck 4: 0.087
+                  | Count: 1 to 4 ~0.0042
+                  |   -> Bad Luck: 1 to 4 ~0
+                  |   -> Luck 1: 1 to 4 ~0.025
+                  |   -> Luck 2: 1 to 4 ~0.046
+                  |   -> Luck 3: 1 to 4 ~0.067
+                  |   -> Luck 4: 1 to 4 ~0.087
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:slime_ball x4-12
                   | Chance: 0.17%
                   |   -> Bad Luck: 0%
@@ -623,18 +541,15 @@ ali:loot_table
                   |   -> Luck 2: 1.83%
                   |   -> Luck 3: 2.67%
                   |   -> Luck 4: 3.5%
-                  | Count: 4 to 12
-                  | Average: 0.013
-                  |   -> Bad Luck: 0
-                  |   -> Luck 1: 0.08
-                  |   -> Luck 2: 0.15
-                  |   -> Luck 3: 0.21
-                  |   -> Luck 4: 0.28
+                  | Count: 4 to 12 ~0.013
+                  |   -> Bad Luck: 4 to 12 ~0
+                  |   -> Luck 1: 4 to 12 ~0.08
+                  |   -> Luck 2: 4 to 12 ~0.15
+                  |   -> Luck 3: 4 to 12 ~0.21
+                  |   -> Luck 4: 4 to 12 ~0.28
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                 ali:item minecraft:diamond_helmet x1 {Damage:0}
                   | Chance: 0.083%
                   |   -> Bad Luck: 0%
@@ -645,9 +560,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                   | ----- Modifiers -----
                   | Enchant With Levels:
                   |   -> Levels: 34 to 91
@@ -667,9 +580,7 @@ ali:loot_table
                   | Count: 1
                   | ----- Predicates -----
                   | Block State Property:
-                  |   -> Block: Urn
-                  |   -> Properties:
-                  |     -> treasure: true
+                  |   -> Properties: treasure: true
                   | ----- Modifiers -----
                   | Enchant With Levels:
                   |   -> Levels: 34 to 91

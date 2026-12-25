@@ -5,20 +5,16 @@ ali:loot_table
     | Rolls: 3
     ali:item minecraft:paper x24-56
       | Chance: 33.01%
-      | Count: 24 to 56
-      | Average: 15
+      | Count: 24 to 56 (3x) ~15
     ali:item minecraft:book x5-12
       | Chance: 33.01%
-      | Count: 5 to 12
-      | Average: 3.19
+      | Count: 5 to 12 (3x) ~3.19
     ali:item minecraft:ink_sac x2-6
       | Chance: 33.01%
-      | Count: 2 to 6
-      | Average: 1.5
+      | Count: 2 to 6 (3x) ~1.5
     ali:item minecraft:enchanted_book x1
       | Chance: 33.01%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (3x) ~0.38
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 5 to 10
@@ -26,20 +22,16 @@ ali:loot_table
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:canopy_bookshelf x3-12
       | Chance: 33.01%
-      | Count: 3 to 12
-      | Average: 2.81
+      | Count: 3 to 12 (3x) ~2.81
     ali:item minecraft:bookshelf x3-12
       | Chance: 33.01%
-      | Count: 3 to 12
-      | Average: 2.81
+      | Count: 3 to 12 (3x) ~2.81
     ali:item minecraft:writable_book x1-2
       | Chance: 33.01%
-      | Count: 1 to 2
-      | Average: 0.56
+      | Count: 1 to 2 (3x) ~0.56
     ali:item minecraft:ladder x5-10
       | Chance: 33.01%
-      | Count: 5 to 10
-      | Average: 2.81
+      | Count: 5 to 10 (3x) ~2.81
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -48,12 +40,10 @@ ali:loot_table
       | Chance: 21.43%
     ali:item twilightforest:brittle_potion_flask x1-2
       | Chance: 14.29%
-      | Count: 1 to 2
-      | Average: 0.21
+      | Count: 1 to 2 ~0.21
     ali:item minecraft:experience_bottle x4-6
       | Chance: 14.29%
-      | Count: 4 to 6
-      | Average: 0.71
+      | Count: 4 to 6 ~0.71
     ali:item minecraft:writable_book x1
       | Chance: 14.29%
       | Count: 1

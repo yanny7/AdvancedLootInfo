@@ -12,8 +12,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:crossbow x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
         | ----- Modifiers -----
         | Set Damage:
         |   -> Damage: 10% to 50%
@@ -39,8 +38,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:golden_sword x1
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
       ali:item minecraft:golden_sword x1
         | Chance: 4%
         | Count: 1
@@ -50,8 +48,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
@@ -71,8 +68,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
@@ -92,8 +88,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
@@ -113,8 +108,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
@@ -134,8 +128,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
         | Chance: 7.38%
-        | Count: 1
-        | Average: 0.075
+        | Count: 1 (1-2x) ~0.075
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Enchantments:
@@ -153,51 +146,40 @@ ali:loot_table
         |   -> Probability: 0.35
     ali:item minecraft:spectral_arrow x10-28
       | Chance: 11.24%
-      | Count: 10 to 28
-      | Average: 2.19
+      | Count: 10 to 28 (1-2x) ~2.19
     ali:item minecraft:gilded_blackstone x8-12
       | Chance: 11.24%
-      | Count: 8 to 12
-      | Average: 1.15
+      | Count: 8 to 12 (1-2x) ~1.15
     ali:item minecraft:crying_obsidian x3-8
       | Chance: 11.24%
-      | Count: 3 to 8
-      | Average: 0.63
+      | Count: 3 to 8 (1-2x) ~0.63
     ali:item minecraft:gold_block x1
       | Chance: 11.24%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (1-2x) ~0.12
     ali:item minecraft:gold_ingot x4-9
       | Chance: 11.24%
-      | Count: 4 to 9
-      | Average: 0.75
+      | Count: 4 to 9 (1-2x) ~0.75
     ali:item minecraft:iron_ingot x4-9
       | Chance: 11.24%
-      | Count: 4 to 9
-      | Average: 0.75
+      | Count: 4 to 9 (1-2x) ~0.75
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 4
     ali:item minecraft:string x1-6
       | Chance: 47.95%
-      | Count: 1 to 6
-      | Average: 2.1
+      | Count: 1 to 6 (2-4x) ~2.1
     ali:item minecraft:leather x1-3
       | Chance: 47.95%
-      | Count: 1 to 3
-      | Average: 1.2
+      | Count: 1 to 3 (2-4x) ~1.2
     ali:item minecraft:arrow x5-17
       | Chance: 47.95%
-      | Count: 5 to 17
-      | Average: 6.6
+      | Count: 5 to 17 (2-4x) ~6.6
     ali:item minecraft:iron_nugget x2-6
       | Chance: 47.95%
-      | Count: 2 to 6
-      | Average: 2.4
+      | Count: 2 to 6 (2-4x) ~2.4
     ali:item minecraft:gold_nugget x2-6
       | Chance: 47.95%
-      | Count: 2 to 6
-      | Average: 2.4
+      | Count: 2 to 6 (2-4x) ~2.4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

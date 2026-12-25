@@ -11,8 +11,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-4
       | Chance: 99.39%
       | Chance per roll: 57.14%
-      | Count: max(0; U[1; 4])
-      | Average: 9.29
+      | Count: 1 to 4 (5-8x) ~9.29  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -20,8 +19,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-4
       | Chance: 87.97%
       | Chance per roll: 28.57%
-      | Count: max(0; U[1; 4])
-      | Average: 4.64
+      | Count: 1 to 4 (5-8x) ~4.64  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -29,8 +27,7 @@ ali:loot_table
     ali:item minecraft:tnt x1-2
       | Chance: 62.74%
       | Chance per roll: 14.29%
-      | Count: max(0; U[1; 2])
-      | Average: 1.39
+      | Count: 1 to 2 (5-8x) ~1.39  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -41,8 +38,7 @@ ali:loot_table
     ali:item minecraft:emerald x4-8
       | Chance: 53.09%
       | Chance per roll: 33.33%
-      | Count: max(0; U[4; 8])
-      | Average: 4
+      | Count: 4 to 8 (1-3x) ~4  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -50,8 +46,7 @@ ali:loot_table
     ali:item minecraft:diamond x1-2
       | Chance: 53.09%
       | Chance per roll: 33.33%
-      | Count: max(0; U[1; 2])
-      | Average: 1
+      | Count: 1 to 2 (1-3x) ~1  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -59,8 +54,7 @@ ali:loot_table
     ali:item minecraft:prismarine_crystals x1-5
       | Chance: 53.09%
       | Chance per roll: 33.33%
-      | Count: max(0; U[1; 5])
-      | Average: 2
+      | Count: 1 to 5 (1-3x) ~2  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -73,8 +67,7 @@ ali:loot_table
       ali:item minecraft:leather_chestplate x1
         | Chance: 16.25%
         | Chance per roll: 32.5%
-        | Count: 1
-        | Average: 0.16
+        | Count: 1 (0-1x) ~0.16
       ali:item minecraft:leather_chestplate x1
         | Chance: 8.75%
         | Chance per roll: 17.5%
@@ -86,8 +79,7 @@ ali:loot_table
       ali:item minecraft:iron_sword x1
         | Chance: 16.25%
         | Chance per roll: 32.5%
-        | Count: 1
-        | Average: 0.16
+        | Count: 1 (0-1x) ~0.16
       ali:item minecraft:iron_sword x1
         | Chance: 8.75%
         | Chance per roll: 17.5%
@@ -100,8 +92,7 @@ ali:loot_table
     ali:item minecraft:cooked_cod x2-4
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
-      | Average: 3
+      | Count: 2 to 4 (2x) ~3  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -109,8 +100,7 @@ ali:loot_table
     ali:item minecraft:cooked_salmon x2-4
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
-      | Average: 3
+      | Count: 2 to 4 (2x) ~3  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -121,8 +111,7 @@ ali:loot_table
     ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:water_breathing"}}
       | Chance: 66.67%
       | Chance per roll: 100%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (0-2x) ~1
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Water Breathing

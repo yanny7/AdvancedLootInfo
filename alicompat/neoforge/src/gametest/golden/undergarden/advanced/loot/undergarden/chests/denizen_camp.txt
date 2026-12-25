@@ -6,8 +6,7 @@ ali:loot_table
     ali:item undergarden:raw_dweller_meat x1-8
       | Chance: 51.95%
       | Chance per roll: 22.22%
-      | Count: max(0; U[1; 8])
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:leather x1-8
       | Chance: 51.95%
       | Chance per roll: 22.22%
-      | Count: max(0; U[1; 8])
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:bone x1-8
       | Chance: 51.95%
       | Chance per roll: 22.22%
-      | Count: max(0; U[1; 8])
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item undergarden:droopvine_item x1-8
       | Chance: 51.95%
       | Chance per roll: 22.22%
-      | Count: max(0; U[1; 8])
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -49,8 +45,7 @@ ali:loot_table
     ali:item minecraft:stick x1-16
       | Chance: 38.78%
       | Chance per roll: 28.57%
-      | Count: max(0; U[1; 16])
-      | Average: 3.64
+      | Count: 1 to 16 (1-2x) ~3.64  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -58,8 +53,7 @@ ali:loot_table
     ali:item undergarden:ancient_root x1-16
       | Chance: 38.78%
       | Chance per roll: 28.57%
-      | Count: max(0; U[1; 16])
-      | Average: 3.64
+      | Count: 1 to 16 (1-2x) ~3.64  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -67,8 +61,7 @@ ali:loot_table
     ali:item undergarden:ancient_root_planks x1-16
       | Chance: 38.78%
       | Chance per roll: 28.57%
-      | Count: max(0; U[1; 16])
-      | Average: 3.64
+      | Count: 1 to 16 (1-2x) ~3.64  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -76,8 +69,7 @@ ali:loot_table
     ali:item undergarden:denizen_totem x1-4
       | Chance: 20.41%
       | Chance per roll: 14.29%
-      | Count: max(0; U[1; 4])
-      | Average: 0.54
+      | Count: 1 to 4 (1-2x) ~0.54  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

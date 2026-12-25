@@ -19,8 +19,7 @@ ali:loot_table
         |       -> Block State Property:
         |         -> Block: Tall Grass
         |   -> otherwise 12.5%
-        | Count: 1
-        |   -> Fortune LVL: 1 + U[0; 2 × LVL]
+        | Count: 1  [1 + U[0; 2 × LVL]]
         |   -> Fortune I: 1 to 3
         |   -> Fortune II: 1 to 5
         |   -> Fortune III: 1 to 7
@@ -31,8 +30,7 @@ ali:loot_table
         |         -> Block: Short Grass
         |       -> Block State Property:
         |         -> Block: Tall Grass
-        |   -> otherwise 0.13
-        |     -> Fortune LVL: 0.13 × (1 + 2 × LVL × 0.5)
+        |   -> otherwise 0.13  [0.13 × (1 + 2 × LVL × 0.5)]
         |     -> Fortune I: 0.25
         |     -> Fortune II: 0.38
         |     -> Fortune III: 0.5

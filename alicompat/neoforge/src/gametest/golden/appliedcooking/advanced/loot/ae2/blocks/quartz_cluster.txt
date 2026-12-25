@@ -14,16 +14,10 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
       ali:item ae2:certus_quartz_crystal x4-7
-        | Count: 4
-        |   -> Fortune LVL: 4 + U[0; LVL]
-        |   -> Fortune I: 4 to 5
-        |   -> Fortune II: 4 to 6
-        |   -> Fortune III: 4 to 7
-        | Average: 4
-        |   -> Fortune LVL: 4 + LVL × 0.5
-        |   -> Fortune I: 4.5
-        |   -> Fortune II: 5
-        |   -> Fortune III: 5.5
+        | Count: 4  [4 + U[0; LVL]]
+        |   -> Fortune I: 4 to 5 ~4.5
+        |   -> Fortune II: 4 to 6 ~5
+        |   -> Fortune III: 4 to 7 ~5.5
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 4

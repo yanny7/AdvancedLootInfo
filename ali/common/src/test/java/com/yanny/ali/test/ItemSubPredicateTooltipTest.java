@@ -32,8 +32,7 @@ public class ItemSubPredicateTooltipTest {
     @Test
     public void testItemDamagePredicateTooltip() {
         assertTooltip(ItemSubPredicateTooltipUtils.getItemDamagePredicateTooltip(UTILS, ItemDamagePredicate.durability(MinMaxBounds.Ints.atMost(50))).build(), List.of(
-                "Damage:",
-                "  -> Durability: ≤ 50"
+                "Damage: Durability: ≤ 50"
         ));
         assertTooltip(ItemSubPredicateTooltipUtils.getItemDamagePredicateTooltip(UTILS, new ItemDamagePredicate(
                 MinMaxBounds.Ints.atMost(50),
@@ -91,8 +90,7 @@ public class ItemSubPredicateTooltipTest {
         compoundTag.putInt("tst", 5);
 
         assertTooltip(ItemSubPredicateTooltipUtils.getItemCustomDataPredicateTooltip(UTILS, ItemCustomDataPredicate.customData(new NbtPredicate(compoundTag))).build(), List.of(
-                "Custom Data:",
-                "  -> Nbt: {tst:5}"
+                "Custom Data: Nbt: {tst:5}"
         ));
     }
 
@@ -255,8 +253,7 @@ public class ItemSubPredicateTooltipTest {
         assertTooltip(ItemSubPredicateTooltipUtils.getItemJukeboxPlayableTooltip(UTILS, new ItemJukeboxPlayablePredicate(
                 Optional.of(HolderSet.direct(LOOKUP.lookup(Registries.JUKEBOX_SONG).orElseThrow().get(JukeboxSongs.PIGSTEP).orElseThrow()))
         )).build(), List.of(
-                "Jukebox Playable:",
-                "  -> Song: minecraft:pigstep"
+                "Jukebox Playable: Song: minecraft:pigstep"
         ));
     }
 }

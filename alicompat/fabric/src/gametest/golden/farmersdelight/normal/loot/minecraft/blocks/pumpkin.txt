@@ -12,8 +12,7 @@ ali:loot_table
       |           -> Tag: Knives
       |       -> Match Tool:
       |         -> Item Predicates:
-      |           -> Enchantments:
-      |             -> Enchantment: Silk Touch
+      |           -> Enchantments: Enchantment: Silk Touch
       |   -> otherwise 0%
       |     -> Match Tool:
       |       -> Items:
@@ -30,8 +29,7 @@ ali:loot_table
       |     -> Inverted:
       |       -> Match Tool:
       |         -> Item Predicates:
-      |           -> Enchantments:
-      |             -> Enchantment: Silk Touch
+      |           -> Enchantments: Enchantment: Silk Touch
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -45,5 +43,4 @@ ali:loot_table
       |   -> Inverted:
       |     -> Match Tool:
       |       -> Item Predicates:
-      |         -> Enchantments:
-      |           -> Enchantment: Silk Touch
+      |         -> Enchantments: Enchantment: Silk Touch

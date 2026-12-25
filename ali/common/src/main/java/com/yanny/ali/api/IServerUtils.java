@@ -16,6 +16,7 @@ import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.enchantment.LevelBasedValue;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
@@ -88,6 +89,8 @@ public interface IServerUtils extends ICoreServerUtils<IServerUtils>, ICommonUti
     /** {@link #getLootTable} for a table rolled from another one: a typeless table then gets no page of its own. */
     @Nullable
     LootTable getReferencedLootTable(Either<ResourceLocation, LootTable> either);
+
+    boolean isCurrentBlock(Block block);
 
     @NotNull
     Verdict testPage(IServerUtils utils, Object value, LootPage page);

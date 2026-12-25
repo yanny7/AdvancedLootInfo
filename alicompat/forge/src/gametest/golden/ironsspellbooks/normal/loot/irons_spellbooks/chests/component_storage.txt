@@ -14,13 +14,10 @@ ali:loot_table
           ali:item #irons_spellbooks:lootable_focus x1-5
             | Chance: 92.59%
             | Chance per item: 22.04%
-            | Count: 1 to 5
-            | Average: 5
+            | Count: 1 to 5 (2-3x) ~5
     ali:item irons_spellbooks:arcane_essence x1-2
       | Chance: 36.34%
-      | Count: 1 to 2
-      | Average: 0.63
+      | Count: 1 to 2 (2-3x) ~0.63
     ali:item irons_spellbooks:shriving_stone x1
       | Chance: 36.34%
-      | Count: 1
-      | Average: 0.42
+      | Count: 1 (2-3x) ~0.42

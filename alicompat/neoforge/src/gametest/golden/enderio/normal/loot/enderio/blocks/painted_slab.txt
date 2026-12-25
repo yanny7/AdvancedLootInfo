@@ -8,9 +8,7 @@ ali:loot_table
       | ----- Predicates -----
       | Inverted:
       |   -> Block State Property:
-      |     -> Block: Painted Slab
-      |     -> Properties:
-      |       -> type: top
+      |     -> Properties: type: top
       | Survives Explosion
       | ----- Modifiers -----
       | Copy Paint:
@@ -23,9 +21,7 @@ ali:loot_table
       | ----- Predicates -----
       | Inverted:
       |   -> Block State Property:
-      |     -> Block: Painted Slab
-      |     -> Properties:
-      |       -> type: bottom
+      |     -> Properties: type: bottom
       | Survives Explosion
       | ----- Modifiers -----
       | Copy Paint:

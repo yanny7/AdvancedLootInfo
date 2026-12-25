@@ -6,8 +6,7 @@ ali:loot_table
     ali:item the_bumblezone:bee_bread x1-2
       | Chance: 17.87%
       | Chance per roll: 9.52%
-      | Count: max(0; U[1; 2])
-      | Average: 0.29
+      | Count: 1 to 2 (1-3x) ~0.29  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:bread x1-2
       | Chance: 17.87%
       | Chance per roll: 9.52%
-      | Count: max(0; U[1; 2])
-      | Average: 0.29
+      | Count: 1 to 2 (1-3x) ~0.29  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:cookie x1-3
       | Chance: 17.87%
       | Chance per roll: 9.52%
-      | Count: max(0; U[1; 3])
-      | Average: 0.38
+      | Count: 1 to 3 (1-3x) ~0.38  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:honeycomb x1-3
       | Chance: 17.87%
       | Chance per roll: 9.52%
-      | Count: max(0; U[1; 3])
-      | Average: 0.38
+      | Count: 1 to 3 (1-3x) ~0.38  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -52,16 +48,14 @@ ali:loot_table
             | Chance: 17.87%
             | Chance per item: 0.79%
             | Chance per roll: 9.52%
-            | Count: 1
-            | Average: 0.19
+            | Count: 1 (1-3x) ~0.19
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
     ali:item the_bumblezone:bee_stinger x2-4
       | Chance: 17.87%
       | Chance per roll: 9.52%
-      | Count: max(0; U[2; 4])
-      | Average: 0.57
+      | Count: 2 to 4 (1-3x) ~0.57  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -69,13 +63,11 @@ ali:loot_table
     ali:item the_bumblezone:bee_soup x1
       | Chance: 9.23%
       | Chance per roll: 4.76%
-      | Count: 1
-      | Average: 0.095
+      | Count: 1 (1-3x) ~0.095
     ali:item the_bumblezone:sugar_water_bottle x1-3
       | Chance: 9.23%
       | Chance per roll: 4.76%
-      | Count: max(0; U[1; 3])
-      | Average: 0.19
+      | Count: 1 to 3 (1-3x) ~0.19  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -83,13 +75,11 @@ ali:loot_table
     ali:item minecraft:beetroot_soup x1
       | Chance: 9.23%
       | Chance per roll: 4.76%
-      | Count: 1
-      | Average: 0.095
+      | Count: 1 (1-3x) ~0.095
     ali:item minecraft:pumpkin_pie x1-2
       | Chance: 9.23%
       | Chance per roll: 4.76%
-      | Count: max(0; U[1; 2])
-      | Average: 0.14
+      | Count: 1 to 2 (1-3x) ~0.14  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -97,8 +87,7 @@ ali:loot_table
     ali:item minecraft:baked_potato x1-2
       | Chance: 9.23%
       | Chance per roll: 4.76%
-      | Count: max(0; U[1; 2])
-      | Average: 0.14
+      | Count: 1 to 2 (1-3x) ~0.14  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -106,8 +95,7 @@ ali:loot_table
     ali:item minecraft:string x2-4
       | Chance: 6.22%
       | Chance per roll: 3.17%
-      | Count: max(0; U[2; 4])
-      | Average: 0.19
+      | Count: 2 to 4 (1-3x) ~0.19  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -115,8 +103,7 @@ ali:loot_table
     ali:item minecraft:arrow x2-4
       | Chance: 6.22%
       | Chance per roll: 3.17%
-      | Count: max(0; U[2; 4])
-      | Average: 0.19
+      | Count: 2 to 4 (1-3x) ~0.19  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -124,8 +111,7 @@ ali:loot_table
     ali:item minecraft:glass_bottle x1-2
       | Chance: 6.22%
       | Chance per roll: 3.17%
-      | Count: max(0; U[1; 2])
-      | Average: 0.095
+      | Count: 1 to 2 (1-3x) ~0.095  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -133,8 +119,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x2-4
       | Chance: 6.22%
       | Chance per roll: 3.17%
-      | Count: max(0; U[2; 4])
-      | Average: 0.19
+      | Count: 2 to 4 (1-3x) ~0.19  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -142,8 +127,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x2-4
       | Chance: 6.22%
       | Chance per roll: 3.17%
-      | Count: max(0; U[2; 4])
-      | Average: 0.19
+      | Count: 2 to 4 (1-3x) ~0.19  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -151,8 +135,7 @@ ali:loot_table
     ali:item minecraft:paper x2-4
       | Chance: 6.22%
       | Chance per roll: 3.17%
-      | Count: max(0; U[2; 4])
-      | Average: 0.19
+      | Count: 2 to 4 (1-3x) ~0.19  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -186,8 +169,7 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:rabbit_foot x1-2
       | Chance: 5.71%
-      | Count: max(0; U[1; 2])
-      | Average: 0.086
+      | Count: 1 to 2 ~0.086  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -212,16 +194,14 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:potato x1-2
       | Chance: 2.86%
-      | Count: max(0; U[1; 2])
-      | Average: 0.043
+      | Count: 1 to 2 ~0.043  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:poisonous_potato x1-2
       | Chance: 2.86%
-      | Count: max(0; U[1; 2])
-      | Average: 0.043
+      | Count: 1 to 2 ~0.043  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -250,16 +230,14 @@ ali:loot_table
     | Rolls: 1
     ali:empty
       | Drops nothing
-      | Chance: 58.33%
-      |   -> luck: 14 ÷ (21 + max(0; 2 + floor(luck)) + max(0; 1 + floor(2 × luck)))
+      | Chance: 58.33%  [14 ÷ (21 + max(0; 2 + floor(luck)) + max(0; 1 + floor(2 × luck)))]
       |   -> Bad Luck: 63.64%
       |   -> Luck 1: 51.85%
       |   -> Luck 2: 46.67%
       |   -> Luck 3: 42.42%
       |   -> Luck 4: 38.89%
     ali:item minecraft:map x1
-      | Chance: 29.17%
-      |   -> luck: 7 ÷ (21 + max(0; 2 + floor(luck)) + max(0; 1 + floor(2 × luck)))
+      | Chance: 29.17%  [7 ÷ (21 + max(0; 2 + floor(luck)) + max(0; 1 + floor(2 × luck)))]
       |   -> Bad Luck: 31.82%
       |   -> Luck 1: 25.93%
       |   -> Luck 2: 23.33%
@@ -268,8 +246,7 @@ ali:loot_table
       | Count: 1
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_lesser_mystery_structure",Locked:1b}
       | Quality: 1
-      | Chance: 8.33%
-      |   -> luck: max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 21 + max(0; 1 + floor(2 × luck)))
+      | Chance: 8.33%  [max(0; 2 + floor(luck)) ÷ (max(0; 2 + floor(luck)) + 21 + max(0; 1 + floor(2 × luck)))]
       |   -> Bad Luck: 4.55%
       |   -> Luck 1: 11.11%
       |   -> Luck 2: 13.33%
@@ -289,8 +266,7 @@ ali:loot_table
       |   -> Skip Known Structures: False
     ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_mystery_structure_description",CustomName:"item.the_bumblezone.honey_compass_mystery_structure",Locked:1b}
       | Quality: 2
-      | Chance: 4.17%
-      |   -> luck: max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + 21 + max(0; 2 + floor(luck)))
+      | Chance: 4.17%  [max(0; 1 + floor(2 × luck)) ÷ (max(0; 1 + floor(2 × luck)) + 21 + max(0; 2 + floor(luck)))]
       |   -> Bad Luck: 0%
       |   -> Luck 1: 11.11%
       |   -> Luck 2: 16.67%
@@ -313,8 +289,7 @@ ali:loot_table
     | Rolls: 1
     ali:item the_bumblezone:bee_stinger x1-5
       | Chance: 98.57%
-      | Count: max(0; U[1; 5])
-      | Average: 2.96
+      | Count: 1 to 5 ~2.96  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -334,8 +309,7 @@ ali:loot_table
           | Rolls: 1
           ali:empty
             | Drops nothing
-            | Chance: 92.5%
-            |   -> luck: 74 ÷ (74 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))
+            | Chance: 92.5%  [74 ÷ (74 + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)))]
             |   -> Bad Luck: 100%
             |   -> Luck 1: 86.05%
             |   -> Luck 2: 80.43%
@@ -345,8 +319,7 @@ ali:loot_table
             | Player carries an Essence of the Bees
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 1.25%
-            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+            | Chance: 1.25%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)]
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -368,8 +341,7 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_purple_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 1.25%
-            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+            | Chance: 1.25%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)]
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -391,8 +363,7 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_blue_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 1.25%
-            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+            | Chance: 1.25%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)]
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -414,8 +385,7 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_green_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 1.25%
-            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+            | Chance: 1.25%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)]
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -437,8 +407,7 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_yellow_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 1.25%
-            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+            | Chance: 1.25%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)]
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%
@@ -460,8 +429,7 @@ ali:loot_table
             |   -> Skip Known Structures: False
           ali:item the_bumblezone:honey_compass x1 {CustomDescription:"item.the_bumblezone.honey_compass_white_sanctum_structure_description",CustomName:"item.the_bumblezone.honey_compass_sanctum_structure",Locked:1b}
             | Quality: 1
-            | Chance: 1.25%
-            |   -> luck: max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)
+            | Chance: 1.25%  [max(0; 1 + floor(luck)) ÷ (max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + max(0; 1 + floor(luck)) + 74)]
             |   -> Bad Luck: 0%
             |   -> Luck 1: 2.33%
             |   -> Luck 2: 3.26%

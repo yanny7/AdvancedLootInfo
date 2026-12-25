@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x5-15
       | Chance: 68.36%
       | Chance per roll: 25%
-      | Count: max(0; U[5; 15])
-      | Average: 10
+      | Count: 5 to 15 (4x) ~10  [max(0; U[5; 15])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 15
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x6-12
       | Chance: 68.36%
       | Chance per roll: 25%
-      | Count: max(0; U[6; 12])
-      | Average: 9
+      | Count: 6 to 12 (4x) ~9  [max(0; U[6; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 12
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:string x4-7
       | Chance: 68.36%
       | Chance per roll: 25%
-      | Count: max(0; U[4; 7])
-      | Average: 5.5
+      | Count: 4 to 7 (4x) ~5.5  [max(0; U[4; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 7
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:stick x5-20
       | Chance: 68.36%
       | Chance per roll: 25%
-      | Count: max(0; U[5; 20])
-      | Average: 12.5
+      | Count: 5 to 20 (4x) ~12.5  [max(0; U[5; 20])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 20
@@ -45,18 +41,15 @@ ali:loot_table
     ali:item minecraft:bucket x1
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2x) ~0.33
     ali:item minecraft:water_bucket x1
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2x) ~0.33
     ali:item twilightforest:raw_ironwood x3-7
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[3; 7])
-      | Average: 1.67
+      | Count: 3 to 7 (2x) ~1.67  [max(0; U[3; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 7
@@ -64,8 +57,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x3-5
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[3; 5])
-      | Average: 1.33
+      | Count: 3 to 5 (2x) ~1.33  [max(0; U[3; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
@@ -73,8 +65,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x2-4
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[2; 4])
-      | Average: 1
+      | Count: 2 to 4 (2x) ~1  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -82,8 +73,7 @@ ali:loot_table
     ali:item minecraft:copper_ingot x4-8
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[4; 8])
-      | Average: 2
+      | Count: 4 to 8 (2x) ~2  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -93,8 +83,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:experience_bottle x5-9
       | Chance: 25%
-      | Count: max(0; U[5; 9])
-      | Average: 1.75
+      | Count: 5 to 9 ~1.75  [max(0; U[5; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 9
@@ -107,16 +96,14 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:emerald x4-9
       | Chance: 8.33%
-      | Count: max(0; U[4; 9])
-      | Average: 0.54
+      | Count: 4 to 9 ~0.54  [max(0; U[4; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
       |   -> Add: False
     ali:item minecraft:diamond x3-5
       | Chance: 8.33%
-      | Count: max(0; U[3; 5])
-      | Average: 0.33
+      | Count: 3 to 5 ~0.33  [max(0; U[3; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
@@ -126,8 +113,7 @@ ali:loot_table
       | Count: 1
     ali:item twilightforest:transformation_powder x5-17
       | Chance: 8.33%
-      | Count: max(0; U[5; 17])
-      | Average: 0.92
+      | Count: 5 to 17 ~0.92  [max(0; U[5; 17])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 17

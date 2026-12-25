@@ -67,14 +67,10 @@ public class NodeTest {
         );
 
         assertTooltip(node.getTooltip(), List.of(
-                "Count: 0 to 2",
-                "  -> Looting I: 0 to 3  ~1 to 2 (33%)",
-                "  -> Looting II: 0 to 4  ~2 (33%)",
-                "  -> Looting III: 0 to 5  ~2 to 3 (28%)",
-                "Average: 1",
-                "  -> Looting I: 1.5",
-                "  -> Looting II: 2",
-                "  -> Looting III: 2.5",
+                "Count: 0 to 2 ~1",
+                "  -> Looting I: 0 to 3  ~1 to 2 (33%) ~1.5",
+                "  -> Looting II: 0 to 4  ~2 (33%) ~2",
+                "  -> Looting III: 0 to 5  ~2 to 3 (28%) ~2.5",
                 "----- Modifiers -----",
                 "Set Count:",
                 "  -> Count: 0 to 2",
@@ -122,14 +118,10 @@ public class NodeTest {
         );
 
         assertTooltip(node.getTooltip(), List.of(
-                "Count: 0 to 1  ~0 (67%)",
-                "  -> Looting I: 0 to 2  ~1 (50%)",
-                "  -> Looting II: 0 to 3  ~1 (42%)",
-                "  -> Looting III: 0 to 4  ~2 (33%)",
-                "Average: 0.33",
-                "  -> Looting I: 0.83",
-                "  -> Looting II: 1.33",
-                "  -> Looting III: 1.83",
+                "Count: 0 to 1  ~0 (67%) ~0.33",
+                "  -> Looting I: 0 to 2  ~1 (50%) ~0.83",
+                "  -> Looting II: 0 to 3  ~1 (42%) ~1.33",
+                "  -> Looting III: 0 to 4  ~2 (33%) ~1.83",
                 "----- Predicates -----",
                 "Killed by player",
                 "----- Modifiers -----",

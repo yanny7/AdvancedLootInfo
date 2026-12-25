@@ -39,71 +39,55 @@ ali:loot_table
           | Rolls: 2 to 4
           ali:item minecraft:bread x1-3
             | Chance: 3.52%
-            | Count: 1 to 3
-            | Average: 0.083
+            | Count: 1 to 3 (2-4x) ~0.083
           ali:item minecraft:glow_berries x3-6
             | Chance: 3.52%
-            | Count: 3 to 6
-            | Average: 0.19
+            | Count: 3 to 6 (2-4x) ~0.19
           ali:item minecraft:iron_ingot x1-5
             | Chance: 2.48%
-            | Count: 1 to 5
-            | Average: 0.083
+            | Count: 1 to 5 (2-4x) ~0.083
           ali:item minecraft:coal x3-8
             | Chance: 2.48%
-            | Count: 3 to 8
-            | Average: 0.15
+            | Count: 3 to 8 (2-4x) ~0.15
           ali:item minecraft:melon_seeds x2-4
             | Chance: 2.48%
-            | Count: 2 to 4
-            | Average: 0.083
+            | Count: 2 to 4 (2-4x) ~0.083
           ali:item minecraft:pumpkin_seeds x2-4
             | Chance: 2.48%
-            | Count: 2 to 4
-            | Average: 0.083
+            | Count: 2 to 4 (2-4x) ~0.083
           ali:item minecraft:beetroot_seeds x2-4
             | Chance: 2.48%
-            | Count: 2 to 4
-            | Average: 0.083
+            | Count: 2 to 4 (2-4x) ~0.083
           ali:item minecraft:gold_ingot x1-3
             | Chance: 1.31%
-            | Count: 1 to 3
-            | Average: 0.028
+            | Count: 1 to 3 (2-4x) ~0.028
           ali:item minecraft:redstone x4-9
             | Chance: 1.31%
-            | Count: 4 to 9
-            | Average: 0.09
+            | Count: 4 to 9 (2-4x) ~0.09
           ali:item minecraft:lapis_lazuli x4-9
             | Chance: 1.31%
-            | Count: 4 to 9
-            | Average: 0.09
+            | Count: 4 to 9 (2-4x) ~0.09
           ali:item minecraft:diamond x1-2
             | Chance: 0.81%
-            | Count: 1 to 2
-            | Average: 0.013
+            | Count: 1 to 2 (2-4x) ~0.013
         ali:loot_pool
           | Selects random entry
           | Rolls: 3
           ali:item minecraft:rail x4-8
             | Chance: 7.13%
-            | Count: 4 to 8
-            | Average: 0.65
+            | Count: 4 to 8 (3x) ~0.65
           ali:item minecraft:torch x1-16
             | Chance: 5.97%
-            | Count: 1 to 16
-            | Average: 0.7
+            | Count: 1 to 16 (3x) ~0.7
           ali:item minecraft:powered_rail x1-4
             | Chance: 2.46%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (3x) ~0.068
           ali:item minecraft:detector_rail x1-4
             | Chance: 2.46%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (3x) ~0.068
           ali:item minecraft:activator_rail x1-4
             | Chance: 2.46%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (3x) ~0.068
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -114,36 +98,28 @@ ali:loot_table
           | Rolls: 1 to 3
           ali:item minecraft:saddle x1
             | Chance: 2.54%
-            | Count: 1
-            | Average: 0.028
+            | Count: 1 (1-3x) ~0.028
           ali:item minecraft:name_tag x1
             | Chance: 2.54%
-            | Count: 1
-            | Average: 0.028
+            | Count: 1 (1-3x) ~0.028
           ali:item minecraft:golden_apple x1
             | Chance: 1.96%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:music_disc_13 x1
             | Chance: 1.96%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:music_disc_cat x1
             | Chance: 1.96%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:iron_horse_armor x1
             | Chance: 1.96%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:golden_horse_armor x1
             | Chance: 1.34%
-            | Count: 1
-            | Average: 0.014
+            | Count: 1 (1-3x) ~0.014
           ali:item minecraft:enchanted_book x1
             | Chance: 1.34%
-            | Count: 1
-            | Average: 0.014
+            | Count: 1 (1-3x) ~0.014
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -151,78 +127,61 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:diamond_horse_armor x1
             | Chance: 0.69%
-            | Count: 1
-            | Average: 0.007
+            | Count: 1 (1-3x) ~0.007
           ali:item minecraft:enchanted_golden_apple x1
             | Chance: 0.28%
-            | Count: 1
-            | Average: 0.0028
+            | Count: 1 (1-3x) ~0.0028
           ali:item minecraft:music_disc_otherside x1
             | Chance: 0.28%
-            | Count: 1
-            | Average: 0.0028
+            | Count: 1 (1-3x) ~0.0028
         ali:loot_pool
           | Selects random entry
           | Rolls: 1 to 4
           ali:item minecraft:bread x1
             | Chance: 3.1%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (1-4x) ~0.036
           ali:item minecraft:wheat x1-4
             | Chance: 3.1%
-            | Count: 1 to 4
-            | Average: 0.091
+            | Count: 1 to 4 (1-4x) ~0.091
           ali:item minecraft:redstone x1-4
             | Chance: 2.42%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (1-4x) ~0.068
           ali:item minecraft:coal x1-4
             | Chance: 2.42%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (1-4x) ~0.068
           ali:item minecraft:iron_ingot x1-4
             | Chance: 1.68%
-            | Count: 1 to 4
-            | Average: 0.045
+            | Count: 1 to 4 (1-4x) ~0.045
           ali:item minecraft:bucket x1
             | Chance: 1.68%
-            | Count: 1
-            | Average: 0.018
+            | Count: 1 (1-4x) ~0.018
           ali:item minecraft:melon_seeds x2-4
             | Chance: 1.68%
-            | Count: 2 to 4
-            | Average: 0.055
+            | Count: 2 to 4 (1-4x) ~0.055
           ali:item minecraft:pumpkin_seeds x2-4
             | Chance: 1.68%
-            | Count: 2 to 4
-            | Average: 0.055
+            | Count: 2 to 4 (1-4x) ~0.055
           ali:item minecraft:beetroot_seeds x2-4
             | Chance: 1.68%
-            | Count: 2 to 4
-            | Average: 0.055
+            | Count: 2 to 4 (1-4x) ~0.055
           ali:item minecraft:gold_ingot x1-4
             | Chance: 0.87%
-            | Count: 1 to 4
-            | Average: 0.023
+            | Count: 1 to 4 (1-4x) ~0.023
         ali:loot_pool
           | Selects random entry
           | Rolls: 3
           ali:item minecraft:bone x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
           ali:item minecraft:gunpowder x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
           ali:item minecraft:rotten_flesh x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
           ali:item minecraft:string x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -233,24 +192,19 @@ ali:loot_table
           | Rolls: 2 to 4
           ali:item minecraft:bone x4-6
             | Chance: 2.61%
-            | Count: 4 to 6
-            | Average: 0.15
+            | Count: 4 to 6 (2-4x) ~0.15
           ali:item minecraft:spider_eye x1-3
             | Chance: 2.61%
-            | Count: 1 to 3
-            | Average: 0.059
+            | Count: 1 to 3 (2-4x) ~0.059
           ali:item minecraft:rotten_flesh x3-7
             | Chance: 2.61%
-            | Count: 3 to 7
-            | Average: 0.15
+            | Count: 3 to 7 (2-4x) ~0.15
           ali:item minecraft:saddle x1
             | Chance: 2.14%
-            | Count: 1
-            | Average: 0.024
+            | Count: 1 (2-4x) ~0.024
           ali:item minecraft:enchanted_book x1
             | Chance: 2.14%
-            | Count: 1
-            | Average: 0.024
+            | Count: 1 (2-4x) ~0.024
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -258,66 +212,52 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_apple x1
             | Chance: 2.14%
-            | Count: 1
-            | Average: 0.024
+            | Count: 1 (2-4x) ~0.024
           ali:item minecraft:iron_ingot x1-5
             | Chance: 1.64%
-            | Count: 1 to 5
-            | Average: 0.053
+            | Count: 1 to 5 (2-4x) ~0.053
           ali:item minecraft:gold_ingot x2-7
             | Chance: 1.64%
-            | Count: 2 to 7
-            | Average: 0.079
+            | Count: 2 to 7 (2-4x) ~0.079
           ali:item minecraft:emerald x1-3
             | Chance: 1.64%
-            | Count: 1 to 3
-            | Average: 0.035
+            | Count: 1 to 3 (2-4x) ~0.035
           ali:item minecraft:iron_horse_armor x1
             | Chance: 1.64%
-            | Count: 1
-            | Average: 0.018
+            | Count: 1 (2-4x) ~0.018
           ali:empty
             | Drops nothing
             | Chance: 1.64%
           ali:item minecraft:golden_horse_armor x1
             | Chance: 1.12%
-            | Count: 1
-            | Average: 0.012
+            | Count: 1 (2-4x) ~0.012
           ali:item minecraft:diamond x1-3
             | Chance: 0.57%
-            | Count: 1 to 3
-            | Average: 0.012
+            | Count: 1 to 3 (2-4x) ~0.012
           ali:item minecraft:diamond_horse_armor x1
             | Chance: 0.57%
-            | Count: 1
-            | Average: 0.0059
+            | Count: 1 (2-4x) ~0.0059
           ali:item minecraft:enchanted_golden_apple x1
             | Chance: 0.23%
-            | Count: 1
-            | Average: 0.0024
+            | Count: 1 (2-4x) ~0.0024
         ali:loot_pool
           | Selects random entry
           | Rolls: 4
           ali:item minecraft:bone x1-8
             | Chance: 5.37%
-            | Count: 1 to 8
-            | Average: 0.33
+            | Count: 1 to 8 (4x) ~0.33
           ali:item minecraft:gunpowder x1-8
             | Chance: 5.37%
-            | Count: 1 to 8
-            | Average: 0.33
+            | Count: 1 to 8 (4x) ~0.33
           ali:item minecraft:rotten_flesh x1-8
             | Chance: 5.37%
-            | Count: 1 to 8
-            | Average: 0.33
+            | Count: 1 to 8 (4x) ~0.33
           ali:item minecraft:string x1-8
             | Chance: 5.37%
-            | Count: 1 to 8
-            | Average: 0.33
+            | Count: 1 to 8 (4x) ~0.33
           ali:item minecraft:sand x1-8
             | Chance: 5.37%
-            | Count: 1 to 8
-            | Average: 0.33
+            | Count: 1 to 8 (4x) ~0.33
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -326,8 +266,7 @@ ali:loot_table
             | Chance: 7.79%
           ali:item minecraft:dune_armor_trim_smithing_template x2
             | Chance: 1.3%
-            | Count: 2
-            | Average: 0.026
+            | Count: 2 ~0.026
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -338,52 +277,40 @@ ali:loot_table
           | Rolls: 2 to 6
           ali:item minecraft:bone x4-6
             | Chance: 5.63%
-            | Count: 4 to 6
-            | Average: 0.41
+            | Count: 4 to 6 (2-6x) ~0.41
           ali:item minecraft:rotten_flesh x3-7
             | Chance: 4.85%
-            | Count: 3 to 7
-            | Average: 0.33
+            | Count: 3 to 7 (2-6x) ~0.33
           ali:item minecraft:gold_ingot x2-7
             | Chance: 4.63%
-            | Count: 2 to 7
-            | Average: 0.28
+            | Count: 2 to 7 (2-6x) ~0.28
           ali:item minecraft:bamboo x1-3
             | Chance: 4.63%
-            | Count: 1 to 3
-            | Average: 0.12
+            | Count: 1 to 3 (2-6x) ~0.12
           ali:item minecraft:iron_ingot x1-5
             | Chance: 3.4%
-            | Count: 1 to 5
-            | Average: 0.12
+            | Count: 1 to 5 (2-6x) ~0.12
           ali:item minecraft:diamond x1-3
             | Chance: 1.17%
-            | Count: 1 to 3
-            | Average: 0.025
+            | Count: 1 to 3 (2-6x) ~0.025
           ali:item minecraft:saddle x1
             | Chance: 1.17%
-            | Count: 1
-            | Average: 0.012
+            | Count: 1 (2-6x) ~0.012
           ali:item minecraft:emerald x1-3
             | Chance: 0.79%
-            | Count: 1 to 3
-            | Average: 0.017
+            | Count: 1 to 3 (2-6x) ~0.017
           ali:item minecraft:iron_horse_armor x1
             | Chance: 0.41%
-            | Count: 1
-            | Average: 0.0041
+            | Count: 1 (2-6x) ~0.0041
           ali:item minecraft:golden_horse_armor x1
             | Chance: 0.41%
-            | Count: 1
-            | Average: 0.0041
+            | Count: 1 (2-6x) ~0.0041
           ali:item minecraft:diamond_horse_armor x1
             | Chance: 0.41%
-            | Count: 1
-            | Average: 0.0041
+            | Count: 1 (2-6x) ~0.0041
           ali:item minecraft:enchanted_book x1
             | Chance: 0.41%
-            | Count: 1
-            | Average: 0.0041
+            | Count: 1 (2-6x) ~0.0041
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -397,8 +324,7 @@ ali:loot_table
             | Chance: 6.06%
           ali:item minecraft:wild_armor_trim_smithing_template x2
             | Chance: 3.03%
-            | Count: 2
-            | Average: 0.061
+            | Count: 2 ~0.061
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -409,36 +335,28 @@ ali:loot_table
           | Rolls: 1 to 3
           ali:item minecraft:lead x1
             | Chance: 2.57%
-            | Count: 1
-            | Average: 0.029
+            | Count: 1 (1-3x) ~0.029
           ali:item minecraft:name_tag x1
             | Chance: 2.57%
-            | Count: 1
-            | Average: 0.029
+            | Count: 1 (1-3x) ~0.029
           ali:item minecraft:golden_apple x1
             | Chance: 1.98%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:music_disc_13 x1
             | Chance: 1.98%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:music_disc_cat x1
             | Chance: 1.98%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:diamond_hoe x1
             | Chance: 1.98%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (1-3x) ~0.021
           ali:item minecraft:chainmail_chestplate x1
             | Chance: 1.36%
-            | Count: 1
-            | Average: 0.014
+            | Count: 1 (1-3x) ~0.014
           ali:item minecraft:enchanted_book x1
             | Chance: 1.36%
-            | Count: 1
-            | Average: 0.014
+            | Count: 1 (1-3x) ~0.014
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -446,74 +364,58 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:diamond_chestplate x1
             | Chance: 0.7%
-            | Count: 1
-            | Average: 0.0072
+            | Count: 1 (1-3x) ~0.0072
           ali:item minecraft:enchanted_golden_apple x1
             | Chance: 0.28%
-            | Count: 1
-            | Average: 0.0029
+            | Count: 1 (1-3x) ~0.0029
         ali:loot_pool
           | Selects random entry
           | Rolls: 1 to 4
           ali:item minecraft:bread x1
             | Chance: 3.1%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (1-4x) ~0.036
           ali:item minecraft:wheat x1-4
             | Chance: 3.1%
-            | Count: 1 to 4
-            | Average: 0.091
+            | Count: 1 to 4 (1-4x) ~0.091
           ali:item minecraft:redstone x1-4
             | Chance: 2.42%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (1-4x) ~0.068
           ali:item minecraft:coal x1-4
             | Chance: 2.42%
-            | Count: 1 to 4
-            | Average: 0.068
+            | Count: 1 to 4 (1-4x) ~0.068
           ali:item minecraft:iron_ingot x1-4
             | Chance: 1.68%
-            | Count: 1 to 4
-            | Average: 0.045
+            | Count: 1 to 4 (1-4x) ~0.045
           ali:item minecraft:bucket x1
             | Chance: 1.68%
-            | Count: 1
-            | Average: 0.018
+            | Count: 1 (1-4x) ~0.018
           ali:item minecraft:melon_seeds x2-4
             | Chance: 1.68%
-            | Count: 2 to 4
-            | Average: 0.055
+            | Count: 2 to 4 (1-4x) ~0.055
           ali:item minecraft:pumpkin_seeds x2-4
             | Chance: 1.68%
-            | Count: 2 to 4
-            | Average: 0.055
+            | Count: 2 to 4 (1-4x) ~0.055
           ali:item minecraft:beetroot_seeds x2-4
             | Chance: 1.68%
-            | Count: 2 to 4
-            | Average: 0.055
+            | Count: 2 to 4 (1-4x) ~0.055
           ali:item minecraft:gold_ingot x1-4
             | Chance: 0.87%
-            | Count: 1 to 4
-            | Average: 0.023
+            | Count: 1 to 4 (1-4x) ~0.023
         ali:loot_pool
           | Selects random entry
           | Rolls: 3
           ali:item minecraft:bone x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
           ali:item minecraft:gunpowder x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
           ali:item minecraft:rotten_flesh x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
           ali:item minecraft:string x1-8
             | Chance: 5.26%
-            | Count: 1 to 8
-            | Average: 0.31
+            | Count: 1 to 8 (3x) ~0.31
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -533,36 +435,28 @@ ali:loot_table
           | Rolls: 1 to 4
           ali:item minecraft:bread x1-3
             | Chance: 4.32%
-            | Count: 1 to 3
-            | Average: 0.11
+            | Count: 1 to 3 (1-4x) ~0.11
           ali:item minecraft:apple x1-3
             | Chance: 4.32%
-            | Count: 1 to 3
-            | Average: 0.11
+            | Count: 1 to 3 (1-4x) ~0.11
           ali:item minecraft:iron_ingot x1-5
             | Chance: 3.12%
-            | Count: 1 to 5
-            | Average: 0.11
+            | Count: 1 to 5 (1-4x) ~0.11
           ali:item minecraft:coal x3-8
             | Chance: 3.12%
-            | Count: 3 to 8
-            | Average: 0.2
+            | Count: 3 to 8 (1-4x) ~0.2
           ali:item minecraft:gold_ingot x1-3
             | Chance: 1.69%
-            | Count: 1 to 3
-            | Average: 0.037
+            | Count: 1 to 3 (1-4x) ~0.037
           ali:item minecraft:redstone x4-9
             | Chance: 1.69%
-            | Count: 4 to 9
-            | Average: 0.12
+            | Count: 4 to 9 (1-4x) ~0.12
           ali:item minecraft:iron_pickaxe x1
             | Chance: 0.36%
-            | Count: 1
-            | Average: 0.0037
+            | Count: 1 (1-4x) ~0.0037
           ali:item minecraft:enchanted_book x1
             | Chance: 0.36%
-            | Count: 1
-            | Average: 0.0037
+            | Count: 1 (1-4x) ~0.0037
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -578,16 +472,13 @@ ali:loot_table
           | Rolls: 2 to 10
           ali:item minecraft:book x1-3
             | Chance: 8.11%
-            | Count: 1 to 3
-            | Average: 0.42
+            | Count: 1 to 3 (2-10x) ~0.42
           ali:item minecraft:paper x2-7
             | Chance: 8.11%
-            | Count: 2 to 7
-            | Average: 0.94
+            | Count: 2 to 7 (2-10x) ~0.94
           ali:item minecraft:enchanted_book x1
             | Chance: 6.17%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (2-10x) ~0.1
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -595,12 +486,10 @@ ali:loot_table
             |     -> Tag: minecraft:on_random_loot
           ali:item minecraft:map x1
             | Chance: 0.99%
-            | Count: 1
-            | Average: 0.01
+            | Count: 1 (2-10x) ~0.01
           ali:item minecraft:compass x1
             | Chance: 0.99%
-            | Count: 1
-            | Average: 0.01
+            | Count: 1 (2-10x) ~0.01
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -617,36 +506,28 @@ ali:loot_table
           | Rolls: 4 to 8
           ali:item minecraft:obsidian x1-2
             | Chance: 4.22%
-            | Count: 1 to 2
-            | Average: 0.082
+            | Count: 1 to 2 (4-8x) ~0.082
           ali:item minecraft:flint x1-4
             | Chance: 4.22%
-            | Count: 1 to 4
-            | Average: 0.14
+            | Count: 1 to 4 (4-8x) ~0.14
           ali:item minecraft:iron_nugget x9-18
             | Chance: 4.22%
-            | Count: 9 to 18
-            | Average: 0.74
+            | Count: 9 to 18 (4-8x) ~0.74
           ali:item minecraft:flint_and_steel x1
             | Chance: 4.22%
-            | Count: 1
-            | Average: 0.055
+            | Count: 1 (4-8x) ~0.055
           ali:item minecraft:fire_charge x1
             | Chance: 4.22%
-            | Count: 1
-            | Average: 0.055
+            | Count: 1 (4-8x) ~0.055
           ali:item minecraft:golden_apple x1
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
           ali:item minecraft:gold_nugget x4-24
             | Chance: 1.86%
-            | Count: 4 to 24
-            | Average: 0.29
+            | Count: 4 to 24 (4-8x) ~0.29
           ali:item minecraft:golden_sword x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -654,8 +535,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_axe x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -663,8 +543,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_hoe x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -672,8 +551,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_shovel x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -681,8 +559,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -690,8 +567,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_boots x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -699,8 +575,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_chestplate x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -708,8 +583,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_helmet x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -717,8 +591,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:golden_leggings x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.86%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (4-8x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -726,40 +599,31 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:glistering_melon_slice x4-12
             | Chance: 0.66%
-            | Count: 4 to 12
-            | Average: 0.055
+            | Count: 4 to 12 (4-8x) ~0.055
           ali:item minecraft:golden_horse_armor x1
             | Chance: 0.66%
-            | Count: 1
-            | Average: 0.0069
+            | Count: 1 (4-8x) ~0.0069
           ali:item minecraft:light_weighted_pressure_plate x1
             | Chance: 0.66%
-            | Count: 1
-            | Average: 0.0069
+            | Count: 1 (4-8x) ~0.0069
           ali:item minecraft:golden_carrot x4-12
             | Chance: 0.66%
-            | Count: 4 to 12
-            | Average: 0.055
+            | Count: 4 to 12 (4-8x) ~0.055
           ali:item minecraft:clock x1
             | Chance: 0.66%
-            | Count: 1
-            | Average: 0.0069
+            | Count: 1 (4-8x) ~0.0069
           ali:item minecraft:gold_ingot x2-8
             | Chance: 0.66%
-            | Count: 2 to 8
-            | Average: 0.034
+            | Count: 2 to 8 (4-8x) ~0.034
           ali:item minecraft:bell x1
             | Chance: 0.14%
-            | Count: 1
-            | Average: 0.0014
+            | Count: 1 (4-8x) ~0.0014
           ali:item minecraft:enchanted_golden_apple x1
             | Chance: 0.14%
-            | Count: 1
-            | Average: 0.0014
+            | Count: 1 (4-8x) ~0.0014
           ali:item minecraft:gold_block x1-2
             | Chance: 0.14%
-            | Count: 1 to 2
-            | Average: 0.0021
+            | Count: 1 to 2 (4-8x) ~0.0021
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -770,76 +634,62 @@ ali:loot_table
           | Rolls: 3 to 5
           ali:item minecraft:arrow x4-14
             | Chance: 3.39%
-            | Count: 4 to 14
-            | Average: 0.36
+            | Count: 4 to 14 (3-5x) ~0.36
           ali:item minecraft:baked_potato x2-4
             | Chance: 3.39%
-            | Count: 2 to 4
-            | Average: 0.12
+            | Count: 2 to 4 (3-5x) ~0.12
           ali:item minecraft:glow_berries x2-10
             | Chance: 3.39%
-            | Count: 2 to 10
-            | Average: 0.24
+            | Count: 2 to 10 (3-5x) ~0.24
           ali:item minecraft:stone_pickaxe x1
             | Chance: 3.39%
-            | Count: 1
-            | Average: 0.04
+            | Count: 1 (3-5x) ~0.04
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: 15% to 80%
             |   -> Add: False
           ali:item minecraft:tipped_arrow x4-8 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
             | Chance: 1.85%
-            | Count: 4 to 8
-            | Average: 0.12
+            | Count: 4 to 8 (3-5x) ~0.12
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Poison
           ali:item minecraft:tipped_arrow x4-8 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
             | Chance: 1.85%
-            | Count: 4 to 8
-            | Average: 0.12
+            | Count: 4 to 8 (3-5x) ~0.12
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Slowness
           ali:item minecraft:acacia_planks x3-6
             | Chance: 1.85%
-            | Count: 3 to 6
-            | Average: 0.091
+            | Count: 3 to 6 (3-5x) ~0.091
           ali:item minecraft:moss_block x2-5
             | Chance: 1.85%
-            | Count: 2 to 5
-            | Average: 0.071
+            | Count: 2 to 5 (3-5x) ~0.071
           ali:item minecraft:bone_meal x2-5
             | Chance: 1.85%
-            | Count: 2 to 5
-            | Average: 0.071
+            | Count: 2 to 5 (3-5x) ~0.071
           ali:item minecraft:tuff x5-10
             | Chance: 1.85%
-            | Count: 5 to 10
-            | Average: 0.15
+            | Count: 5 to 10 (3-5x) ~0.15
           ali:item minecraft:torch x3-6
             | Chance: 1.85%
-            | Count: 3 to 6
-            | Average: 0.091
+            | Count: 3 to 6 (3-5x) ~0.091
           ali:item minecraft:potion x2 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
             | Chance: 1.85%
-            | Count: 2
-            | Average: 0.04
+            | Count: 2 (3-5x) ~0.04
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Regeneration
           ali:item minecraft:potion x2 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
             | Chance: 1.85%
-            | Count: 2
-            | Average: 0.04
+            | Count: 2 (3-5x) ~0.04
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Strength
           ali:item minecraft:milk_bucket x1
             | Chance: 1.85%
-            | Count: 1
-            | Average: 0.02
+            | Count: 1 (3-5x) ~0.02
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -850,57 +700,46 @@ ali:loot_table
           | Rolls: 0 to 1
           ali:item minecraft:crossbow x1
             | Chance: 4.55%
-            | Count: 1
-            | Average: 0.045
+            | Count: 1 (0-1x) ~0.045
         ali:loot_pool
           | Selects random entry
           | Rolls: 2 to 3
           ali:item minecraft:wheat x3-5
             | Chance: 6.59%
-            | Count: 3 to 5
-            | Average: 0.37
+            | Count: 3 to 5 (2-3x) ~0.37
           ali:item minecraft:potato x2-5
             | Chance: 5.23%
-            | Count: 2 to 5
-            | Average: 0.23
+            | Count: 2 to 5 (2-3x) ~0.23
           ali:item minecraft:carrot x3-5
             | Chance: 5.23%
-            | Count: 3 to 5
-            | Average: 0.27
+            | Count: 3 to 5 (2-3x) ~0.27
         ali:loot_pool
           | Selects random entry
           | Rolls: 1 to 3
           ali:item minecraft:dark_oak_log x2-3
             | Chance: 9.09%
-            | Count: 2 to 3
-            | Average: 0.45
+            | Count: 2 to 3 (1-3x) ~0.45
         ali:loot_pool
           | Selects random entry
           | Rolls: 2 to 3
           ali:item minecraft:experience_bottle x1
             | Chance: 5.54%
-            | Count: 1
-            | Average: 0.072
+            | Count: 1 (2-3x) ~0.072
           ali:item minecraft:string x1-6
             | Chance: 3.56%
-            | Count: 1 to 6
-            | Average: 0.14
+            | Count: 1 to 6 (2-3x) ~0.14
           ali:item minecraft:arrow x2-7
             | Chance: 3.56%
-            | Count: 2 to 7
-            | Average: 0.19
+            | Count: 2 to 7 (2-3x) ~0.19
           ali:item minecraft:tripwire_hook x1-3
             | Chance: 2.77%
-            | Count: 1 to 3
-            | Average: 0.062
+            | Count: 1 to 3 (2-3x) ~0.062
           ali:item minecraft:iron_ingot x1-3
             | Chance: 2.77%
-            | Count: 1 to 3
-            | Average: 0.062
+            | Count: 1 to 3 (2-3x) ~0.062
           ali:item minecraft:enchanted_book x1
             | Chance: 1%
-            | Count: 1
-            | Average: 0.01
+            | Count: 1 (2-3x) ~0.01
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -911,8 +750,7 @@ ali:loot_table
           | Rolls: 0 to 1
           ali:item minecraft:goat_horn x1
             | Chance: 4.55%
-            | Count: 1
-            | Average: 0.045
+            | Count: 1 (0-1x) ~0.045
             | ----- Modifiers -----
             | Set Instrument:
             |   -> Options: minecraft:regular_goat_horns
@@ -924,8 +762,7 @@ ali:loot_table
             | Chance: 6.82%
           ali:item minecraft:sentry_armor_trim_smithing_template x2
             | Chance: 2.27%
-            | Count: 2
-            | Average: 0.045
+            | Count: 2 ~0.045
     ali:reference
       | Selects all entries
       | Chance: 9.09%
@@ -936,8 +773,7 @@ ali:loot_table
           | Rolls: 3 to 10
           ali:item minecraft:suspicious_stew x1
             | Chance: 4.93%
-            | Count: 1
-            | Average: 0.07
+            | Count: 1 (3-10x) ~0.07
             | ----- Modifiers -----
             | Set Stew Effect:
             |   -> Night Vision
@@ -954,44 +790,34 @@ ali:loot_table
             |     -> Duration: 7 to 10
           ali:item minecraft:paper x1-12
             | Chance: 4.22%
-            | Count: 1 to 12
-            | Average: 0.37
+            | Count: 1 to 12 (3-10x) ~0.37
           ali:item minecraft:potato x2-6
             | Chance: 3.82%
-            | Count: 2 to 6
-            | Average: 0.2
+            | Count: 2 to 6 (3-10x) ~0.2
           ali:item minecraft:moss_block x1-4
             | Chance: 3.82%
-            | Count: 1 to 4
-            | Average: 0.12
+            | Count: 1 to 4 (3-10x) ~0.12
           ali:item minecraft:poisonous_potato x2-6
             | Chance: 3.82%
-            | Count: 2 to 6
-            | Average: 0.2
+            | Count: 2 to 6 (3-10x) ~0.2
           ali:item minecraft:carrot x4-8
             | Chance: 3.82%
-            | Count: 4 to 8
-            | Average: 0.3
+            | Count: 4 to 8 (3-10x) ~0.3
           ali:item minecraft:wheat x8-21
             | Chance: 3.82%
-            | Count: 8 to 21
-            | Average: 0.71
+            | Count: 8 to 21 (3-10x) ~0.71
           ali:item minecraft:coal x2-8
             | Chance: 3.39%
-            | Count: 2 to 8
-            | Average: 0.21
+            | Count: 2 to 8 (3-10x) ~0.21
           ali:item minecraft:rotten_flesh x5-24
             | Chance: 2.93%
-            | Count: 5 to 24
-            | Average: 0.51
+            | Count: 5 to 24 (3-10x) ~0.51
           ali:item minecraft:gunpowder x1-5
             | Chance: 1.89%
-            | Count: 1 to 5
-            | Average: 0.063
+            | Count: 1 to 5 (3-10x) ~0.063
           ali:item minecraft:leather_helmet x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.89%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (3-10x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -999,8 +825,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:leather_chestplate x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.89%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (3-10x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -1008,8 +833,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:leather_leggings x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.89%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (3-10x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -1017,8 +841,7 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:leather_boots x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 1.89%
-            | Count: 1
-            | Average: 0.021
+            | Count: 1 (3-10x) ~0.021
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantments:
@@ -1026,16 +849,13 @@ ali:loot_table
             |   -> Only Compatible: True
           ali:item minecraft:pumpkin x1-3
             | Chance: 1.31%
-            | Count: 1 to 3
-            | Average: 0.028
+            | Count: 1 to 3 (3-10x) ~0.028
           ali:item minecraft:bamboo x1-3
             | Chance: 1.31%
-            | Count: 1 to 3
-            | Average: 0.028
+            | Count: 1 to 3 (3-10x) ~0.028
           ali:item minecraft:tnt x1-2
             | Chance: 0.68%
-            | Count: 1 to 2
-            | Average: 0.011
+            | Count: 1 to 2 (3-10x) ~0.011
         ali:loot_pool
           | Selects random entry
           | Rolls: 1
@@ -1044,5 +864,4 @@ ali:loot_table
             | Chance: 7.58%
           ali:item minecraft:coast_armor_trim_smithing_template x2
             | Chance: 1.52%
-            | Count: 2
-            | Average: 0.03
+            | Count: 2 ~0.03
