@@ -77,6 +77,10 @@ final class NumericRun {
     NumberExpr resolve(LootCount number, List<NumberExpr.Var> variables, double[] values) {
         NumberExpr bound = number.value();
 
+        if (bound instanceof NumberExpr.Const) {
+            return bound;
+        }
+
         for (int i = 0; i < variables.size(); i++) {
             bound = bound.bind(variables.get(i), values[i]);
         }
@@ -397,6 +401,10 @@ final class NumericRun {
     @NotNull
     private NumberExpr bind(NumberExpr expr) {
         NumberExpr bound = expr;
+
+        if (bound instanceof NumberExpr.Const) {
+            return bound;
+        }
 
         for (int i = 0; i < analysis.variables().size(); i++) {
             bound = bound.bind(analysis.variables().get(i), values[i]);

@@ -16,6 +16,7 @@ import com.yanny.ali.plugin.client.widget.trades.ItemListingWidget;
 import com.yanny.ali.plugin.client.widget.trades.SubTradesWidget;
 import com.yanny.ali.plugin.client.widget.trades.TradeLevelWidget;
 import com.yanny.ali.plugin.client.widget.trades.TradeWidget;
+import com.yanny.ali.plugin.common.chance.ChanceEvaluator;
 import com.yanny.ali.plugin.common.EntityUtils;
 import com.yanny.ali.plugin.common.NodeUtils;
 import com.yanny.ali.plugin.common.nodes.*;
@@ -123,6 +124,7 @@ public class Plugin implements IPlugin {
 
         registry.registerCacheCleaner(GlobalLootModifierUtils::clearCaches);
         registry.registerCacheCleaner(TooltipUtils::clearCaches);
+        registry.registerCacheCleaner(ChanceEvaluator::clearCaches);
 
         registry.registerNumberProvider(ConstantValue.class, Plugin::convertConstant);
         registry.registerNumberProvider(UniformGenerator.class, Plugin::convertUniform, Plugin::convertIntUniform);

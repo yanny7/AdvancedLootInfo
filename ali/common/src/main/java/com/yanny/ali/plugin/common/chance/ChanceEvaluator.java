@@ -20,23 +20,45 @@ public final class ChanceEvaluator {
     private static final double TOLERANCE = 1e-9;
     private static final int MAX_COMBINED_ATOMS = 4;
     private static final String UNKNOWN = Utils.modLoc("unknown_chance").toString();
+    private static final Map<PoolShape.Key, List<LootChance>> KNOWN_CHANCES = new HashMap<>();
 
     private final ModelAnalysis analysis;
     private final Map<Key, NumericRun> evaluated = new HashMap<>();
     private final Map<LootModel.Pool, Map<NumericRun.ShareKey, Map<LootModel.Candidate, Double>>> shareCache = new IdentityHashMap<>();
     private final Map<FormulaKey, NumberExpr> formulas = new HashMap<>();
+    private final Map<Measure, List<NumberExpr.Var>> measured = new EnumMap<>(Measure.class);
 
-    private ChanceEvaluator(LootModel.Table table) {
-        analysis = new ModelAnalysis(table);
+    private ChanceEvaluator(LootModel.Pool pool, List<TooltipNode> atoms, List<NumberExpr.Var> variables) {
+        analysis = new ModelAnalysis(pool, atoms, variables);
+    }
+
+    public static void clearCaches() {
+        KNOWN_CHANCES.clear();
     }
 
     @NotNull
     public static Chances evaluate(LootModel.Table table) {
-        ChanceEvaluator evaluator = new ChanceEvaluator(table);
+        List<PoolShape> shapes = table.pools().stream().map(PoolShape::new).toList();
+        Set<TooltipNode> atoms = new LinkedHashSet<>();
+        Set<NumberExpr.Var> variables = new LinkedHashSet<>();
         Map<LootModel.Candidate, LootChance> chances = new IdentityHashMap<>();
 
-        for (LootModel.Candidate target : evaluator.analysis.targets()) {
-            chances.put(target, evaluator.chance(target));
+        for (PoolShape shape : shapes) {
+            atoms.addAll(shape.atoms());
+            shape.chanceVariables().stream().filter(ModelAnalysis::isStepped).forEach(variables::add);
+        }
+
+        for (PoolShape shape : shapes) {
+            List<LootModel.Candidate> candidates = shape.candidates();
+            List<LootChance> known = KNOWN_CHANCES.computeIfAbsent(shape.key(atoms, variables), (k) -> {
+                ChanceEvaluator evaluator = new ChanceEvaluator(shape.pool(), k.atoms(), k.variables());
+
+                return candidates.stream().map(evaluator::chance).toList();
+            });
+
+            for (int i = 0; i < known.size(); i++) {
+                chances.put(candidates.get(i), known.get(i));
+            }
         }
 
         return new Chances(chances);
@@ -45,6 +67,7 @@ public final class ChanceEvaluator {
     @NotNull
     private LootChance chance(LootModel.Candidate target) {
         formulas.clear();
+        measured.clear();
 
         TargetInfo info = analysis.info(target);
         int multiplicity = target instanceof LootModel.Leaf leaf ? leaf.multiplicity() : 1;
@@ -150,7 +173,7 @@ public final class ChanceEvaluator {
 
     @NotNull
     private List<NumberExpr.Var> variables(LootModel.Candidate target, Measure measure) {
-        List<NumberExpr.Var> used = analysis.variables(target, true);
+        List<NumberExpr.Var> used = analysis.rolledVariables(target);
 
         if (measure != Measure.AVERAGE || !(target instanceof LootModel.Leaf leaf) || leaf.count() == null) {
             return used;
@@ -243,7 +266,7 @@ public final class ChanceEvaluator {
             }
         }
 
-        List<NumberExpr.Var> variables = variables(target, measure);
+        List<NumberExpr.Var> variables = measured.computeIfAbsent(measure, (m) -> variables(target, m));
         NumberExpr table = valueTable(variables, measure != Measure.AVERAGE, (values) -> value(target, scenario, measure, factor, variables, values));
 
         if (measure == Measure.AVERAGE && hasAnyVariable(table)) {
@@ -277,7 +300,7 @@ public final class ChanceEvaluator {
         NumberExpr roll = formula(target, scenario, factor);
 
         if (roll == null) {
-            List<NumberExpr.Var> variables = analysis.variables(target, false);
+            List<NumberExpr.Var> variables = analysis.chanceVariables(target);
 
             roll = valueTable(variables, true, (values) -> {
                 double chance = evaluate(scenario, variables, values).fold(target, factor, false).roll();
@@ -339,7 +362,7 @@ public final class ChanceEvaluator {
 
     @Nullable
     private NumberExpr derive(LootModel.Candidate target, Set<Integer> scenario, int factor) {
-        List<NumberExpr.Var> variables = analysis.variables(target, false);
+        List<NumberExpr.Var> variables = analysis.chanceVariables(target);
 
         if (variables.isEmpty() || !analysis.info(target).isInnerSingleRoll()) {
             return null;
