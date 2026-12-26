@@ -11,19 +11,13 @@ import org.jetbrains.annotations.NotNull;
 import java.util.*;
 
 final class ModelAnalysis {
-    private final LootModel.Table table;
     private final List<TooltipNode> atoms = new ArrayList<>();
     private final List<NumberExpr.Var> variables = new ArrayList<>();
     private final Map<LootModel.Candidate, TargetInfo> targets = new IdentityHashMap<>();
+    private final Map<LootModel.Pool, PoolInputs> inputs = new IdentityHashMap<>();
 
     ModelAnalysis(LootModel.Table table) {
-        this.table = table;
         collectTable(table, List.of(), List.of(), List.of(), Set.of());
-    }
-
-    @NotNull
-    LootModel.Table table() {
-        return table;
     }
 
     @NotNull
@@ -44,6 +38,26 @@ final class ModelAnalysis {
     @NotNull
     TargetInfo info(LootModel.Candidate target) {
         return targets.get(target);
+    }
+
+    @NotNull
+    PoolInputs inputs(LootModel.Pool pool) {
+        return inputs.get(pool);
+    }
+
+    @NotNull
+    List<NumberExpr.Var> variables(LootModel.Candidate target, boolean withRolls) {
+        Set<NumberExpr.Var> found = new HashSet<>();
+
+        for (LootModel.Pool pool : info(target).pools()) {
+            found.addAll(inputs(pool).chanceVariables());
+
+            if (withRolls) {
+                found.addAll(pool.rolls().value().vars());
+            }
+        }
+
+        return variables.stream().filter(found::contains).toList();
     }
 
     @NotNull
@@ -90,6 +104,8 @@ final class ModelAnalysis {
             for (LootModel entry : pool.entries()) {
                 collectEntry(entry, poolPath, poolChain, preceding, poolAtoms, reach, List.of(), false);
             }
+
+            inputs.put(pool, inputs(pool, poolAtoms));
         }
     }
 
@@ -115,7 +131,9 @@ final class ModelAnalysis {
                     atomsIn(effect ? append(modifiers, entry.guard()) : modifiers),
                     targetReach,
                     poolAtoms,
-                    steps(entryChain, preceding)
+                    steps(entryChain, preceding),
+                    entryChain,
+                    entryChain.stream().filter(LootModel.Pool.class::isInstance).map(LootModel.Pool.class::cast).toList()
             ));
 
             if (candidate instanceof LootModel.SubTable subTable) {
@@ -188,6 +206,32 @@ final class ModelAnalysis {
         }
     }
 
+    @NotNull
+    private PoolInputs inputs(LootModel.Pool pool, Set<TooltipNode> poolAtoms) {
+        Set<NumberExpr.Var> entryVariables = new HashSet<>();
+
+        pool.entries().forEach((e) -> entryVariables(e, entryVariables));
+
+        Set<NumberExpr.Var> chanceVariables = new HashSet<>(entryVariables);
+
+        variablesIn(pool.guard(), chanceVariables);
+        return new PoolInputs(
+                poolAtoms.stream().map(atoms::indexOf).toList(),
+                entryVariables.stream().map(variables::indexOf).filter((i) -> i >= 0).toList(),
+                chanceVariables
+        );
+    }
+
+    private static void entryVariables(LootModel entry, Set<NumberExpr.Var> found) {
+        variablesIn(entry.guard(), found);
+
+        if (entry instanceof LootModel.Candidate candidate) {
+            found.addAll(candidate.weight().vars());
+        }
+
+        children(entry).forEach((c) -> entryVariables(c, found));
+    }
+
     private static void poolAtoms(LootModel entry, Set<TooltipNode> found) {
         atomsIn(entry.guard(), found);
         children(entry).forEach((c) -> poolAtoms(c, found));
@@ -251,6 +295,24 @@ final class ModelAnalysis {
         }
     }
 
+    private static void variablesIn(Prob prob, Set<NumberExpr.Var> found) {
+        if (prob instanceof Prob.Not not) {
+            variablesIn(not.term(), found);
+        } else if (prob instanceof Prob.And and) {
+            and.terms().forEach((t) -> variablesIn(t, found));
+        } else if (prob instanceof Prob.Or or) {
+            or.terms().forEach((t) -> variablesIn(t, found));
+        } else if (prob instanceof Prob.If ifProb) {
+            variablesIn(ifProb.test(), found);
+            variablesIn(ifProb.onTrue(), found);
+            variablesIn(ifProb.onFalse(), found);
+        } else if (prob instanceof Prob.Chance chance) {
+            found.addAll(chance.value().vars());
+        } else if (prob instanceof Prob.InRange inRange) {
+            found.addAll(inRange.value().vars());
+        }
+    }
+
     static boolean isStepped(NumberExpr.Var variable) {
         return Double.isFinite(variable.min()) && Double.isFinite(variable.max()) && variable.min() <= 0 && variable.max() >= 0
                 && variable.min() == Math.floor(variable.min()) && variable.max() == Math.floor(variable.max());
@@ -262,5 +324,8 @@ final class ModelAnalysis {
 
         result.add(value);
         return result;
+    }
+
+    record PoolInputs(List<Integer> atoms, List<Integer> entryVariables, Set<NumberExpr.Var> chanceVariables) {
     }
 }

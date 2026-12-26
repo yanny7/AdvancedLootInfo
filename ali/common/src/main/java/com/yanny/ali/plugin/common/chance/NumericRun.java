@@ -20,56 +20,19 @@ final class NumericRun {
     private final Set<Integer> scenario;
     private final double[] values;
     private final Map<Guarded, Double> forced;
+    private final Map<LootModel.Pool, Map<PickKey, Map<LootModel.Candidate, Double>>> knownPicks;
+    private final Map<LootModel.Pool, Map<LootModel.Candidate, Double>> picks = new IdentityHashMap<>();
     private final Map<Prob, Double> probabilities = new IdentityHashMap<>();
     private final Map<LootModel.Candidate, Double> weights = new IdentityHashMap<>();
-    private final Map<LootModel.Candidate, Double> picks = new IdentityHashMap<>();
     private final Map<LootModel.Pool, Shape> rolls = new IdentityHashMap<>();
 
-    NumericRun(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<Guarded, Double> forced) {
+    NumericRun(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<Guarded, Double> forced,
+               Map<LootModel.Pool, Map<PickKey, Map<LootModel.Candidate, Double>>> knownPicks) {
         this.analysis = analysis;
         this.scenario = scenario;
         this.values = values;
         this.forced = forced;
-    }
-
-    void table(LootModel.Table table) {
-        for (LootModel.Pool pool : table.pools()) {
-            if (guard(pool) == 0) {
-                continue;
-            }
-
-            List<LootModel> entries = pool.entries();
-            List<Map<State, Double>> unmarked = entries.stream().map((e) -> offers(e, null)).toList();
-            List<Map<State, Double>> before = new ArrayList<>(entries.size() + 1);
-            List<Map<State, Double>> after = new ArrayList<>(Collections.nCopies(entries.size() + 1, NOTHING));
-
-            before.add(NOTHING);
-
-            for (int i = 0; i < entries.size(); i++) {
-                before.add(combine(before.get(i), unmarked.get(i)));
-            }
-
-            for (int i = entries.size() - 1; i >= 0; i--) {
-                after.set(i, combine(unmarked.get(i), after.get(i + 1)));
-            }
-
-            for (int i = 0; i < entries.size(); i++) {
-                List<LootModel.Candidate> targets = new ArrayList<>();
-
-                targets(entries.get(i), targets);
-
-                for (LootModel.Candidate target : targets) {
-                    Map<State, Double> states = combine(before.get(i), offers(entries.get(i), target));
-                    double pick = share(states, after.get(i + 1), weight(target));
-
-                    picks.put(target, pick);
-
-                    if (target instanceof LootModel.SubTable subTable && pick != 0) {
-                        table(subTable.table());
-                    }
-                }
-            }
-        }
+        this.knownPicks = knownPicks;
     }
 
     @NotNull
@@ -83,7 +46,20 @@ final class NumericRun {
             }
         }
 
-        double success = Math.min(1, factor * picks.getOrDefault(target, 0.0));
+        double[] picked = new double[pools.size()];
+
+        for (int j = 0; j < picked.length; j++) {
+            LootModel.Pool pool = (LootModel.Pool) chain.get(pools.get(j));
+
+            if (guard(pool) != 0) {
+                picked[j] = picks.computeIfAbsent(pool, this::picks).get(ModelAnalysis.marked(chain, pools.get(j), target));
+            }
+            if (picked[j] == 0) {
+                break;
+            }
+        }
+
+        double success = Math.min(1, factor * picked[picked.length - 1]);
         double expected = success;
         Fold fold = new Fold(0, 0, 0);
 
@@ -95,10 +71,8 @@ final class NumericRun {
             fold = new Fold(guard * success, guard * (1 - shape.generating(1 - success, high)), guard * shape.mean(high) * expected);
 
             if (j > 0) {
-                double pick = picks.getOrDefault(ModelAnalysis.marked(chain, pools.get(j - 1), target), 0.0);
-
-                success = Math.min(1, pick * fold.once());
-                expected = pick * fold.expected();
+                success = Math.min(1, picked[j - 1] * fold.once());
+                expected = picked[j - 1] * fold.expected();
             }
         }
 
@@ -203,6 +177,46 @@ final class NumericRun {
 
     private double guard(Guarded owner) {
         return forced.containsKey(owner) ? forced.get(owner) : probability(owner.guard());
+    }
+
+    @NotNull
+    private Map<LootModel.Candidate, Double> picks(LootModel.Pool pool) {
+        ModelAnalysis.PoolInputs inputs = analysis.inputs(pool);
+        PickKey key = new PickKey(inputs.atoms().stream().filter(scenario::contains).toList(), inputs.entryVariables().stream().map((i) -> values[i]).toList());
+
+        return knownPicks.computeIfAbsent(pool, (p) -> new HashMap<>()).computeIfAbsent(key, (k) -> computePicks(pool.entries()));
+    }
+
+    @NotNull
+    private Map<LootModel.Candidate, Double> computePicks(List<LootModel> entries) {
+        Map<LootModel.Candidate, Double> result = new IdentityHashMap<>();
+        List<Map<State, Double>> unmarked = entries.stream().map((e) -> offers(e, null)).toList();
+        List<Map<State, Double>> before = new ArrayList<>(entries.size() + 1);
+        List<Map<State, Double>> after = new ArrayList<>(Collections.nCopies(entries.size() + 1, NOTHING));
+
+        before.add(NOTHING);
+
+        for (int i = 0; i < entries.size(); i++) {
+            before.add(combine(before.get(i), unmarked.get(i)));
+        }
+
+        for (int i = entries.size() - 1; i >= 0; i--) {
+            after.set(i, combine(unmarked.get(i), after.get(i + 1)));
+        }
+
+        for (int i = 0; i < entries.size(); i++) {
+            List<LootModel.Candidate> targets = new ArrayList<>();
+
+            targets(entries.get(i), targets);
+
+            for (LootModel.Candidate target : targets) {
+                Map<State, Double> states = combine(before.get(i), offers(entries.get(i), target));
+
+                result.put(target, share(states, after.get(i + 1), weight(target)));
+            }
+        }
+
+        return result;
     }
 
     private static void targets(LootModel entry, List<LootModel.Candidate> targets) {
@@ -401,6 +415,9 @@ final class NumericRun {
     }
 
     record Fold(double roll, double once, double expected) {
+    }
+
+    record PickKey(List<Integer> scenario, List<Double> values) {
     }
 
     private record State(boolean passed, boolean marked, double sum) {

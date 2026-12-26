@@ -22,6 +22,7 @@
 - Block state conditions on a block's own loot table no longer repeat the block
 - Added a plugin API call telling whether a block owns the loot table being read
 - Faster loot scan with many randomly enchanted items
+- Faster loot scan with large and nested loot tables
 
 ## [3.0.0]
 

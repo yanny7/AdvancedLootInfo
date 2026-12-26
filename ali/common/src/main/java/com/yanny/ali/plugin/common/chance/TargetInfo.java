@@ -11,28 +11,17 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 
-record TargetInfo(Prob path, Set<TooltipNode> owned, Set<TooltipNode> events, Set<TooltipNode> reachable, Set<TooltipNode> siblings, List<Step> steps) {
-    @NotNull
-    List<Guarded> chain() {
-        return steps.stream().filter((s) -> !s.sibling()).map(Step::owner).toList();
-    }
-
-    @NotNull
-    List<LootModel.Pool> pools() {
-        return chain().stream().filter(LootModel.Pool.class::isInstance).map(LootModel.Pool.class::cast).toList();
-    }
-
+record TargetInfo(Prob path, Set<TooltipNode> owned, Set<TooltipNode> events, Set<TooltipNode> reachable, Set<TooltipNode> siblings, List<Step> steps,
+                  List<Guarded> chain, List<LootModel.Pool> pools) {
     boolean isSingleRoll() {
-        return pools().stream().allMatch(TargetInfo::isSingleRoll);
+        return pools.stream().allMatch(TargetInfo::isSingleRoll);
     }
 
     boolean isTopSingleRoll() {
-        return isSingleRoll(pools().get(0));
+        return isSingleRoll(pools.get(0));
     }
 
     boolean isInnerSingleRoll() {
-        List<LootModel.Pool> pools = pools();
-
         return pools.subList(1, pools.size()).stream().allMatch(TargetInfo::isSingleRoll);
     }
 
@@ -40,7 +29,7 @@ record TargetInfo(Prob path, Set<TooltipNode> owned, Set<TooltipNode> events, Se
     Set<TooltipNode> rollsAtoms() {
         Set<TooltipNode> found = new LinkedHashSet<>();
 
-        pools().forEach((p) -> found.addAll(p.rolls().conditions()));
+        pools.forEach((p) -> found.addAll(p.rolls().conditions()));
         return found;
     }
 
