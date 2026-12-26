@@ -3,27 +3,26 @@ package com.yanny.ali.plugin.common.chance;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.Guarded;
-import com.yanny.ali.api.LootCount;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.*;
+import java.util.function.Consumer;
+import java.util.function.Function;
 
 final class ModelAnalysis {
-    private final LootModel.Table table;
-    private final List<TooltipNode> atoms = new ArrayList<>();
-    private final List<NumberExpr.Var> variables = new ArrayList<>();
+    private final List<TooltipNode> atoms;
+    private final List<NumberExpr.Var> variables;
     private final Map<LootModel.Candidate, TargetInfo> targets = new IdentityHashMap<>();
+    private final Map<LootModel.Pool, PoolInputs> poolInputs = new IdentityHashMap<>();
+    private final Map<LootModel.Candidate, List<NumberExpr.Var>> chanceVariables = new IdentityHashMap<>();
+    private final Map<LootModel.Candidate, List<NumberExpr.Var>> rolledVariables = new IdentityHashMap<>();
 
-    ModelAnalysis(LootModel.Table table) {
-        this.table = table;
-        collectTable(table, List.of(), List.of(), List.of(), Set.of());
-    }
-
-    @NotNull
-    LootModel.Table table() {
-        return table;
+    ModelAnalysis(LootModel.Pool pool, List<TooltipNode> atoms, List<NumberExpr.Var> variables) {
+        this.atoms = atoms;
+        this.variables = variables;
+        collectPool(pool, List.of(), List.of(), List.of(), Set.of());
     }
 
     @NotNull
@@ -37,13 +36,31 @@ final class ModelAnalysis {
     }
 
     @NotNull
-    Set<LootModel.Candidate> targets() {
-        return targets.keySet();
+    TargetInfo info(LootModel.Candidate target) {
+        return targets.get(target);
     }
 
     @NotNull
-    TargetInfo info(LootModel.Candidate target) {
-        return targets.get(target);
+    PoolInputs inputs(LootModel.Pool pool) {
+        return poolInputs.get(pool);
+    }
+
+    @NotNull
+    List<NumberExpr.Var> chanceVariables(LootModel.Candidate target) {
+        return chanceVariables.computeIfAbsent(target, (t) -> variablesOf(t, PoolInputs::chanceVariables));
+    }
+
+    @NotNull
+    List<NumberExpr.Var> rolledVariables(LootModel.Candidate target) {
+        return rolledVariables.computeIfAbsent(target, (t) -> variablesOf(t, PoolInputs::rolledVariables));
+    }
+
+    @NotNull
+    private List<NumberExpr.Var> variablesOf(LootModel.Candidate target, Function<PoolInputs, Set<NumberExpr.Var>> getter) {
+        Set<NumberExpr.Var> found = new HashSet<>();
+
+        info(target).pools().forEach((p) -> found.addAll(getter.apply(inputs(p.pool()))));
+        return variables.stream().filter(found::contains).toList();
     }
 
     @NotNull
@@ -62,64 +79,43 @@ final class ModelAnalysis {
         return entry instanceof LootModel.Composite composite ? composite.mode() : LootModel.Mode.FIRST;
     }
 
-    @NotNull
-    static LootModel.Candidate marked(List<Guarded> chain, int pool, LootModel.Candidate target) {
-        for (int j = pool + 1; j < chain.size(); j++) {
-            if (chain.get(j) instanceof LootModel.SubTable subTable) {
-                return subTable;
-            }
+    private void collectPool(LootModel.Pool pool, List<Prob> path, List<Guarded> chain, List<Step> preceding, Set<TooltipNode> outer) {
+        List<Prob> poolPath = append(path, pool.guard());
+        List<Guarded> poolChain = append(chain, pool);
+        Set<TooltipNode> poolAtoms = new LinkedHashSet<>();
+        Set<TooltipNode> reach = new LinkedHashSet<>(outer);
+
+        pool.entries().forEach((e) -> poolAtoms(e, poolAtoms));
+        reach.addAll(poolAtoms);
+
+        for (LootModel entry : pool.entries()) {
+            collectEntry(entry, poolPath, poolChain, preceding, poolAtoms, reach, List.of(), false);
         }
 
-        return target;
-    }
-
-    private void collectTable(LootModel.Table table, List<Prob> path, List<Guarded> chain, List<Step> preceding, Set<TooltipNode> outer) {
-        for (LootModel.Pool pool : table.pools()) {
-            collectProb(pool.guard());
-            collectNumber(pool.rolls());
-
-            List<Prob> poolPath = append(path, pool.guard());
-            List<Guarded> poolChain = append(chain, pool);
-
-            Set<TooltipNode> poolAtoms = new LinkedHashSet<>();
-            Set<TooltipNode> reach = new LinkedHashSet<>(outer);
-
-            pool.entries().forEach((e) -> poolAtoms(e, poolAtoms));
-            reach.addAll(poolAtoms);
-
-            for (LootModel entry : pool.entries()) {
-                collectEntry(entry, poolPath, poolChain, preceding, poolAtoms, reach, List.of(), false);
-            }
-        }
+        poolInputs.put(pool, collectInputs(pool, poolAtoms));
     }
 
     private void collectEntry(LootModel entry, List<Prob> path, List<Guarded> chain, List<Step> preceding, Set<TooltipNode> poolAtoms, Set<TooltipNode> reach,
                               List<Prob> modifiers, boolean effect) {
-        collectProb(entry.guard());
-
         List<Prob> entryPath = append(path, entry.guard());
         List<Guarded> entryChain = append(chain, entry);
-
-        if (entry instanceof LootModel.Leaf leaf && leaf.count() != null) {
-            leaf.count().conditions().forEach(this::collectAtom);
-        }
 
         if (entry instanceof LootModel.Candidate candidate) {
             Set<TooltipNode> targetReach = new LinkedHashSet<>(reach);
 
             atomsIn(Prob.and(entryPath), targetReach);
-            collectVariables(candidate.weight());
             targets.put(candidate, new TargetInfo(
                     Prob.and(entryPath),
                     atomsIn(guards(effect ? chain : entryChain)),
                     atomsIn(effect ? append(modifiers, entry.guard()) : modifiers),
                     targetReach,
                     poolAtoms,
-                    steps(entryChain, preceding)
+                    steps(entryChain, preceding),
+                    pathPools(entryChain, candidate)
             ));
 
             if (candidate instanceof LootModel.SubTable subTable) {
-                collectTable(subTable.table(), entryPath, entryChain, preceding, targetReach);
+                subTable.table().pools().forEach((p) -> collectPool(p, entryPath, entryChain, preceding, targetReach));
             }
         } else if (entry instanceof LootModel.Modified modified) {
             LootModel effectEntry = modified.effect();
@@ -149,43 +145,35 @@ final class ModelAnalysis {
         }
     }
 
-    private void collectNumber(LootCount number) {
-        number.conditions().forEach(this::collectAtom);
-        collectVariables(number.value());
+    @NotNull
+    private PoolInputs collectInputs(LootModel.Pool pool, Set<TooltipNode> poolAtoms) {
+        Set<NumberExpr.Var> entryVariables = new HashSet<>();
+
+        pool.entries().forEach((e) -> entryVariables(e, entryVariables));
+
+        Set<NumberExpr.Var> chanceVariables = new HashSet<>(entryVariables);
+
+        variablesIn(pool.guard(), chanceVariables);
+
+        Set<NumberExpr.Var> rolledVariables = new HashSet<>(chanceVariables);
+
+        rolledVariables.addAll(pool.rolls().value().vars());
+        return new PoolInputs(
+                poolAtoms.stream().map(atoms::indexOf).toList(),
+                entryVariables.stream().map(variables::indexOf).filter((i) -> i >= 0).toList(),
+                chanceVariables,
+                rolledVariables
+        );
     }
 
-    private void collectAtom(TooltipNode condition) {
-        if (!atoms.contains(condition)) {
-            atoms.add(condition);
-        }
-    }
+    private static void entryVariables(LootModel entry, Set<NumberExpr.Var> found) {
+        variablesIn(entry.guard(), found);
 
-    private void collectProb(Prob prob) {
-        if (prob instanceof Prob.Atom atom) {
-            collectAtom(atom.condition());
-        } else if (prob instanceof Prob.Not not) {
-            collectProb(not.term());
-        } else if (prob instanceof Prob.And and) {
-            and.terms().forEach(this::collectProb);
-        } else if (prob instanceof Prob.Or or) {
-            or.terms().forEach(this::collectProb);
-        } else if (prob instanceof Prob.If ifProb) {
-            collectProb(ifProb.test());
-            collectProb(ifProb.onTrue());
-            collectProb(ifProb.onFalse());
-        } else if (prob instanceof Prob.Chance chance) {
-            collectVariables(chance.value());
-        } else if (prob instanceof Prob.InRange inRange) {
-            collectVariables(inRange.value());
+        if (entry instanceof LootModel.Candidate candidate) {
+            found.addAll(candidate.weight().vars());
         }
-    }
 
-    private void collectVariables(NumberExpr expr) {
-        for (NumberExpr.Var variable : expr.vars()) {
-            if (isStepped(variable) && !variables.contains(variable)) {
-                variables.add(variable);
-            }
-        }
+        children(entry).forEach((c) -> entryVariables(c, found));
     }
 
     private static void poolAtoms(LootModel entry, Set<TooltipNode> found) {
@@ -228,6 +216,22 @@ final class ModelAnalysis {
     }
 
     @NotNull
+    private static List<TargetInfo.PathPool> pathPools(List<Guarded> chain, LootModel.Candidate target) {
+        List<TargetInfo.PathPool> result = new ArrayList<>();
+        LootModel.Candidate wanted = target;
+
+        for (int i = chain.size() - 1; i >= 0; i--) {
+            if (chain.get(i) instanceof LootModel.SubTable subTable) {
+                wanted = subTable;
+            } else if (chain.get(i) instanceof LootModel.Pool pool) {
+                result.add(0, new TargetInfo.PathPool(pool, wanted));
+            }
+        }
+
+        return result;
+    }
+
+    @NotNull
     private static Set<TooltipNode> atomsIn(List<Prob> probs) {
         Set<TooltipNode> found = new LinkedHashSet<>();
 
@@ -235,19 +239,37 @@ final class ModelAnalysis {
         return found;
     }
 
-    private static void atomsIn(Prob prob, Set<TooltipNode> found) {
-        if (prob instanceof Prob.Atom atom) {
-            found.add(atom.condition());
-        } else if (prob instanceof Prob.Not not) {
-            atomsIn(not.term(), found);
+    static void atomsIn(Prob prob, Set<TooltipNode> found) {
+        visit(prob, (p) -> {
+            if (p instanceof Prob.Atom atom) {
+                found.add(atom.condition());
+            }
+        });
+    }
+
+    static void variablesIn(Prob prob, Set<NumberExpr.Var> found) {
+        visit(prob, (p) -> {
+            if (p instanceof Prob.Chance chance) {
+                found.addAll(chance.value().vars());
+            } else if (p instanceof Prob.InRange inRange) {
+                found.addAll(inRange.value().vars());
+            }
+        });
+    }
+
+    private static void visit(Prob prob, Consumer<Prob> visitor) {
+        visitor.accept(prob);
+
+        if (prob instanceof Prob.Not not) {
+            visit(not.term(), visitor);
         } else if (prob instanceof Prob.And and) {
-            and.terms().forEach((t) -> atomsIn(t, found));
+            and.terms().forEach((t) -> visit(t, visitor));
         } else if (prob instanceof Prob.Or or) {
-            or.terms().forEach((t) -> atomsIn(t, found));
+            or.terms().forEach((t) -> visit(t, visitor));
         } else if (prob instanceof Prob.If ifProb) {
-            atomsIn(ifProb.test(), found);
-            atomsIn(ifProb.onTrue(), found);
-            atomsIn(ifProb.onFalse(), found);
+            visit(ifProb.test(), visitor);
+            visit(ifProb.onTrue(), visitor);
+            visit(ifProb.onFalse(), visitor);
         }
     }
 
@@ -262,5 +284,8 @@ final class ModelAnalysis {
 
         result.add(value);
         return result;
+    }
+
+    record PoolInputs(List<Integer> atoms, List<Integer> entryVariables, Set<NumberExpr.Var> chanceVariables, Set<NumberExpr.Var> rolledVariables) {
     }
 }

@@ -13,8 +13,10 @@ import com.yanny.ali.api.LootChance;
 import com.yanny.ali.api.LootCount;
 import com.yanny.ali.language.Lang;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
@@ -42,6 +44,11 @@ import java.util.*;
 public class TooltipUtils {
     public static final ResourceLocation LUCK = Utils.modLoc("luck");
     public static final ResourceLocation MAX_STACK = Utils.modLoc("max_stack");
+    private static final Map<EnchantedItem, List<Enchantment>> APPLICABLE_ENCHANTMENTS = new HashMap<>();
+
+    public static void clearCaches() {
+        APPLICABLE_ENCHANTMENTS.clear();
+    }
 
     public static ItemStack getItemStack(IServerUtils utils, ItemStack itemStack, List<LootItemFunction> functions) {
         for (LootItemFunction function : functions) {
@@ -246,17 +253,15 @@ public class TooltipUtils {
     @NotNull
     public static ItemStack applyEnchantRandomlyItemStackModifier(IServerUtils ignoredUtils, EnchantRandomlyFunction function, ItemStack itemStack) {
         if (function.predicates.length == 0) {
-            boolean isBook = itemStack.is(Items.BOOK);
-            ItemStack finalItemStack = itemStack;
             List<Enchantment> enchantments = function.enchantments;
 
             if (enchantments.isEmpty()) {
-                enchantments = BuiltInRegistries.ENCHANTMENT.stream().filter(Enchantment::isDiscoverable).filter((enchantment) -> isBook || enchantment.canEnchant(finalItemStack)).toList();
+                enchantments = getApplicableEnchantments(itemStack);
             }
 
             if (enchantments.size() == 1 && enchantments.get(0).getMinLevel() == enchantments.get(0).getMaxLevel()) {
                 itemStack.enchant(enchantments.get(0), enchantments.get(0).getMaxLevel());
-            } else if (isBook) {
+            } else if (itemStack.is(Items.BOOK)) {
                 itemStack = Items.ENCHANTED_BOOK.getDefaultInstance();
             }
         }
@@ -542,6 +547,17 @@ public class TooltipUtils {
         return TooltipBuilder.number(rolls.value(), rolls.conditions()).key(Lang.Description.ROLLS);
     }
 
+    @NotNull
+    private static List<Enchantment> getApplicableEnchantments(ItemStack itemStack) {
+        CompoundTag tag = itemStack.getTag();
+        EnchantedItem key = new EnchantedItem(itemStack.getItem(), tag != null ? tag.copy() : null);
+
+        return APPLICABLE_ENCHANTMENTS.computeIfAbsent(key, (k) -> BuiltInRegistries.ENCHANTMENT.stream()
+                .filter(Enchantment::isDiscoverable)
+                .filter((enchantment) -> itemStack.is(Items.BOOK) || enchantment.canEnchant(itemStack))
+                .toList());
+    }
+
     private static TooltipBuilder getElementTooltip(IServerUtils utils, JsonElement element) {
         if (element.isJsonObject()) {
             return TooltipBuilder.array((b) -> element.getAsJsonObject().asMap().forEach((key, e) -> b.add(getElementTooltip(utils, e).rawKey(key))));
@@ -575,5 +591,8 @@ public class TooltipUtils {
         }
 
         return fields;
+    }
+
+    private record EnchantedItem(Item item, @Nullable CompoundTag tag) {
     }
 }

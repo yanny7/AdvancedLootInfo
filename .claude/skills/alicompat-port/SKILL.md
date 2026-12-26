@@ -113,6 +113,20 @@ Stage resolved files by exact path, never `git add -A` or a directory: that mark
 conflict markers included, and they vanish from `git diff --name-only --diff-filter=U`. Before the build, check
 nothing slipped through: `grep -rln '^<<<<<<< \|^>>>>>>> ' --exclude-dir=build --exclude-dir=.gradle .`
 
+`git checkout --ours -- <paths>` is all or nothing: one path this branch deleted (`does not have our version`) makes it
+write none of them, and a following `git add` then stages every file with its conflict markers. Before taking `ours`
+for a list, such as the golden files, split it by whether the conflict has our version (stage 2):
+
+```bash
+git diff --name-only --diff-filter=U -- '*/golden/*' | sort > "$S/conflicts.txt"
+git ls-files -u -- '*/golden/*' | awk -F'\t' '{split($1, a, " "); if (a[3] == 2) print $2}' | sort > "$S/ours.txt"
+comm -23 "$S/conflicts.txt" "$S/ours.txt" > "$S/deleted.txt"
+xargs -r -a "$S/ours.txt" git checkout --ours -- && xargs -r -a "$S/ours.txt" git add --
+xargs -r -a "$S/deleted.txt" git rm -q --
+```
+
+`git update-index --unresolve -- <paths>` brings back the conflict of paths staged by mistake.
+
 ### Source sets that went missing
 
 A source set is never deleted to express dormancy, so one that exists below and not here is either a
