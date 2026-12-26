@@ -2,7 +2,6 @@ package com.yanny.ali.plugin.common.chance;
 
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
-import com.yanny.ali.api.Guarded;
 import com.yanny.ali.api.LootModel;
 import com.yanny.ali.api.Prob;
 import org.jetbrains.annotations.NotNull;
@@ -12,29 +11,25 @@ import java.util.List;
 import java.util.Set;
 
 record TargetInfo(Prob path, Set<TooltipNode> owned, Set<TooltipNode> events, Set<TooltipNode> reachable, Set<TooltipNode> siblings, List<Step> steps,
-                  List<Guarded> chain, List<LootModel.Pool> pools) {
+                  List<PathPool> pools) {
     boolean isSingleRoll() {
-        return pools.stream().allMatch(TargetInfo::isSingleRoll);
+        return pools.stream().allMatch(PathPool::isSingleRoll);
     }
 
     boolean isTopSingleRoll() {
-        return isSingleRoll(pools.get(0));
+        return pools.get(0).isSingleRoll();
     }
 
     boolean isInnerSingleRoll() {
-        return pools.subList(1, pools.size()).stream().allMatch(TargetInfo::isSingleRoll);
+        return pools.subList(1, pools.size()).stream().allMatch(PathPool::isSingleRoll);
     }
 
     @NotNull
     Set<TooltipNode> rollsAtoms() {
         Set<TooltipNode> found = new LinkedHashSet<>();
 
-        pools.forEach((p) -> found.addAll(p.rolls().conditions()));
+        pools.forEach((p) -> found.addAll(p.pool().rolls().conditions()));
         return found;
-    }
-
-    private static boolean isSingleRoll(LootModel.Pool pool) {
-        return pool.rolls().value().equals(NumberExpr.constant(1));
     }
 
     boolean isRelevant(TooltipNode atom) {
@@ -48,5 +43,11 @@ record TargetInfo(Prob path, Set<TooltipNode> owned, Set<TooltipNode> events, Se
         boolean outsidePool = !siblings.contains(atom);
 
         return modifiesTarget || guardsTarget || unguardedTarget || outsidePool;
+    }
+
+    record PathPool(LootModel.Pool pool, LootModel.Candidate wanted) {
+        boolean isSingleRoll() {
+            return pool.rolls().value().equals(NumberExpr.constant(1));
+        }
     }
 }

@@ -20,63 +20,57 @@ final class NumericRun {
     private final Set<Integer> scenario;
     private final double[] values;
     private final Map<Guarded, Double> forced;
-    private final Map<LootModel.Pool, Map<PickKey, Map<LootModel.Candidate, Double>>> knownPicks;
-    private final Map<LootModel.Pool, Map<LootModel.Candidate, Double>> picks = new IdentityHashMap<>();
+    private final Map<LootModel.Pool, Map<ShareKey, Map<LootModel.Candidate, Double>>> shareCache;
+    private final Map<LootModel.Pool, Map<LootModel.Candidate, Double>> shares = new IdentityHashMap<>();
     private final Map<Prob, Double> probabilities = new IdentityHashMap<>();
     private final Map<LootModel.Candidate, Double> weights = new IdentityHashMap<>();
     private final Map<LootModel.Pool, Shape> rolls = new IdentityHashMap<>();
 
-    NumericRun(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<Guarded, Double> forced,
-               Map<LootModel.Pool, Map<PickKey, Map<LootModel.Candidate, Double>>> knownPicks) {
+    private NumericRun(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<Guarded, Double> forced,
+                       Map<LootModel.Pool, Map<ShareKey, Map<LootModel.Candidate, Double>>> shareCache) {
         this.analysis = analysis;
         this.scenario = scenario;
         this.values = values;
         this.forced = forced;
-        this.knownPicks = knownPicks;
+        this.shareCache = shareCache;
+    }
+
+    @NotNull
+    static NumericRun cached(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<LootModel.Pool, Map<ShareKey, Map<LootModel.Candidate, Double>>> shareCache) {
+        return new NumericRun(analysis, scenario, values, Map.of(), shareCache);
+    }
+
+    @NotNull
+    static NumericRun forced(ModelAnalysis analysis, Set<Integer> scenario, double[] values, Map<Guarded, Double> forced) {
+        return new NumericRun(analysis, scenario, values, forced, new IdentityHashMap<>());
     }
 
     @NotNull
     Fold fold(LootModel.Candidate target, int factor, boolean high) {
-        List<Guarded> chain = analysis.info(target).chain();
-        List<Integer> pools = new ArrayList<>();
+        return fold(analysis.info(target).pools(), 0, true, factor, high);
+    }
 
-        for (int i = 0; i < chain.size(); i++) {
-            if (chain.get(i) instanceof LootModel.Pool) {
-                pools.add(i);
-            }
+    @NotNull
+    private Fold fold(List<TargetInfo.PathPool> path, int index, boolean reached, int factor, boolean high) {
+        LootModel.Pool pool = path.get(index).pool();
+        double guard = guard(pool);
+        double share = reached && guard != 0 ? shares.computeIfAbsent(pool, this::shares).get(path.get(index).wanted()) : 0;
+        double success;
+        double expected;
+
+        if (index == path.size() - 1) {
+            success = Math.min(1, factor * share);
+            expected = success;
+        } else {
+            Fold inner = fold(path, index + 1, share != 0, factor, high);
+
+            success = Math.min(1, share * inner.once());
+            expected = share * inner.expected();
         }
 
-        double[] picked = new double[pools.size()];
+        Shape shape = rolls.computeIfAbsent(pool, (p) -> Shape.of(resolve(p.rolls(), analysis.variables(), values)));
 
-        for (int j = 0; j < picked.length; j++) {
-            LootModel.Pool pool = (LootModel.Pool) chain.get(pools.get(j));
-
-            if (guard(pool) != 0) {
-                picked[j] = picks.computeIfAbsent(pool, this::picks).get(ModelAnalysis.marked(chain, pools.get(j), target));
-            }
-            if (picked[j] == 0) {
-                break;
-            }
-        }
-
-        double success = Math.min(1, factor * picked[picked.length - 1]);
-        double expected = success;
-        Fold fold = new Fold(0, 0, 0);
-
-        for (int j = pools.size() - 1; j >= 0; j--) {
-            LootModel.Pool pool = (LootModel.Pool) chain.get(pools.get(j));
-            double guard = guard(pool);
-            Shape shape = rolls.computeIfAbsent(pool, (p) -> Shape.of(resolve(p.rolls(), analysis.variables(), values)));
-
-            fold = new Fold(guard * success, guard * (1 - shape.generating(1 - success, high)), guard * shape.mean(high) * expected);
-
-            if (j > 0) {
-                success = Math.min(1, picked[j - 1] * fold.once());
-                expected = picked[j - 1] * fold.expected();
-            }
-        }
-
-        return fold;
+        return new Fold(guard * success, guard * (1 - shape.generating(1 - success, high)), guard * shape.mean(high) * expected);
     }
 
     @NotNull
@@ -144,20 +138,17 @@ final class NumericRun {
         return cond.otherwise();
     }
 
-    double chain(LootModel.Candidate target) {
-        List<Guarded> chain = analysis.info(target).chain();
+    double conditional(LootModel.Candidate target) {
         double result = 1;
 
-        for (int i = 0; i < chain.size(); i++) {
-            if (chain.get(i) instanceof LootModel.Pool pool) {
-                double guard = guard(pool);
+        for (TargetInfo.PathPool step : analysis.info(target).pools()) {
+            double guard = guard(step.pool());
 
-                if (guard == 0) {
-                    return 0;
-                }
-
-                result *= guard * pick(pool.entries(), ModelAnalysis.marked(chain, i, target));
+            if (guard == 0) {
+                return 0;
             }
+
+            result *= guard * pick(step.pool().entries(), step.wanted());
         }
 
         return result;
@@ -180,15 +171,15 @@ final class NumericRun {
     }
 
     @NotNull
-    private Map<LootModel.Candidate, Double> picks(LootModel.Pool pool) {
+    private Map<LootModel.Candidate, Double> shares(LootModel.Pool pool) {
         ModelAnalysis.PoolInputs inputs = analysis.inputs(pool);
-        PickKey key = new PickKey(inputs.atoms().stream().filter(scenario::contains).toList(), inputs.entryVariables().stream().map((i) -> values[i]).toList());
+        ShareKey key = new ShareKey(inputs.atoms().stream().filter(scenario::contains).toList(), inputs.entryVariables().stream().map((i) -> values[i]).toList());
 
-        return knownPicks.computeIfAbsent(pool, (p) -> new HashMap<>()).computeIfAbsent(key, (k) -> computePicks(pool.entries()));
+        return shareCache.computeIfAbsent(pool, (p) -> new HashMap<>()).computeIfAbsent(key, (k) -> computeShares(pool.entries()));
     }
 
     @NotNull
-    private Map<LootModel.Candidate, Double> computePicks(List<LootModel> entries) {
+    private Map<LootModel.Candidate, Double> computeShares(List<LootModel> entries) {
         Map<LootModel.Candidate, Double> result = new IdentityHashMap<>();
         List<Map<State, Double>> unmarked = entries.stream().map((e) -> offers(e, null)).toList();
         List<Map<State, Double>> before = new ArrayList<>(entries.size() + 1);
@@ -417,7 +408,7 @@ final class NumericRun {
     record Fold(double roll, double once, double expected) {
     }
 
-    record PickKey(List<Integer> scenario, List<Double> values) {
+    record ShareKey(List<Integer> atoms, List<Double> values) {
     }
 
     private record State(boolean passed, boolean marked, double sum) {

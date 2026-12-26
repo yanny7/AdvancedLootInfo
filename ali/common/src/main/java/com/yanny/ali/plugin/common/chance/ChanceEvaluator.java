@@ -23,7 +23,7 @@ public final class ChanceEvaluator {
 
     private final ModelAnalysis analysis;
     private final Map<Key, NumericRun> evaluated = new HashMap<>();
-    private final Map<LootModel.Pool, Map<NumericRun.PickKey, Map<LootModel.Candidate, Double>>> knownPicks = new IdentityHashMap<>();
+    private final Map<LootModel.Pool, Map<NumericRun.ShareKey, Map<LootModel.Candidate, Double>>> shareCache = new IdentityHashMap<>();
     private final Map<FormulaKey, NumberExpr> formulas = new HashMap<>();
 
     private ChanceEvaluator(LootModel.Table table) {
@@ -67,7 +67,7 @@ public final class ChanceEvaluator {
             return null;
         }
 
-        return NumberExpr.mul(info.pools().stream().map((p) -> p.rolls().value()).toArray(NumberExpr[]::new));
+        return NumberExpr.mul(info.pools().stream().map((p) -> p.pool().rolls().value()).toArray(NumberExpr[]::new));
     }
 
     private static boolean repeats(LootCount chance, LootCount count) {
@@ -268,7 +268,7 @@ public final class ChanceEvaluator {
         NumericRun run = evaluate(scenario, List.of(), new double[0]);
         NumberExpr count = run.resolve(target.count(), List.of(), new double[0]);
         NumberExpr meanCount = Expectation.mean(count);
-        NumberExpr meanRolls = Expectation.mean(run.resolve(info.pools().get(0).rolls(), List.of(), new double[0]));
+        NumberExpr meanRolls = Expectation.mean(run.resolve(info.pools().get(0).pool().rolls(), List.of(), new double[0]));
 
         if (meanCount == null || meanRolls == null) {
             return null;
@@ -379,7 +379,7 @@ public final class ChanceEvaluator {
         }
 
         NumberExpr conditional = valueTable(variables, true, (values) -> {
-            double chance = factor * new NumericRun(analysis, scenario, allValues(variables, values), forced, new IdentityHashMap<>()).chain(target);
+            double chance = factor * NumericRun.forced(analysis, scenario, allValues(variables, values), forced).conditional(target);
 
             return new double[]{chance, chance};
         });
@@ -482,7 +482,7 @@ public final class ChanceEvaluator {
         double[] allValues = allValues(variables, values);
         Key key = new Key(scenario, Arrays.stream(allValues).boxed().toList());
 
-        return evaluated.computeIfAbsent(key, (k) -> new NumericRun(analysis, scenario, allValues, Map.of(), knownPicks));
+        return evaluated.computeIfAbsent(key, (k) -> NumericRun.cached(analysis, scenario, allValues, shareCache));
     }
 
     private double[] allValues(List<NumberExpr.Var> variables, double[] values) {

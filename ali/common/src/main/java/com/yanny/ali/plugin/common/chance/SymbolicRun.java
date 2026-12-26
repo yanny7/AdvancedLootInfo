@@ -72,19 +72,16 @@ final class SymbolicRun {
 
     @Nullable
     NumberExpr conditional(LootModel.Candidate target) {
-        List<Guarded> chain = analysis.info(target).chain();
         NumberExpr result = NumberExpr.constant(1);
 
-        for (int i = 0; i < chain.size(); i++) {
-            if (chain.get(i) instanceof LootModel.Pool pool) {
-                NumberExpr pick = pick(pool.entries(), ModelAnalysis.marked(chain, i, target));
+        for (TargetInfo.PathPool step : analysis.info(target).pools()) {
+            NumberExpr pick = pick(step.pool().entries(), step.wanted());
 
-                if (pick == null) {
-                    return null;
-                }
-
-                result = NumberExpr.mul(result, pick);
+            if (pick == null) {
+                return null;
             }
+
+            result = NumberExpr.mul(result, pick);
         }
 
         return result;
