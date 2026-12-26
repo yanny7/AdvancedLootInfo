@@ -8,6 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Match Block:
-      |   -> Block: TNT
-      |   -> Properties:
-      |     -> unstable: false
+      |   -> Properties: unstable: false

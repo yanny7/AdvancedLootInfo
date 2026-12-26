@@ -13,8 +13,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Emerald
+        |       -> Main Hand: Item: Emerald
       ali:item minecraft:rabbit_foot x1
         | Count: 1
         | ----- Predicates -----
@@ -22,8 +21,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Rabbit's Foot
+        |       -> Main Hand: Item: Rabbit's Foot
       ali:item minecraft:rabbit_hide x1
         | Count: 1
         | ----- Predicates -----
@@ -31,8 +29,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Rabbit Hide
+        |       -> Main Hand: Item: Rabbit Hide
       ali:item minecraft:egg x1
         | Count: 1
         | ----- Predicates -----
@@ -40,8 +37,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Egg
+        |       -> Main Hand: Item: Egg
       ali:item minecraft:wheat x1
         | Count: 1
         | ----- Predicates -----
@@ -49,8 +45,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Wheat
+        |       -> Main Hand: Item: Wheat
       ali:item minecraft:leather x1
         | Count: 1
         | ----- Predicates -----
@@ -58,8 +53,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Leather
+        |       -> Main Hand: Item: Leather
       ali:item minecraft:feather x1
         | Count: 1
         | ----- Predicates -----
@@ -67,8 +61,7 @@ owner minecraft:fox
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Feather
+        |       -> Main Hand: Item: Feather
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

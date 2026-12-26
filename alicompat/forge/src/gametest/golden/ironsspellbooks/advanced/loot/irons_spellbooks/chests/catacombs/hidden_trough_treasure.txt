@@ -17,7 +17,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.3; 1)
+      |   -> Quality: 0.3 to 1  [U[0.3; 1)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:blank_rune x1
@@ -28,8 +28,7 @@ ali:loot_table
     | Rolls: 12
     ali:item minecraft:wheat x1-4
       | Chance per roll: 83.33%
-      | Count: max(0; U[1; 4])
-      | Average: 25
+      | Count: 1 to 4 (12x) ~25  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -37,16 +36,14 @@ ali:loot_table
     ali:item minecraft:hay_block x1
       | Chance: 88.78%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 2
+      | Count: 1 (12x) ~2
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:emerald x1-4
       | Chance: 99.54%
       | Chance per roll: 83.33%
-      | Count: max(0; U[1; 4])
-      | Average: 6.25
+      | Count: 1 to 4 (3x) ~6.25  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -54,5 +51,4 @@ ali:loot_table
     ali:item minecraft:diamond x1
       | Chance: 42.13%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 0.5
+      | Count: 1 (3x) ~0.5

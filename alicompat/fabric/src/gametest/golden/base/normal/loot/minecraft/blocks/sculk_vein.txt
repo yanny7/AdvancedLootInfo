@@ -6,60 +6,36 @@ ali:loot_table
     ali:item minecraft:sculk_vein x0-6
       | Count: 0 to 6
       |   -> Match Block:
-      |     -> Block: Sculk Vein
-      |     -> Properties:
-      |       -> down: true
+      |     -> Properties: down: true
       |   -> Match Block:
-      |     -> Block: Sculk Vein
-      |     -> Properties:
-      |       -> up: true
+      |     -> Properties: up: true
       |   -> Match Block:
-      |     -> Block: Sculk Vein
-      |     -> Properties:
-      |       -> north: true
+      |     -> Properties: north: true
       |   -> Match Block:
-      |     -> Block: Sculk Vein
-      |     -> Properties:
-      |       -> south: true
+      |     -> Properties: south: true
       |   -> Match Block:
-      |     -> Block: Sculk Vein
-      |     -> Properties:
-      |       -> west: true
+      |     -> Properties: west: true
       |   -> Match Block:
-      |     -> Block: Sculk Vein
-      |     -> Properties:
-      |       -> east: true
+      |     -> Properties: east: true
       | Average:
       |   -> 1
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> down: true
+      |       -> Properties: down: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> up: true
+      |       -> Properties: up: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> north: true
+      |       -> Properties: north: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> south: true
+      |       -> Properties: south: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> west: true
+      |       -> Properties: west: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> east: true
+      |       -> Properties: east: true
       |   -> otherwise 0
       | ----- Predicates -----
       | Match Tool:
@@ -74,47 +50,35 @@ ali:loot_table
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> down: true
+      |       -> Properties: down: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> up: true
+      |       -> Properties: up: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> north: true
+      |       -> Properties: north: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> south: true
+      |       -> Properties: south: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> west: true
+      |       -> Properties: west: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Sculk Vein
-      |       -> Properties:
-      |         -> east: true
+      |       -> Properties: east: true
       | Explosion Decay

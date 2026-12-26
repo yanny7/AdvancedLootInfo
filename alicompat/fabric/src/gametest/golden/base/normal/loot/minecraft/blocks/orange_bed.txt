@@ -8,6 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Match Block:
-      |   -> Block: Orange Bed
-      |   -> Properties:
-      |     -> part: head
+      |   -> Properties: part: head

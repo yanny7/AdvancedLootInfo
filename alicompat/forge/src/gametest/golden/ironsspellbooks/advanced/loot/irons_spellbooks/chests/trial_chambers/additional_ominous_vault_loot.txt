@@ -11,7 +11,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.8; 1)
+      |   -> Quality: 0.8 to 1  [U[0.8; 1)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:autoloader_crossbow x1 {Damage:0}
@@ -34,7 +34,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.5; 1)
+      |   -> Quality: 0.5 to 1  [U[0.5; 1)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:reference
@@ -59,8 +59,7 @@ ali:loot_table
             | Count: 1
     ali:item irons_spellbooks:arcane_essence x10-20
       | Chance: 12.5%
-      | Count: max(0; U[10; 20])
-      | Average: 1.88
+      | Count: 10 to 20 ~1.88  [max(0; U[10; 20])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 20

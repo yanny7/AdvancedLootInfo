@@ -5,16 +5,13 @@ ali:loot_table
     | Rolls: 4 to 10
     ali:item minecraft:snowball x2-6
       | Chance: 96.99%
-      | Count: 2 to 6
-      | Average: 12.44
+      | Count: 2 to 6 (4-10x) ~12.44
     ali:item minecraft:packed_ice x2-6
       | Chance: 80.53%
-      | Count: 2 to 6
-      | Average: 6.22
+      | Count: 2 to 6 (4-10x) ~6.22
     ali:item minecraft:suspicious_stew x1
       | Chance: 54.93%
-      | Count: 1
-      | Average: 0.78
+      | Count: 1 (4-10x) ~0.78
       | ----- Modifiers -----
       | Set Stew Effect:
       |   -> Blindness
@@ -23,12 +20,10 @@ ali:loot_table
       |     -> Duration: 7 to 10
     ali:item minecraft:golden_carrot x1-10
       | Chance: 54.93%
-      | Count: 1 to 10
-      | Average: 4.28
+      | Count: 1 to 10 (4-10x) ~4.28
     ali:item minecraft:baked_potato x1-10
       | Chance: 54.93%
-      | Count: 1 to 10
-      | Average: 4.28
+      | Count: 1 to 10 (4-10x) ~4.28
   ali:item relics:horse_flute x1
     | Chance: 2.5%
     | Count: 1

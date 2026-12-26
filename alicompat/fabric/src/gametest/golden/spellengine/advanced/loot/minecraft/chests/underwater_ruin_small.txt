@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:coal x1-4
       | Chance: 82.07%
       | Chance per roll: 33.33%
-      | Count: max(0; U[1; 4])
-      | Average: 4.17
+      | Count: 1 to 4 (2-8x) ~4.17  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:wheat x2-3
       | Chance: 82.07%
       | Chance per roll: 33.33%
-      | Count: max(0; U[2; 3])
-      | Average: 4.17
+      | Count: 2 to 3 (2-8x) ~4.17  [max(0; U[2; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -24,23 +22,19 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1
       | Chance: 57.09%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 0.83
+      | Count: 1 (2-8x) ~0.83
     ali:item minecraft:stone_axe x1
       | Chance: 28.5%
       | Chance per roll: 6.67%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2-8x) ~0.33
     ali:item minecraft:stone_spear x1
       | Chance: 28.5%
       | Chance per roll: 6.67%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2-8x) ~0.33
     ali:item minecraft:emerald x1
       | Chance: 15.4%
       | Chance per roll: 3.33%
-      | Count: 1
-      | Average: 0.17
+      | Count: 1 (2-8x) ~0.17
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -69,8 +63,7 @@ ali:loot_table
       |     -> Components:
       |       -> Partial Matchers:
       |         -> minecraft:map_id
-      |           -> Predicate:
-      |             -> Type: minecraft:map_id
+      |           -> Predicate: Type: minecraft:map_id
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:leather_chestplate x1
@@ -115,8 +108,7 @@ ali:loot_table
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
-    | Rolls: max(0; binom(1; 50%))
-    |   -> luck: max(0; binom(1; 50%) + floor(0.2 × luck))
+    | Rolls: 0 to 1  [max(0; binom(1; 50%) + floor(0.2 × luck))]
     |   -> Bad Luck: 0
     |   -> Luck 1: 0 to 1
     |   -> Luck 2: 0 to 1
@@ -130,13 +122,12 @@ ali:loot_table
       |   -> Luck 3: 50%
       |   -> Luck 4: 50%
       | Chance per roll: 100%
-      | Count: 1
-      | Average: 0.5
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.5
-      |   -> Luck 2: 0.5
-      |   -> Luck 3: 0.5
-      |   -> Luck 4: 0.5
+      | Count: 1 (0-1x) ~0.5
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.5
+      |   -> Luck 2: 1 ~0.5
+      |   -> Luck 3: 1 ~0.5
+      |   -> Luck 4: 1 ~0.5
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: 1 to 2

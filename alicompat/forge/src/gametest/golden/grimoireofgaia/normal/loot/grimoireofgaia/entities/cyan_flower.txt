@@ -41,5 +41,4 @@ owner grimoireofgaia:cyan_flower
       |   -> Target: Killer
       |   -> Predicate:
       |     -> Entity Equipment:
-      |       -> Main Hand:
-      |         -> Tag: forge:tools/shovels
+      |       -> Main Hand: Tag: forge:tools/shovels

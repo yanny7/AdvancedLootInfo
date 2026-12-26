@@ -23,8 +23,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item gtceu:tuff_dust x0-1
-      | Count: clamp(max(0; U[0; 1]); 0; 2)
-      | Average: 0.5
+      | Count: 0 to 1 ~0.5  [clamp(max(0; U[0; 1]); 0; 2)]
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:

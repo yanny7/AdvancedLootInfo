@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-4
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 4])
-      | Average: 1.36
+      | Count: 1 to 4 (4x) ~1.36  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:gunpowder x1-4
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 4])
-      | Average: 1.36
+      | Count: 1 to 4 (4x) ~1.36  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item twilightforest:ironwood_ingot x1-4
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 4])
-      | Average: 1.36
+      | Count: 1 to 4 (4x) ~1.36  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item twilightforest:firefly x1-5
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 5])
-      | Average: 1.64
+      | Count: 1 to 5 (4x) ~1.64  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item twilightforest:experiment_115 x1-12
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 12])
-      | Average: 3.55
+      | Count: 1 to 12 (4x) ~3.55  [max(0; U[1; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -51,8 +46,7 @@ ali:loot_table
     ali:item minecraft:glowstone_dust x1-12
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 12])
-      | Average: 3.55
+      | Count: 1 to 12 (4x) ~3.55  [max(0; U[1; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -60,8 +54,7 @@ ali:loot_table
     ali:item minecraft:redstone x1-6
       | Chance: 44.37%
       | Chance per roll: 13.64%
-      | Count: max(0; U[1; 6])
-      | Average: 1.91
+      | Count: 1 to 6 (4x) ~1.91  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -78,8 +71,7 @@ ali:loot_table
           ali:item minecraft:poppy x1-4
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 4])
-            | Average: 0.045
+            | Count: 1 to 4 (4x) ~0.045  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -87,8 +79,7 @@ ali:loot_table
           ali:item minecraft:dandelion x1-4
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 4])
-            | Average: 0.045
+            | Count: 1 to 4 (4x) ~0.045  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -96,8 +87,7 @@ ali:loot_table
           ali:item minecraft:feather x1-3
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 3])
-            | Average: 0.036
+            | Count: 1 to 3 (4x) ~0.036  [max(0; U[1; 3])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
@@ -105,8 +95,7 @@ ali:loot_table
           ali:item minecraft:wheat_seeds x1-2
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 2])
-            | Average: 0.027
+            | Count: 1 to 2 (4x) ~0.027  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -114,8 +103,7 @@ ali:loot_table
           ali:item minecraft:flint x1-2
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 2])
-            | Average: 0.027
+            | Count: 1 to 2 (4x) ~0.027  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -123,8 +111,7 @@ ali:loot_table
           ali:item minecraft:cactus x1-2
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 2])
-            | Average: 0.027
+            | Count: 1 to 2 (4x) ~0.027  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -132,8 +119,7 @@ ali:loot_table
           ali:item minecraft:sugar_cane x1-4
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 4])
-            | Average: 0.045
+            | Count: 1 to 4 (4x) ~0.045  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -141,8 +127,7 @@ ali:loot_table
           ali:item minecraft:sand x1-4
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: max(0; U[1; 4])
-            | Average: 0.045
+            | Count: 1 to 4 (4x) ~0.045  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -150,21 +135,18 @@ ali:loot_table
           ali:item minecraft:flower_pot x1
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: 1
-            | Average: 0.018
+            | Count: 1 (4x) ~0.018
           ali:item minecraft:bone_meal x1
             | Chance: 1.81%
             | Chance per roll: 0.45%
-            | Count: 1
-            | Average: 0.018
+            | Count: 1 (4x) ~0.018
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:steeleaf_ingot x1-6
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: max(0; U[1; 6])
-      | Average: 0.78
+      | Count: 1 to 6 (2x) ~0.78  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -172,43 +154,35 @@ ali:loot_table
     ali:item twilightforest:charm_of_keeping_1 x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:steeleaf_helmet x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:steeleaf_chestplate x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:steeleaf_leggings x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:steeleaf_boots x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:steeleaf_pickaxe x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:ironwood_chestplate x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
     ali:item twilightforest:ironwood_sword x1
       | Chance: 20.99%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (2x) ~0.22
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:cobweb x1-2
       | Chance: 59.37%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 2])
-      | Average: 1.25
+      | Count: 1 to 2 (4-6x) ~1.25  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:candle x2-4
       | Chance: 59.37%
       | Chance per roll: 16.67%
-      | Count: max(0; U[2; 4])
-      | Average: 2.5
+      | Count: 2 to 4 (4-6x) ~2.5  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:glass_bottle x2-4
       | Chance: 59.37%
       | Chance per roll: 16.67%
-      | Count: max(0; U[2; 4])
-      | Average: 2.5
+      | Count: 2 to 4 (4-6x) ~2.5  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:fermented_spider_eye x1-2
       | Chance: 59.37%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 2])
-      | Average: 1.25
+      | Count: 1 to 2 (4-6x) ~1.25  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item minecraft:amethyst_shard x2-6
       | Chance: 59.37%
       | Chance per roll: 16.67%
-      | Count: max(0; U[2; 6])
-      | Average: 3.33
+      | Count: 2 to 6 (4-6x) ~3.33  [max(0; U[2; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -51,8 +46,7 @@ ali:loot_table
     ali:item minecraft:slime_ball x2-5
       | Chance: 59.37%
       | Chance per roll: 16.67%
-      | Count: max(0; U[2; 5])
-      | Average: 2.92
+      | Count: 2 to 5 (4-6x) ~2.92  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5

@@ -10,9 +10,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Chocolate Pie
-      |   -> Properties:
-      |     -> bites: 0
+      |   -> Properties: bites: 0
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -23,9 +21,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Chocolate Pie
-      |   -> Properties:
-      |     -> bites: 1
+      |   -> Properties: bites: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -36,9 +32,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Chocolate Pie
-      |   -> Properties:
-      |     -> bites: 2
+      |   -> Properties: bites: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -49,6 +43,4 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Chocolate Pie
-      |   -> Properties:
-      |     -> bites: 3
+      |   -> Properties: bites: 3

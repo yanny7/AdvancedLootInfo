@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:amethyst_shard x2-4
       | Chance: 99.92%
       | Chance per roll: 88.89%
-      | Count: max(0; U[2; 4])
-      | Average: 9.33
+      | Count: 2 to 4 (3-4x) ~9.33  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:amethyst_block x1
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.39
+      | Count: 1 (3-4x) ~0.39
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

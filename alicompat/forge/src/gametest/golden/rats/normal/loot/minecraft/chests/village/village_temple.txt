@@ -5,28 +5,22 @@ ali:loot_table
     | Rolls: 3 to 8
     ali:item minecraft:bread x1-4
       | Chance: 89.33%
-      | Count: 1 to 4
-      | Average: 5.07
+      | Count: 1 to 4 (3-8x) ~5.07
     ali:item minecraft:rotten_flesh x1-4
       | Chance: 89.33%
-      | Count: 1 to 4
-      | Average: 5.07
+      | Count: 1 to 4 (3-8x) ~5.07
     ali:item minecraft:redstone x1-4
       | Chance: 44.78%
-      | Count: 1 to 4
-      | Average: 1.45
+      | Count: 1 to 4 (3-8x) ~1.45
     ali:item minecraft:lapis_lazuli x1-4
       | Chance: 25.41%
-      | Count: 1 to 4
-      | Average: 0.72
+      | Count: 1 to 4 (3-8x) ~0.72
     ali:item minecraft:gold_ingot x1-4
       | Chance: 25.41%
-      | Count: 1 to 4
-      | Average: 0.72
+      | Count: 1 to 4 (3-8x) ~0.72
     ali:item minecraft:emerald x1-4
       | Chance: 25.41%
-      | Count: 1 to 4
-      | Average: 0.72
+      | Count: 1 to 4 (3-8x) ~0.72
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

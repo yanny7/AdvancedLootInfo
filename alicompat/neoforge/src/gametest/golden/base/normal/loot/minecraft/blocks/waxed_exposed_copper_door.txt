@@ -8,6 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Match Block:
-      |   -> Block: Waxed Exposed Copper Door
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower

@@ -26,8 +26,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:sand x1-6
       | Chance: 26.89%
-      | Count: 1 to 6
-      | Average: 1.04
+      | Count: 1 to 6 (1-3x) ~1.04
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -37,8 +36,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:string x3-9
       | Chance: 24.67%
-      | Count: 3 to 9
-      | Average: 1.62
+      | Count: 3 to 9 (1-3x) ~1.62
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -48,8 +46,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:rotten_flesh x5-8
       | Chance: 22.41%
-      | Count: 5 to 8
-      | Average: 1.58
+      | Count: 5 to 8 (1-3x) ~1.58
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -59,8 +56,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:gold_ingot x1-5
       | Chance: 15.36%
-      | Count: 1 to 5
-      | Average: 0.49
+      | Count: 1 to 5 (1-3x) ~0.49
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -70,8 +66,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:iron_ingot x2-8
       | Chance: 12.92%
-      | Count: 2 to 8
-      | Average: 0.68
+      | Count: 2 to 8 (1-3x) ~0.68
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -81,8 +76,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:golden_apple x1-2
       | Chance: 10.43%
-      | Count: 1 to 2
-      | Average: 0.16
+      | Count: 1 to 2 (1-3x) ~0.16
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -92,8 +86,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:emerald x1-3
       | Chance: 7.89%
-      | Count: 1 to 3
-      | Average: 0.16
+      | Count: 1 to 3 (1-3x) ~0.16
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -103,8 +96,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:diamond x1-2
       | Chance: 5.31%
-      | Count: 1 to 2
-      | Average: 0.081
+      | Count: 1 to 2 (1-3x) ~0.081
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -114,8 +106,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:enchanted_book x1
       | Chance: 5.31%
-      | Count: 1
-      | Average: 0.054
+      | Count: 1 (1-3x) ~0.054
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -130,8 +121,7 @@ ali:loot_table
       |   -> Only Compatible: True
     ali:item minecraft:enchanted_golden_apple x1
       | Chance: 2.68%
-      | Count: 1
-      | Average: 0.027
+      | Count: 1 (1-3x) ~0.027
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -141,8 +131,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item deeperdarker:warden_carapace x1
       | Chance: 2.68%
-      | Count: 1
-      | Average: 0.027
+      | Count: 1 (1-3x) ~0.027
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -155,8 +144,7 @@ ali:loot_table
     | Rolls: 2
     ali:item minecraft:cobweb x1-2
       | Chance: 50.36%
-      | Count: 1 to 2
-      | Average: 0.89
+      | Count: 1 to 2 (2x) ~0.89
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -166,8 +154,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:redstone x3-6
       | Chance: 29.29%
-      | Count: 3 to 6
-      | Average: 1.43
+      | Count: 3 to 6 (2x) ~1.43
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -177,8 +164,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:stick x1-2
       | Chance: 29.29%
-      | Count: 1 to 2
-      | Average: 0.48
+      | Count: 1 to 2 (2x) ~0.48
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -188,8 +174,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:rotten_flesh x1-4
       | Chance: 21.44%
-      | Count: 1 to 4
-      | Average: 0.57
+      | Count: 1 to 4 (2x) ~0.57
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -199,8 +184,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:string x1-4
       | Chance: 21.44%
-      | Count: 1 to 4
-      | Average: 0.57
+      | Count: 1 to 4 (2x) ~0.57
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -210,8 +194,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:lapis_lazuli x5-6
       | Chance: 17.36%
-      | Count: 5 to 6
-      | Average: 1
+      | Count: 5 to 6 (2x) ~1
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:
@@ -221,8 +204,7 @@ ali:loot_table
       |         -> Level: ≥ 1
     ali:item minecraft:sand x1-2
       | Chance: 13.17%
-      | Count: 1 to 2
-      | Average: 0.2
+      | Count: 1 to 2 (2x) ~0.2
       | ----- Predicates -----
       | Inverted:
       |   -> Match Tool:

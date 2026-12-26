@@ -5,32 +5,27 @@ ali:loot_table
     | Rolls: 1 to 3
     ali:item minecraft:bamboo_planks x5-15
       | Chance: 49.29%
-      | Count: 5 to 15
-      | Average: 6.06
+      | Count: 5 to 15 (1-3x) ~6.06
     ali:item minecraft:baked_potato x6-10
       | Chance: 49.29%
-      | Count: 6 to 10
-      | Average: 4.85
+      | Count: 6 to 10 (1-3x) ~4.85
     ali:item minecraft:golden_axe x1
       | Chance: 22.34%
-      | Count: 1
-      | Average: 0.24
+      | Count: 1 (1-3x) ~0.24
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 15% to 80%
       |   -> Add: False
     ali:item minecraft:golden_pickaxe x1
       | Chance: 22.34%
-      | Count: 1
-      | Average: 0.24
+      | Count: 1 (1-3x) ~0.24
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 15% to 80%
       |   -> Add: False
     ali:item minecraft:diamond_axe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 5.94%
-      | Count: 1
-      | Average: 0.061
+      | Count: 1 (1-3x) ~0.061
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 40% to 90%
@@ -42,28 +37,24 @@ ali:loot_table
       |   -> Include Additional Cost Component: False
     ali:item minecraft:diamond_pickaxe x1
       | Chance: 5.94%
-      | Count: 1
-      | Average: 0.061
+      | Count: 1 (1-3x) ~0.061
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 15% to 80%
       |   -> Add: False
     ali:item minecraft:diamond x1-3
       | Chance: 5.94%
-      | Count: 1 to 3
-      | Average: 0.12
+      | Count: 1 to 3 (1-3x) ~0.12
     ali:item minecraft:compass x1
       | Chance: 5.94%
-      | Count: 1
-      | Average: 0.061
+      | Count: 1 (1-3x) ~0.061
       | ----- Modifiers -----
       | Set Damage:
       |   -> Damage: 15% to 80%
       |   -> Add: False
     ali:item minecraft:bucket x1-2
       | Chance: 5.94%
-      | Count: 1 to 2
-      | Average: 0.091
+      | Count: 1 to 2 (1-3x) ~0.091
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

@@ -14,8 +14,7 @@ owner minecraft:cod
       |       -> Entity Properties:
       |         -> Target: This Entity
       |         -> Predicate:
-      |           -> Flags:
-      |             -> Is On Fire: True
+      |           -> Flags: Is On Fire: True
       |       -> Entity Properties:
       |         -> Target: Direct Attacker
       |         -> Predicate:

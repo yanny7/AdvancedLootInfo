@@ -4,5 +4,4 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:magenta_wool x1
-      | Count: 1
-      | Average: 2
+      | Count: 1 (1-3x) ~2

@@ -9,8 +9,6 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Oak Log
-        |   -> Properties:
-        |     -> uncovered: true
+        |   -> Properties: uncovered: true
       ali:item minecraft:oak_log x1
         | Count: 1

@@ -16,7 +16,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.88%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.047
         |     -> Loot Table Id:
@@ -45,7 +45,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 2.65%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -84,7 +84,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 2.65%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -123,7 +123,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 2.65%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -162,7 +162,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 2.65%
-        | Count: 1
+        | Count: 1 (2-6x)
         | Average:
         |   -> 0.14
         |     -> Loot Table Id:
@@ -191,8 +191,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x2-7
       | Chance: 52.25%
       | Chance per roll: 17.65%
-      | Count: max(0; U[2; 7])
-      | Average: 3.18
+      | Count: 2 to 7 (2-6x) ~3.18  [max(0; U[2; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
@@ -200,8 +199,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x4-8
       | Chance: 38.43%
       | Chance per roll: 11.76%
-      | Count: max(0; U[4; 8])
-      | Average: 2.82
+      | Count: 4 to 8 (2-6x) ~2.82  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -209,8 +207,7 @@ ali:loot_table
     ali:item minecraft:diamond x2-7
       | Chance: 21.24%
       | Chance per roll: 5.88%
-      | Count: max(0; U[2; 7])
-      | Average: 1.06
+      | Count: 2 to 7 (2-6x) ~1.06  [max(0; U[2; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
@@ -218,8 +215,7 @@ ali:loot_table
     ali:item minecraft:beetroot_seeds x1-10
       | Chance: 21.24%
       | Chance per roll: 5.88%
-      | Count: max(0; U[1; 10])
-      | Average: 1.29
+      | Count: 1 to 10 (2-6x) ~1.29  [max(0; U[1; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -227,13 +223,11 @@ ali:loot_table
     ali:item minecraft:saddle x1
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
     ali:item minecraft:diamond_sword x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -242,8 +236,7 @@ ali:loot_table
     ali:item minecraft:diamond_boots x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -252,8 +245,7 @@ ali:loot_table
     ali:item minecraft:diamond_chestplate x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -262,8 +254,7 @@ ali:loot_table
     ali:item minecraft:diamond_leggings x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -272,8 +263,7 @@ ali:loot_table
     ali:item minecraft:diamond_helmet x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -282,8 +272,7 @@ ali:loot_table
     ali:item minecraft:diamond_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -292,8 +281,7 @@ ali:loot_table
     ali:item minecraft:diamond_shovel x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -302,8 +290,7 @@ ali:loot_table
     ali:item minecraft:iron_sword x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -312,8 +299,7 @@ ali:loot_table
     ali:item minecraft:iron_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -322,8 +308,7 @@ ali:loot_table
     ali:item minecraft:iron_shovel x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 13.28%
       | Chance per roll: 3.53%
-      | Count: 1
-      | Average: 0.14
+      | Count: 1 (2-6x) ~0.14
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20 to 39
@@ -332,8 +317,7 @@ ali:loot_table
     ali:item minecraft:emerald x2-6
       | Chance: 9.03%
       | Chance per roll: 2.35%
-      | Count: max(0; U[2; 6])
-      | Average: 0.38
+      | Count: 2 to 6 (2-6x) ~0.38  [max(0; U[2; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -341,13 +325,11 @@ ali:loot_table
     ali:item minecraft:golden_horse_armor x1
       | Chance: 4.61%
       | Chance per roll: 1.18%
-      | Count: 1
-      | Average: 0.047
+      | Count: 1 (2-6x) ~0.047
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 4.61%
       | Chance per roll: 1.18%
-      | Count: 1
-      | Average: 0.047
+      | Count: 1 (2-6x) ~0.047
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

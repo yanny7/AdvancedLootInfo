@@ -13,8 +13,7 @@ owner deeperdarker:angler_fish
       |       -> Entity Properties:
       |         -> Target: This Entity
       |         -> Predicate:
-      |           -> Entity Flags:
-      |             -> Is On Fire: True
+      |           -> Entity Flags: Is On Fire: True
       |       -> Entity Properties:
       |         -> Target: Direct Attacker
       |         -> Predicate:

@@ -10,9 +10,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 0
+      |   -> Properties: bites: 0
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -23,9 +21,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 1
+      |   -> Properties: bites: 1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -36,9 +32,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 2
+      |   -> Properties: bites: 2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -49,9 +43,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 3
+      |   -> Properties: bites: 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -62,9 +54,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 4
+      |   -> Properties: bites: 4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -75,9 +65,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 5
+      |   -> Properties: bites: 5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -88,6 +76,4 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Cake
-      |   -> Properties:
-      |     -> bites: 6
+      |   -> Properties: bites: 6

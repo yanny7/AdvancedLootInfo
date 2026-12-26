@@ -9,9 +9,7 @@ ali:loot_table
         | Dynamic block-specific drops
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Decorated Pot
-        |   -> Properties:
-        |     -> cracked: true
+        |   -> Properties: cracked: true
       ali:item minecraft:decorated_pot x1
         | Count: 1
         | ----- Modifiers -----

@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:arrow x2-4
-      | Count: max(0; U[2; 4])
-      | Average: 3
+      | Count: 2 to 4 ~3  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -14,8 +13,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:iron_ingot x2-4
-      | Count: max(0; U[2; 4])
-      | Average: 3
+      | Count: 2 to 4 ~3  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4

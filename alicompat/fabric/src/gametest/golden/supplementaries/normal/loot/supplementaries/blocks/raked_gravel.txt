@@ -10,8 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Match Tool:
         |   -> Item Predicates:
-        |     -> Enchantments:
-        |       -> Level: ≥ 1
+        |     -> Enchantments: Level: ≥ 1
       ali:item minecraft:gravel x1
         | Count: 1
         | ----- Predicates -----

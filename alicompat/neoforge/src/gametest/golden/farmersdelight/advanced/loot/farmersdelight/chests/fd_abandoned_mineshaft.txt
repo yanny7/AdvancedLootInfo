@@ -14,7 +14,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[15%; 80%)
+      |   -> Damage: 15% to 80%  [U[15%; 80%)]
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
@@ -26,8 +26,7 @@ ali:loot_table
     ali:item farmersdelight:tomato_seeds x2-4
       | Chance: 40.96%
       | Chance per roll: 20%
-      | Count: max(0; U[2; 4])
-      | Average: 1.5
+      | Count: 2 to 4 (1-4x) ~1.5  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -35,8 +34,7 @@ ali:loot_table
     ali:item farmersdelight:cabbage_seeds x2-4
       | Chance: 40.96%
       | Chance per roll: 20%
-      | Count: max(0; U[2; 4])
-      | Average: 1.5
+      | Count: 2 to 4 (1-4x) ~1.5  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -44,8 +42,7 @@ ali:loot_table
     ali:item farmersdelight:rice x2-4
       | Chance: 40.96%
       | Chance per roll: 20%
-      | Count: max(0; U[2; 4])
-      | Average: 1.5
+      | Count: 2 to 4 (1-4x) ~1.5  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -60,8 +57,7 @@ ali:loot_table
     ali:item farmersdelight:rope x2-12
       | Chance: 70.37%
       | Chance per roll: 33.33%
-      | Count: max(0; U[2; 12])
-      | Average: 7
+      | Count: 2 to 12 (3x) ~7  [max(0; U[2; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 12

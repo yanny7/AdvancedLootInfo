@@ -54,8 +54,7 @@ public class FeatureTooltipTest {
     public void testBlockBlobTooltip() {
         assertTooltip(FEATURES.get("block_blob"), List.of(
                 "Block Blob:",
-                "  -> State:",
-                "    -> Block: Magma Block",
+                "  -> State: Block: Magma Block",
                 "  -> Can Place On:",
                 "    -> Solid:"
         ));
@@ -90,8 +89,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Hay Bale",
-                "        -> Properties:",
-                "          -> axis: y"
+                "        -> Properties: axis: y"
         ));
     }
 
@@ -148,10 +146,8 @@ public class FeatureTooltipTest {
                 "Delta Feature:",
                 "  -> Contents:",
                 "    -> Block: Lava",
-                "    -> Properties:",
-                "      -> level: 0",
-                "  -> Rim:",
-                "    -> Block: Magma Block",
+                "    -> Properties: level: 0",
+                "  -> Rim: Block: Magma Block",
                 "  -> Size: 4",
                 "  -> Rim Size:",
                 "    -> 1 to 2"
@@ -164,8 +160,7 @@ public class FeatureTooltipTest {
                 "Disk:",
                 "  -> State Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Sand",
+                "      -> State: Block: Sand",
                 "  -> Target:",
                 "    -> Solid:",
                 "  -> Radius: 3",
@@ -227,8 +222,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Oak Log",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Log Length:",
                 "    -> 5",
                 "  -> Stump Decorators:",
@@ -244,8 +238,7 @@ public class FeatureTooltipTest {
         assertTooltip(FEATURES.get("fill_layer"), List.of(
                 "Fill Layer:",
                 "  -> Height: 4",
-                "  -> State:",
-                "    -> Block: Stone"
+                "  -> State: Block: Stone"
         ));
     }
 
@@ -279,24 +272,19 @@ public class FeatureTooltipTest {
                 "  -> Geode Block Settings:",
                 "    -> Filling Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Air",
+                "        -> State: Block: Air",
                 "    -> Inner Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Block of Amethyst",
+                "        -> State: Block: Block of Amethyst",
                 "    -> Alternate Inner Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Budding Amethyst",
+                "        -> State: Block: Budding Amethyst",
                 "    -> Middle Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Calcite",
+                "        -> State: Block: Calcite",
                 "    -> Outer Layer Provider:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Smooth Basalt",
+                "        -> State: Block: Smooth Basalt",
                 "    -> Inner Placements:",
                 "      -> Block: Amethyst Cluster",
                 "      -> Properties:",
@@ -367,16 +355,12 @@ public class FeatureTooltipTest {
     public void testHugeFungusTooltip() {
         assertTooltip(FEATURES.get("huge_fungus"), List.of(
                 "Huge Fungus:",
-                "  -> Valid Base State:",
-                "    -> Block: Crimson Nylium",
+                "  -> Valid Base State: Block: Crimson Nylium",
                 "  -> Stem State:",
                 "    -> Block: Crimson Stem",
-                "    -> Properties:",
-                "      -> axis: y",
-                "  -> Hat State:",
-                "    -> Block: Nether Wart Block",
-                "  -> Decor State:",
-                "    -> Block: Shroomlight",
+                "    -> Properties: axis: y",
+                "  -> Hat State: Block: Nether Wart Block",
+                "  -> Decor State: Block: Shroomlight",
                 "  -> Replaceable Blocks:",
                 "    -> Solid:",
                 "  -> Planted: True"
@@ -419,8 +403,7 @@ public class FeatureTooltipTest {
     public void testIcebergTooltip() {
         assertTooltip(FEATURES.get("iceberg"), List.of(
                 "Iceberg:",
-                "  -> State:",
-                "    -> Block: Packed Ice"
+                "  -> State: Block: Packed Ice"
         ));
     }
 
@@ -432,12 +415,10 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Water",
-                "        -> Properties:",
-                "          -> level: 0",
+                "        -> Properties: level: 0",
                 "  -> Barrier:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Stone",
+                "      -> State: Block: Stone",
                 "  -> Can Place Feature:",
                 "    -> Solid:",
                 "  -> Can Replace With Air Or Fluid:",
@@ -496,10 +477,8 @@ public class FeatureTooltipTest {
     public void testNetherrackReplaceBlobsTooltip() {
         assertTooltip(FEATURES.get("netherrack_replace_blobs"), List.of(
                 "Netherrack Replace Blobs:",
-                "  -> Target State:",
-                "    -> Block: Netherrack",
-                "  -> Replace State:",
-                "    -> Block: Blackstone",
+                "  -> Target State: Block: Netherrack",
+                "  -> Replace State: Block: Blackstone",
                 "  -> Radius: 3 to 5"
         ));
     }
@@ -547,8 +526,7 @@ public class FeatureTooltipTest {
                 "Projected Random Patchy Square:",
                 "  -> Block:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Moss Carpet",
+                "      -> State: Block: Moss Carpet",
                 "  -> Project Through:",
                 "    -> Solid:",
                 "  -> Size: 3",
@@ -581,8 +559,7 @@ public class FeatureTooltipTest {
                 "Random Neighbor Spread:",
                 "  -> Block:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Glowstone",
+                "      -> State: Block: Glowstone",
                 "  -> Accepted Neighbors:",
                 "    -> Tag: minecraft:wool",
                 "  -> Can Replace:",
@@ -622,8 +599,7 @@ public class FeatureTooltipTest {
         assertTooltip(FEATURES.get("replace_single_block"), List.of(
                 "Replace Single Block:",
                 "  -> Replacements:",
-                "    -> State:",
-                "      -> Block: Emerald Ore",
+                "    -> State: Block: Emerald Ore",
                 "    -> Target:",
                 "      -> Always True"
         ));
@@ -649,8 +625,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Mangrove Roots",
-                "        -> Properties:",
-                "          -> waterlogged: false",
+                "        -> Properties: waterlogged: false",
                 "  -> Root Placement Attempts: 5",
                 "  -> Root Column Max Height: 6",
                 "  -> Hanging Root Radius: 7",
@@ -659,8 +634,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Hanging Roots",
-                "        -> Properties:",
-                "          -> waterlogged: false",
+                "        -> Properties: waterlogged: false",
                 "  -> Hanging Root Placement Attempts: 9",
                 "  -> Allowed Vertical Water For Tree: 10",
                 "  -> Allowed Tree Position:",
@@ -673,8 +647,7 @@ public class FeatureTooltipTest {
         assertTooltip(FEATURES.get("scattered_ore"), List.of(
                 "Scattered Ore:",
                 "  -> Target States:",
-                "    -> State:",
-                "      -> Block: Gold Ore",
+                "    -> State: Block: Gold Ore",
                 "    -> Target:",
                 "      -> Always True",
                 "  -> Size: 3",
@@ -713,8 +686,7 @@ public class FeatureTooltipTest {
                 "Simple Block:",
                 "  -> To Place:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Seagrass",
+                "      -> State: Block: Seagrass",
                 "  -> Schedule Tick: True"
         ));
     }
@@ -740,8 +712,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Basalt",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Can Replace:",
                 "    -> Solid:",
                 "  -> Direction: Up",
@@ -759,8 +730,7 @@ public class FeatureTooltipTest {
     public void testSpeleothemTooltip() {
         assertTooltip(FEATURES.get("speleothem"), List.of(
                 "Speleothem:",
-                "  -> Base Block:",
-                "    -> Block: Dripstone Block",
+                "  -> Base Block: Block: Dripstone Block",
                 "  -> Pointed Block:",
                 "    -> Block: Pointed Dripstone",
                 "    -> Properties:",
@@ -780,8 +750,7 @@ public class FeatureTooltipTest {
     public void testSpeleothemClusterTooltip() {
         assertTooltip(FEATURES.get("speleothem_cluster"), List.of(
                 "Speleothem Cluster:",
-                "  -> Base Block:",
-                "    -> Block: Dripstone Block",
+                "  -> Base Block: Block: Dripstone Block",
                 "  -> Pointed Block:",
                 "    -> Block: Pointed Dripstone",
                 "    -> Properties:",
@@ -811,8 +780,7 @@ public class FeatureTooltipTest {
     public void testSpikeTooltip() {
         assertTooltip(FEATURES.get("spike"), List.of(
                 "Spike:",
-                "  -> State:",
-                "    -> Block: Obsidian",
+                "  -> State: Block: Obsidian",
                 "  -> Can Place On:",
                 "    -> Solid:",
                 "  -> Can Replace:",
@@ -826,8 +794,7 @@ public class FeatureTooltipTest {
                 "Spring Feature:",
                 "  -> State:",
                 "    -> Fluid: minecraft:water",
-                "    -> Properties:",
-                "      -> falling: true",
+                "    -> Properties: falling: true",
                 "  -> Requires Block Below: True",
                 "  -> Rock Count: 4",
                 "  -> Hole Count: 1",
@@ -844,8 +811,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Basalt",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Continue Through:",
                 "    -> Solid:",
                 "  -> Can Replace:",
@@ -889,8 +855,7 @@ public class FeatureTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Oak Log",
-                "        -> Properties:",
-                "          -> axis: y",
+                "        -> Properties: axis: y",
                 "  -> Trunk Placer:",
                 "    -> Straight Trunk:",
                 "      -> Base Height: 4",
@@ -918,8 +883,7 @@ public class FeatureTooltipTest {
                 "        -> Simple:",
                 "          -> State:",
                 "            -> Block: Mangrove Roots",
-                "            -> Properties:",
-                "              -> waterlogged: false",
+                "            -> Properties: waterlogged: false",
                 "      -> Mangrove Root Placement:",
                 "        -> Can Grow Through:",
                 "          -> Tag: minecraft:wool",
@@ -929,8 +893,7 @@ public class FeatureTooltipTest {
                 "          -> Simple:",
                 "            -> State:",
                 "              -> Block: Muddy Mangrove Roots",
-                "              -> Properties:",
-                "                -> axis: y",
+                "              -> Properties: axis: y",
                 "        -> Max Root Width: 8",
                 "        -> Max Root Length: 15",
                 "        -> Random Skew Chance: 0.2",
@@ -944,8 +907,7 @@ public class FeatureTooltipTest {
                 "  -> Ignore Vines: True",
                 "  -> Below Trunk Provider:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Dirt"
+                "      -> State: Block: Dirt"
         ));
     }
 
@@ -967,8 +929,7 @@ public class FeatureTooltipTest {
                 "    -> Tag: minecraft:wool",
                 "  -> Ground State:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Moss Block",
+                "      -> State: Block: Moss Block",
                 "  -> Vegetation Feature:",
                 "    -> Feature:",
                 "      -> No Op:",
@@ -1009,8 +970,7 @@ public class FeatureTooltipTest {
                 "    -> Tag: minecraft:wool",
                 "  -> Ground State:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Clay",
+                "      -> State: Block: Clay",
                 "  -> Vegetation Feature:",
                 "    -> Feature:",
                 "      -> No Op:",

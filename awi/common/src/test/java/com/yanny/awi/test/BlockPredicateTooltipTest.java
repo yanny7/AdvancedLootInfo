@@ -79,8 +79,7 @@ public class BlockPredicateTooltipTest {
     public void testWouldSurvivePredicateTooltip() {
         assertTooltip(BlockPredicateTooltipUtils.getWouldSurvivePredicateTooltip(UTILS, (WouldSurvivePredicate) BlockPredicate.wouldSurvive(Blocks.STONE)).build(), List.of(
                 "Would Survive:",
-                "  -> State:",
-                "    -> Block: Stone"
+                "  -> State: Block: Stone"
         ));
     }
 
@@ -152,10 +151,8 @@ public class BlockPredicateTooltipTest {
     public void testHeightRangePredicateTooltip() {
         assertTooltip(BlockPredicateTooltipUtils.getHeightRangePredicateTooltip(UTILS, new HeightRangePredicate(VerticalAnchor.absolute(-16), VerticalAnchor.belowTop(8))).build(), List.of(
                 "Height Range:",
-                "  -> Min:",
-                "    -> Absolute Y: -16",
-                "  -> Max:",
-                "    -> Below Top: 8"
+                "  -> Min: Absolute Y: -16",
+                "  -> Max: Below Top: 8"
         ));
     }
 

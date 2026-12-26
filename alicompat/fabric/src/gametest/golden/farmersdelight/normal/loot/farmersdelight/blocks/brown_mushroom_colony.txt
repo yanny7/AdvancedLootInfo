@@ -9,27 +9,21 @@ ali:loot_table
         | Count: 2
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 0
+        |   -> Properties: age: 0
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:brown_mushroom x3
         | Count: 3
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 1
+        |   -> Properties: age: 1
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:brown_mushroom x4
         | Count: 4
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 2
+        |   -> Properties: age: 2
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:brown_mushroom x5
@@ -39,9 +33,7 @@ ali:loot_table
         |   -> Can Item Perform Ability:
         |     -> Shears Harvest
         | Match Block:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | ----- Modifiers -----
         | Explosion Decay
       ali:item farmersdelight:brown_mushroom_colony x1
@@ -50,8 +42,6 @@ ali:loot_table
         | Can Item Perform Ability:
         |   -> Shears Harvest
         | Match Block:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | ----- Modifiers -----
         | Explosion Decay

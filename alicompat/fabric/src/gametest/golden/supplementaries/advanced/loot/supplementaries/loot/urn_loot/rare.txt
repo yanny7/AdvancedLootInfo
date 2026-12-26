@@ -8,7 +8,7 @@ ali:loot_table
       |   -> 13.89%
       |     -> Data Conditions
       |   -> otherwise 14.85%
-      | Count: max(0; U[2; 8])
+      | Count: 2 to 8  [max(0; U[2; 8])]
       | Average:
       |   -> 0.69
       |     -> Data Conditions
@@ -22,7 +22,7 @@ ali:loot_table
       |   -> 11.11%
       |     -> Data Conditions
       |   -> otherwise 11.88%
-      | Count: max(0; U[4; 16])
+      | Count: 4 to 16  [max(0; U[4; 16])]
       | Average:
       |   -> 1.11
       |     -> Data Conditions
@@ -43,7 +43,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
       | Set Damage:
-      |   -> Damage: U[25%; 75%)
+      |   -> Damage: 25% to 75%  [U[25%; 75%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Enchantments:
@@ -61,7 +61,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
       | Set Damage:
-      |   -> Damage: U[25%; 75%)
+      |   -> Damage: 25% to 75%  [U[25%; 75%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Enchantments:
@@ -72,7 +72,7 @@ ali:loot_table
       |   -> 9.26%
       |     -> Data Conditions
       |   -> otherwise 9.9%
-      | Count: max(0; U[3; 8])
+      | Count: 3 to 8  [max(0; U[3; 8])]
       | Average:
       |   -> 0.51
       |     -> Data Conditions
@@ -86,7 +86,7 @@ ali:loot_table
       |   -> 9.26%
       |     -> Data Conditions
       |   -> otherwise 9.9%
-      | Count: max(0; U[3; 8])
+      | Count: 3 to 8  [max(0; U[3; 8])]
       | Average:
       |   -> 0.51
       |     -> Data Conditions
@@ -100,7 +100,7 @@ ali:loot_table
       |   -> 9.26%
       |     -> Data Conditions
       |   -> otherwise 9.9%
-      | Count: max(0; U[3; 8])
+      | Count: 3 to 8  [max(0; U[3; 8])]
       | Average:
       |   -> 0.51
       |     -> Data Conditions
@@ -114,7 +114,7 @@ ali:loot_table
       |   -> 9.26%
       |     -> Data Conditions
       |   -> otherwise 9.9%
-      | Count: max(0; U[4; 12])
+      | Count: 4 to 12  [max(0; U[4; 12])]
       | Average:
       |   -> 0.74
       |     -> Data Conditions
@@ -125,8 +125,7 @@ ali:loot_table
       |   -> Add: False
     ali:item supplementaries:bomb x2-5
       | Chance: 6.48%
-      | Count: max(0; U[2; 5])
-      | Average: 0.23
+      | Count: 2 to 5 ~0.23  [max(0; U[2; 5])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -138,7 +137,7 @@ ali:loot_table
       |   -> 4.63%
       |     -> Data Conditions
       |   -> otherwise 4.95%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average:
       |   -> 0.12
       |     -> Data Conditions

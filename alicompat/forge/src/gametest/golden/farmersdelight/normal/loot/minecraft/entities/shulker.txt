@@ -17,5 +17,4 @@ owner minecraft:shulker
     |   -> Target: Killer
     |   -> Predicate:
     |     -> Entity Equipment:
-    |       -> Main Hand:
-    |         -> Tag: Knives
+    |       -> Main Hand: Tag: Knives

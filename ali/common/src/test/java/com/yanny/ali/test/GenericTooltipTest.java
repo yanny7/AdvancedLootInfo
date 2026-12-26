@@ -252,27 +252,21 @@ public class GenericTooltipTest {
                 "  -> Entity Type: minecraft:cat",
                 "  -> Distance To Player:",
                 "    -> X: 10",
-                "  -> Location:",
-                "    -> Position:",
-                "      -> X: ≥ 20",
-                "  -> Stepping On:",
-                "    -> Position:",
-                "      -> X: ≤ 30",
+                "  -> Location: Position: X: ≥ 20",
+                "  -> Stepping On: Position: X: ≤ 30",
                 "  -> Effects:",
                 "    -> minecraft:absorption",
                 "      -> Is Ambient: True",
                 "    -> minecraft:blindness",
                 "      -> Is Visible: False",
                 "  -> Nbt: {range:5}",
-                "  -> Flags:",
-                "    -> Is Baby: True",
+                "  -> Flags: Is Baby: True",
                 "  -> Equipment:",
                 "    -> Head:",
                 "      -> Items:",
                 "        -> minecraft:andesite",
                 "        -> minecraft:diorite",
-                "  -> Lightning Bolt:",
-                "    -> Blocks On Fire: ≤ 10",
+                "  -> Lightning Bolt: Blocks On Fire: ≤ 10",
                 "  -> Vehicle:",
                 "    -> Team: blue",
                 "  -> Passenger:",
@@ -285,8 +279,7 @@ public class GenericTooltipTest {
                 "  -> Team: orange",
                 "  -> Slots:",
                 "    -> test: [1, 2]",
-                "      -> Predicate:",
-                "        -> Item: minecraft:granite",
+                "      -> Predicate: Item: minecraft:granite",
                 "  -> Components:",
                 "    -> minecraft:damage",
                 "      -> Value: 3",
@@ -302,8 +295,7 @@ public class GenericTooltipTest {
                 "Entity Type: minecraft:cat"
         ));
         assertTooltip(ValueTooltipUtils.getEntityTypePredicateTooltip(UTILS, EntityTypePredicate.of(LOOKUP.lookupOrThrow(Registries.ENTITY_TYPE), EntityTypeTags.SKELETONS)).build(Lang.Branch.ENTITY_TYPES), List.of(
-                "Entity Types:",
-                "  -> Tag: minecraft:skeletons"
+                "Entity Types: Tag: minecraft:skeletons"
         ));
     }
 
@@ -406,8 +398,7 @@ public class GenericTooltipTest {
         ).build(Lang.Branch.BLOCK_PREDICATE), List.of(
                 "Block Predicate:",
                 "  -> Block: minecraft:stone",
-                "  -> Properties:",
-                "    -> facing: east",
+                "  -> Properties: facing: east",
                 "  -> Nbt: {test:3.0f}",
                 "  -> Components:",
                 "    -> Expected Components:",
@@ -438,8 +429,7 @@ public class GenericTooltipTest {
         ).build(Lang.Branch.FLUID_PREDICATE), List.of(
                 "Fluid Predicate:",
                 "  -> Fluid: minecraft:water",
-                "  -> Properties:",
-                "    -> facing: east"
+                "  -> Properties: facing: east"
         ));
         assertTooltip(ValueTooltipUtils.getFluidPredicateTooltip(UTILS, FluidPredicate.Builder.fluid().of(HolderSet.direct(Fluids.LAVA.builtInRegistryHolder())).build()).build(Lang.Branch.FLUID_PREDICATE), List.of(
                 "Fluid Predicate:",
@@ -500,21 +490,14 @@ public class GenericTooltipTest {
                 .offhand(ItemPredicate.Builder.item().withCount(MinMaxBounds.Ints.atLeast(32)))
                 .build()
         ).build(Lang.Branch.ENTITY_EQUIPMENT), List.of(
-            "Entity Equipment:",
-            "  -> Head:",
-            "    -> Count: 10 to 15",
-            "  -> Chest:",
-            "    -> Count: ≤ 5",
-            "  -> Legs:",
-            "    -> Count: ≥ 5",
-            "  -> Feet:",
-            "    -> Count: 1 to 2",
-            "  -> Body:",
-            "    -> Count: 1 to 3",
-            "  -> Main Hand:",
-            "    -> Count: 0 to 64",
-            "  -> Offhand:",
-            "    -> Count: ≥ 32"
+                "Entity Equipment:",
+                "  -> Head: Count: 10 to 15",
+                "  -> Chest: Count: ≤ 5",
+                "  -> Legs: Count: ≥ 5",
+                "  -> Feet: Count: 1 to 2",
+                "  -> Body: Count: 1 to 3",
+                "  -> Main Hand: Count: 0 to 64",
+                "  -> Offhand: Count: ≥ 32"
         ));
     }
 
@@ -1242,8 +1225,7 @@ public class GenericTooltipTest {
         assertTooltip(ValueTooltipUtils.getSlotPredicateTooltip(UTILS, new SlotsPredicate(map)).build(Lang.Branch.SLOTS), List.of(
                 "Slots:",
                 "  -> test: [1, 2, 3]",
-                "    -> Predicate:",
-                "      -> Item: minecraft:andesite",
+                "    -> Predicate: Item: minecraft:andesite",
                 "  -> help: [2, 1, 0]",
                 "    -> Predicate:",
                 "      -> Items:",

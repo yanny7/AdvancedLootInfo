@@ -15,12 +15,10 @@ owner minecraft:bat
     |     -> Target: Attacker
     |     -> Predicate:
     |       -> Entity Equipment:
-    |         -> Main Hand:
-    |           -> Item: Iron Sword
+    |         -> Main Hand: Item: Iron Sword
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: False
+    |     -> Entity Flags: Is On Fire: False
     | Random Chance:
     |   -> Chance: 0.5

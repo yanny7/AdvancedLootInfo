@@ -1,13 +1,13 @@
 ---
 name: alicompat-port
-description: Carry ALICompat work from one Minecraft version branch to the next — merge the branch below, keep the target-mod block as ours, get ACI/ALI/AWI compiling, and afterwards activate the shims that arrived dormant by repinning their jars, re-deriving their class lists and regenerating their gametest goldens. Use when the user asks to merge a branch upward, port shims to a newer Minecraft version, asks why a shim present on a lower branch does nothing here, or asks which shims on this branch are still dormant.
+description: Merge one Minecraft version branch into the next — merge the branch below, keep the target-mod block as ours, get ACI/ALI/AWI compiling and the goldens regenerated, ending at a commit the user makes. Use when the user asks to merge a branch upward or carry changes to a newer Minecraft version branch. Activating the ALICompat shims that arrive dormant is the separate `alicompat-activate` skill.
 ---
 
 # Porting ALICompat between version branches
 
-Read `CLAUDE.md`'s **"Porting between branches"** first — it is the contract this skill executes.
-The short of it: a merge moves code, not decisions, and it ends at a commit. Activating shims is a
-separate pass that starts afterwards.
+This skill is the contract for moving changes between version branches: one step up at a time, a merge
+moves code, not decisions, and it ends at a commit the user makes. Activating the shims that arrive dormant
+is phase 2, the `alicompat-activate` skill, a separate pass that starts only after that commit.
 
 Never do both in one step. A build failure then has two possible causes — the merge, or a target
 mod's API change between versions — and no commit to fall back to.
@@ -165,16 +165,7 @@ merged by hand: take `ours`, run the owning `common` module's whole `test` task 
 class skips the suite's bootstrap and fails), and check the resulting diff contains only what the merged change
 explains.
 
-GameTest golden files (`ali/<loader>/src/gametest/golden/`, `awi/…`, `alicompat/<loader>/src/gametest/golden/`)
-describe one Minecraft version's output, so the lower branch's copy is never right here. A conflict takes `ours`. A
-`golden/<slug>/` arriving for a slug that is dormant here stays as it came, unread, like its source set — phase 2
-replaces it. After the build, with the resolved merge staged, run ALI's and ALICompat's gametests once with
-regeneration on (`-Pali_golden_regenerate=true`; `-Palicompat_gametest=all -Palicompat_golden_regenerate=true` covers
-the ALICompat base and every active slug, base first) and read the result as `git diff` against the index. The index
-holds the goldens as they were before the run, so a compare run first shows nothing the diff does not, at the cost of
-another full run. Keep every change the merged change explains; restore anything else from the index
-(`git restore -- <path>`) and report it. A run that dies during startup writes nothing and so leaves no diff: check
-which runs failed, not only what changed.
+GameTest golden files (`ali/<loader>/src/gametest/golden/`, `awi/…`, `alicompat/<loader>/src/gametest/golden/`) describe one Minecraft version's output, so the lower branch's copy is never right here. A conflict takes `ours`. A `golden/<slug>/` arriving for a slug that is dormant here stays as it came, unread, like its source set — phase 2 replaces it. After the build, with the resolved merge staged, run the gametests of every mod whose goldens the merge touched once with regeneration on (`-Pali_golden_regenerate=true`, `-Pawi_golden_regenerate=true`; `-Palicompat_gametest=all -Palicompat_golden_regenerate=true` covers the ALICompat base and every active slug, base first) and read the result as `git diff HEAD` over the base and the active slugs' golden directories, never against the index: golden files that merged without a conflict already hold the lower branch's edits in the index, so a diff against it shows only part of what moved since this branch's last committed output. A compare run first shows nothing the diff does not, at the cost of another full run. Keep every change the merged change explains; leave anything else out of the merge commit and report it — a slug whose pages change on every run (per-instance random item data, no `unstable.txt` mask) is such churn, not a merge result. A run that dies during startup writes nothing and so leaves no diff: check which runs failed, not only what changed.
 
 A merged change that alters rendered output (a number format, a tooltip shape) also breaks tests that exist only on
 this branch, because their expectations still hold the old output. Run the `common` modules' `test` tasks and take the
@@ -278,112 +269,18 @@ that the fix's precondition no longer holds on this branch at all. That work is 
 not a merge-conflict resolution, and does not belong inside this skill's own pass.
 
 **Stop here.** Report what merged, what was restored, how many slugs are dormant, and which changelog
-entries look unported (see above). The user commits. Phase 2 does not begin until that commit exists.
-
-## Phase 2 — activating the dormant shims
-
-Run this only on a committed merge.
-
-### Repin first
-
-The pinned file ids and artifact versions came up from a lower branch and name files for the wrong Minecraft version, so
-every later step would be reading the wrong jar:
-
-```bash
-python3 scripts/check_versions.py --loader <loader>
-python3 scripts/check_versions.py --update
-```
-
-`--update` regenerates the block for the shims this branch already has active, and skips every
-dormant one. It does not check that anything still compiles — build after it. **Never `--init` here**:
-that switches every dormant shim on at once, which is the opposite of what phase 2 is for.
-
-The same run then diffs every active shim against its newly pinned jar and writes
-`build/compat_scan.txt`. That report is the re-derivation this phase would otherwise do by hand: `-`
-and `!` rows are the classes this Minecraft version moved, renamed or re-parented out from under the
-shim, `+` rows are what it gained. Work that list before building — the `-` rows are exactly the
-compile errors the build is about to print, with the reason attached.
-
-### What is dormant
-
-```bash
-python3 scripts/check_versions.py --loader <loader>
-```
-
-Its "Dormant, present in the tree but not in `compat_mods`" section is the list, and each row says
-which loaders that target mod has a file on for this Minecraft version — the rows marked *port it*
-are phase 2's worklist, the rest cannot be written here at all. The script leaves those entries
-strictly alone — it neither pins nor scaffolds them — so a `--update` run after the merge cannot
-switch on a shim nobody has ported.
-
-"0 portable" can be real: mods skip Minecraft versions. Before reporting that, check it on CurseForge in one pass
-over every project in `scripts/supported_mods.json` (`/v1/mods/<id>` → `latestFilesIndexes[]` whose `gameVersion` is
-this one). Print each project's hits together with its `modLoader` and `releaseType`, and print an active mod
-whether it has hits or not, as the control.
-The scripts take only release and beta files, so a version listed there may still be "no file": check
-`releaseType` (`/v1/mods/<id>/files?gameVersion=<mc>`, 3 is alpha). A mod that ships only alphas on CurseForge
-often publishes releases on its own maven. Find that maven and report it, since adding a `maven` source to
-`scripts/supported_mods.json` is the user's decision.
-
-### Take them in groups, not in bulk
-
-Group by the hooks a shim registers, so one pass needs one part of `alicompat-shim`'s knowledge
-rather than all of it. Derive the grouping from the code — it stays current as shims are added:
-
-```bash
-for f in $(find alicompat -path '*src/compat*' -name '*Compat.java' -not -path '*/build/*' | sort -u); do
-  slug=$(echo $f | sed 's|.*/compat/\([a-z0-9]*\)/.*|\1|')
-  echo "$slug: $(grep -oE 'register[A-Za-z]+' $f | sed 's/register//' | sort -u | tr '\n' ' ')"
-done
-```
-
-Sensible batches, cheapest first:
-
-1. **One accessor, tooltip only** — a single `FunctionTooltip`, `ConditionTooltip`, `EntryTooltip`,
-   `IngredientTooltip` or `ValueTooltip`. Start here: it rebuilds the wiring and shows what this
-   Minecraft version changed, on the shims where a mistake costs least.
-2. **Global loot modifiers** — `GlobalLootModifier`, often with a `PageResolver` or a `LootContextPreparer`.
-3. **Trade listings and traders** — `ItemListing`, `SelfItemListing`, `Trades`.
-4. **Mixed** — an accessor plus a GLM in one mod.
-5. **The large ones** — five or more hook kinds. Each alone.
-
-Two orderings hold regardless of version: a library shim goes before a mod that builds on it (its
-classes may be needed on the compile classpath), and a simple trader before a complex one.
-
-### Per shim
-
-This is a full port, not a merge. It runs `alicompat-shim` from its Step 0:
-
-- fetch the jar for **this** Minecraft version and loader, and diff the classes the shim uses against
-  what the jar contains — classes move, get renamed and disappear between versions
-- adjust the shim; only its shape ports, never its contents
-- bring it up to the current ALI/ALICompat API too: phase 1 left it untouched, so every API change merged
-  while it was dormant (key scheme, helper signatures, removed interfaces) lands here as a compile error
-- add the slug to `compat_mods`, then `python3 scripts/check_versions.py --update` to pin its `_dep` lines
-  and rewrite the block (the slug's order in the list is the script's business, not yours)
-- run its gametest with `-Palicompat_golden_regenerate=true` on every loader it is now pinned for (`alicompat-shim`
-  Step 6b): the `golden/<slug>/` merged with it is the lower version's output, and a fixture under
-  `alicompat/common/src/gametest/` is re-checked against this version's datapack or script format
-- if the mod has no file for this version or loader, write no shim, delete no source set, and say why
-- if the mod has a file but nothing left to register — its loot and trade classes are gone, or ALI already renders
-  what replaced them — reduce the source set to the `--scaffold` skeleton (an `IModCompat` returning only the mod id,
-  no `Lang`, no accessors) and enable it anyway. Never leave it dormant and never delete it: an enabled shim keeps
-  being repinned and scanned, so a later mod version that adds a class reaching an ALI hook shows up as `+` on the
-  next run. Anything it deliberately leaves unregistered goes into `scan_ignore.json` with the reason
+entries look unported (see above). The user commits. Phase 2 (`alicompat-activate`) does not begin until
+that commit exists.
 
 ## Done when
 
 - the merge is a commit of the user's making, with ACI/ALI/AWI/ALICompat building
-- activated slugs are in `compat_mods` with file ids or artifact versions resolved for **this** version
-- `META-INF/services/com.yanny.alicompat.IModCompat` in the built jars lists the new shims
-- every activated slug has a golden regenerated on this version, and `-Palicompat_gametest=all` passes
 - no source set was deleted to express dormancy
 
 ## Tell the user
 
 Which step of the chain this was and whether another follows; what was restored and what was
-deliberately left out; how many slugs are still dormant; which port is least certain; and what the
-gametests showed. After a phase 1 report, also name every lower-branch changelog entry that the merge's
-diff never touched and recommend running `alicompat-backport` for it (see "Changelog entries the merge
+deliberately left out; how many slugs are still dormant; and what the gametests showed. Also name every
+lower-branch changelog entry that the merge's diff never touched and recommend running `alicompat-backport` for it (see "Changelog entries the merge
 never touched" above) — do not let those sit unmentioned just because nothing failed to compile. Nothing
 here is played in a client.

@@ -19,6 +19,7 @@ public final class CoreLang {
         REMOVED("removed", "REMOVED"),
         TRUE("true", "True"),
         FALSE("false", "False"),
+        MERGED("merged", "%s %s"),
         ;
 
         private final Translation translation;
@@ -73,6 +74,10 @@ public final class CoreLang {
         VAR_ROW("var_row", "%s: %s"),
         WEIGHTED_ENTRY("weighted_entry", "%s (%s)"),
         OTHERWISE("otherwise", "otherwise %s"),
+        FORMULA("formula", "[%s]"),
+        ROLLS("rolls", "(%sx)"),
+        ROLLS_RANGE("rolls_range", "(%s-%sx)"),
+        AVERAGE("average", "~%s"),
         FN_MOD("fn.mod", "mod"),
         FN_FLOOR_MOD("fn.floor_mod", "floorMod"),
         FN_FLOOR_DIV("fn.floor_div", "floorDiv"),

@@ -7,9 +7,7 @@ ali:loot_table
       | Count:
       |   -> 2
       |     -> Match Block:
-      |       -> Block: Shelf Mushroom
-      |       -> Properties:
-      |         -> age: 1
+      |       -> Properties: age: 1
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -17,9 +15,7 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Shelf Mushroom
-      |       -> Properties:
-      |         -> age: 1
+      |       -> Properties: age: 1
       | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%

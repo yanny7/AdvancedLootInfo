@@ -9,64 +9,44 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 0
+        |   -> Properties: age: 0
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:pitcher_pod x1
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 1
+        |   -> Properties: age: 1
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:pitcher_pod x1
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 2
+        |   -> Properties: age: 2
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:pitcher_pod x1
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Explosion Decay
       ali:item minecraft:pitcher_plant x1
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> age: 4
+        |   -> Properties: age: 4
         | Match Block:
-        |   -> Block: Pitcher Crop
-        |   -> Properties:
-        |     -> half: lower
+        |   -> Properties: half: lower
         | ----- Modifiers -----
         | Explosion Decay

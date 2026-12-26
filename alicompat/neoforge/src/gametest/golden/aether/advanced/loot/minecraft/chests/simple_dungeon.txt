@@ -16,7 +16,7 @@ ali:loot_table
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
         |   -> otherwise 8.72%
-        | Count: 1
+        | Count: 1 (1-3x)
         | Average:
         |   -> 0.23
         |     -> Loot Table Id:
@@ -35,38 +35,31 @@ ali:loot_table
     ali:item minecraft:saddle x1
       | Chance: 27.93%
       | Chance per roll: 15.5%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (1-3x) ~0.31
     ali:item minecraft:name_tag x1
       | Chance: 27.93%
       | Chance per roll: 15.5%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (1-3x) ~0.31
     ali:item minecraft:golden_apple x1
       | Chance: 21.51%
       | Chance per roll: 11.63%
-      | Count: 1
-      | Average: 0.23
+      | Count: 1 (1-3x) ~0.23
     ali:item minecraft:music_disc_13 x1
       | Chance: 21.51%
       | Chance per roll: 11.63%
-      | Count: 1
-      | Average: 0.23
+      | Count: 1 (1-3x) ~0.23
     ali:item minecraft:music_disc_cat x1
       | Chance: 21.51%
       | Chance per roll: 11.63%
-      | Count: 1
-      | Average: 0.23
+      | Count: 1 (1-3x) ~0.23
     ali:item minecraft:golden_horse_armor x1
       | Chance: 14.72%
       | Chance per roll: 7.75%
-      | Count: 1
-      | Average: 0.16
+      | Count: 1 (1-3x) ~0.16
     ali:item minecraft:enchanted_book x1
       | Chance: 14.72%
       | Chance per roll: 7.75%
-      | Count: 1
-      | Average: 0.16
+      | Count: 1 (1-3x) ~0.16
       | ----- Modifiers -----
       | Enchant Randomly:
       |   -> Enchantments:
@@ -75,31 +68,26 @@ ali:loot_table
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 7.55%
       | Chance per roll: 3.88%
-      | Count: 1
-      | Average: 0.078
+      | Count: 1 (1-3x) ~0.078
     ali:item minecraft:enchanted_golden_apple x1
       | Chance: 3.07%
       | Chance per roll: 1.55%
-      | Count: 1
-      | Average: 0.031
+      | Count: 1 (1-3x) ~0.031
     ali:item minecraft:music_disc_otherside x1
       | Chance: 3.07%
       | Chance per roll: 1.55%
-      | Count: 1
-      | Average: 0.031
+      | Count: 1 (1-3x) ~0.031
   ali:loot_pool
     | Selects random entry
     | Rolls: 1 to 4
     ali:item minecraft:bread x1
       | Chance: 34.1%
       | Chance per roll: 16%
-      | Count: 1
-      | Average: 0.4
+      | Count: 1 (1-4x) ~0.4
     ali:item minecraft:wheat x1-4
       | Chance: 34.1%
       | Chance per roll: 16%
-      | Count: max(0; U[1; 4])
-      | Average: 1
+      | Count: 1 to 4 (1-4x) ~1  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -107,8 +95,7 @@ ali:loot_table
     ali:item minecraft:redstone x1-4
       | Chance: 26.61%
       | Chance per roll: 12%
-      | Count: max(0; U[1; 4])
-      | Average: 0.75
+      | Count: 1 to 4 (1-4x) ~0.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -116,8 +103,7 @@ ali:loot_table
     ali:item minecraft:coal x1-4
       | Chance: 26.61%
       | Chance per roll: 12%
-      | Count: max(0; U[1; 4])
-      | Average: 0.75
+      | Count: 1 to 4 (1-4x) ~0.75  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -125,8 +111,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[1; 4])
-      | Average: 0.5
+      | Count: 1 to 4 (1-4x) ~0.5  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -134,13 +119,11 @@ ali:loot_table
     ali:item minecraft:bucket x1
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (1-4x) ~0.2
     ali:item minecraft:melon_seeds x2-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[2; 4])
-      | Average: 0.6
+      | Count: 2 to 4 (1-4x) ~0.6  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -148,8 +131,7 @@ ali:loot_table
     ali:item minecraft:pumpkin_seeds x2-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[2; 4])
-      | Average: 0.6
+      | Count: 2 to 4 (1-4x) ~0.6  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -157,8 +139,7 @@ ali:loot_table
     ali:item minecraft:beetroot_seeds x2-4
       | Chance: 18.46%
       | Chance per roll: 8%
-      | Count: max(0; U[2; 4])
-      | Average: 0.6
+      | Count: 2 to 4 (1-4x) ~0.6  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -166,8 +147,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-4
       | Chance: 9.61%
       | Chance per roll: 4%
-      | Count: max(0; U[1; 4])
-      | Average: 0.25
+      | Count: 1 to 4 (1-4x) ~0.25  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -178,8 +158,7 @@ ali:loot_table
     ali:item minecraft:bone x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.38
+      | Count: 1 to 8 (3x) ~3.38  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -187,8 +166,7 @@ ali:loot_table
     ali:item minecraft:gunpowder x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.38
+      | Count: 1 to 8 (3x) ~3.38  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -196,8 +174,7 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.38
+      | Count: 1 to 8 (3x) ~3.38  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -205,8 +182,7 @@ ali:loot_table
     ali:item minecraft:string x1-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 3.38
+      | Count: 1 to 8 (3x) ~3.38  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8

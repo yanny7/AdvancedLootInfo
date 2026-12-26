@@ -7,24 +7,16 @@ ali:loot_table
       | Count:
       |   -> 4
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 4
+      |       -> Properties: flower_amount: 4
       |   -> otherwise 3
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 3
+      |       -> Properties: flower_amount: 3
       |   -> otherwise 2
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 2
+      |       -> Properties: flower_amount: 2
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 1
+      |       -> Properties: flower_amount: 1
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -32,31 +24,23 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 1
+      |       -> Properties: flower_amount: 1
       | Set Count:
       |   -> Count: 2
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 2
+      |       -> Properties: flower_amount: 2
       | Set Count:
       |   -> Count: 3
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 3
+      |       -> Properties: flower_amount: 3
       | Set Count:
       |   -> Count: 4
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Pink Petals
-      |       -> Properties:
-      |         -> flower_amount: 4
+      |       -> Properties: flower_amount: 4
       | Explosion Decay

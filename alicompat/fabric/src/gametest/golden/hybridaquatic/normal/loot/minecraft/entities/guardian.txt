@@ -5,29 +5,21 @@ owner minecraft:guardian
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:prismarine_shard x0-5
-      | Count: 0 to 2
-      |   -> Looting I: 0 to 3  ~1 to 2 (33%)
-      |   -> Looting II: 0 to 4  ~2 (33%)
-      |   -> Looting III: 0 to 5  ~2 to 3 (28%)
+      | Count: 0 to 2 ~1
+      |   -> Looting I: 0 to 3 ~1.5
+      |   -> Looting II: 0 to 4 ~2
+      |   -> Looting III: 0 to 5 ~2.5
       |   [chart 0..2 0-2 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false, false] heights=0.2500,0.7500,1.0000,0.7500,0.2500,0.0000 | 0..5 0-5 base=false modes=[false, false, true, true, false, false] heights=0.1667,0.5000,0.8333,0.8333,0.5000,0.1667]
-      | Average: 1
-      |   -> Looting I: 1.5
-      |   -> Looting II: 2
-      |   -> Looting III: 2.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:cod x1-4
       | Chance: 40%
-      | Count: 1
-      |   -> Looting I: 1 to 2
-      |   -> Looting II: 1 to 3  ~2 (50%)
-      |   -> Looting III: 1 to 4  ~2 to 3 (33%)
+      | Count: 1 ~0.4
+      |   -> Looting I: 1 to 2 ~0.6
+      |   -> Looting II: 1 to 3 ~0.8
+      |   -> Looting III: 1 to 4 ~1
       |   [chart 0..1 1-2 base=false modes=[false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000 | 0..2 1-3 base=false modes=[false, true, false, false] heights=0.5000,1.0000,0.5000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false] heights=0.3333,0.6667,0.6667,0.3333]
-      | Average: 0.4
-      |   -> Looting I: 0.6
-      |   -> Looting II: 0.8
-      |   -> Looting III: 1
       | ----- Modifiers -----
       | Furnace Smelt
       |   -> Predicates:
@@ -35,8 +27,7 @@ owner minecraft:guardian
       |       -> Entity Properties:
       |         -> Target: This Entity
       |         -> Predicate:
-      |           -> Entity Flags:
-      |             -> Is On Fire: True
+      |           -> Entity Flags: Is On Fire: True
       |       -> Entity Properties:
       |         -> Target: Direct Attacker
       |         -> Predicate:
@@ -48,15 +39,11 @@ owner minecraft:guardian
       |                     -> Tag: minecraft:smelts_loot
     ali:item minecraft:prismarine_crystals x1-4
       | Chance: 40%
-      | Count: 1
-      |   -> Looting I: 1 to 2
-      |   -> Looting II: 1 to 3  ~2 (50%)
-      |   -> Looting III: 1 to 4  ~2 to 3 (33%)
+      | Count: 1 ~0.4
+      |   -> Looting I: 1 to 2 ~0.6
+      |   -> Looting II: 1 to 3 ~0.8
+      |   -> Looting III: 1 to 4 ~1
       |   [chart 0..1 1-2 base=false modes=[false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000 | 0..2 1-3 base=false modes=[false, true, false, false] heights=0.5000,1.0000,0.5000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false] heights=0.3333,0.6667,0.6667,0.3333]
-      | Average: 0.4
-      |   -> Looting I: 0.6
-      |   -> Looting II: 0.8
-      |   -> Looting III: 1
     ali:empty
       | Drops nothing
       | Chance: 20%
@@ -94,8 +81,7 @@ owner minecraft:guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -129,8 +115,7 @@ owner minecraft:guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting I: 0.55%
                   |     -> Looting II: 0.71%
                   |     -> Looting III: 0.87%
@@ -154,8 +139,7 @@ owner minecraft:guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting I: 0.015%
                   |     -> Looting II: 0.02%
                   |     -> Looting III: 0.024%
@@ -183,8 +167,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -214,8 +197,7 @@ owner minecraft:guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -249,8 +231,7 @@ owner minecraft:guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting I: 0.46%
                   |     -> Looting II: 0.59%
                   |     -> Looting III: 0.72%
@@ -274,8 +255,7 @@ owner minecraft:guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting I: 0.038%
                   |     -> Looting II: 0.049%
                   |     -> Looting III: 0.06%
@@ -303,8 +283,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -338,8 +317,7 @@ owner minecraft:guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting I: 0.37%
                   |     -> Looting II: 0.47%
                   |     -> Looting III: 0.58%
@@ -363,8 +341,7 @@ owner minecraft:guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting I: 0.053%
                   |     -> Looting II: 0.068%
                   |     -> Looting III: 0.083%
@@ -392,8 +369,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -437,8 +413,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -446,8 +421,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -474,8 +448,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -483,8 +456,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -511,8 +483,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -520,8 +491,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -548,8 +518,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -557,8 +526,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -585,8 +553,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -594,8 +561,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -622,8 +588,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -631,8 +596,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -659,8 +623,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -668,8 +631,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -696,8 +658,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -705,8 +666,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -733,8 +693,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -742,8 +701,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -770,8 +728,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -779,8 +736,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -807,8 +763,7 @@ owner minecraft:guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -816,8 +771,7 @@ owner minecraft:guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -847,8 +801,7 @@ owner minecraft:guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -878,8 +831,7 @@ owner minecraft:guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:

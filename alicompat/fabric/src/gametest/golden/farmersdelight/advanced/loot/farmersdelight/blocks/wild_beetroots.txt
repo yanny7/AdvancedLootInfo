@@ -23,16 +23,10 @@ ali:loot_table
         | Can Item Perform Ability:
         |   -> Shears Harvest
       ali:item minecraft:beetroot_seeds x1-7
-        | Count: 1
-        |   -> Fortune LVL: 1 + U[0; 2 × LVL]
-        |   -> Fortune I: 1 to 3
-        |   -> Fortune II: 1 to 5
-        |   -> Fortune III: 1 to 7
-        | Average: 1
-        |   -> Fortune LVL: 1 + 2 × LVL × 0.5
-        |   -> Fortune I: 2
-        |   -> Fortune II: 3
-        |   -> Fortune III: 4
+        | Count: 1  [1 + U[0; 2 × LVL]]
+        |   -> Fortune I: 1 to 3 ~2
+        |   -> Fortune II: 1 to 5 ~3
+        |   -> Fortune III: 1 to 7 ~4
         | ----- Modifiers -----
         | Explosion Decay
         | Apply Bonus:
