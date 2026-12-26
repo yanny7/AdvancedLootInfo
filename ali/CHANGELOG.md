@@ -21,6 +21,7 @@
 - Numbers no longer show their most likely value
 - Block state conditions on a block's own loot table no longer repeat the block
 - Added a plugin API call telling whether a block owns the loot table being read
+- Faster loot scan with many randomly enchanted items
 
 ## [3.0.0]
 
