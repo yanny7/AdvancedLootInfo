@@ -11,7 +11,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[50%; 85%)
+      |   -> Damage: 50% to 85%  [U[50%; 85%)]
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
@@ -19,8 +19,7 @@ ali:loot_table
     ali:item minecraft:torch x1-16
       | Chance: 51.8%
       | Chance per roll: 25.64%
-      | Count: max(0; U[1; 16])
-      | Average: 5.45
+      | Count: 1 to 16 (2-3x) ~5.45  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -28,8 +27,7 @@ ali:loot_table
     ali:item undergarden:smogstem_planks x4-16
       | Chance: 51.8%
       | Chance per roll: 25.64%
-      | Count: max(0; U[4; 16])
-      | Average: 6.41
+      | Count: 4 to 16 (2-3x) ~6.41  [max(0; U[4; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 16
@@ -37,8 +35,7 @@ ali:loot_table
     ali:item minecraft:coal x1-8
       | Chance: 28.87%
       | Chance per roll: 12.82%
-      | Count: max(0; U[1; 8])
-      | Average: 1.44
+      | Count: 1 to 8 (2-3x) ~1.44  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -46,8 +43,7 @@ ali:loot_table
     ali:item undergarden:raw_cloggrum x1-16
       | Chance: 28.87%
       | Chance per roll: 12.82%
-      | Count: max(0; U[1; 16])
-      | Average: 2.72
+      | Count: 1 to 16 (2-3x) ~2.72  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -55,8 +51,7 @@ ali:loot_table
     ali:item undergarden:raw_froststeel x1-16
       | Chance: 28.87%
       | Chance per roll: 12.82%
-      | Count: max(0; U[1; 16])
-      | Average: 2.72
+      | Count: 1 to 16 (2-3x) ~2.72  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -64,8 +59,7 @@ ali:loot_table
     ali:item undergarden:regalium_crystal x1-4
       | Chance: 12.3%
       | Chance per roll: 5.13%
-      | Count: max(0; U[1; 4])
-      | Average: 0.32
+      | Count: 1 to 4 (2-3x) ~0.32  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -73,8 +67,7 @@ ali:loot_table
     ali:item undergarden:utheric_cluster x1-4
       | Chance: 12.3%
       | Chance per roll: 5.13%
-      | Count: max(0; U[1; 4])
-      | Average: 0.32
+      | Count: 1 to 4 (2-3x) ~0.32  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

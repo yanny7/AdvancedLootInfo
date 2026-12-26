@@ -34,6 +34,7 @@ public class TooltipBuilder {
     private boolean isError = false;
     private boolean isEmptyForced = false;
     private boolean forceVisible = false;
+    private boolean isMergeable = false;
 
     private final List<TooltipNode> children = new ArrayList<>();
 
@@ -218,9 +219,30 @@ public class TooltipBuilder {
 
     public TooltipBuilder tabulated() {
         if (number != null) {
-            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), true);
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), true, number.rolls(), number.average());
         }
 
+        return this;
+    }
+
+    public TooltipBuilder rolls(@Nullable NumberExpr rolls) {
+        if (number != null) {
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), number.tabulated(), rolls, number.average());
+        }
+
+        return this;
+    }
+
+    public TooltipBuilder average(@Nullable NumberExpr average) {
+        if (number != null) {
+            number = new TooltipNumber(number.expr(), number.percent(), number.limit(), number.tabulated(), number.rolls(), average);
+        }
+
+        return this;
+    }
+
+    public TooltipBuilder mergeable() {
+        this.isMergeable = true;
         return this;
     }
 
@@ -347,6 +369,7 @@ public class TooltipBuilder {
         if (componentValue != null) flags |= TooltipNode.FLAG_COMPONENT;
         if (number != null) flags |= TooltipNode.FLAG_NUMBER;
         if (intervals != null) flags |= TooltipNode.FLAG_INTERVALS;
+        if (isMergeable) flags |= TooltipNode.FLAG_MERGEABLE;
 
         return flags;
     }

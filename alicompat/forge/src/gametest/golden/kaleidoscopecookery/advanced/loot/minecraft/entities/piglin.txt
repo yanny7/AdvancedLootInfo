@@ -19,16 +19,11 @@ owner minecraft:piglin
         | Selects random entry
         | Rolls: 2
         ali:item kaleidoscope_cookery:oil x1-5
-          | Count: max(0; U[1; 2])
-          |   -> Looting LVL: max(0; U[1; 2]) + round(LVL × U[0; 1))
-          |   -> Looting I: 1 to 3  ~2 (50%)
-          |   -> Looting II: 1 to 4  ~2 to 3 (38%)
-          |   -> Looting III: 1 to 5  ~3 (33%)
+          | Count: 1 to 2 (2x) ~3  [max(0; U[1; 2]) + round(LVL × U[0; 1))]
+          |   -> Looting I: 1 to 3 ~4
+          |   -> Looting II: 1 to 4 ~5
+          |   -> Looting III: 1 to 5 ~6
           |   [chart 0..1 1-2 base=true modes=[false, false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000,0.0000 | 0..2 1-3 base=false modes=[false, true, false, false, false] heights=0.5000,1.0000,0.5000,0.0000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false, false] heights=0.2500,0.7500,0.7500,0.2500,0.0000 | 0..4 1-5 base=false modes=[false, false, true, false, false] heights=0.1667,0.5000,0.6667,0.5000,0.1667]
-          | Average: 3
-          |   -> Looting I: 4
-          |   -> Looting II: 5
-          |   -> Looting III: 6
           | ----- Predicates -----
           | Killer Equipment:
           |   -> Equipment Slot: Main Hand
@@ -38,7 +33,7 @@ owner minecraft:piglin
           |   -> Count: 1 to 2
           |   -> Add: False
           | Looting Enchant:
-          |   -> Value: U[0; 1)
+          |   -> Value: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -53,8 +48,7 @@ owner minecraft:piglin
         |     -> Entity Type: Creeper
         |     -> Nbt: {powered:1b}
       ali:item minecraft:golden_sword x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -67,19 +61,17 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Sword
+        |       -> Main Hand: Item: Golden Sword
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
         |     -> Random Chance:
         |       -> Probability: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:crossbow x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -92,19 +84,17 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Crossbow
+        |       -> Main Hand: Item: Crossbow
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
         |     -> Random Chance:
         |       -> Probability: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_helmet x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -117,19 +107,17 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Golden Helmet
+        |       -> Head: Item: Golden Helmet
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_chestplate x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -142,19 +130,17 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Golden Chestplate
+        |       -> Chest: Item: Golden Chestplate
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_leggings x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -167,19 +153,17 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Golden Leggings
+        |       -> Legs: Item: Golden Leggings
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_boots x1 {Damage:0}
-        | Chance: 8.5%
-        |   -> Looting LVL: 8.5% + LVL × 1%
+        | Chance: 8.5%  [8.5% + LVL × 1%]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
@@ -192,13 +176,12 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Golden Boots
+        |       -> Feet: Item: Golden Boots
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Predicates:
         |     -> Random Chance:
         |       -> Probability: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False

@@ -18,9 +18,7 @@ ali:loot_table
               | Match Tool:
               |   -> Item: Fiery Pickaxe
               | Block State Property:
-              |   -> Block: Gold Oreberry Bush
-              |   -> Properties:
-              |     -> age: 3
+              |   -> Properties: age: 3
             ali:item twilightforest:gold_berry x1
               | Chance:
               |   -> 0%
@@ -30,9 +28,7 @@ ali:loot_table
               | Count: 1
               | ----- Predicates -----
               | Block State Property:
-              |   -> Block: Gold Oreberry Bush
-              |   -> Properties:
-              |     -> age: 3
+              |   -> Properties: age: 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

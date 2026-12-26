@@ -22,5 +22,4 @@ owner occultism:possessed_evoker
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:ominous_bottle x1-2
-      | Count: 1 to 2
-      | Average: 1.5
+      | Count: 1 to 2 ~1.5

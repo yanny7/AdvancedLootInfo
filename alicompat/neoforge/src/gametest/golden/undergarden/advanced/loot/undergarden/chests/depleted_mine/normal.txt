@@ -10,20 +10,18 @@ ali:loot_table
     ali:item undergarden:cloggrum_pickaxe x1
       | Chance: 39.79%
       | Chance per roll: 29.41%
-      | Count: 1
-      | Average: 0.44
+      | Count: 1 (1-2x) ~0.44
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[25%; 95%)
+      |   -> Damage: 25% to 95%  [U[25%; 95%)]
       |   -> Add: False
     ali:item undergarden:cloggrum_shovel x1
       | Chance: 39.79%
       | Chance per roll: 29.41%
-      | Count: 1
-      | Average: 0.44
+      | Count: 1 (1-2x) ~0.44
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[25%; 95%)
+      |   -> Damage: 25% to 95%  [U[25%; 95%)]
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
@@ -31,8 +29,7 @@ ali:loot_table
     ali:item minecraft:torch x1-8
       | Chance: 42.19%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 8])
-      | Average: 2.25
+      | Count: 1 to 8 (1-3x) ~2.25  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -40,8 +37,7 @@ ali:loot_table
     ali:item undergarden:dweller_steak x4-8
       | Chance: 29.78%
       | Chance per roll: 16.67%
-      | Count: max(0; U[4; 8])
-      | Average: 2
+      | Count: 4 to 8 (1-3x) ~2  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -49,8 +45,7 @@ ali:loot_table
     ali:item minecraft:stick x1-8
       | Chance: 29.78%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 8])
-      | Average: 1.5
+      | Count: 1 to 8 (1-3x) ~1.5  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -58,8 +53,7 @@ ali:loot_table
     ali:item undergarden:smogstem_planks x4-8
       | Chance: 29.78%
       | Chance per roll: 16.67%
-      | Count: max(0; U[4; 8])
-      | Average: 2
+      | Count: 4 to 8 (1-3x) ~2  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -67,8 +61,7 @@ ali:loot_table
     ali:item minecraft:coal x1-16
       | Chance: 15.76%
       | Chance per roll: 8.33%
-      | Count: max(0; U[1; 16])
-      | Average: 1.42
+      | Count: 1 to 16 (1-3x) ~1.42  [max(0; U[1; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 16
@@ -76,8 +69,7 @@ ali:loot_table
     ali:item undergarden:raw_cloggrum x1-8
       | Chance: 15.76%
       | Chance per roll: 8.33%
-      | Count: max(0; U[1; 8])
-      | Average: 0.75
+      | Count: 1 to 8 (1-3x) ~0.75  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -85,8 +77,7 @@ ali:loot_table
     ali:item undergarden:raw_froststeel x1-8
       | Chance: 15.76%
       | Chance per roll: 8.33%
-      | Count: max(0; U[1; 8])
-      | Average: 0.75
+      | Count: 1 to 8 (1-3x) ~0.75  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8

@@ -5,25 +5,19 @@ ali:loot_table
     | Rolls: 2 to 5
     ali:item aether:phoenix_helmet x1 {Damage:0}
       | Chance: 49.2%
-      | Count: 1
-      | Average: 0.64
+      | Count: 1 (2-5x) ~0.64
     ali:item aether:phoenix_chestplate x1 {Damage:0}
       | Chance: 49.2%
-      | Count: 1
-      | Average: 0.64
+      | Count: 1 (2-5x) ~0.64
     ali:item aether:phoenix_leggings x1 {Damage:0}
       | Chance: 49.2%
-      | Count: 1
-      | Average: 0.64
+      | Count: 1 (2-5x) ~0.64
     ali:item aether:phoenix_boots x1 {Damage:0}
       | Chance: 49.2%
-      | Count: 1
-      | Average: 0.64
+      | Count: 1 (2-5x) ~0.64
     ali:item aether:phoenix_gloves x1 {Damage:0}
       | Chance: 49.2%
-      | Count: 1
-      | Average: 0.64
+      | Count: 1 (2-5x) ~0.64
     ali:item aether:life_shard x1
       | Chance: 27.96%
-      | Count: 1
-      | Average: 0.32
+      | Count: 1 (2-5x) ~0.32

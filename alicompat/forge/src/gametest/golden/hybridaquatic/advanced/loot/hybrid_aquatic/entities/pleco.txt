@@ -16,8 +16,7 @@ owner hybrid_aquatic:pleco
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:pleco x1-4
-      | Count: 1
-      |   -> Looting LVL: 1 + round(LVL)
+      | Count: 1  [1 + round(LVL)]
       |   -> Looting I: 2
       |   -> Looting II: 3
       |   -> Looting III: 4

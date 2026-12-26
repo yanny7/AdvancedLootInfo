@@ -32,8 +32,7 @@ ali:loot_table
               |   -> Tag: minecraft:axes
             ali:item minecraft:iron_ingot x3-9
               | Chance: 11.11%
-              | Count: max(0; U[3; 9])
-              | Average: 0.67
+              | Count: 3 to 9 ~0.67  [max(0; U[3; 9])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -43,8 +42,7 @@ ali:loot_table
               |   -> Add: False
             ali:item minecraft:gold_ingot x3-9
               | Chance: 11.11%
-              | Count: max(0; U[3; 9])
-              | Average: 0.67
+              | Count: 3 to 9 ~0.67  [max(0; U[3; 9])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -54,8 +52,7 @@ ali:loot_table
               |   -> Add: False
             ali:item minecraft:diamond x1-3
               | Chance: 11.11%
-              | Count: max(0; U[1; 3])
-              | Average: 0.22
+              | Count: 1 to 3 ~0.22  [max(0; U[1; 3])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -65,8 +62,7 @@ ali:loot_table
               |   -> Add: False
             ali:item minecraft:emerald x1-3
               | Chance: 11.11%
-              | Count: max(0; U[1; 3])
-              | Average: 0.22
+              | Count: 1 to 3 ~0.22  [max(0; U[1; 3])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -82,8 +78,7 @@ ali:loot_table
               |   -> Tag: minecraft:axes
             ali:item minecraft:coast_armor_trim_smithing_template x1-4
               | Chance: 11.11%
-              | Count: max(0; U[1; 4])
-              | Average: 0.28
+              | Count: 1 to 4 ~0.28  [max(0; U[1; 4])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -96,8 +91,7 @@ ali:loot_table
             | Rolls: 1
             ali:item hybrid_aquatic:driftwood_log x16-32
               | Chance: 50%
-              | Count: max(0; U[16; 32])
-              | Average: 12
+              | Count: 16 to 32 ~12  [max(0; U[16; 32])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -171,8 +165,7 @@ ali:loot_table
             | Rolls: 1
             ali:item minecraft:birch_log x8-32
               | Chance: 33.33%
-              | Count: max(0; U[8; 32])
-              | Average: 6.67
+              | Count: 8 to 32 ~6.67  [max(0; U[8; 32])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -182,8 +175,7 @@ ali:loot_table
               |   -> Add: False
             ali:item minecraft:birch_sapling x1-4
               | Chance: 33.33%
-              | Count: max(0; U[1; 4])
-              | Average: 0.83
+              | Count: 1 to 4 ~0.83  [max(0; U[1; 4])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -193,8 +185,7 @@ ali:loot_table
               |   -> Add: False
             ali:item minecraft:pumpkin x1-3
               | Chance: 33.33%
-              | Count: max(0; U[1; 3])
-              | Average: 0.67
+              | Count: 1 to 3 ~0.67  [max(0; U[1; 3])]
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes

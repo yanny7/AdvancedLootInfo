@@ -10,5 +10,4 @@ owner aether:slider
     | Selects random entry
     | Rolls: 1
     ali:item aether:carved_stone x7-9
-      | Count: 7 to 9
-      | Average: 8
+      | Count: 7 to 9 ~8

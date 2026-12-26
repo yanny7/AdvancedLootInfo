@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 5
     ali:item minecraft:brown_mushroom x1
-      | Count: 1
-      | Average: 5
+      | Count: 1 (5x) ~5
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

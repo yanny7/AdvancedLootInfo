@@ -10,8 +10,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 32.43%
       |     -> Luck 1: 30.77%
       |     -> Luck 2: 30%
@@ -33,8 +32,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 15.68%
       |     -> Luck 1: 15.9%
       |     -> Luck 2: 16%
@@ -58,8 +56,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 15.68%
             |     -> Luck 1: 15.9%
             |     -> Luck 2: 16%
@@ -77,8 +74,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.44%
             |     -> Luck 1: 0.44%
             |     -> Luck 2: 0.44%
@@ -98,8 +94,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 13.51%
       |     -> Luck 1: 12.82%
       |     -> Luck 2: 12.5%
@@ -121,8 +116,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 12.97%
       |     -> Luck 1: 13.33%
       |     -> Luck 2: 13.5%
@@ -146,8 +140,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 12.97%
             |     -> Luck 1: 13.33%
             |     -> Luck 2: 13.5%
@@ -165,8 +158,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 1.11%
             |     -> Luck 2: 1.13%
@@ -188,8 +180,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 10.27%
       |     -> Luck 1: 10.77%
       |     -> Luck 2: 11%
@@ -213,8 +204,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 10.27%
             |     -> Luck 1: 10.77%
             |     -> Luck 2: 11%
@@ -232,8 +222,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.47%
             |     -> Luck 1: 1.54%
             |     -> Luck 2: 1.57%
@@ -273,8 +262,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:hybrid_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -288,8 +276,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:oak_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -303,8 +290,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:spruce_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -318,8 +304,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:birch_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -333,8 +318,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:dark_oak_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -348,8 +332,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:acacia_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -363,8 +346,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:jungle_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -378,8 +360,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:bamboo_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -393,8 +374,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:mangrove_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -408,8 +388,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item hybrid_aquatic:cherry_crate x1
             | Chance: 0.72%
             |   -> Bad Luck: 0.64%
@@ -423,8 +402,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
     ali:item minecraft:pufferfish x1
       | Chance:
       |   -> 6.84%
@@ -432,8 +410,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 7.03%
       |     -> Luck 1: 6.67%
       |     -> Luck 2: 6.5%
@@ -453,8 +430,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 1.08%
       |     -> Luck 1: 1.03%
       |     -> Luck 2: 1%

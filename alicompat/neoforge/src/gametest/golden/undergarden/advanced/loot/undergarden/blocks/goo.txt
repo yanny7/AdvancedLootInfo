@@ -6,8 +6,7 @@ ali:loot_table
     ali:alternatives
       | Selects only first successful entry
       ali:item undergarden:goo_ball x1-4
-        | Count: max(0; U[1; 4])
-        | Average: 2.5
+        | Count: 1 to 4 ~2.5  [max(0; U[1; 4])]
         | ----- Predicates -----
         | Entity Properties:
         |   -> Target: This Entity

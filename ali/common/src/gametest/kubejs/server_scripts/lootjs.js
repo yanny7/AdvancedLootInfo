@@ -152,3 +152,9 @@ LootJS.modifiers((event) => {
 LootJS.modifiers((event) => {
     event.addTableModifier("ali_gametest:lootjs/actions").triggerExplosion(1, "keep", false).addLoot("minecraft:gunpowder");
 });
+
+LootJS.modifiers((event) => {
+    event.addBlockModifier("minecraft:beetroots")
+        .matchCustomCondition({condition: "minecraft:block_state_property", block: "minecraft:beetroots", properties: {age: "3"}})
+        .removeLoot("minecraft:beetroot");
+});

@@ -10,9 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Survives Explosion
         | Block State Property:
-        |   -> Block: Chili Ristra
-        |   -> Properties:
-        |     -> sheared: true
+        |   -> Properties: sheared: true
       ali:item kaleidoscope_cookery:red_chili x6
         | Count: 6
         | ----- Predicates -----

@@ -5,8 +5,7 @@ owner minecraft:snow_golem
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:snowball x0-15
-      | Count: max(0; U[0; 15])
-      | Average: 7.5
+      | Count: 0 to 15 ~7.5  [max(0; U[0; 15])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 15
@@ -21,10 +20,8 @@ owner minecraft:snow_golem
     |   -> Entity Properties:
     |     -> Target: This Entity
     |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: supplementaries:ash_blacklist
+    |       -> Entity Types: Tag: supplementaries:ash_blacklist
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
+    |     -> Entity Flags: Is On Fire: True

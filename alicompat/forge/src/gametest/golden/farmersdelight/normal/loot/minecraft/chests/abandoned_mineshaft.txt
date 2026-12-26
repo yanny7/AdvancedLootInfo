@@ -28,71 +28,55 @@ ali:loot_table
     | Rolls: 2 to 4
     ali:item minecraft:bread x1-3
       | Chance: 38.69%
-      | Count: 1 to 3
-      | Average: 0.92
+      | Count: 1 to 3 (2-4x) ~0.92
     ali:item minecraft:glow_berries x3-6
       | Chance: 38.69%
-      | Count: 3 to 6
-      | Average: 2.07
+      | Count: 3 to 6 (2-4x) ~2.07
     ali:item minecraft:iron_ingot x1-5
       | Chance: 27.31%
-      | Count: 1 to 5
-      | Average: 0.92
+      | Count: 1 to 5 (2-4x) ~0.92
     ali:item minecraft:coal x3-8
       | Chance: 27.31%
-      | Count: 3 to 8
-      | Average: 1.68
+      | Count: 3 to 8 (2-4x) ~1.68
     ali:item minecraft:melon_seeds x2-4
       | Chance: 27.31%
-      | Count: 2 to 4
-      | Average: 0.92
+      | Count: 2 to 4 (2-4x) ~0.92
     ali:item minecraft:pumpkin_seeds x2-4
       | Chance: 27.31%
-      | Count: 2 to 4
-      | Average: 0.92
+      | Count: 2 to 4 (2-4x) ~0.92
     ali:item minecraft:beetroot_seeds x2-4
       | Chance: 27.31%
-      | Count: 2 to 4
-      | Average: 0.92
+      | Count: 2 to 4 (2-4x) ~0.92
     ali:item minecraft:gold_ingot x1-3
       | Chance: 14.46%
-      | Count: 1 to 3
-      | Average: 0.31
+      | Count: 1 to 3 (2-4x) ~0.31
     ali:item minecraft:redstone x4-9
       | Chance: 14.46%
-      | Count: 4 to 9
-      | Average: 0.99
+      | Count: 4 to 9 (2-4x) ~0.99
     ali:item minecraft:lapis_lazuli x4-9
       | Chance: 14.46%
-      | Count: 4 to 9
-      | Average: 0.99
+      | Count: 4 to 9 (2-4x) ~0.99
     ali:item minecraft:diamond x1-2
       | Chance: 8.88%
-      | Count: 1 to 2
-      | Average: 0.14
+      | Count: 1 to 2 (2-4x) ~0.14
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
     ali:item minecraft:rail x4-8
       | Chance: 78.4%
-      | Count: 4 to 8
-      | Average: 7.2
+      | Count: 4 to 8 (3x) ~7.2
     ali:item minecraft:torch x1-16
       | Chance: 65.7%
-      | Count: 1 to 16
-      | Average: 7.65
+      | Count: 1 to 16 (3x) ~7.65
     ali:item minecraft:powered_rail x1-4
       | Chance: 27.1%
-      | Count: 1 to 4
-      | Average: 0.75
+      | Count: 1 to 4 (3x) ~0.75
     ali:item minecraft:detector_rail x1-4
       | Chance: 27.1%
-      | Count: 1 to 4
-      | Average: 0.75
+      | Count: 1 to 4 (3x) ~0.75
     ali:item minecraft:activator_rail x1-4
       | Chance: 27.1%
-      | Count: 1 to 4
-      | Average: 0.75
+      | Count: 1 to 4 (3x) ~0.75
   ali:reference
     | Selects all entries
     ali:loot_table
@@ -121,16 +105,13 @@ ali:loot_table
           | Chance: 67.36%
         ali:item farmersdelight:tomato_seeds x2-4
           | Chance: 40.96%
-          | Count: 2 to 4
-          | Average: 1.5
+          | Count: 2 to 4 (1-4x) ~1.5
         ali:item farmersdelight:cabbage_seeds x2-4
           | Chance: 40.96%
-          | Count: 2 to 4
-          | Average: 1.5
+          | Count: 2 to 4 (1-4x) ~1.5
         ali:item farmersdelight:rice x2-4
           | Chance: 40.96%
-          | Count: 2 to 4
-          | Average: 1.5
+          | Count: 2 to 4 (1-4x) ~1.5
       ali:loot_pool
         | Selects random entry
         | Rolls: 3
@@ -139,5 +120,4 @@ ali:loot_table
           | Chance: 96.3%
         ali:item farmersdelight:rope x2-12
           | Chance: 70.37%
-          | Count: 2 to 12
-          | Average: 7
+          | Count: 2 to 12 (3x) ~7

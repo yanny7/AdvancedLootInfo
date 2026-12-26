@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:gold_ingot x1-9
-      | Count: max(0; U[1; 9])
-      | Average: 5
+      | Count: 1 to 9 ~5  [max(0; U[1; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 9

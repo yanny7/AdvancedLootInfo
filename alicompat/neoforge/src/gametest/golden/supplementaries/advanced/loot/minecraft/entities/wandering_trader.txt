@@ -7,16 +7,14 @@ owner minecraft:wandering_trader
     ali:alternatives
       | Selects only first successful entry
       ali:item minecraft:milk_bucket x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -24,19 +22,16 @@ owner minecraft:wandering_trader
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Milk Bucket
+        |       -> Main Hand: Item: Milk Bucket
       ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:invisibility"}}
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -44,8 +39,7 @@ owner minecraft:wandering_trader
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Water Bottle
+        |       -> Main Hand: Item: Water Bottle
         | ----- Modifiers -----
         | Set Potion:
         |   -> Potion: Potion of Invisibility
@@ -59,10 +53,8 @@ owner minecraft:wandering_trader
     |   -> Entity Properties:
     |     -> Target: This Entity
     |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: Can't Turn To Ash
+    |       -> Entity Types: Tag: Can't Turn To Ash
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
+    |     -> Entity Flags: Is On Fire: True

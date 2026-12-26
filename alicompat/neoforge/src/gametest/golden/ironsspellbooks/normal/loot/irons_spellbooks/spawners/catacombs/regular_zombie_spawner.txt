@@ -20,8 +20,7 @@ ali:loot_table
       |   -> Potion: Potion of Mana
     ali:item minecraft:tipped_arrow x2-5 {"minecraft:potion_contents":{potion:"minecraft:healing"}}
       | Chance: 25%
-      | Count: 2 to 5
-      | Average: 0.88
+      | Count: 2 to 5 ~0.88
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Potion of Healing
@@ -30,23 +29,19 @@ ali:loot_table
     | Rolls: 5
     ali:item minecraft:bone x1
       | Chance: 91.17%
-      | Count: 1
-      | Average: 1.92
+      | Count: 1 (5x) ~1.92
     ali:empty
       | Drops nothing
       | Chance: 73.07%
     ali:item minecraft:gold_ingot x2-5
       | Chance: 73.07%
-      | Count: 2 to 5
-      | Average: 4.04
+      | Count: 2 to 5 (5x) ~4.04
     ali:item minecraft:diamond x1
       | Chance: 32.98%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (5x) ~0.38
     ali:item minecraft:emerald x1-3
       | Chance: 32.98%
-      | Count: 1 to 3
-      | Average: 0.77
+      | Count: 1 to 3 (5x) ~0.77
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -69,8 +64,7 @@ ali:loot_table
       | Chance: 50%
     ali:item irons_spellbooks:arcane_essence x1-16
       | Chance: 50%
-      | Count: 1 to 16
-      | Average: 4.25
+      | Count: 1 to 16 ~4.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

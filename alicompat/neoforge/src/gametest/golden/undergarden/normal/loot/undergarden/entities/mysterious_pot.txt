@@ -6,29 +6,22 @@ owner undergarden:mysterious_pot
     | Rolls: 1 to 3
     ali:item undergarden:cloggrum_nugget x1-9
       | Chance: 49.77%
-      | Count: 1 to 9
-      | Average: 3.07
+      | Count: 1 to 9 (1-3x) ~3.07
     ali:item undergarden:froststeel_nugget x1-9
       | Chance: 49.77%
-      | Count: 1 to 9
-      | Average: 3.07
+      | Count: 1 to 9 (1-3x) ~3.07
     ali:item undergarden:regalium_crystal x1-3
       | Chance: 27.66%
-      | Count: 1 to 3
-      | Average: 0.61
+      | Count: 1 to 3 (1-3x) ~0.61
     ali:item undergarden:utheric_shard x1-3
       | Chance: 27.66%
-      | Count: 1 to 3
-      | Average: 0.61
+      | Count: 1 to 3 (1-3x) ~0.61
     ali:item minecraft:diamond x1
       | Chance: 6.01%
-      | Count: 1
-      | Average: 0.061
+      | Count: 1 (1-3x) ~0.061
     ali:item undergarden:music_disc_mammoth x1
       | Chance: 4.83%
-      | Count: 1
-      | Average: 0.049
+      | Count: 1 (1-3x) ~0.049
     ali:item undergarden:music_disc_relict x1
       | Chance: 4.83%
-      | Count: 1
-      | Average: 0.049
+      | Count: 1 (1-3x) ~0.049

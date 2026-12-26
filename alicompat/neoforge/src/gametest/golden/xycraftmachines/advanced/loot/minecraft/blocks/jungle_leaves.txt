@@ -12,8 +12,7 @@ ali:loot_table
           | ----- Predicates -----
           | Match Tool:
           |   -> Components:
-          |     -> Expected Components:
-          |       -> xycraft_machines:auto_smelt
+          |     -> Expected Components: xycraft_machines:auto_smelt
           | Any Of:
           |   -> Can Item Perform Ability:
           |     -> shears_dig
@@ -28,8 +27,7 @@ ali:loot_table
           |   -> 0%
           |     -> Match Tool:
           |       -> Components:
-          |         -> Expected Components:
-          |           -> xycraft_machines:auto_smelt
+          |         -> Expected Components: xycraft_machines:auto_smelt
           |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
@@ -43,8 +41,7 @@ ali:loot_table
           |           -> Enchantment: Silk Touch
           |           -> Level: ≥ 1
       ali:item minecraft:jungle_sapling x1
-        | Chance: 2.5%
-        |   -> Fortune LVL: [2.5%; 2.78%; 3.13%; 4.17%; 10%][min(LVL; 4)]
+        | Chance: 2.5%  [[2.5%; 2.78%; 3.13%; 4.17%; 10%][min(LVL; 4)]]
         |   -> Fortune I: 2.78%
         |   -> Fortune II: 3.13%
         |   -> Fortune III: 4.17%
@@ -53,8 +50,7 @@ ali:loot_table
         | Survives Explosion
         | Table Bonus:
         |   -> Enchantment: Fortune
-        |   -> Values: 2.5%
-        |     -> Fortune LVL: [2.5%; 2.78%; 3.13%; 4.17%; 10%][min(LVL; 4)]
+        |   -> Values: 2.5%  [[2.5%; 2.78%; 3.13%; 4.17%; 10%][min(LVL; 4)]]
         |     -> Fortune I: 2.78%
         |     -> Fortune II: 3.13%
         |     -> Fortune III: 4.17%
@@ -62,17 +58,14 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:stick x1-2
-      | Chance: 2%
-      |   -> Fortune LVL: [2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]
+      | Chance: 2%  [[2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]]
       |   -> Fortune I: 2.22%
       |   -> Fortune II: 2.5%
       |   -> Fortune III: 3.33%
-      | Count: max(0; U[1; 2])
-      | Average: 0.03
-      |   -> Fortune LVL: 1.5 × [0.02; 0.022; 0.025; 0.033; 0.1][min(LVL; 4)]
-      |   -> Fortune I: 0.033
-      |   -> Fortune II: 0.038
-      |   -> Fortune III: 0.05
+      | Count: 1 to 2 ~0.03  [max(0; U[1; 2])]
+      |   -> Fortune I: 1 to 2 ~0.033
+      |   -> Fortune II: 1 to 2 ~0.038
+      |   -> Fortune III: 1 to 2 ~0.05
       | ----- Predicates -----
       | Inverted:
       |   -> Any Of:
@@ -86,8 +79,7 @@ ali:loot_table
       |             -> Level: ≥ 1
       | Table Bonus:
       |   -> Enchantment: Fortune
-      |   -> Values: 2%
-      |     -> Fortune LVL: [2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]
+      |   -> Values: 2%  [[2%; 2.22%; 2.5%; 3.33%; 10%][min(LVL; 4)]]
       |     -> Fortune I: 2.22%
       |     -> Fortune II: 2.5%
       |     -> Fortune III: 3.33%

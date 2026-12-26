@@ -22,8 +22,7 @@ owner grimoireofgaia:siren
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Flags:
-            |             -> Is On Fire: True
+            |           -> Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -45,8 +44,7 @@ owner grimoireofgaia:siren
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Flags:
-            |             -> Is On Fire: True
+            |           -> Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -68,8 +66,7 @@ owner grimoireofgaia:siren
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Flags:
-            |             -> Is On Fire: True
+            |           -> Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -91,8 +88,7 @@ owner grimoireofgaia:siren
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Flags:
-            |             -> Is On Fire: True
+            |           -> Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -107,8 +103,7 @@ owner grimoireofgaia:siren
     | Selects random entry
     | Rolls: 1
     ali:item #c:nuggets/iron x0-3
-      | Count: 0 to 3
-      | Average: 1.5
+      | Count: 0 to 3 ~1.5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

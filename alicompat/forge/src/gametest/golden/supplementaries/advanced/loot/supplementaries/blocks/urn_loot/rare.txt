@@ -5,16 +5,14 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:emerald x2-8
       | Chance: 13.89%
-      | Count: max(0; U[2; 8])
-      | Average: 0.69
+      | Count: 2 to 8 ~0.69  [max(0; U[2; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
       |   -> Add: False
     ali:item minecraft:amethyst_shard x4-16
       | Chance: 11.11%
-      | Count: max(0; U[4; 16])
-      | Average: 1.11
+      | Count: 4 to 16 ~1.11  [max(0; U[4; 16])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 16
@@ -27,7 +25,7 @@ ali:loot_table
       |   -> Levels: 15 to 35
       |   -> Treasure: True
       | Set Damage:
-      |   -> Damage: U[25%; 75%)
+      |   -> Damage: 25% to 75%  [U[25%; 75%)]
       |   -> Add: False
       | Curse Loot:
       |   -> Probability: 1.0
@@ -39,54 +37,48 @@ ali:loot_table
       |   -> Levels: 15 to 35
       |   -> Treasure: True
       | Set Damage:
-      |   -> Damage: U[25%; 75%)
+      |   -> Damage: 25% to 75%  [U[25%; 75%)]
       |   -> Add: False
       | Curse Loot:
       |   -> Probability: 1.0
     ali:item minecraft:raw_iron x3-8
       | Chance: 9.26%
-      | Count: max(0; U[3; 8])
-      | Average: 0.51
+      | Count: 3 to 8 ~0.51  [max(0; U[3; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
       |   -> Add: False
     ali:item minecraft:raw_copper x3-8
       | Chance: 9.26%
-      | Count: max(0; U[3; 8])
-      | Average: 0.51
+      | Count: 3 to 8 ~0.51  [max(0; U[3; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
       |   -> Add: False
     ali:item minecraft:raw_gold x3-8
       | Chance: 9.26%
-      | Count: max(0; U[3; 8])
-      | Average: 0.51
+      | Count: 3 to 8 ~0.51  [max(0; U[3; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
       |   -> Add: False
     ali:item minecraft:lapis_lazuli x4-12
       | Chance: 9.26%
-      | Count: max(0; U[4; 12])
-      | Average: 0.74
+      | Count: 4 to 12 ~0.74  [max(0; U[4; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 12
       |   -> Add: False
     ali:item supplementaries:bomb x2-5
       | Chance: 6.48%
-      | Count: max(0; U[2; 5])
-      | Average: 0.23
+      | Count: 2 to 5 ~0.23  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
       |   -> Add: False
     ali:item minecraft:diamond x1-4
       | Chance: 4.63%
-      | Count: max(0; U[1; 4])
-      | Average: 0.12
+      | Count: 1 to 4 ~0.12  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4

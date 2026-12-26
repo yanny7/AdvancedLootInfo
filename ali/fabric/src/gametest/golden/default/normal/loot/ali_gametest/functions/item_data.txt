@@ -95,5 +95,4 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Flags:
-      |           -> Is On Fire: True
+      |         -> Flags: Is On Fire: True

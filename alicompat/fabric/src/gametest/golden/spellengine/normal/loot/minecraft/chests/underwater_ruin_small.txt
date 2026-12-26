@@ -5,28 +5,22 @@ ali:loot_table
     | Rolls: 2 to 8
     ali:item minecraft:coal x1-4
       | Chance: 82.07%
-      | Count: 1 to 4
-      | Average: 4.17
+      | Count: 1 to 4 (2-8x) ~4.17
     ali:item minecraft:wheat x2-3
       | Chance: 82.07%
-      | Count: 2 to 3
-      | Average: 4.17
+      | Count: 2 to 3 (2-8x) ~4.17
     ali:item minecraft:rotten_flesh x1
       | Chance: 57.09%
-      | Count: 1
-      | Average: 0.83
+      | Count: 1 (2-8x) ~0.83
     ali:item minecraft:stone_axe x1
       | Chance: 28.5%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2-8x) ~0.33
     ali:item minecraft:stone_spear x1
       | Chance: 28.5%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2-8x) ~0.33
     ali:item minecraft:emerald x1
       | Chance: 15.4%
-      | Count: 1
-      | Average: 0.17
+      | Count: 1 (2-8x) ~0.17
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -91,13 +85,12 @@ ali:loot_table
       |   -> Luck 2: 50%
       |   -> Luck 3: 50%
       |   -> Luck 4: 50%
-      | Count: 1
-      | Average: 0.5
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.5
-      |   -> Luck 2: 0.5
-      |   -> Luck 3: 0.5
-      |   -> Luck 4: 0.5
+      | Count: 1 (0-1x) ~0.5
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.5
+      |   -> Luck 2: 1 ~0.5
+      |   -> Luck 3: 1 ~0.5
+      |   -> Luck 4: 1 ~0.5
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: 1 to 2

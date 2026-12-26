@@ -19,7 +19,7 @@ ali:trade
       ali:item minecraft:firework_rocket x3
         | Random Firework:
         |   -> Flight Duration: 1 to 3
-        |   -> Firework Stars: 1 to 7  ~1 (58%)
+        |   -> Firework Stars: 1 to 7
         |     -> 1 (58%)
         |     -> 2 (24.36%)
         |     -> 3 (10.23%)

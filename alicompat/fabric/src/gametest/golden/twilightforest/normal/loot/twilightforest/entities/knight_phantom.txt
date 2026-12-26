@@ -9,8 +9,7 @@ owner twilightforest:knight_phantom
     |   -> Looting III: ≥ 0
     ali:item twilightforest:knightmetal_sword x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -18,8 +17,7 @@ owner twilightforest:knight_phantom
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:knightmetal_pickaxe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -27,8 +25,7 @@ owner twilightforest:knight_phantom
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:knightmetal_axe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -42,8 +39,7 @@ owner twilightforest:knight_phantom
     |   -> Looting III: ≥ 0
     ali:item twilightforest:phantom_helmet x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -51,8 +47,7 @@ owner twilightforest:knight_phantom
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:phantom_chestplate x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 20
@@ -66,8 +61,7 @@ owner twilightforest:knight_phantom
     |   -> Looting III: ≥ 0
     ali:item twilightforest:phantom_helmet x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
@@ -75,8 +69,7 @@ owner twilightforest:knight_phantom
       |     -> Tag: minecraft:on_random_loot
     ali:item twilightforest:phantom_chestplate x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: ? (ali:unknown_chance)
-      | Count: 1
-      | Average: ? (ali:unknown_chance)
+      | Count: 1 (≥ 0x) ~? (ali:unknown_chance)
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

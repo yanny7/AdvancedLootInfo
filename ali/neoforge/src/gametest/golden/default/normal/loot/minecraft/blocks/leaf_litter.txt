@@ -7,24 +7,16 @@ ali:loot_table
       | Count:
       |   -> 4
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 4
+      |       -> Properties: segment_amount: 4
       |   -> otherwise 3
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 3
+      |       -> Properties: segment_amount: 3
       |   -> otherwise 2
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 2
+      |       -> Properties: segment_amount: 2
       |   -> otherwise 1
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 1
+      |       -> Properties: segment_amount: 1
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -32,31 +24,23 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 1
+      |       -> Properties: segment_amount: 1
       | Set Count:
       |   -> Count: 2
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 2
+      |       -> Properties: segment_amount: 2
       | Set Count:
       |   -> Count: 3
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 3
+      |       -> Properties: segment_amount: 3
       | Set Count:
       |   -> Count: 4
       |   -> Add: False
       |   -> Predicates:
       |     -> Block State Property:
-      |       -> Block: Leaf Litter
-      |       -> Properties:
-      |         -> segment_amount: 4
+      |       -> Properties: segment_amount: 4
       | Explosion Decay

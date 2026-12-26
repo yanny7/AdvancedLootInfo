@@ -13,10 +13,9 @@ ali:loot_table
       |   -> Name: ali_gametest:named
     ali:item minecraft:string x4-6
       | Chance: 25%
-      | Count: 4 to 6
+      | Count: 4 to 6 ~1.25
       |   -> 6 (50%)
       |   -> 4 (50%)
-      | Average: 1.25
       | ----- Predicates -----
       | Reference:
       |   -> Name: ali_gametest:array

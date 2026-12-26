@@ -8,8 +8,7 @@ ali:loot_table
       | Chance: 27.27%
     ali:item minecraft:fire_charge x1-2
       | Chance: 27.27%
-      | Count: 1 to 2
-      | Average: 0.41
+      | Count: 1 to 2 ~0.41
     ali:item minecraft:goat_horn x1
       | Chance: 18.18%
       | Count: 1
@@ -42,7 +41,7 @@ ali:loot_table
       |   -> 26.06%
       |     -> Data Conditions
       |   -> otherwise 32.61%
-      | Count: 1 to 2
+      | Count: 1 to 2 (2-4x)
       | Average:
       |   -> 0.44
       |     -> Data Conditions
@@ -52,7 +51,7 @@ ali:loot_table
       |   -> 26.06%
       |     -> Data Conditions
       |   -> otherwise 32.61%
-      | Count: 1 to 3
+      | Count: 1 to 3 (2-4x)
       | Average:
       |   -> 0.58
       |     -> Data Conditions
@@ -62,7 +61,7 @@ ali:loot_table
       |   -> 26.06%
       |     -> Data Conditions
       |   -> otherwise 32.61%
-      | Count: 1 to 3
+      | Count: 1 to 3 (2-4x)
       | Average:
       |   -> 0.58
       |     -> Data Conditions
@@ -72,15 +71,14 @@ ali:loot_table
       |   -> 26.06%
       |     -> Data Conditions
       |   -> otherwise 32.61%
-      | Count: 1 to 3
+      | Count: 1 to 3 (2-4x)
       | Average:
       |   -> 0.58
       |     -> Data Conditions
       |   -> otherwise 0.75
     ali:item supplementaries:candy x2-4
       | Chance: 26.06%
-      | Count: 2 to 4
-      | Average: 0.87
+      | Count: 2 to 4 (2-4x) ~0.87
       | ----- Predicates -----
       | Data Conditions
     ali:item minecraft:bucket x1
@@ -88,7 +86,7 @@ ali:loot_table
       |   -> 18.01%
       |     -> Data Conditions
       |   -> otherwise 22.78%
-      | Count: 1
+      | Count: 1 (2-4x)
       | Average:
       |   -> 0.19
       |     -> Data Conditions
@@ -98,21 +96,19 @@ ali:loot_table
       |   -> 18.01%
       |     -> Data Conditions
       |   -> otherwise 22.78%
-      | Count: 1
+      | Count: 1 (2-4x)
       | Average:
       |   -> 0.19
       |     -> Data Conditions
       |   -> otherwise 0.25
     ali:item supplementaries:bomb x1-2
       | Chance: 18.01%
-      | Count: 1 to 2
-      | Average: 0.29
+      | Count: 1 to 2 (2-4x) ~0.29
       | ----- Predicates -----
       | Data Conditions
     ali:item supplementaries:cannonball x1-2
       | Chance: 18.01%
-      | Count: 1 to 2
-      | Average: 0.29
+      | Count: 1 to 2 (2-4x) ~0.29
       | ----- Predicates -----
       | Data Conditions
   ali:loot_pool
@@ -126,8 +122,7 @@ ali:loot_table
       |   -> otherwise 72.51%
     ali:item supplementaries:rope x2-5
       | Chance: 49.28%
-      | Count: 2 to 5
-      | Average: 2.25
+      | Count: 2 to 5 (3-6x) ~2.25
       | ----- Predicates -----
       | Data Conditions
     ali:item minecraft:gold_nugget x3-6
@@ -135,7 +130,7 @@ ali:loot_table
       |   -> 41.55%
       |     -> Data Conditions
       |   -> otherwise 48.01%
-      | Count: 3 to 6
+      | Count: 3 to 6 (3-6x)
       | Average:
       |   -> 2.31
       |     -> Data Conditions
@@ -145,7 +140,7 @@ ali:loot_table
       |   -> 32.85%
       |     -> Data Conditions
       |   -> otherwise 38.37%
-      | Count: 2 to 4
+      | Count: 2 to 4 (3-6x)
       | Average:
       |   -> 1.16
       |     -> Data Conditions
@@ -155,7 +150,7 @@ ali:loot_table
       |   -> 32.85%
       |     -> Data Conditions
       |   -> otherwise 38.37%
-      | Count: 3 to 6
+      | Count: 3 to 6 (3-6x)
       | Average:
       |   -> 1.74
       |     -> Data Conditions
@@ -165,7 +160,7 @@ ali:loot_table
       |   -> 28.11%
       |     -> Data Conditions
       |   -> otherwise 33.01%
-      | Count: 2 to 5
+      | Count: 2 to 5 (3-6x)
       | Average:
       |   -> 1.13
       |     -> Data Conditions
@@ -175,7 +170,7 @@ ali:loot_table
       |   -> 23.1%
       |     -> Data Conditions
       |   -> otherwise 27.27%
-      | Count: 2 to 5
+      | Count: 2 to 5 (3-6x)
       | Average:
       |   -> 0.9
       |     -> Data Conditions
@@ -185,7 +180,7 @@ ali:loot_table
       |   -> 23.1%
       |     -> Data Conditions
       |   -> otherwise 27.27%
-      | Count: 1 to 3
+      | Count: 1 to 3 (3-6x)
       | Average:
       |   -> 0.51
       |     -> Data Conditions
@@ -195,7 +190,7 @@ ali:loot_table
       |   -> 17.79%
       |     -> Data Conditions
       |   -> otherwise 21.12%
-      | Count: 1
+      | Count: 1 (3-6x)
       | Average:
       |   -> 0.19
       |     -> Data Conditions
@@ -205,7 +200,7 @@ ali:loot_table
       |   -> 17.79%
       |     -> Data Conditions
       |   -> otherwise 21.12%
-      | Count: 2 to 5
+      | Count: 2 to 5 (3-6x)
       | Average:
       |   -> 0.68
       |     -> Data Conditions
@@ -215,7 +210,7 @@ ali:loot_table
       |   -> 12.18%
       |     -> Data Conditions
       |   -> otherwise 14.54%
-      | Count: 1
+      | Count: 1 (3-6x)
       | Average:
       |   -> 0.13
       |     -> Data Conditions
@@ -225,14 +220,13 @@ ali:loot_table
       |   -> 12.18%
       |     -> Data Conditions
       |   -> otherwise 14.54%
-      | Count: 1
+      | Count: 1 (3-6x)
       | Average:
       |   -> 0.13
       |     -> Data Conditions
       |   -> otherwise 0.16
     ali:item supplementaries:flax_seeds x1
       | Chance: 12.18%
-      | Count: 1
-      | Average: 0.13
+      | Count: 1 (3-6x) ~0.13
       | ----- Predicates -----
       | Data Conditions

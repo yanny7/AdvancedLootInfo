@@ -10,13 +10,12 @@ ali:loot_table
       |   -> Luck 2: 60.87%
       |   -> Luck 3: 60.09%
       |   -> Luck 4: 59.33%
-      | Count: 2 to 7
-      | Average: 3.38
-      |   -> Bad Luck: 3.43
-      |   -> Luck 1: 3.32
-      |   -> Luck 2: 3.27
-      |   -> Luck 3: 3.21
-      |   -> Luck 4: 3.16
+      | Count: 2 to 7 (1-2x) ~3.38
+      |   -> Bad Luck: 2 to 7 ~3.43
+      |   -> Luck 1: 2 to 7 ~3.32
+      |   -> Luck 2: 2 to 7 ~3.27
+      |   -> Luck 3: 2 to 7 ~3.21
+      |   -> Luck 4: 2 to 7 ~3.16
     ali:item minecraft:fire_charge x2-8
       | Quality: 1
       | Chance: 62.5%
@@ -25,13 +24,12 @@ ali:loot_table
       |   -> Luck 2: 64.1%
       |   -> Luck 3: 64.85%
       |   -> Luck 4: 65.58%
-      | Count: 2 to 8
-      | Average: 3.75
-      |   -> Bad Luck: 3.69
-      |   -> Luck 1: 3.81
-      |   -> Luck 2: 3.87
-      |   -> Luck 3: 3.93
-      |   -> Luck 4: 3.98
+      | Count: 2 to 8 (1-2x) ~3.75
+      |   -> Bad Luck: 2 to 8 ~3.69
+      |   -> Luck 1: 2 to 8 ~3.81
+      |   -> Luck 2: 2 to 8 ~3.87
+      |   -> Luck 3: 2 to 8 ~3.93
+      |   -> Luck 4: 2 to 8 ~3.98
       | ----- Modifiers -----
       | Random Weight:
       |   -> Item:

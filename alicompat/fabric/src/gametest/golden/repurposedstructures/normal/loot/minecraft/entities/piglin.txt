@@ -42,8 +42,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Sword
+        |       -> Main Hand: Item: Golden Sword
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -62,8 +61,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Equipment:
-        |       -> Main Hand:
-        |         -> Item: Crossbow
+        |       -> Main Hand: Item: Crossbow
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -82,8 +80,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Equipment:
-        |       -> Head:
-        |         -> Item: Golden Helmet
+        |       -> Head: Item: Golden Helmet
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -102,8 +99,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Equipment:
-        |       -> Chest:
-        |         -> Item: Golden Chestplate
+        |       -> Chest: Item: Golden Chestplate
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -122,8 +118,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Equipment:
-        |       -> Legs:
-        |         -> Item: Golden Leggings
+        |       -> Legs: Item: Golden Leggings
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -142,8 +137,7 @@ owner minecraft:piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Equipment:
-        |       -> Feet:
-        |         -> Item: Golden Boots
+        |       -> Feet: Item: Golden Boots
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True

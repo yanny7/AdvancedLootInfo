@@ -12,8 +12,7 @@ ali:loot_table
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 96.34%
       |     -> Luck 1: 91.03%
       |     -> Luck 2: 88.16%
@@ -31,18 +30,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 13.54%
             |     -> Luck 1: 12.79%
             |     -> Luck 2: 12.39%
@@ -52,24 +48,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 14.36%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 14.75%
             |     -> Luck 1: 13.94%
             |     -> Luck 2: 13.5%
@@ -79,14 +71,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 14.75%
             |     -> Luck 1: 13.94%
             |     -> Luck 2: 13.5%
@@ -95,20 +85,17 @@ ali:loot_table
             |   -> otherwise 15.32%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 15.32%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 15.78%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 16.22%
             |     -> Luck 1: 15.32%
             |     -> Luck 2: 14.84%
@@ -122,18 +109,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.96%
             |     -> Luck 1: 7.52%
             |     -> Luck 2: 7.29%
@@ -143,24 +127,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 8.45%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -170,14 +150,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -186,20 +164,17 @@ ali:loot_table
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 9.54%
             |     -> Luck 1: 9.01%
             |     -> Luck 2: 8.73%
@@ -213,18 +188,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.96%
             |     -> Luck 1: 7.52%
             |     -> Luck 2: 7.29%
@@ -234,24 +206,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 8.45%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -261,14 +229,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -277,20 +243,17 @@ ali:loot_table
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 9.54%
             |     -> Luck 1: 9.01%
             |     -> Luck 2: 8.73%
@@ -304,18 +267,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.96%
             |     -> Luck 1: 7.52%
             |     -> Luck 2: 7.29%
@@ -325,24 +285,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 8.45%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -352,14 +308,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -368,20 +322,17 @@ ali:loot_table
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 9.54%
             |     -> Luck 1: 9.01%
             |     -> Luck 2: 8.73%
@@ -395,18 +346,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.96%
             |     -> Luck 1: 7.52%
             |     -> Luck 2: 7.29%
@@ -416,24 +364,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 8.45%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -443,14 +387,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -459,20 +401,17 @@ ali:loot_table
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 9.54%
             |     -> Luck 1: 9.01%
             |     -> Luck 2: 8.73%
@@ -486,18 +425,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.96%
             |     -> Luck 1: 7.52%
             |     -> Luck 2: 7.29%
@@ -507,24 +443,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 8.45%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -534,14 +466,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -550,20 +480,17 @@ ali:loot_table
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 9.01%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 9.28%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 9.54%
             |     -> Luck 1: 9.01%
             |     -> Luck 2: 8.73%
@@ -578,8 +505,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -590,8 +516,7 @@ ali:loot_table
             | ----- Predicates -----
             | Any Of:
             |   -> Location Check:
-            |     -> Location:
-            |       -> Biome: Floral Meadows
+            |     -> Location: Biome: Floral Meadows
           ali:item the_bumblezone:honey_crystal_shards x1
             | Chance:
             |   -> 8.45%
@@ -599,8 +524,7 @@ ali:loot_table
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 8.68%
             |     -> Luck 1: 8.2%
             |     -> Luck 2: 7.94%
@@ -611,26 +535,22 @@ ali:loot_table
             | ----- Predicates -----
             | Any Of:
             |   -> Location Check:
-            |     -> Location:
-            |       -> Biome: Crystal Canyon
+            |     -> Location: Biome: Crystal Canyon
           ali:item minecraft:tripwire_hook x1
             | Chance:
             |   -> 6.2%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.37%
             |     -> Luck 1: 6.02%
             |     -> Luck 2: 5.83%
@@ -640,24 +560,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 6.76%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -667,14 +583,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -683,20 +597,17 @@ ali:loot_table
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.63%
             |     -> Luck 1: 7.21%
             |     -> Luck 2: 6.98%
@@ -710,18 +621,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.37%
             |     -> Luck 1: 6.02%
             |     -> Luck 2: 5.83%
@@ -731,24 +639,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 6.76%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -758,14 +662,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -774,20 +676,17 @@ ali:loot_table
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.63%
             |     -> Luck 1: 7.21%
             |     -> Luck 2: 6.98%
@@ -801,18 +700,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.37%
             |     -> Luck 1: 6.02%
             |     -> Luck 2: 5.83%
@@ -822,24 +718,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 6.76%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -849,14 +741,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -865,20 +755,17 @@ ali:loot_table
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.63%
             |     -> Luck 1: 7.21%
             |     -> Luck 2: 6.98%
@@ -896,18 +783,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.37%
             |     -> Luck 1: 6.02%
             |     -> Luck 2: 5.83%
@@ -917,24 +801,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 6.76%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -944,14 +824,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 6.94%
             |     -> Luck 1: 6.56%
             |     -> Luck 2: 6.35%
@@ -960,20 +838,17 @@ ali:loot_table
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 7.21%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 7.43%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 7.63%
             |     -> Luck 1: 7.21%
             |     -> Luck 2: 6.98%
@@ -987,18 +862,15 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.59%
             |     -> Luck 1: 1.5%
             |     -> Luck 2: 1.46%
@@ -1008,24 +880,20 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |   -> otherwise 1.69%
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Floral Meadows
+            |           -> Location: Biome: Floral Meadows
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.74%
             |     -> Luck 1: 1.64%
             |     -> Luck 2: 1.59%
@@ -1035,14 +903,12 @@ ali:loot_table
             |     -> All Of:
             |       -> Any Of:
             |         -> Location Check:
-            |           -> Location:
-            |             -> Biome: Crystal Canyon
+            |           -> Location: Biome: Crystal Canyon
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.74%
             |     -> Luck 1: 1.64%
             |     -> Luck 2: 1.59%
@@ -1051,20 +917,17 @@ ali:loot_table
             |   -> otherwise 1.8%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Floral Meadows
+            |         -> Location: Biome: Floral Meadows
             |   -> otherwise 1.8%
             |     -> Any Of:
             |       -> Location Check:
-            |         -> Location:
-            |           -> Biome: Crystal Canyon
+            |         -> Location: Biome: Crystal Canyon
             |   -> otherwise 1.86%
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.91%
             |     -> Luck 1: 1.8%
             |     -> Luck 2: 1.75%
@@ -1103,8 +966,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item minecraft:enchanted_book x1
             | Chance: 0.82%
             |   -> Bad Luck: 0.5%
@@ -1118,8 +980,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -1142,8 +1003,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item minecraft:fishing_rod x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 0.69%
             |   -> Bad Luck: 0.42%
@@ -1157,8 +1017,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: 25% to 75%
@@ -1178,8 +1037,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item the_bumblezone:buzzing_briefcase x1
             | Chance: 0.69%
             |   -> Bad Luck: 0.42%
@@ -1193,8 +1051,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item the_bumblezone:bee_cannon x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 0.69%
             |   -> Bad Luck: 0.42%
@@ -1208,8 +1065,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: 2% to 25%
@@ -1229,8 +1085,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
             |   -> Damage: 2% to 25%
@@ -1250,12 +1105,10 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | Any Of:
             |   -> Location Check:
-            |     -> Location:
-            |       -> Biome: Crystal Canyon
+            |     -> Location: Biome: Crystal Canyon
           ali:item the_bumblezone:honey_compass x1
             | Chance: 0.14%
             |   -> Bad Luck: 0.083%
@@ -1269,8 +1122,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_mystery_structure_description",customName:"item.the_bumblezone.honey_compass_mystery_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 0.14%
@@ -1285,8 +1137,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Components:
             |   -> Components:
@@ -1317,8 +1168,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Components:
             |   -> Components:
@@ -1348,8 +1198,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_throne_description",customName:"item.the_bumblezone.honey_compass_throne_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
             | Quality: 1
             | Chance: 0.069%
@@ -1364,8 +1213,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Components:
             |   -> Components:
@@ -1401,8 +1249,7 @@ ali:loot_table
                   |   -> 0.06%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0.039%
                   |     -> Luck 1: 0.077%
                   |     -> Luck 2: 0.092%
@@ -1419,8 +1266,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                 ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_red_sanctum_structure_description",customName:"item.the_bumblezone.honey_compass_sanctum_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
                   | Quality: 1
@@ -1428,8 +1274,7 @@ ali:loot_table
                   |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
                   |     -> Luck 1: 0.0021%
                   |     -> Luck 2: 0.0037%
@@ -1447,8 +1292,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                   | ----- Modifiers -----
                   | Set Components:
@@ -1472,8 +1316,7 @@ ali:loot_table
                   |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
                   |     -> Luck 1: 0.0021%
                   |     -> Luck 2: 0.0037%
@@ -1491,8 +1334,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                   | ----- Modifiers -----
                   | Set Components:
@@ -1516,8 +1358,7 @@ ali:loot_table
                   |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
                   |     -> Luck 1: 0.0021%
                   |     -> Luck 2: 0.0037%
@@ -1535,8 +1376,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                   | ----- Modifiers -----
                   | Set Components:
@@ -1560,8 +1400,7 @@ ali:loot_table
                   |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
                   |     -> Luck 1: 0.0021%
                   |     -> Luck 2: 0.0037%
@@ -1579,8 +1418,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                   | ----- Modifiers -----
                   | Set Components:
@@ -1604,8 +1442,7 @@ ali:loot_table
                   |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
                   |     -> Luck 1: 0.0021%
                   |     -> Luck 2: 0.0037%
@@ -1623,8 +1460,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                   | ----- Modifiers -----
                   | Set Components:
@@ -1648,8 +1484,7 @@ ali:loot_table
                   |   -> 0.00081%
                   |     -> Any Of:
                   |       -> Location Check:
-                  |         -> Location:
-                  |           -> Biome: Crystal Canyon
+                  |         -> Location: Biome: Crystal Canyon
                   |     -> Bad Luck: 0%
                   |     -> Luck 1: 0.0021%
                   |     -> Luck 2: 0.0037%
@@ -1667,8 +1502,7 @@ ali:loot_table
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | Player carries an Essence of the Bees
                   | ----- Modifiers -----
                   | Set Components:

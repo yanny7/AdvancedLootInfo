@@ -5,52 +5,39 @@ owner minecraft:elder_guardian
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:prismarine_shard x0-5
-      | Count: max(0; U[0; 2])
-      |   -> Looting LVL: max(0; U[0; 2]) + round(LVL × U[0; 1))
-      |   -> Looting I: 0 to 3  ~1 to 2 (33%)
-      |   -> Looting II: 0 to 4  ~2 (33%)
-      |   -> Looting III: 0 to 5  ~2 to 3 (28%)
+      | Count: 0 to 2 ~1  [max(0; U[0; 2]) + round(LVL × U[0; 1))]
+      |   -> Looting I: 0 to 3 ~1.5
+      |   -> Looting II: 0 to 4 ~2
+      |   -> Looting III: 0 to 5 ~2.5
       |   [chart 0..2 0-2 base=true modes=[false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,0.0000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false, false] heights=0.5000,1.0000,1.0000,0.5000,0.0000,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false, false] heights=0.2500,0.7500,1.0000,0.7500,0.2500,0.0000 | 0..5 0-5 base=false modes=[false, false, true, true, false, false] heights=0.1667,0.5000,0.8333,0.8333,0.5000,0.1667]
-      | Average: 1
-      |   -> Looting LVL: 1 + LVL × 0.5
-      |   -> Looting I: 1.5
-      |   -> Looting II: 2
-      |   -> Looting III: 2.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 2
       |   -> Add: False
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:cod x1-4
       | Chance: 50%
-      | Count: 1
-      |   -> Looting LVL: 1 + round(LVL × U[0; 1))
-      |   -> Looting I: 1 to 2
-      |   -> Looting II: 1 to 3  ~2 (50%)
-      |   -> Looting III: 1 to 4  ~2 to 3 (33%)
+      | Count: 1 ~0.5  [1 + round(LVL × U[0; 1))]
+      |   -> Looting I: 1 to 2 ~0.75
+      |   -> Looting II: 1 to 3 ~1
+      |   -> Looting III: 1 to 4 ~1.25
       |   [chart 0..1 1-2 base=false modes=[false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000 | 0..2 1-3 base=false modes=[false, true, false, false] heights=0.5000,1.0000,0.5000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false] heights=0.3333,0.6667,0.6667,0.3333]
-      | Average: 0.5
-      |   -> Looting LVL: 0.5 × (1 + LVL × 0.5)
-      |   -> Looting I: 0.75
-      |   -> Looting II: 1
-      |   -> Looting III: 1.25
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
       | Furnace Smelt
       |   -> Predicates:
       |     -> Any Of:
       |       -> Entity Properties:
       |         -> Target: This Entity
       |         -> Predicate:
-      |           -> Entity Flags:
-      |             -> Is On Fire: True
+      |           -> Entity Flags: Is On Fire: True
       |       -> Entity Properties:
       |         -> Target: Direct Attacker
       |         -> Predicate:
@@ -62,21 +49,15 @@ owner minecraft:elder_guardian
       |                     -> Tag: minecraft:smelts_loot
     ali:item minecraft:prismarine_crystals x1-4
       | Chance: 33.33%
-      | Count: 1
-      |   -> Looting LVL: 1 + round(LVL × U[0; 1))
-      |   -> Looting I: 1 to 2
-      |   -> Looting II: 1 to 3  ~2 (50%)
-      |   -> Looting III: 1 to 4  ~2 to 3 (33%)
+      | Count: 1 ~0.33  [1 + round(LVL × U[0; 1))]
+      |   -> Looting I: 1 to 2 ~0.5
+      |   -> Looting II: 1 to 3 ~0.67
+      |   -> Looting III: 1 to 4 ~0.83
       |   [chart 0..1 1-2 base=false modes=[false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000 | 0..2 1-3 base=false modes=[false, true, false, false] heights=0.5000,1.0000,0.5000,0.0000 | 0..3 1-4 base=false modes=[false, true, true, false] heights=0.3333,0.6667,0.6667,0.3333]
-      | Average: 0.33
-      |   -> Looting LVL: 0.33 × (1 + LVL × 0.5)
-      |   -> Looting I: 0.5
-      |   -> Looting II: 0.67
-      |   -> Looting III: 0.83
       | ----- Modifiers -----
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
     ali:empty
       | Drops nothing
       | Chance: 16.67%
@@ -92,8 +73,7 @@ owner minecraft:elder_guardian
     | Rolls: 1
     ali:reference
       | Selects all entries
-      | Chance: 2.5%
-      |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
+      | Chance: 2.5%  [[2.5%][LVL] | 3.5% + 1% × (LVL − 100%)]
       |   -> Looting I: 3.5%
       |   -> Looting II: 4.5%
       |   -> Looting III: 5.5%
@@ -118,8 +98,7 @@ owner minecraft:elder_guardian
             | ----- Predicates -----
             | Killed by player
             | Random Chance With Enchanted Bonus:
-            |   -> Chance: 0.025
-            |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+            |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
             |     -> Looting I: 0.035
             |     -> Looting II: 0.045
             |     -> Looting III: 0.055
@@ -130,8 +109,7 @@ owner minecraft:elder_guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -167,8 +145,7 @@ owner minecraft:elder_guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 15.79%
                   |     -> Looting I: 0.55%
                   |     -> Looting II: 0.71%
@@ -196,8 +173,7 @@ owner minecraft:elder_guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 0.44%
                   |     -> Looting I: 0.015%
                   |     -> Looting II: 0.02%
@@ -223,8 +199,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -235,8 +210,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -262,8 +236,7 @@ owner minecraft:elder_guardian
             | ----- Predicates -----
             | Killed by player
             | Random Chance With Enchanted Bonus:
-            |   -> Chance: 0.025
-            |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+            |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
             |     -> Looting I: 0.035
             |     -> Looting II: 0.045
             |     -> Looting III: 0.055
@@ -274,8 +247,7 @@ owner minecraft:elder_guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -311,8 +283,7 @@ owner minecraft:elder_guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 13.16%
                   |     -> Looting I: 0.46%
                   |     -> Looting II: 0.59%
@@ -340,8 +311,7 @@ owner minecraft:elder_guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.1%
                   |     -> Looting I: 0.038%
                   |     -> Looting II: 0.049%
@@ -367,8 +337,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -379,8 +348,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -416,8 +384,7 @@ owner minecraft:elder_guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 10.53%
                   |     -> Looting I: 0.37%
                   |     -> Looting II: 0.47%
@@ -445,8 +412,7 @@ owner minecraft:elder_guardian
                   |       -> Target: This Entity
                   |       -> Predicate:
                   |         -> Entity Sub Predicate:
-                  |           -> Fishing Hook:
-                  |             -> Is In Open Water: True
+                  |           -> Fishing Hook: Is In Open Water: True
                   |     -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%) × 1.5%
                   |     -> Looting I: 0.053%
                   |     -> Looting II: 0.068%
@@ -472,8 +438,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -484,8 +449,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -530,8 +494,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -539,8 +502,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -548,8 +510,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -575,8 +536,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -584,8 +544,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -593,8 +552,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -620,8 +578,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -629,8 +586,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -638,8 +594,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -665,8 +620,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -674,8 +628,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -683,8 +636,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -710,8 +662,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -719,8 +670,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -728,8 +678,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -755,8 +704,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -764,8 +712,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -773,8 +720,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -800,8 +746,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -809,8 +754,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -818,8 +762,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -845,8 +788,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -854,8 +796,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -863,8 +804,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -890,8 +830,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -899,8 +838,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -908,8 +846,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -935,8 +872,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -944,8 +880,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -953,8 +888,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -980,8 +914,7 @@ owner minecraft:elder_guardian
                   | ----- Predicates -----
                   | Killed by player
                   | Random Chance With Enchanted Bonus:
-                  |   -> Chance: 0.025
-                  |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+                  |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
                   |     -> Looting I: 0.035
                   |     -> Looting II: 0.045
                   |     -> Looting III: 0.055
@@ -989,8 +922,7 @@ owner minecraft:elder_guardian
                   |   -> Target: This Entity
                   |   -> Predicate:
                   |     -> Entity Sub Predicate:
-                  |       -> Fishing Hook:
-                  |         -> Is In Open Water: True
+                  |       -> Fishing Hook: Is In Open Water: True
                   | ----- Modifiers -----
                   | Furnace Smelt
                   |   -> Predicates:
@@ -998,8 +930,7 @@ owner minecraft:elder_guardian
                   |       -> Entity Properties:
                   |         -> Target: This Entity
                   |         -> Predicate:
-                  |           -> Entity Flags:
-                  |             -> Is On Fire: True
+                  |           -> Entity Flags: Is On Fire: True
                   |       -> Entity Properties:
                   |         -> Target: Direct Attacker
                   |         -> Predicate:
@@ -1025,8 +956,7 @@ owner minecraft:elder_guardian
             | ----- Predicates -----
             | Killed by player
             | Random Chance With Enchanted Bonus:
-            |   -> Chance: 0.025
-            |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+            |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
             |     -> Looting I: 0.035
             |     -> Looting II: 0.045
             |     -> Looting III: 0.055
@@ -1037,8 +967,7 @@ owner minecraft:elder_guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:
@@ -1064,8 +993,7 @@ owner minecraft:elder_guardian
             | ----- Predicates -----
             | Killed by player
             | Random Chance With Enchanted Bonus:
-            |   -> Chance: 0.025
-            |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+            |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
             |     -> Looting I: 0.035
             |     -> Looting II: 0.045
             |     -> Looting III: 0.055
@@ -1076,8 +1004,7 @@ owner minecraft:elder_guardian
             |       -> Entity Properties:
             |         -> Target: This Entity
             |         -> Predicate:
-            |           -> Entity Flags:
-            |             -> Is On Fire: True
+            |           -> Entity Flags: Is On Fire: True
             |       -> Entity Properties:
             |         -> Target: Direct Attacker
             |         -> Predicate:

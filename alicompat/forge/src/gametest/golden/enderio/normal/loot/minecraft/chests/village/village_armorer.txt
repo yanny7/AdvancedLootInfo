@@ -5,20 +5,16 @@ ali:loot_table
     | Rolls: 1 to 5
     ali:item minecraft:bread x1-4
       | Chance: 80.63%
-      | Count: 1 to 4
-      | Average: 3.75
+      | Count: 1 to 4 (1-5x) ~3.75
     ali:item minecraft:iron_ingot x1-3
       | Chance: 54.24%
-      | Count: 1 to 3
-      | Average: 1.5
+      | Count: 1 to 3 (1-5x) ~1.5
     ali:item minecraft:iron_helmet x1 {Damage:0}
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:emerald x1
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
   ali:reference
     | Selects all entries
     | ----- Predicates -----
@@ -36,8 +32,7 @@ ali:loot_table
         | Rolls: 0 to 2
         ali:item enderio:stone_gear x1-2
           | Chance: 18.57%
-          | Count: 1 to 2
-          | Average: 0.3
+          | Count: 1 to 2 (0-2x) ~0.3
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -48,8 +43,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:redstone_alloy_ingot x1-3
           | Chance: 16.03%
-          | Count: 1 to 3
-          | Average: 0.34
+          | Count: 1 to 3 (0-2x) ~0.34
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -60,8 +54,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:pulsating_alloy_ingot x1
           | Chance: 13.57%
-          | Count: 1
-          | Average: 0.14
+          | Count: 1 (0-2x) ~0.14
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -72,8 +65,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:iron_gear x1
           | Chance: 11.18%
-          | Count: 1
-          | Average: 0.12
+          | Count: 1 (0-2x) ~0.12
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -84,8 +76,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:copper_alloy_ingot x1-2
           | Chance: 8.84%
-          | Count: 1 to 2
-          | Average: 0.14
+          | Count: 1 to 2 (0-2x) ~0.14
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -96,8 +87,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:vibrant_alloy_ingot x1
           | Chance: 8.84%
-          | Count: 1
-          | Average: 0.091
+          | Count: 1 (0-2x) ~0.091
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -108,8 +98,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:energized_gear x1
           | Chance: 5.44%
-          | Count: 1
-          | Average: 0.055
+          | Count: 1 (0-2x) ~0.055
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -120,8 +109,7 @@ ali:loot_table
           |     -> minecraft:chests/village/village_weaponsmith
         ali:item enderio:vibrant_gear x1
           | Chance: 2.68%
-          | Count: 1
-          | Average: 0.027
+          | Count: 1 (0-2x) ~0.027
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:

@@ -95,8 +95,7 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Flags:
-      |           -> Is On Fire: True
+      |         -> Flags: Is On Fire: True
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

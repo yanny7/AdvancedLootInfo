@@ -53,7 +53,7 @@ ali:loot_table
       |   -> Probability: 0.75
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.5)
+      |   -> Quality: 0.2 to 0.5  [U[0.2; 0.5)]
       |   -> Applicable Spells:
       |     -> School: Ice
       |     -> Force: False
@@ -174,8 +174,7 @@ ali:loot_table
     ali:item minecraft:snowball x1-2
       | Chance: 91.19%
       | Chance per roll: 25%
-      | Count: max(0; U[1; 2])
-      | Average: 3.38
+      | Count: 1 to 2 (6-12x) ~3.38  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -183,8 +182,7 @@ ali:loot_table
     ali:item minecraft:ice x2-4
       | Chance: 91.19%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 4])
-      | Average: 6.75
+      | Count: 2 to 4 (6-12x) ~6.75  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -192,8 +190,7 @@ ali:loot_table
     ali:item minecraft:cobweb x2-4
       | Chance: 91.19%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 4])
-      | Average: 6.75
+      | Count: 2 to 4 (6-12x) ~6.75  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -201,14 +198,12 @@ ali:loot_table
     ali:item irons_spellbooks:frozen_bone x1
       | Chance: 91.19%
       | Chance per roll: 25%
-      | Count: 1
-      | Average: 2.25
+      | Count: 1 (6-12x) ~2.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x3-12
-      | Count: max(0; U[3; 12])
-      | Average: 7.5
+      | Count: 3 to 12 ~7.5  [max(0; U[3; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 12
@@ -223,8 +218,7 @@ ali:loot_table
     ali:item minecraft:emerald x2-3
       | Chance: 65.7%
       | Chance per roll: 30%
-      | Count: max(0; U[2; 3])
-      | Average: 2.25
+      | Count: 2 to 3 (3x) ~2.25  [max(0; U[2; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 3
@@ -232,8 +226,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1-2
       | Chance: 48.8%
       | Chance per roll: 20%
-      | Count: max(0; U[1; 2])
-      | Average: 0.9
+      | Count: 1 to 2 (3x) ~0.9  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -241,5 +234,4 @@ ali:loot_table
     ali:item minecraft:diamond x1
       | Chance: 27.1%
       | Chance per roll: 10%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (3x) ~0.3

@@ -5,8 +5,7 @@ owner twilightforest:troll
     | Selects random entry
     | Rolls: 1
     ali:item twilightforest:magic_beans x1
-      | Chance: 2.5%
-      |   -> Looting LVL: 2.5% + LVL × 1%
+      | Chance: 2.5%  [2.5% + LVL × 1%]
       |   -> Looting I: 3.5%
       |   -> Looting II: 4.5%
       |   -> Looting III: 5.5%

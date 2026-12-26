@@ -5,52 +5,40 @@ ali:loot_table
     | Rolls: 2 to 4
     ali:item minecraft:gold_ingot x1-3
       | Chance: 48.96%
-      | Count: 1 to 3
-      | Average: 1.23
+      | Count: 1 to 3 (2-4x) ~1.23
     ali:item minecraft:saddle x1
       | Chance: 35.26%
-      | Count: 1
-      | Average: 0.41
+      | Count: 1 (2-4x) ~0.41
     ali:item minecraft:golden_horse_armor x1
       | Chance: 29.09%
-      | Count: 1
-      | Average: 0.33
+      | Count: 1 (2-4x) ~0.33
     ali:item minecraft:diamond x1-3
       | Chance: 19.04%
-      | Count: 1 to 3
-      | Average: 0.41
+      | Count: 1 to 3 (2-4x) ~0.41
     ali:item minecraft:iron_ingot x1-5
       | Chance: 19.04%
-      | Count: 1 to 5
-      | Average: 0.62
+      | Count: 1 to 5 (2-4x) ~0.62
     ali:item minecraft:golden_sword x1
       | Chance: 19.04%
-      | Count: 1
-      | Average: 0.21
+      | Count: 1 (2-4x) ~0.21
     ali:item minecraft:golden_chestplate x1
       | Chance: 19.04%
-      | Count: 1
-      | Average: 0.21
+      | Count: 1 (2-4x) ~0.21
     ali:item minecraft:flint_and_steel x1
       | Chance: 19.04%
-      | Count: 1
-      | Average: 0.21
+      | Count: 1 (2-4x) ~0.21
     ali:item minecraft:nether_wart x3-7
       | Chance: 19.04%
-      | Count: 3 to 7
-      | Average: 1.03
+      | Count: 3 to 7 (2-4x) ~1.03
     ali:item minecraft:iron_horse_armor x1
       | Chance: 19.04%
-      | Count: 1
-      | Average: 0.21
+      | Count: 1 (2-4x) ~0.21
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 11.78%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-4x) ~0.12
     ali:item minecraft:obsidian x2-4
       | Chance: 7.97%
-      | Count: 2 to 4
-      | Average: 0.25
+      | Count: 2 to 4 (2-4x) ~0.25
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -82,13 +70,12 @@ ali:loot_table
             |   -> Luck 2: 3.5%
             |   -> Luck 3: 3.5%
             |   -> Luck 4: 3.5%
-            | Count: 1
-            | Average: 0.035
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.053
-            |   -> Luck 2: 0.088
-            |   -> Luck 3: 0.12
-            |   -> Luck 4: 0.16
+            | Count: 1 (0-8x) ~0.035
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.053
+            |   -> Luck 2: 1 ~0.088
+            |   -> Luck 3: 1 ~0.12
+            |   -> Luck 4: 1 ~0.16
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -101,5 +88,4 @@ ali:loot_table
           | Rolls: 1
           ali:item supplementaries:bomb x1-3
             | Chance: 14.5%
-            | Count: 1 to 3
-            | Average: 0.29
+            | Count: 1 to 3 ~0.29

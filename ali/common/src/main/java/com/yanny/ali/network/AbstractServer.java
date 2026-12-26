@@ -138,11 +138,12 @@ public abstract class AbstractServer {
         lootTables.forEach(serverRegistry::addLootTable); // used for table references
 
         Map<LootTable, LootModel.Table> models = new IdentityHashMap<>();
-        Set<Identifier> referencedLootTables = collectReferencedLootTables(serverRegistry, lootTables, fakeLootTables, models);
+        Map<Identifier, List<Block>> blocksByLootTable = getBlocksByLootTable();
+        Set<Identifier> referencedLootTables = collectReferencedLootTables(serverRegistry, lootTables, fakeLootTables, blocksByLootTable, models);
 
         long collectionStart = System.currentTimeMillis();
 
-        collectBlockPages(config, unprocessedLootTables, blockLootModifiers, lootTableLootModifiers, unboundedLootModifiers, pages);
+        collectBlockPages(config, blocksByLootTable, unprocessedLootTables, blockLootModifiers, lootTableLootModifiers, unboundedLootModifiers, pages);
         collectEntityPages(serverRegistry, config, serverRegistry.getServerLevel(), unprocessedLootTables, fakeLootTables, entityLootModifiers, lootTableLootModifiers,
                 unboundedLootModifiers, !pageLootModifiers.isEmpty(), referencedLootTables, pages);
         collectGameplayPages(config, unprocessedLootTables, lootTableLootModifiers, unboundedLootModifiers, pages);
@@ -160,7 +161,8 @@ public abstract class AbstractServer {
         long buildStart = System.currentTimeMillis();
 
         // apply modifiers
-        lootNodes = buildPages(serverRegistry, config, spawnInfo, pages, fakeLootTables, models, pageLootModifiers, lazyLootModifiers, boundLootModifiers, attachedLootModifiers);
+        lootNodes = buildPages(serverRegistry, config, spawnInfo, pages, fakeLootTables, blocksByLootTable, models, pageLootModifiers, lazyLootModifiers, boundLootModifiers,
+                attachedLootModifiers);
 
         LOGGER.info("Building {} pages took {}ms", pages.size(), System.currentTimeMillis() - buildStart);
 
@@ -264,14 +266,27 @@ public abstract class AbstractServer {
         return lootTables;
     }
 
-    private static void collectBlockPages(AliConfig config, Map<Identifier, LootTable> lootTables, List<ILootModifier<?>> blockLootModifiers,
-                                          List<ILootModifier<?>> lootTableLootModifiers, List<ILootModifier<?>> unboundedLootModifiers, List<PendingPage> pages) {
+    @NotNull
+    private static Map<Identifier, List<Block>> getBlocksByLootTable() {
         Map<Identifier, List<Block>> blocksByLootTable = new LinkedHashMap<>();
 
         for (Block block : BuiltInRegistries.BLOCK) {
             blocksByLootTable.computeIfAbsent(Utils.getLootTableKey(block), (k) -> new ArrayList<>()).add(block);
         }
 
+        return blocksByLootTable;
+    }
+
+    @Nullable
+    private static Block getOnlyBlock(Map<Identifier, List<Block>> blocksByLootTable, Identifier location) {
+        List<Block> blocks = blocksByLootTable.getOrDefault(location, List.of());
+
+        return blocks.size() == 1 ? blocks.get(0) : null;
+    }
+
+    private static void collectBlockPages(AliConfig config, Map<Identifier, List<Block>> blocksByLootTable, Map<Identifier, LootTable> lootTables,
+                                          List<ILootModifier<?>> blockLootModifiers,
+                                          List<ILootModifier<?>> lootTableLootModifiers, List<ILootModifier<?>> unboundedLootModifiers, List<PendingPage> pages) {
         // blocks sharing a single loot table (vanilla's dropsLike, e.g. wall banner -> banner) all contribute their
         // loot modifiers to the one node stored under that table's id, instead of the first block claiming it
         for (Map.Entry<Identifier, List<Block>> entry : blocksByLootTable.entrySet()) {
@@ -551,7 +566,8 @@ public abstract class AbstractServer {
 
     @NotNull
     private static Map<Identifier, IDataNode> buildPages(AliServerRegistry serverRegistry, AliConfig config, @Nullable SpawnInfo spawnInfo, List<PendingPage> pages,
-                                                               Map<Identifier, LootTable> fakeLootTables, Map<LootTable, LootModel.Table> models,
+                                                               Map<Identifier, LootTable> fakeLootTables, Map<Identifier, List<Block>> blocksByLootTable,
+                                                               Map<LootTable, LootModel.Table> models,
                                                                List<IPageLootModifier> pageLootModifiers,
                                                                List<IPageLootModifier> lazyLootModifiers, Set<IPageLootModifier> boundLootModifiers,
                                                                Set<Object> attachedLootModifiers) {
@@ -570,6 +586,7 @@ public abstract class AbstractServer {
             Identifier location = page.tableId();
 
             TooltipContext.set(location);
+            serverRegistry.setCurrentBlock(getOnlyBlock(blocksByLootTable, location));
 
             try {
                 PageTable table = new PageTable(serverRegistry, pending.lootTable(), location, fakeLootTables, models);
@@ -604,6 +621,7 @@ public abstract class AbstractServer {
             } catch (Throwable e) {
                 LOGGER.warn("Failed to parse {} loot table {} with error {}", pending.kind().name().toLowerCase(Locale.ROOT), location, e.getMessage(), e);
             } finally {
+                serverRegistry.clearCurrentBlock();
                 TooltipContext.clear();
             }
         }
@@ -818,12 +836,15 @@ public abstract class AbstractServer {
 
     @NotNull
     private static Set<Identifier> collectReferencedLootTables(AliServerRegistry serverRegistry, Map<Identifier, LootTable> lootTables,
-                                                                    Map<Identifier, LootTable> fakeLootTables, Map<LootTable, LootModel.Table> models) {
+                                                                    Map<Identifier, LootTable> fakeLootTables, Map<Identifier, List<Block>> blocksByLootTable,
+                                                                    Map<LootTable, LootModel.Table> models) {
         Set<Identifier> referenced = new HashSet<>(serverRegistry.getLootTableReferences());
 
         Stream.concat(lootTables.entrySet().stream(), fakeLootTables.entrySet().stream()).forEach((entry) -> {
             TooltipContext.set(entry.getKey());
+            serverRegistry.setCurrentBlock(getOnlyBlock(blocksByLootTable, entry.getKey()));
             collectReferences(models.computeIfAbsent(entry.getValue(), (t) -> NodeUtils.getTableModel(serverRegistry, t, List.of(), List.of())), referenced);
+            serverRegistry.clearCurrentBlock();
             TooltipContext.clear();
         });
 

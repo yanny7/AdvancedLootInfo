@@ -5,36 +5,28 @@ ali:loot_table
     | Rolls: 1 to 5
     ali:item minecraft:bread x1-4
       | Chance: 62.76%
-      | Count: 1 to 4
-      | Average: 2.34
+      | Count: 1 to 4 (1-5x) ~2.34
     ali:item minecraft:leather_chestplate x1 {Damage:0}
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:leather_boots x1 {Damage:0}
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:leather_helmet x1 {Damage:0}
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:leather_leggings x1 {Damage:0}
       | Chance: 31.81%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (1-5x) ~0.38
     ali:item minecraft:leather x1-3
       | Chance: 17.26%
-      | Count: 1 to 3
-      | Average: 0.38
+      | Count: 1 to 3 (1-5x) ~0.38
     ali:item minecraft:saddle x1
       | Chance: 17.26%
-      | Count: 1
-      | Average: 0.19
+      | Count: 1 (1-5x) ~0.19
     ali:item minecraft:emerald x1-4
       | Chance: 17.26%
-      | Count: 1 to 4
-      | Average: 0.47
+      | Count: 1 to 4 (1-5x) ~0.47
   ali:item rats:tiny_coin x1
     | Count: 1
     | ----- Predicates -----

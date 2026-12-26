@@ -18,8 +18,7 @@ public class BlockStateProviderTooltipTest {
     public void testSimpleStateProviderTooltip() {
         assertTooltip(BlockStateProviderTooltipUtils.getSimpleStateProviderTooltip(UTILS, BlockStateProvider.simple(Blocks.STONE)).build(), List.of(
                 "Simple:",
-                "  -> State:",
-                "    -> Block: Stone"
+                "  -> State: Block: Stone"
         ));
     }
 
@@ -36,12 +35,10 @@ public class BlockStateProviderTooltipTest {
                 "    -> Items:",
                 "      -> Entry:",
                 "        -> Weight: 2",
-                "        -> Value:",
-                "          -> Block: Stone",
+                "        -> Value: Block: Stone",
                 "      -> Entry:",
                 "        -> Weight: 1",
-                "        -> Value:",
-                "          -> Block: Dirt"
+                "        -> Value: Block: Dirt"
         ));
     }
 
@@ -60,8 +57,7 @@ public class BlockStateProviderTooltipTest {
                 "Noise Threshold:",
                 "  -> Threshold: 0.5",
                 "  -> High Chance: 0.25",
-                "  -> Default State:",
-                "    -> Block: Dirt",
+                "  -> Default State: Block: Dirt",
                 "  -> Low States:",
                 "    -> Block: Stone",
                 "  -> High States:",
@@ -119,8 +115,7 @@ public class BlockStateProviderTooltipTest {
                 "Randomized Int State:",
                 "  -> Source:",
                 "    -> Simple:",
-                "      -> State:",
-                "        -> Block: Stone",
+                "      -> State: Block: Stone",
                 "  -> Property Name: age",
                 "  -> Values:",
                 "    -> 1"
@@ -140,8 +135,7 @@ public class BlockStateProviderTooltipTest {
                 "        -> Block: Dirt",
                 "    -> Then:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Block of Diamond"
+                "        -> State: Block: Block of Diamond"
         ));
         assertTooltip(BlockStateProviderTooltipUtils.getRuleBasedStateProviderTooltip(UTILS, new RuleBasedStateProvider(
                 BlockStateProvider.simple(Blocks.GRASS_BLOCK),
@@ -155,16 +149,14 @@ public class BlockStateProviderTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Grass Block",
-                "        -> Properties:",
-                "          -> snowy: false",
+                "        -> Properties: snowy: false",
                 "  -> Rules:",
                 "    -> If True:",
                 "      -> Matching Blocks:",
                 "        -> Block: Dirt",
                 "    -> Then:",
                 "      -> Simple:",
-                "        -> State:",
-                "          -> Block: Block of Diamond"
+                "        -> State: Block: Block of Diamond"
         ));
     }
 }

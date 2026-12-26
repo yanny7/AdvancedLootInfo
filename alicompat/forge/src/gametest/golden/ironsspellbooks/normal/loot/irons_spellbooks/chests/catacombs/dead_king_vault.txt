@@ -65,24 +65,19 @@ ali:loot_table
     | Rolls: 3
     ali:item minecraft:gold_ingot x2-5
       | Chance: 48.8%
-      | Count: 2 to 5
-      | Average: 2.1
+      | Count: 2 to 5 (3x) ~2.1
     ali:item minecraft:diamond x1
       | Chance: 48.8%
-      | Count: 1
-      | Average: 0.6
+      | Count: 1 (3x) ~0.6
     ali:item irons_spellbooks:magic_cloth x1-2
       | Chance: 48.8%
-      | Count: 1 to 2
-      | Average: 0.9
+      | Count: 1 to 2 (3x) ~0.9
     ali:item irons_spellbooks:arcane_ingot x1-2
       | Chance: 48.8%
-      | Count: 1 to 2
-      | Average: 0.9
+      | Count: 1 to 2 (3x) ~0.9
     ali:item minecraft:emerald x1-6
       | Chance: 48.8%
-      | Count: 1 to 6
-      | Average: 2.1
+      | Count: 1 to 6 (3x) ~2.1
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -97,8 +92,7 @@ ali:loot_table
     | Rolls: 2
     ali:item irons_spellbooks:scroll x1
       | Chance: 75%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
       | ----- Modifiers -----
       | Randomize Spell:
       |   -> Quality: 0.5 to 1
@@ -106,8 +100,7 @@ ali:loot_table
       |     -> Force: False
     ali:item irons_spellbooks:blank_rune x1
       | Chance: 75%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
@@ -120,25 +113,20 @@ ali:loot_table
           | Rolls: 1
           ali:item irons_spellbooks:epic_ink x1
             | Chance: 75.59%
-            | Count: 1
-            | Average: 1.13
+            | Count: 1 (3x) ~1.13
           ali:item irons_spellbooks:legendary_ink x1
             | Chance: 75.59%
-            | Count: 1
-            | Average: 1.13
+            | Count: 1 (3x) ~1.13
           ali:item irons_spellbooks:rare_ink x1
             | Chance: 57.81%
-            | Count: 1
-            | Average: 0.75
+            | Count: 1 (3x) ~0.75
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item irons_spellbooks:blood_vial x1-4
-      | Count: 1 to 4
-      | Average: 5
+      | Count: 1 to 4 (2x) ~5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:dead_king_phylactery_shard x1-3
-      | Count: 1 to 3
-      | Average: 2
+      | Count: 1 to 3 ~2

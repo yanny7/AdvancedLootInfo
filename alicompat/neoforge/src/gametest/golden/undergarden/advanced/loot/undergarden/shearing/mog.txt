@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item undergarden:mogmoss x1-2
-      | Count: max(0; U[1; 2])
-      | Average: 1.5
+      | Count: 1 to 2 ~1.5  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

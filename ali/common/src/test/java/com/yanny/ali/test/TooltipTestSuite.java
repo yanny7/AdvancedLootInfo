@@ -52,12 +52,14 @@ import net.minecraft.util.valueproviders.FloatProvider;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.consume_effects.ConsumeEffect;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.slot.SlotSource;
 import net.minecraft.world.item.enchantment.LevelBasedValue;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.LevelStorageSource;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootTable;
@@ -108,7 +110,8 @@ import static org.mockito.Mockito.mock;
         EntryWeightTest.class,
         ChanceModelTest.class,
         ChanceEvaluatorTest.class,
-        ModificationTest.class
+        ModificationTest.class,
+        CurrentBlockTest.class
 })
 public class TooltipTestSuite {
     public static IServerUtils UTILS;
@@ -140,6 +143,7 @@ public class TooltipTestSuite {
         ServerLevel level = mock(ServerLevel.class);
 
         doReturn(RegistryAccess.fromRegistryOfRegistries(BuiltInRegistries.REGISTRY)).when(level).registryAccess();
+        doReturn(FeatureFlags.DEFAULT_FLAGS).when(level).enabledFeatures();
         PluginManager.getInstance().registerServerEvent(level);
         TooltipContext.setPalette(PluginManager.getInstance().serverRegistry.getTooltipCache());
         UTILS = new IServerUtils() {
@@ -329,6 +333,11 @@ public class TooltipTestSuite {
             @Override
             public LootTable getLootTable(Either<Identifier, LootTable> location) {
                 return PluginManager.getInstance().serverRegistry.getLootTable(location);
+            }
+
+            @Override
+            public boolean isCurrentBlock(Block block) {
+                return PluginManager.getInstance().serverRegistry.isCurrentBlock(block);
             }
 
             @Override

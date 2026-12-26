@@ -12,8 +12,7 @@ ali:loot_table
           | ----- Predicates -----
           | Match Tool:
           |   -> Components:
-          |     -> Expected Components:
-          |       -> xycraft_machines:auto_smelt
+          |     -> Expected Components: xycraft_machines:auto_smelt
           | Any Of:
           |   -> Can Item Perform Ability:
           |     -> shears_dig
@@ -28,8 +27,7 @@ ali:loot_table
           |   -> 0%
           |     -> Match Tool:
           |       -> Components:
-          |         -> Expected Components:
-          |           -> xycraft_machines:auto_smelt
+          |         -> Expected Components: xycraft_machines:auto_smelt
           |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
@@ -47,10 +45,9 @@ ali:loot_table
         |   -> Fortune I: 2.22%
         |   -> Fortune II: 2.5%
         |   -> Fortune III: 3.33%
-        | Count: 1 to 2
-        | Average: 0.03
-        |   -> Fortune I: 0.033
-        |   -> Fortune II: 0.038
-        |   -> Fortune III: 0.05
+        | Count: 1 to 2 ~0.03
+        |   -> Fortune I: 1 to 2 ~0.033
+        |   -> Fortune II: 1 to 2 ~0.038
+        |   -> Fortune III: 1 to 2 ~0.05
         | ----- Modifiers -----
         | Explosion Decay

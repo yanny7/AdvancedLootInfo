@@ -78,8 +78,7 @@ public class BlockPredicateTooltipTest {
     public void testWouldSurvivePredicateTooltip() {
         assertTooltip(BlockPredicateTooltipUtils.getWouldSurvivePredicateTooltip(UTILS, (WouldSurvivePredicate) BlockPredicate.wouldSurvive(Blocks.STONE.defaultBlockState(), Vec3i.ZERO)).build(), List.of(
                 "Would Survive:",
-                "  -> State:",
-                "    -> Block: Stone"
+                "  -> State: Block: Stone"
         ));
     }
 
