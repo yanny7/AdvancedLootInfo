@@ -158,9 +158,9 @@ public class EntitySubPredicateTooltipUtils {
     @NotNull
     public static TooltipBuilder getEntityTagsTooltip(IServerUtils utils, EntityTagPredicate predicate) {
         return TooltipBuilder.array((b) -> {
-            predicate.anyOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag)).build(Lang.Branch.ANY_OF));
-            predicate.allOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag)).build(Lang.Branch.ALL_OF));
-            predicate.noneOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag)).build(Lang.Branch.NONE_OF));
-        }).key(Lang.EntitySubPredicates.ENTITY_TAGS);
+            predicate.anyOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag).build(Lang.Branch.ANY_OF)));
+            predicate.allOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag).build(Lang.Branch.ALL_OF)));
+            predicate.noneOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag).build(Lang.Branch.NONE_OF)));
+        }).mergeable().key(Lang.EntitySubPredicates.ENTITY_TAGS);
     }
 }
