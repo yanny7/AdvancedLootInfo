@@ -24,6 +24,7 @@
 - Faster loot scan with many randomly enchanted items
 - Faster loot scan with large and nested loot tables
 - Faster loot scan with many similar loot tables
+- Faster loot scan with loot tables shared by many others
 
 ## [3.0.0]
 
