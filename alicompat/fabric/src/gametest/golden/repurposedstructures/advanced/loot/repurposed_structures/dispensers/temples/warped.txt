@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 2
     ali:item minecraft:tipped_arrow x5-14 {"minecraft:potion_contents":{potion:"minecraft:strong_harming"}}
-      | Count: max(0; U[5; 14])
-      | Average: 14.25
+      | Count: 5 to 14 (1-2x) ~14.25  [max(0; U[5; 14])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 14
@@ -21,8 +20,7 @@ ali:loot_table
         | Selects random entry
         | Rolls: 1 to 2
         ali:item minecraft:arrow x2-7
-          | Count: max(0; U[2; 7])
-          | Average: 6.75
+          | Count: 2 to 7 (1-2x) ~6.75  [max(0; U[2; 7])]
           | ----- Modifiers -----
           | Set Count:
           |   -> Count: 2 to 7

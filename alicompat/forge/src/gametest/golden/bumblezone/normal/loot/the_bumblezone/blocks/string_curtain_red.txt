@@ -10,9 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Survives Explosion
         | Block State Property:
-        |   -> Block: Red String Curtain
-        |   -> Properties:
-        |     -> attached: true
+        |   -> Properties: attached: true
       ali:item minecraft:string x1
         | Count: 1
         | ----- Predicates -----

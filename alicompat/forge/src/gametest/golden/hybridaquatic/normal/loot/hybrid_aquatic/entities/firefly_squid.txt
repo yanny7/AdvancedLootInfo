@@ -14,13 +14,13 @@ owner hybrid_aquatic:firefly_squid
     |     -> + Lukewarm Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:cephalopod
-    |       -> Weight: 10
+    |       -> Weight: 11
     |       -> Group size: 1 to 2
     |       -> Spawn cost: charge 0.7, budget 0.2
     |     -> + Lukewarm Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:cephalopod
-    |       -> Weight: 11
+    |       -> Weight: 10
     |       -> Group size: 1 to 2
     |       -> Spawn cost: charge 0.7, budget 0.2
   ali:loot_pool
@@ -32,13 +32,11 @@ owner hybrid_aquatic:firefly_squid
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:raw_tentacle x1-3
-      | Count: 1 to 3
-      | Average: 2
+      | Count: 1 to 3 ~2
       | ----- Modifiers -----
       | Furnace Smelt
       |   -> Predicates:
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True

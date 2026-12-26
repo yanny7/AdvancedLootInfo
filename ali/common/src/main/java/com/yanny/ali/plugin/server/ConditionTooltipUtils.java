@@ -4,13 +4,16 @@ import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.language.Lang;
+import net.minecraft.advancements.predicates.BlockPredicate;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.predicates.*;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.Optional;
 
 import static com.yanny.ali.plugin.server.GenericTooltipUtils.getMapTooltip;
 
@@ -75,7 +78,13 @@ public class ConditionTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getMatchBlockTooltip(IServerUtils utils, MatchBlock cond) {
-        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, cond.predicate())), Lang.Conditions.MATCH_BLOCK);
+        BlockPredicate predicate = cond.predicate();
+        boolean hasProperties = predicate.properties().filter((p) -> !p.properties().isEmpty()).isPresent();
+        Optional<Block> block = predicate.blocks().flatMap((h) -> h.unwrap().right()).filter((l) -> l.size() == 1).map((l) -> l.getFirst().value());
+        boolean isOwnBlock = hasProperties && block.filter(utils::isCurrentBlock).isPresent();
+        BlockPredicate shown = isOwnBlock ? new BlockPredicate(Optional.empty(), predicate.properties(), predicate.nbt(), predicate.components()) : predicate;
+
+        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, shown)), Lang.Conditions.MATCH_BLOCK);
     }
 
     @NotNull

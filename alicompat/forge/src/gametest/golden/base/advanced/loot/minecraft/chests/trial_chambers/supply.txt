@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:arrow x4-14
       | Chance: 37.28%
       | Chance per roll: 11.11%
-      | Count: max(0; U[4; 14])
-      | Average: 4
+      | Count: 4 to 14 (3-5x) ~4  [max(0; U[4; 14])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 14
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:baked_potato x2-4
       | Chance: 37.28%
       | Chance per roll: 11.11%
-      | Count: max(0; U[2; 4])
-      | Average: 1.33
+      | Count: 2 to 4 (3-5x) ~1.33  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:glow_berries x2-10
       | Chance: 37.28%
       | Chance per roll: 11.11%
-      | Count: max(0; U[2; 10])
-      | Average: 2.67
+      | Count: 2 to 10 (3-5x) ~2.67  [max(0; U[2; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 10
@@ -33,20 +30,18 @@ ali:loot_table
     ali:item minecraft:stone_pickaxe x1
       | Chance: 37.28%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.44
+      | Count: 1 (3-5x) ~0.44
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
       | Set Damage:
-      |   -> Damage: U[15%; 80%)
+      |   -> Damage: 15% to 80%  [U[15%; 80%)]
       |   -> Add: False
     ali:item minecraft:tipped_arrow x4-8 {"minecraft:potion_contents":{potion:"minecraft:poison"}}
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[4; 8])
-      | Average: 1.33
+      | Count: 4 to 8 (3-5x) ~1.33  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -56,8 +51,7 @@ ali:loot_table
     ali:item minecraft:tipped_arrow x4-8 {"minecraft:potion_contents":{potion:"minecraft:slowness"}}
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[4; 8])
-      | Average: 1.33
+      | Count: 4 to 8 (3-5x) ~1.33  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -67,8 +61,7 @@ ali:loot_table
     ali:item minecraft:acacia_planks x3-6
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[3; 6])
-      | Average: 1
+      | Count: 3 to 6 (3-5x) ~1  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -76,8 +69,7 @@ ali:loot_table
     ali:item minecraft:moss_block x2-5
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[2; 5])
-      | Average: 0.78
+      | Count: 2 to 5 (3-5x) ~0.78  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -85,8 +77,7 @@ ali:loot_table
     ali:item minecraft:bone_meal x2-5
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[2; 5])
-      | Average: 0.78
+      | Count: 2 to 5 (3-5x) ~0.78  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -94,8 +85,7 @@ ali:loot_table
     ali:item minecraft:tuff x5-10
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[5; 10])
-      | Average: 1.67
+      | Count: 5 to 10 (3-5x) ~1.67  [max(0; U[5; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -103,8 +93,7 @@ ali:loot_table
     ali:item minecraft:torch x3-6
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: max(0; U[3; 6])
-      | Average: 1
+      | Count: 3 to 6 (3-5x) ~1  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -112,8 +101,7 @@ ali:loot_table
     ali:item minecraft:potion x2 {"minecraft:potion_contents":{potion:"minecraft:regeneration"}}
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: 2
-      | Average: 0.44
+      | Count: 2 (3-5x) ~0.44
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
@@ -123,8 +111,7 @@ ali:loot_table
     ali:item minecraft:potion x2 {"minecraft:potion_contents":{potion:"minecraft:strength"}}
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: 2
-      | Average: 0.44
+      | Count: 2 (3-5x) ~0.44
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
@@ -134,8 +121,7 @@ ali:loot_table
     ali:item minecraft:milk_bucket x1
       | Chance: 20.35%
       | Chance per roll: 5.56%
-      | Count: 1
-      | Average: 0.22
+      | Count: 1 (3-5x) ~0.22
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

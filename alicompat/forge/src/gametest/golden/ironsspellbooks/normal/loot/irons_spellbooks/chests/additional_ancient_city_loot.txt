@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x1-7
-      | Count: 1 to 7
-      | Average: 4
+      | Count: 1 to 7 ~4
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -84,20 +83,16 @@ ali:loot_table
           | Rolls: 1
           ali:item irons_spellbooks:uncommon_ink x1
             | Chance: 24.4%
-            | Count: 1
-            | Average: 0.34
+            | Count: 1 (1-3x) ~0.34
           ali:item irons_spellbooks:common_ink x1
             | Chance: 16.78%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (1-3x) ~0.2
           ali:item irons_spellbooks:rare_ink x1
             | Chance: 9.28%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (1-3x) ~0.1
           ali:item irons_spellbooks:epic_ink x1
             | Chance: 4.88%
-            | Count: 1
-            | Average: 0.051
+            | Count: 1 (1-3x) ~0.051
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -109,8 +104,7 @@ ali:loot_table
     | Rolls: 3
     ali:item irons_spellbooks:ancient_knowledge_fragment x1
       | Chance: 57.81%
-      | Count: 1
-      | Average: 0.75
+      | Count: 1 (3x) ~0.75
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

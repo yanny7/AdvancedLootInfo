@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x0-4
       | Chance: 35%
-      | Count: max(0; U[0; 4])
-      | Average: 0.7
+      | Count: 0 to 4 ~0.7  [max(0; U[0; 4])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Probability: 0.35
@@ -25,7 +24,7 @@ ali:loot_table
       |   -> Probability: 0.02
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.3; 1)
+      |   -> Quality: 0.3 to 1  [U[0.3; 1)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:blank_rune x1
@@ -69,8 +68,7 @@ ali:loot_table
     ali:item minecraft:cobweb x1
       | Chance: 75.48%
       | Chance per roll: 29.63%
-      | Count: 1
-      | Average: 1.19
+      | Count: 1 (4x) ~1.19
     ali:empty
       | Drops nothing
       | Chance: 63.4%
@@ -78,25 +76,20 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1
       | Chance: 55.92%
       | Chance per roll: 18.52%
-      | Count: 1
-      | Average: 0.74
+      | Count: 1 (4x) ~0.74
     ali:item minecraft:charcoal x1
       | Chance: 37.57%
       | Chance per roll: 11.11%
-      | Count: 1
-      | Average: 0.44
+      | Count: 1 (4x) ~0.44
     ali:item minecraft:book x1
       | Chance: 26.5%
       | Chance per roll: 7.41%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (4x) ~0.3
     ali:item minecraft:apple x1
       | Chance: 26.5%
       | Chance per roll: 7.41%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (4x) ~0.3
     ali:item minecraft:emerald x1
       | Chance: 14.01%
       | Chance per roll: 3.7%
-      | Count: 1
-      | Average: 0.15
+      | Count: 1 (4x) ~0.15

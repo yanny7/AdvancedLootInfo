@@ -15,6 +15,4 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Torchberry Plant
-      |   -> Properties:
-      |     -> has_torchberries: true
+      |   -> Properties: has_torchberries: true

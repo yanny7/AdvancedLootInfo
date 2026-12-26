@@ -9,9 +9,7 @@ ali:loot_table
         | Dynamic block-specific drops
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Gloomslate Pot
-        |   -> Properties:
-        |     -> cracked: true
+        |   -> Properties: cracked: true
       ali:item deeperdarker:gloomslate_pot x1
         | Count: 1
         | ----- Modifiers -----

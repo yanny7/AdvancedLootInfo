@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:bread x1-3
       | Chance: 32.88%
       | Chance per roll: 14.85%
-      | Count: max(0; U[1; 3])
-      | Average: 0.74
+      | Count: 1 to 3 (2-3x) ~0.74  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:apple x1-3
       | Chance: 32.88%
       | Chance per roll: 14.85%
-      | Count: max(0; U[1; 3])
-      | Average: 0.74
+      | Count: 1 to 3 (2-3x) ~0.74  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -24,13 +22,11 @@ ali:loot_table
     ali:item minecraft:ender_pearl x1
       | Chance: 22.84%
       | Chance per roll: 9.9%
-      | Count: 1
-      | Average: 0.25
+      | Count: 1 (2-3x) ~0.25
     ali:item minecraft:iron_ingot x1-5
       | Chance: 22.84%
       | Chance per roll: 9.9%
-      | Count: max(0; U[1; 5])
-      | Average: 0.74
+      | Count: 1 to 5 (2-3x) ~0.74  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -38,8 +34,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1-3
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: max(0; U[1; 3])
-      | Average: 0.25
+      | Count: 1 to 3 (2-3x) ~0.25  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -47,8 +42,7 @@ ali:loot_table
     ali:item minecraft:redstone x4-9
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: max(0; U[4; 9])
-      | Average: 0.8
+      | Count: 4 to 9 (2-3x) ~0.8  [max(0; U[4; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 9
@@ -56,38 +50,31 @@ ali:loot_table
     ali:item minecraft:iron_pickaxe x1
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-3x) ~0.12
     ali:item minecraft:iron_sword x1
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-3x) ~0.12
     ali:item minecraft:iron_chestplate x1
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-3x) ~0.12
     ali:item minecraft:iron_helmet x1
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-3x) ~0.12
     ali:item minecraft:iron_leggings x1
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-3x) ~0.12
     ali:item minecraft:iron_boots x1
       | Chance: 11.89%
       | Chance per roll: 4.95%
-      | Count: 1
-      | Average: 0.12
+      | Count: 1 (2-3x) ~0.12
     ali:item minecraft:diamond x1-3
       | Chance: 7.25%
       | Chance per roll: 2.97%
-      | Count: max(0; U[1; 3])
-      | Average: 0.15
+      | Count: 1 to 3 (2-3x) ~0.15  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -95,13 +82,11 @@ ali:loot_table
     ali:item minecraft:golden_apple x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:leather x1-5
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: max(0; U[1; 5])
-      | Average: 0.074
+      | Count: 1 to 5 (2-3x) ~0.074  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -109,33 +94,27 @@ ali:loot_table
     ali:item minecraft:copper_horse_armor x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:iron_horse_armor x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:golden_horse_armor x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:music_disc_otherside x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:enchanted_book x1
       | Chance: 2.46%
       | Chance per roll: 0.99%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30
@@ -153,13 +132,12 @@ ali:loot_table
       | Count: 1
   ali:loot_pool
     | Selects random entry
-    | Rolls: max(0; binom(1; 20%))  ~0 (80%)
-    |   -> luck: max(0; binom(1; 20%) + floor(0.2 × luck))
+    | Rolls: 0 to 1  [max(0; binom(1; 20%) + floor(0.2 × luck))]
     |   -> Bad Luck: 0
-    |   -> Luck 1: 0 to 1  ~0 (80%)
-    |   -> Luck 2: 0 to 1  ~0 (80%)
-    |   -> Luck 3: 0 to 1  ~0 (80%)
-    |   -> Luck 4: 0 to 1  ~0 (80%)
+    |   -> Luck 1: 0 to 1
+    |   -> Luck 2: 0 to 1
+    |   -> Luck 3: 0 to 1
+    |   -> Luck 4: 0 to 1
     |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.2500]
     ali:item spell_engine:spell_scroll x1
       | Chance: 20%
@@ -169,13 +147,12 @@ ali:loot_table
       |   -> Luck 3: 20%
       |   -> Luck 4: 20%
       | Chance per roll: 100%
-      | Count: 1
-      | Average: 0.2
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.2
-      |   -> Luck 2: 0.2
-      |   -> Luck 3: 0.2
-      |   -> Luck 4: 0.2
+      | Count: 1 (0-1x) ~0.2
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.2
+      |   -> Luck 2: 1 ~0.2
+      |   -> Luck 3: 1 ~0.2
+      |   -> Luck 4: 1 ~0.2
       | ----- Modifiers -----
       | Spell Bind Randomly:
       |   -> Tier: 2 to 3

@@ -18,6 +18,7 @@ public class EntitySubPredicateTooltipUtils {
         return TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.blocksSetOnFire()).build(Lang.Value.BLOCKS_ON_FIRE));
             b.add(utils.getValueTooltip(utils, predicate.entityStruck()).build(Lang.Branch.STUCK_ENTITY));
+            b.mergeable();
         }, Lang.EntitySubPredicates.LIGHTNING_BOLT);
     }
 
@@ -26,6 +27,7 @@ public class EntitySubPredicateTooltipUtils {
         return TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.inOpenWater()).build(Lang.Value.IN_OPEN_WATER));
             b.showEmpty();
+            b.mergeable();
         }, Lang.EntitySubPredicates.FISHING_HOOK);
     }
 
@@ -40,12 +42,13 @@ public class EntitySubPredicateTooltipUtils {
             b.add(GenericTooltipUtils.getMapTooltip(utils, predicate.advancements(), Comparator.naturalOrder(), GenericTooltipUtils::getAdvancementEntryTooltip).build(Lang.Branch.ADVANCEMENTS));
             b.add(utils.getValueTooltip(utils, predicate.lookingAt()).build(Lang.Branch.LOOKING_AT));
             b.add(utils.getValueTooltip(utils, predicate.input()).build(Lang.Branch.INPUT));
+            b.mergeable();
         }, Lang.EntitySubPredicates.PLAYER);
     }
 
     @NotNull
     public static TooltipBuilder getCubeMobTooltip(IServerUtils utils, CubeMobPredicate predicate) {
-        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.size()).build(Lang.Value.SIZE)), Lang.EntitySubPredicates.CUBE_MOB);
+        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.size()).build(Lang.Value.SIZE)).mergeable(), Lang.EntitySubPredicates.CUBE_MOB);
     }
 
     @NotNull
@@ -53,17 +56,18 @@ public class EntitySubPredicateTooltipUtils {
         return TooltipBuilder.array((b) -> {
             b.add(utils.getValueTooltip(utils, predicate.hasRaid()).build(Lang.Value.HAS_RAID));
             b.add(utils.getValueTooltip(utils, predicate.isCaptain()).build(Lang.Value.IS_CAPTAIN));
+            b.mergeable();
         }, Lang.EntitySubPredicates.RAIDER);
     }
 
     @NotNull
     public static TooltipBuilder getSheepPredicateTooltip(IServerUtils utils, SheepPredicate predicate) {
-        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.sheared()).build(Lang.Value.SHEARED)), Lang.EntitySubPredicates.SHEEP);
+        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.sheared()).build(Lang.Value.SHEARED)).mergeable(), Lang.EntitySubPredicates.SHEEP);
     }
 
     @NotNull
     public static TooltipBuilder getEntityTypeTooltip(IServerUtils utils, EntityTypePredicate predicate) {
-        return utils.getValueTooltip(utils, predicate.types()).key(Lang.EntitySubPredicates.ENTITY_TYPE);
+        return utils.getValueTooltip(utils, predicate.types()).mergeable().key(Lang.EntitySubPredicates.ENTITY_TYPE);
     }
 
     @NotNull
@@ -154,9 +158,9 @@ public class EntitySubPredicateTooltipUtils {
     @NotNull
     public static TooltipBuilder getEntityTagsTooltip(IServerUtils utils, EntityTagPredicate predicate) {
         return TooltipBuilder.array((b) -> {
-            predicate.anyOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag)).build(Lang.Branch.ANY_OF));
-            predicate.allOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag)).build(Lang.Branch.ALL_OF));
-            predicate.noneOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag)).build(Lang.Branch.NONE_OF));
-        }).key(Lang.EntitySubPredicates.ENTITY_TAGS);
+            predicate.anyOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag).build(Lang.Branch.ANY_OF)));
+            predicate.allOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag).build(Lang.Branch.ALL_OF)));
+            predicate.noneOf().ifPresent((tag) -> b.add(utils.getValueTooltip(utils, tag).build(Lang.Branch.NONE_OF)));
+        }).mergeable().key(Lang.EntitySubPredicates.ENTITY_TAGS);
     }
 }

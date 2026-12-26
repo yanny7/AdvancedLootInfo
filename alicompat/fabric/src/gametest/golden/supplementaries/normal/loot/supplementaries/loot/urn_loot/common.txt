@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item supplementaries:ash x2-8
       | Chance: 48.39%
-      | Count: 2 to 8
-      | Average: 2.42
+      | Count: 2 to 8 ~2.42
       | ----- Predicates -----
       | Data Conditions
     ali:item minecraft:bone x2-6
@@ -31,7 +30,6 @@ ali:loot_table
       |   -> otherwise 3.2
     ali:item supplementaries:flax_seeds x1-2
       | Chance: 11.29%
-      | Count: 1 to 2
-      | Average: 0.17
+      | Count: 1 to 2 ~0.17
       | ----- Predicates -----
       | Data Conditions

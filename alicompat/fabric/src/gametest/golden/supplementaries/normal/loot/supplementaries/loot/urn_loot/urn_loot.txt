@@ -24,13 +24,12 @@ ali:loot_table
             |   -> Luck 2: 24.19%
             |   -> Luck 3: 21.77%
             |   -> Luck 4: 19.35%
-            | Count: 2 to 8
-            | Average: 1.45
-            |   -> Bad Luck: 1.51
-            |   -> Luck 1: 1.33
-            |   -> Luck 2: 1.21
-            |   -> Luck 3: 1.09
-            |   -> Luck 4: 0.97
+            | Count: 2 to 8 ~1.45
+            |   -> Bad Luck: 2 to 8 ~1.51
+            |   -> Luck 1: 2 to 8 ~1.33
+            |   -> Luck 2: 2 to 8 ~1.21
+            |   -> Luck 3: 2 to 8 ~1.09
+            |   -> Luck 4: 2 to 8 ~0.97
             | ----- Predicates -----
             | Data Conditions
           ali:item minecraft:bone x2-6
@@ -100,13 +99,12 @@ ali:loot_table
             |   -> Luck 2: 5.65%
             |   -> Luck 3: 5.08%
             |   -> Luck 4: 4.52%
-            | Count: 1 to 2
-            | Average: 0.1
-            |   -> Bad Luck: 0.11
-            |   -> Luck 1: 0.093
-            |   -> Luck 2: 0.085
-            |   -> Luck 3: 0.076
-            |   -> Luck 4: 0.068
+            | Count: 1 to 2 ~0.1
+            |   -> Bad Luck: 1 to 2 ~0.11
+            |   -> Luck 1: 1 to 2 ~0.093
+            |   -> Luck 2: 1 to 2 ~0.085
+            |   -> Luck 3: 1 to 2 ~0.076
+            |   -> Luck 4: 1 to 2 ~0.068
             | ----- Predicates -----
             | Data Conditions
     ali:reference
@@ -250,13 +248,12 @@ ali:loot_table
             |   -> Luck 2: 3.54%
             |   -> Luck 3: 3.29%
             |   -> Luck 4: 3.04%
-            | Count: 2 to 6
-            | Average: 0.16
-            |   -> Bad Luck: 0.17
-            |   -> Luck 1: 0.15
-            |   -> Luck 2: 0.14
-            |   -> Luck 3: 0.13
-            |   -> Luck 4: 0.12
+            | Count: 2 to 6 ~0.16
+            |   -> Bad Luck: 2 to 6 ~0.17
+            |   -> Luck 1: 2 to 6 ~0.15
+            |   -> Luck 2: 2 to 6 ~0.14
+            |   -> Luck 3: 2 to 6 ~0.13
+            |   -> Luck 4: 2 to 6 ~0.12
             | ----- Predicates -----
             | Data Conditions
           ali:item supplementaries:flax_seeds x1-4
@@ -266,13 +263,12 @@ ali:loot_table
             |   -> Luck 2: 3.54%
             |   -> Luck 3: 3.29%
             |   -> Luck 4: 3.04%
-            | Count: 1 to 4
-            | Average: 0.1
-            |   -> Bad Luck: 0.1
-            |   -> Luck 1: 0.095
-            |   -> Luck 2: 0.089
-            |   -> Luck 3: 0.082
-            |   -> Luck 4: 0.076
+            | Count: 1 to 4 ~0.1
+            |   -> Bad Luck: 1 to 4 ~0.1
+            |   -> Luck 1: 1 to 4 ~0.095
+            |   -> Luck 2: 1 to 4 ~0.089
+            |   -> Luck 3: 1 to 4 ~0.082
+            |   -> Luck 4: 1 to 4 ~0.076
             | ----- Predicates -----
             | Data Conditions
           ali:item supplementaries:antique_ink x1-3
@@ -282,13 +278,12 @@ ali:loot_table
             |   -> Luck 2: 3.54%
             |   -> Luck 3: 3.29%
             |   -> Luck 4: 3.04%
-            | Count: 1 to 3
-            | Average: 0.081
-            |   -> Bad Luck: 0.083
-            |   -> Luck 1: 0.076
-            |   -> Luck 2: 0.071
-            |   -> Luck 3: 0.066
-            |   -> Luck 4: 0.061
+            | Count: 1 to 3 ~0.081
+            |   -> Bad Luck: 1 to 3 ~0.083
+            |   -> Luck 1: 1 to 3 ~0.076
+            |   -> Luck 2: 1 to 3 ~0.071
+            |   -> Luck 3: 1 to 3 ~0.066
+            |   -> Luck 4: 1 to 3 ~0.061
             | ----- Predicates -----
             | Data Conditions
           ali:item minecraft:skeleton_skull x1
@@ -580,13 +575,12 @@ ali:loot_table
             |   -> Luck 2: 0.71%
             |   -> Luck 3: 0.84%
             |   -> Luck 4: 0.97%
-            | Count: 2 to 5
-            | Average: 0.016
-            |   -> Bad Luck: 0.011
-            |   -> Luck 1: 0.02
-            |   -> Luck 2: 0.025
-            |   -> Luck 3: 0.029
-            |   -> Luck 4: 0.034
+            | Count: 2 to 5 ~0.016
+            |   -> Bad Luck: 2 to 5 ~0.011
+            |   -> Luck 1: 2 to 5 ~0.02
+            |   -> Luck 2: 2 to 5 ~0.025
+            |   -> Luck 3: 2 to 5 ~0.029
+            |   -> Luck 4: 2 to 5 ~0.034
             | ----- Predicates -----
             | Data Conditions
           ali:item minecraft:diamond x1-4

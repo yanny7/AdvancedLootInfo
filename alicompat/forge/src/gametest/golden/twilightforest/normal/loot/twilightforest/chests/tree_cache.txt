@@ -5,36 +5,28 @@ ali:loot_table
     | Rolls: 4
     ali:item minecraft:poisonous_potato x1-2
       | Chance: 40.03%
-      | Count: 1 to 2
-      | Average: 0.72
+      | Count: 1 to 2 (4x) ~0.72
     ali:item minecraft:wheat x1-6
       | Chance: 40.03%
-      | Count: 1 to 6
-      | Average: 1.68
+      | Count: 1 to 6 (4x) ~1.68
     ali:item minecraft:potato x1-6
       | Chance: 40.03%
-      | Count: 1 to 6
-      | Average: 1.68
+      | Count: 1 to 6 (4x) ~1.68
     ali:item minecraft:carrot x1-6
       | Chance: 40.03%
-      | Count: 1 to 6
-      | Average: 1.68
+      | Count: 1 to 6 (4x) ~1.68
     ali:item minecraft:melon_slice x1-6
       | Chance: 40.03%
-      | Count: 1 to 6
-      | Average: 1.68
+      | Count: 1 to 6 (4x) ~1.68
     ali:item minecraft:melon_seeds x1-5
       | Chance: 40.03%
-      | Count: 1 to 5
-      | Average: 1.44
+      | Count: 1 to 5 (4x) ~1.44
     ali:item minecraft:water_bucket x1
       | Chance: 40.03%
-      | Count: 1
-      | Average: 0.48
+      | Count: 1 (4x) ~0.48
     ali:item minecraft:milk_bucket x1
       | Chance: 40.03%
-      | Count: 1
-      | Average: 0.48
+      | Count: 1 (4x) ~0.48
     ali:reference
       | Selects all entries
       | Chance: 15.07%
@@ -45,78 +37,61 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:poppy x1-4
             | Chance: 1.59%
-            | Count: 1 to 4
-            | Average: 0.04
+            | Count: 1 to 4 (4x) ~0.04
           ali:item minecraft:dandelion x1-4
             | Chance: 1.59%
-            | Count: 1 to 4
-            | Average: 0.04
+            | Count: 1 to 4 (4x) ~0.04
           ali:item minecraft:feather x1-3
             | Chance: 1.59%
-            | Count: 1 to 3
-            | Average: 0.032
+            | Count: 1 to 3 (4x) ~0.032
           ali:item minecraft:wheat_seeds x1-2
             | Chance: 1.59%
-            | Count: 1 to 2
-            | Average: 0.024
+            | Count: 1 to 2 (4x) ~0.024
           ali:item minecraft:flint x1-2
             | Chance: 1.59%
-            | Count: 1 to 2
-            | Average: 0.024
+            | Count: 1 to 2 (4x) ~0.024
           ali:item minecraft:cactus x1-2
             | Chance: 1.59%
-            | Count: 1 to 2
-            | Average: 0.024
+            | Count: 1 to 2 (4x) ~0.024
           ali:item minecraft:sugar_cane x1-4
             | Chance: 1.59%
-            | Count: 1 to 4
-            | Average: 0.04
+            | Count: 1 to 4 (4x) ~0.04
           ali:item minecraft:sand x1-4
             | Chance: 1.59%
-            | Count: 1 to 4
-            | Average: 0.04
+            | Count: 1 to 4 (4x) ~0.04
           ali:item minecraft:flower_pot x1
             | Chance: 1.59%
-            | Count: 1
-            | Average: 0.016
+            | Count: 1 (4x) ~0.016
           ali:item minecraft:bone_meal x1
             | Chance: 1.59%
-            | Count: 1
-            | Average: 0.016
+            | Count: 1 (4x) ~0.016
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item twilightforest:twilight_oak_sapling x1-4
       | Chance: 36%
-      | Count: 1 to 4
-      | Average: 1
+      | Count: 1 to 4 (2x) ~1
     ali:item twilightforest:canopy_sapling x1-4
       | Chance: 36%
-      | Count: 1 to 4
-      | Average: 1
+      | Count: 1 to 4 (2x) ~1
     ali:item twilightforest:mangrove_sapling x1-4
       | Chance: 36%
-      | Count: 1 to 4
-      | Average: 1
+      | Count: 1 to 4 (2x) ~1
     ali:item twilightforest:darkwood_sapling x1-4
       | Chance: 36%
-      | Count: 1 to 4
-      | Average: 1
+      | Count: 1 to 4 (2x) ~1
     ali:item twilightforest:firefly x1-12
       | Chance: 36%
-      | Count: 1 to 12
-      | Average: 2.6
+      | Count: 1 to 12 (2x) ~2.6
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:pumpkin_pie x1-12
       | Chance: 16.67%
-      | Count: 1 to 12
-      | Average: 1.08
+      | Count: 1 to 12 ~1.08
     ali:item minecraft:apple x1-12
       | Chance: 16.67%
-      | Count: 1 to 12
-      | Average: 1.08
+      | Count: 1 to 12 ~1.08
     ali:item twilightforest:charm_of_keeping_1 x1
       | Chance: 16.67%
       | Count: 1

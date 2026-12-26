@@ -18,10 +18,8 @@ ali:loot_table
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Types:
-      |       -> Tag: minecraft:skeletons
-      |     -> Flags:
-      |       -> Is Baby: False
+      |     -> Entity Types: Tag: minecraft:skeletons
+      |     -> Flags: Is Baby: False
       |     -> Effects:
       |       -> Poison
       |         -> Amplifier: ≥ 1
@@ -39,8 +37,7 @@ ali:loot_table
       | ----- Predicates -----
       | Location Check:
       |   -> Location:
-      |     -> Position:
-      |       -> Y: 60 to 80
+      |     -> Position: Y: 60 to 80
       |     -> Biome: Desert
       |   -> Offset: [X: 0, Y: 1, Z: 0]
     ali:item minecraft:cyan_dye x1
@@ -73,7 +70,7 @@ ali:loot_table
       | ----- Predicates -----
       | Int Value Check:
       |   -> Value:
-      |     -> score(gametest; points)
+      |     -> any (score "points" (gametest))  [score(gametest; points)]
       |       -> Score Exists
       |     -> otherwise 0
       |   -> Range: ≥ 5
@@ -106,8 +103,7 @@ ali:loot_table
       | ----- Predicates -----
       | Match Block:
       |   -> Block: Wheat Crops
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
     ali:item minecraft:magenta_dye x1
       | Chance: 90.33%
       |   -> Looting LVL: (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 90% + (100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 5% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 45% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 3.33%
@@ -214,10 +210,8 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
-      |         -> Flags:
-      |           -> Is Baby: False
+      |         -> Entity Types: Tag: minecraft:skeletons
+      |         -> Flags: Is Baby: False
       |         -> Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
@@ -232,8 +226,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Location Check:
       |       -> Location:
-      |         -> Position:
-      |           -> Y: 60 to 80
+      |         -> Position: Y: 60 to 80
       |         -> Biome: Desert
       |       -> Offset: [X: 0, Y: 1, Z: 0]
       |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
@@ -260,7 +253,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Int Value Check:
       |       -> Value:
-      |         -> score(gametest; points)
+      |         -> any (score "points" (gametest))  [score(gametest; points)]
       |           -> Score Exists
       |         -> otherwise 0
       |       -> Range: ≥ 5
@@ -287,8 +280,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Match Block:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting LVL: ((100% − [10%][LVL] | 12% + 2% × (LVL − 100%)) × 50% + [10%][LVL] | 12% + 2% × (LVL − 100%) × 33.33%) × 10%
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
@@ -346,8 +338,7 @@ ali:loot_table
       | ----- Predicates -----
       | Table Bonus:
       |   -> Enchantment: Fortune
-      |   -> Values: 10%
-      |     -> Fortune LVL: [10%; 20%; 40%][min(LVL; 2)]
+      |   -> Values: 10%  [[10%; 20%; 40%][min(LVL; 2)]]
       |     -> Fortune I: 20%
       |     -> Fortune II: 40%
       |     -> Fortune III: 40%
@@ -378,10 +369,8 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
-      |         -> Flags:
-      |           -> Is Baby: False
+      |         -> Entity Types: Tag: minecraft:skeletons
+      |         -> Flags: Is Baby: False
       |         -> Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
@@ -396,8 +385,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Location Check:
       |       -> Location:
-      |         -> Position:
-      |           -> Y: 60 to 80
+      |         -> Position: Y: 60 to 80
       |         -> Biome: Desert
       |       -> Offset: [X: 0, Y: 1, Z: 0]
       |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
@@ -424,7 +412,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Int Value Check:
       |       -> Value:
-      |         -> score(gametest; points)
+      |         -> any (score "points" (gametest))  [score(gametest; points)]
       |           -> Score Exists
       |         -> otherwise 0
       |       -> Range: ≥ 5
@@ -451,8 +439,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Match Block:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting LVL: [10%][LVL] | 12% + 2% × (LVL − 100%) × 48.33%
       |     -> Looting I: 5.8%
       |     -> Looting II: 6.77%
@@ -509,8 +496,7 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.1
-      |     -> Looting LVL: [0.1][LVL] | 0.12 + 0.02 × (LVL − 1)
+      |   -> Chance: 0.1  [[0.1][LVL] | 0.12 + 0.02 × (LVL − 1)]
       |     -> Looting I: 0.12
       |     -> Looting II: 0.14
       |     -> Looting III: 0.16

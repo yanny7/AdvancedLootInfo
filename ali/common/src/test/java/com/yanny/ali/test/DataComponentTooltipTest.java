@@ -153,8 +153,7 @@ public class DataComponentTooltipTest {
                 "  -> Entry:",
                 "    -> Blocks:",
                 "      -> Tag: minecraft:beds",
-                "    -> Properties:",
-                "      -> part: foot",
+                "    -> Properties: part: foot",
                 "  -> Block: minecraft:bell"
         ));
     }

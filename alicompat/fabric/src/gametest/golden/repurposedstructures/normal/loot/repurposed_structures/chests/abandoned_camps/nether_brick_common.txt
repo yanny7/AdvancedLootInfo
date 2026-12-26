@@ -5,111 +5,85 @@ ali:loot_table
     | Rolls: 4 to 6
     ali:item minecraft:arrow x4
       | Chance: 27.48%
-      | Count: 4
-      | Average: 1.25
+      | Count: 4 (4-6x) ~1.25
     ali:item minecraft:map x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:bone x2-4
       | Chance: 27.48%
-      | Count: 2 to 4
-      | Average: 0.94
+      | Count: 2 to 4 (4-6x) ~0.94
     ali:item minecraft:soul_sand x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:compass x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:map x1-2
       | Chance: 27.48%
-      | Count: 1 to 2
-      | Average: 0.47
+      | Count: 1 to 2 (4-6x) ~0.47
     ali:item minecraft:gunpowder x2-4
       | Chance: 27.48%
-      | Count: 2 to 4
-      | Average: 0.94
+      | Count: 2 to 4 (4-6x) ~0.94
     ali:item minecraft:warped_fungus_on_a_stick x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:flint_and_steel x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:glass_bottle x1-4
       | Chance: 27.48%
-      | Count: 1 to 4
-      | Average: 0.78
+      | Count: 1 to 4 (4-6x) ~0.78
     ali:item minecraft:lead x1-3
       | Chance: 27.48%
-      | Count: 1 to 3
-      | Average: 0.63
+      | Count: 1 to 3 (4-6x) ~0.63
     ali:item minecraft:gold_nugget x1-4
       | Chance: 27.48%
-      | Count: 1 to 4
-      | Average: 0.78
+      | Count: 1 to 4 (4-6x) ~0.78
     ali:item minecraft:bundle x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:flint x1-4
       | Chance: 27.48%
-      | Count: 1 to 4
-      | Average: 0.78
+      | Count: 1 to 4 (4-6x) ~0.78
     ali:item minecraft:saddle x1
       | Chance: 27.48%
-      | Count: 1
-      | Average: 0.31
+      | Count: 1 (4-6x) ~0.31
     ali:item minecraft:orange_candle x1-3
       | Chance: 27.48%
-      | Count: 1 to 3
-      | Average: 0.63
+      | Count: 1 to 3 (4-6x) ~0.63
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:bow x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:bucket x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:golden_axe x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:golden_boots x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:golden_chestplate x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:golden_leggings x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:golden_spear x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:golden_sword x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:spyglass x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:shears x1
       | Chance: 19%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -138,8 +112,7 @@ ali:loot_table
       |     -> Components:
       |       -> Partial Matchers:
       |         -> minecraft:map_id
-      |           -> Predicate:
-      |             -> Type: minecraft:map_id
+      |           -> Predicate: Type: minecraft:map_id
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Crimson Abandoned Camp Map"}}
@@ -167,8 +140,7 @@ ali:loot_table
       |     -> Components:
       |       -> Partial Matchers:
       |         -> minecraft:map_id
-      |           -> Predicate:
-      |             -> Type: minecraft:map_id
+      |           -> Predicate: Type: minecraft:map_id
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Nether Brick Abandoned Camp Map"}}
@@ -196,8 +168,7 @@ ali:loot_table
       |     -> Components:
       |       -> Partial Matchers:
       |         -> minecraft:map_id
-      |           -> Predicate:
-      |             -> Type: minecraft:map_id
+      |           -> Predicate: Type: minecraft:map_id
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Soul Abandoned Camp Map"}}
@@ -225,8 +196,7 @@ ali:loot_table
       |     -> Components:
       |       -> Partial Matchers:
       |         -> minecraft:map_id
-      |           -> Predicate:
-      |             -> Type: minecraft:map_id
+      |           -> Predicate: Type: minecraft:map_id
       |   -> On Fail:
       |     -> Discard Item:
     ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"Warped Abandoned Camp Map"}}
@@ -254,8 +224,7 @@ ali:loot_table
       |     -> Components:
       |       -> Partial Matchers:
       |         -> minecraft:map_id
-      |           -> Predicate:
-      |             -> Type: minecraft:map_id
+      |           -> Predicate: Type: minecraft:map_id
       |   -> On Fail:
       |     -> Discard Item:
   ali:loot_pool
@@ -288,13 +257,12 @@ ali:loot_table
             |   -> Luck 2: 15.89%
             |   -> Luck 3: 22.86%
             |   -> Luck 4: 29.25%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.083
-            |   -> Luck 2: 0.17
-            |   -> Luck 3: 0.25
-            |   -> Luck 4: 0.33
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.083
+            |   -> Luck 2: 1 ~0.17
+            |   -> Luck 3: 1 ~0.25
+            |   -> Luck 4: 1 ~0.33
           ali:item minecraft:black_banner x1 {"minecraft:banner_patterns":[{color:"lime",pattern:"minecraft:stripe_top"},{color:"black",pattern:"minecraft:rhombus"},{color:"black",pattern:"minecraft:rhombus"},{color:"lime",pattern:"minecraft:stripe_downleft"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"black",pattern:"minecraft:stripe_bottom"},{color:"lime",pattern:"minecraft:triangles_bottom"},{color:"black",pattern:"minecraft:curly_border"},{color:"black",pattern:"minecraft:curly_border"},{color:"black",pattern:"minecraft:curly_border"},{color:"black",pattern:"minecraft:curly_border"}]}
             | Chance: 0%
             |   -> Bad Luck: 0%
@@ -302,13 +270,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -344,13 +311,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -386,13 +352,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -428,13 +393,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -470,13 +434,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -512,13 +475,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -554,13 +516,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -596,13 +557,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -638,13 +598,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -680,13 +639,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -722,13 +680,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -764,13 +721,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -806,13 +762,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -848,13 +803,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -890,13 +844,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -932,13 +885,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -974,13 +926,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1016,13 +967,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1058,13 +1008,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1100,13 +1049,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1142,13 +1090,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1184,13 +1131,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1226,13 +1172,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1256,13 +1201,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1286,13 +1230,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1328,13 +1271,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1370,13 +1312,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1412,13 +1353,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1454,13 +1394,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1496,13 +1435,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1522,13 +1460,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1564,13 +1501,12 @@ ali:loot_table
             |   -> Luck 2: 0.55%
             |   -> Luck 3: 0.83%
             |   -> Luck 4: 1.1%
-            | Count: 1
-            | Average: 0
-            |   -> Bad Luck: 0
-            |   -> Luck 1: 0.0028
-            |   -> Luck 2: 0.0055
-            |   -> Luck 3: 0.0083
-            |   -> Luck 4: 0.011
+            | Count: 1 (0-4x) ~0
+            |   -> Bad Luck: 1 ~0
+            |   -> Luck 1: 1 ~0.0028
+            |   -> Luck 2: 1 ~0.0055
+            |   -> Luck 3: 1 ~0.0083
+            |   -> Luck 4: 1 ~0.011
             | ----- Modifiers -----
             | Set Banner Pattern:
             |   -> Append: True
@@ -1622,13 +1558,12 @@ ali:loot_table
       |   -> Luck 2: 32.18%
       |   -> Luck 3: 44.15%
       |   -> Luck 4: 54%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.18
-      |   -> Luck 2: 0.35
-      |   -> Luck 3: 0.53
-      |   -> Luck 4: 0.71
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.18
+      |   -> Luck 2: 1 ~0.35
+      |   -> Luck 3: 1 ~0.53
+      |   -> Luck 4: 1 ~0.71
       | ----- Modifiers -----
       | Set Banner Pattern:
       |   -> Append: True
@@ -1664,13 +1599,12 @@ ali:loot_table
       |   -> Luck 2: 11.42%
       |   -> Luck 3: 16.63%
       |   -> Luck 4: 21.53%
-      | Count: 1
-      | Average: 0
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.059
-      |   -> Luck 2: 0.12
-      |   -> Luck 3: 0.18
-      |   -> Luck 4: 0.24
+      | Count: 1 (0-4x) ~0
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.059
+      |   -> Luck 2: 1 ~0.12
+      |   -> Luck 3: 1 ~0.18
+      |   -> Luck 4: 1 ~0.24
   ali:reference
     | Selects all entries
     | Only items added by other mods
@@ -1681,111 +1615,85 @@ ali:loot_table
         | Rolls: 4 to 6
         ali:item minecraft:arrow x4
           | Chance: 27.48%
-          | Count: 4
-          | Average: 1.25
+          | Count: 4 (4-6x) ~1.25
         ali:item minecraft:map x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:bone x2-4
           | Chance: 27.48%
-          | Count: 2 to 4
-          | Average: 0.94
+          | Count: 2 to 4 (4-6x) ~0.94
         ali:item minecraft:cobweb x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:compass x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:map x1-2
           | Chance: 27.48%
-          | Count: 1 to 2
-          | Average: 0.47
+          | Count: 1 to 2 (4-6x) ~0.47
         ali:item minecraft:gunpowder x2-4
           | Chance: 27.48%
-          | Count: 2 to 4
-          | Average: 0.94
+          | Count: 2 to 4 (4-6x) ~0.94
         ali:item minecraft:fishing_rod x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:flint_and_steel x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:glass_bottle x1-4
           | Chance: 27.48%
-          | Count: 1 to 4
-          | Average: 0.78
+          | Count: 1 to 4 (4-6x) ~0.78
         ali:item minecraft:lead x1-3
           | Chance: 27.48%
-          | Count: 1 to 3
-          | Average: 0.63
+          | Count: 1 to 3 (4-6x) ~0.63
         ali:item minecraft:leather x1-4
           | Chance: 27.48%
-          | Count: 1 to 4
-          | Average: 0.78
+          | Count: 1 to 4 (4-6x) ~0.78
         ali:item minecraft:bundle x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:rabbit_hide x1-4
           | Chance: 27.48%
-          | Count: 1 to 4
-          | Average: 0.78
+          | Count: 1 to 4 (4-6x) ~0.78
         ali:item minecraft:saddle x1
           | Chance: 27.48%
-          | Count: 1
-          | Average: 0.31
+          | Count: 1 (4-6x) ~0.31
         ali:item minecraft:white_candle x1-3
           | Chance: 27.48%
-          | Count: 1 to 3
-          | Average: 0.63
+          | Count: 1 to 3 (4-6x) ~0.63
       ali:loot_pool
         | Selects random entry
         | Rolls: 2
         ali:item minecraft:bow x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:bucket x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:copper_axe x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:copper_boots x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:copper_chestplate x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:copper_leggings x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:copper_spear x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:copper_sword x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:spyglass x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
         ali:item minecraft:shears x1
           | Chance: 19%
-          | Count: 1
-          | Average: 0.2
+          | Count: 1 (2x) ~0.2
       ali:loot_pool
         | Selects random entry
         | Rolls: 1
@@ -1795,8 +1703,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Bamboo Jungle
+          |     -> Location: Biome: Bamboo Jungle
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Bamboo Camp Map
@@ -1813,8 +1720,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.cherry_grove_camp_map"}}
@@ -1823,8 +1729,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Cherry Grove
+          |     -> Location: Biome: Cherry Grove
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Cherry Grove Camp Map
@@ -1841,8 +1746,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.birch_forest_camp_map"}}
@@ -1851,8 +1755,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Birch Forest
+          |     -> Location: Biome: Birch Forest
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Birch Forest Camp Map
@@ -1869,8 +1772,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.dappled_forest_camp_map"}}
@@ -1879,8 +1781,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Dappled Forest
+          |     -> Location: Biome: Dappled Forest
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Dappled Forest Camp Map
@@ -1897,8 +1798,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.flower_forest_camp_map"}}
@@ -1907,8 +1807,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Flower Forest
+          |     -> Location: Biome: Flower Forest
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Flower Forest Camp Map
@@ -1925,8 +1824,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.pale_garden_camp_map"}}
@@ -1935,8 +1833,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Pale Garden
+          |     -> Location: Biome: Pale Garden
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Pale Garden Camp Map
@@ -1953,8 +1850,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.swamp_camp_map"}}
@@ -1963,8 +1859,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Swamp
+          |     -> Location: Biome: Swamp
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Swamp Camp Map
@@ -1981,8 +1876,7 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:
         ali:item minecraft:abandoned_camp_map x1 {"minecraft:item_name":{translate:"filled_map.windswept_forest_camp_map"}}
@@ -1991,8 +1885,7 @@ ali:loot_table
           | ----- Predicates -----
           | Inverted:
           |   -> Location Check:
-          |     -> Location:
-          |       -> Biome: Windswept Forest
+          |     -> Location: Biome: Windswept Forest
           | ----- Modifiers -----
           | Set Name:
           |   -> Name: Windswept Forest Camp Map
@@ -2009,7 +1902,6 @@ ali:loot_table
           |     -> Components:
           |       -> Partial Matchers:
           |         -> minecraft:map_id
-          |           -> Predicate:
-          |             -> Type: minecraft:map_id
+          |           -> Predicate: Type: minecraft:map_id
           |   -> On Fail:
           |     -> Discard Item:

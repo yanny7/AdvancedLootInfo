@@ -8,8 +8,7 @@ ali:trade
       | Price Multiplier: 0.05
       | Reward Experience: True
       ali:item minecraft:paper x20-28
-        | Count: max(0; U[20; 28])
-        | Average: 24
+        | Count: 20 to 28 ~24  [max(0; U[20; 28])]
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 20 to 28
@@ -23,11 +22,10 @@ ali:trade
       | Price Multiplier: 0.2
       | Reward Experience: True
       ali:item minecraft:emerald x8-11
-        | Count: max(0; U[3; 6] + 5)
-        | Average: 9.5
+        | Count: 8 to 11 ~9.5  [max(0; U[3; 6] + 5)]
         | ----- Modifiers -----
         | Set Count:
-        |   -> Count: U[3; 6] + 5
+        |   -> Count: 8 to 11  [U[3; 6] + 5]
         |   -> Add: False
       ali:item minecraft:book x1
         | Count: 1

@@ -12,54 +12,47 @@ ali:loot_table
           | Rolls: 4
           ali:item minecraft:iron_ingot x1-9
             | Chance: 46.02%
-            | Count: max(0; U[1; 9])
-            | Average: 2.86
+            | Count: 1 to 9 (4x) ~2.86  [max(0; U[1; 9])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 9
             |   -> Add: False
           ali:item minecraft:emerald x1-5
             | Chance: 46.02%
-            | Count: max(0; U[1; 5])
-            | Average: 1.71
+            | Count: 1 to 5 (4x) ~1.71  [max(0; U[1; 5])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 5
             |   -> Add: False
           ali:item twilightforest:ironwood_ingot x1-9
             | Chance: 46.02%
-            | Count: max(0; U[1; 9])
-            | Average: 2.86
+            | Count: 1 to 9 (4x) ~2.86  [max(0; U[1; 9])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 9
             |   -> Add: False
           ali:item twilightforest:maze_wafer x1-12
             | Chance: 46.02%
-            | Count: max(0; U[1; 12])
-            | Average: 3.71
+            | Count: 1 to 12 (4x) ~3.71  [max(0; U[1; 12])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 12
             |   -> Add: False
           ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_regeneration"}}
             | Chance: 46.02%
-            | Count: 1
-            | Average: 0.57
+            | Count: 1 (4x) ~0.57
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Regeneration
           ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_healing"}}
             | Chance: 46.02%
-            | Count: 1
-            | Average: 0.57
+            | Count: 1 (4x) ~0.57
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Healing
           ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:strong_swiftness"}}
             | Chance: 46.02%
-            | Count: 1
-            | Average: 0.57
+            | Count: 1 (4x) ~0.57
             | ----- Modifiers -----
             | Set Potion:
             |   -> Potion: Potion of Swiftness
@@ -68,8 +61,7 @@ ali:loot_table
           | Rolls: 2
           ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -80,8 +72,7 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -92,24 +83,21 @@ ali:loot_table
             |   -> Add: False
           ali:item minecraft:enchanted_book x1
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Enchant Randomly:
             |   -> Enchantment: Fire React
             |   -> Only Compatible: True
           ali:item twilightforest:steeleaf_ingot x1-12
             | Chance: 19%
-            | Count: max(0; U[1; 12])
-            | Average: 1.3
+            | Count: 1 to 12 (2x) ~1.3  [max(0; U[1; 12])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 12
             |   -> Add: False
           ali:item twilightforest:steeleaf_shovel x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -120,8 +108,7 @@ ali:loot_table
             |   -> Add: False
           ali:item twilightforest:steeleaf_axe x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -130,8 +117,7 @@ ali:loot_table
             |   -> Add: False
           ali:item twilightforest:steeleaf_chestplate x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -140,8 +126,7 @@ ali:loot_table
             |   -> Add: False
           ali:item twilightforest:steeleaf_boots x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -150,8 +135,7 @@ ali:loot_table
             |   -> Add: False
           ali:item twilightforest:steeleaf_leggings x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:
@@ -160,8 +144,7 @@ ali:loot_table
             |   -> Add: False
           ali:item twilightforest:steeleaf_helmet x1 {"minecraft:enchantment_glint_override":1b}
             | Chance: 19%
-            | Count: 1
-            | Average: 0.2
+            | Count: 1 (2x) ~0.2
             | ----- Modifiers -----
             | Set Enchantments:
             |   -> Enchantments:

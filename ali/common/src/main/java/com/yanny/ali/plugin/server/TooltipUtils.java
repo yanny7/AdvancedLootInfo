@@ -466,9 +466,15 @@ public class TooltipUtils {
                 b.add(getChanceTooltip(chance.chance()));
             }
 
+            NumberExpr average = chance.average() != null ? mergedAverage(count, chance.average()) : null;
+
             b.add(getPerRollTooltip(chance));
-            b.add(getCountTooltip(count));
-            b.add(getAverageTooltip(chance));
+            b.add(getCountTooltip(count).rolls(chance.rolls()).average(average));
+
+            if (average == null) {
+                b.add(getAverageTooltip(chance));
+            }
+
             b.add(GenericTooltipUtils.getConditionsSectionTooltip(utils, conditions));
             b.add(GenericTooltipUtils.getFunctionsSectionTooltip(utils, functions));
         });
@@ -535,6 +541,36 @@ public class TooltipUtils {
 
         count.conditions().forEach(builder::add);
         return builder.key(Lang.Description.COUNT);
+    }
+
+    @Nullable
+    private static NumberExpr mergedAverage(LootCount count, LootCount average) {
+        if (!(count.value() instanceof NumberExpr.Cond c)) {
+            return average.value() instanceof NumberExpr.Cond ? null : average.value();
+        }
+        if (!(average.value() instanceof NumberExpr.Cond a) || c.branches().stream().anyMatch((b) -> b.condition() < 0)) {
+            return null;
+        }
+
+        List<NumberExpr.Branch> branches = new ArrayList<>();
+        Set<NumberExpr.Branch> matched = new HashSet<>();
+
+        for (NumberExpr.Branch branch : c.branches()) {
+            TooltipNode condition = count.conditions().get(branch.condition());
+            NumberExpr value = a.otherwise();
+
+            for (NumberExpr.Branch other : a.branches()) {
+                if (average.conditions().get(other.condition()).equals(condition)) {
+                    value = other.value();
+                    matched.add(other);
+                    break;
+                }
+            }
+
+            branches.add(new NumberExpr.Branch(branch.condition(), value));
+        }
+
+        return matched.size() == a.branches().size() ? new NumberExpr.Cond(branches, a.otherwise()) : null;
     }
 
     @NotNull

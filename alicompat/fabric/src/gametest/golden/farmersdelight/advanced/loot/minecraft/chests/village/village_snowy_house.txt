@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:potato x1-7
       | Chance: 66.28%
       | Chance per roll: 18.87%
-      | Count: max(0; U[1; 7])
-      | Average: 4.15
+      | Count: 1 to 7 (3-8x) ~4.15  [max(0; U[1; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:bread x1-4
       | Chance: 66.28%
       | Chance per roll: 18.87%
-      | Count: max(0; U[1; 4])
-      | Average: 2.59
+      | Count: 1 to 4 (3-8x) ~2.59  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:beetroot_seeds x1-5
       | Chance: 66.28%
       | Chance per roll: 18.87%
-      | Count: max(0; U[1; 5])
-      | Average: 3.11
+      | Count: 1 to 5 (3-8x) ~3.11  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:snowball x1-7
       | Chance: 66.28%
       | Chance per roll: 18.87%
-      | Count: max(0; U[1; 7])
-      | Average: 4.15
+      | Count: 1 to 7 (3-8x) ~4.15  [max(0; U[1; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 7
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item minecraft:coal x1-4
       | Chance: 41.18%
       | Chance per roll: 9.43%
-      | Count: max(0; U[1; 4])
-      | Average: 1.3
+      | Count: 1 to 4 (3-8x) ~1.3  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -51,28 +46,23 @@ ali:loot_table
     ali:item minecraft:snow_block x1
       | Chance: 34.47%
       | Chance per roll: 7.55%
-      | Count: 1
-      | Average: 0.42
+      | Count: 1 (3-8x) ~0.42
     ali:item minecraft:blue_ice x1
       | Chance: 9.9%
       | Chance per roll: 1.89%
-      | Count: 1
-      | Average: 0.1
+      | Count: 1 (3-8x) ~0.1
     ali:item minecraft:beetroot_soup x1
       | Chance: 9.9%
       | Chance per roll: 1.89%
-      | Count: 1
-      | Average: 0.1
+      | Count: 1 (3-8x) ~0.1
     ali:item minecraft:furnace x1
       | Chance: 9.9%
       | Chance per roll: 1.89%
-      | Count: 1
-      | Average: 0.1
+      | Count: 1 (3-8x) ~0.1
     ali:item minecraft:emerald x1-4
       | Chance: 9.9%
       | Chance per roll: 1.89%
-      | Count: max(0; U[1; 4])
-      | Average: 0.26
+      | Count: 1 to 4 (3-8x) ~0.26  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -102,16 +92,14 @@ ali:loot_table
           | Rolls: 1 to 3
           ali:item farmersdelight:onion x1-3
             | Chance: 70.83%
-            | Count: max(0; U[1; 3])
-            | Average: 2
+            | Count: 1 to 3 (1-3x) ~2  [max(0; U[1; 3])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
             |   -> Add: False
           ali:item farmersdelight:cabbage_seeds x1-3
             | Chance: 70.83%
-            | Count: max(0; U[1; 3])
-            | Average: 2
+            | Count: 1 to 3 (1-3x) ~2  [max(0; U[1; 3])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3

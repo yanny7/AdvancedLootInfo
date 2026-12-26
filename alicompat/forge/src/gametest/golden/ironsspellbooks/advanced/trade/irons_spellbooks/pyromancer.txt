@@ -1,7 +1,7 @@
 ali:trade
   ali:trade_level
     | Level: 1
-    | Randomly Selects min(U[2; 3]; 7) Of These Trades
+    | Randomly Selects 2 to 3  [min(U[2; 3]; 7)] Of These Trades
     ali:items_to_items
       | Uses: 16
       | XP: 0

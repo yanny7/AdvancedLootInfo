@@ -14,5 +14,4 @@ owner hybrid_aquatic:great_white_shark
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:raw_fish_steak x0-3
-      | Count: 0 to 3
-      | Average: 1.5
+      | Count: 0 to 3 ~1.5

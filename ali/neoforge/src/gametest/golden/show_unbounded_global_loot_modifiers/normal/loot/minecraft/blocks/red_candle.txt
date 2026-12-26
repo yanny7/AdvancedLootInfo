@@ -7,19 +7,13 @@ ali:loot_table
       | Count:
       |   -> 4
       |     -> Match Block:
-      |       -> Block: Red Candle
-      |       -> Properties:
-      |         -> candles: 4
+      |       -> Properties: candles: 4
       |   -> otherwise 3
       |     -> Match Block:
-      |       -> Block: Red Candle
-      |       -> Properties:
-      |         -> candles: 3
+      |       -> Properties: candles: 3
       |   -> otherwise 2
       |     -> Match Block:
-      |       -> Block: Red Candle
-      |       -> Properties:
-      |         -> candles: 2
+      |       -> Properties: candles: 2
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -27,25 +21,19 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Red Candle
-      |       -> Properties:
-      |         -> candles: 2
+      |       -> Properties: candles: 2
       | Set Count:
       |   -> Count: 3
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Red Candle
-      |       -> Properties:
-      |         -> candles: 3
+      |       -> Properties: candles: 3
       | Set Count:
       |   -> Count: 4
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Red Candle
-      |       -> Properties:
-      |         -> candles: 4
+      |       -> Properties: candles: 4
       | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%

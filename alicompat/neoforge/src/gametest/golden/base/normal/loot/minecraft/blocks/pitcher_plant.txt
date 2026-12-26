@@ -7,8 +7,6 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Match Block:
-      |   -> Block: Pitcher Plant
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower
       | ----- Modifiers -----
       | Explosion Decay

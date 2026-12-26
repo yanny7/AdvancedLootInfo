@@ -87,28 +87,23 @@ ali:loot_table
                 ali:item aether:valkyrie_helmet x1 {Damage:0}
                   | Chance: 14.02%
                   | Chance per roll: 5.88%
-                  | Count: 1
-                  | Average: 0.15
+                  | Count: 1 (2-3x) ~0.15
                 ali:item aether:valkyrie_chestplate x1 {Damage:0}
                   | Chance: 14.02%
                   | Chance per roll: 5.88%
-                  | Count: 1
-                  | Average: 0.15
+                  | Count: 1 (2-3x) ~0.15
                 ali:item aether:valkyrie_leggings x1 {Damage:0}
                   | Chance: 14.02%
                   | Chance per roll: 5.88%
-                  | Count: 1
-                  | Average: 0.15
+                  | Count: 1 (2-3x) ~0.15
                 ali:item aether:valkyrie_boots x1 {Damage:0}
                   | Chance: 14.02%
                   | Chance per roll: 5.88%
-                  | Count: 1
-                  | Average: 0.15
+                  | Count: 1 (2-3x) ~0.15
                 ali:item aether:valkyrie_gloves x1 {Damage:0}
                   | Chance: 14.02%
                   | Chance per roll: 5.88%
-                  | Count: 1
-                  | Average: 0.15
+                  | Count: 1 (2-3x) ~0.15
                 ali:reference
                   | Selects all entries
                   | Chance: 10.64%
@@ -121,8 +116,7 @@ ali:loot_table
                       ali:item aether:valkyrie_cape x1
                         | Chance: 10.64%
                         | Chance per roll: 4.41%
-                        | Count: 1
-                        | Average: 0.11
+                        | Count: 1 (2-3x) ~0.11
                         | ----- Predicates -----
                         | Config Enabled:
                         |   -> Config: [Loot, Valkyrie Cape in loot]
@@ -133,8 +127,7 @@ ali:loot_table
                       ali:item aether:golden_feather x1
                         | Chance: 10.64%
                         | Chance per roll: 4.41%
-                        | Count: 1
-                        | Average: 0.11
+                        | Count: 1 (2-3x) ~0.11
                         | ----- Predicates -----
                         | Config Enabled:
                         |   -> Config: [Loot, Golden Feather in loot]
@@ -145,43 +138,35 @@ ali:loot_table
                 ali:item aether:valkyrie_pickaxe x1 {Damage:0}
                   | Chance: 10.64%
                   | Chance per roll: 4.41%
-                  | Count: 1
-                  | Average: 0.11
+                  | Count: 1 (2-3x) ~0.11
                 ali:item aether:valkyrie_axe x1 {Damage:0}
                   | Chance: 10.64%
                   | Chance per roll: 4.41%
-                  | Count: 1
-                  | Average: 0.11
+                  | Count: 1 (2-3x) ~0.11
                 ali:item aether:valkyrie_shovel x1 {Damage:0}
                   | Chance: 10.64%
                   | Chance per roll: 4.41%
-                  | Count: 1
-                  | Average: 0.11
+                  | Count: 1 (2-3x) ~0.11
                 ali:item aether:valkyrie_hoe x1 {Damage:0}
                   | Chance: 7.18%
                   | Chance per roll: 2.94%
-                  | Count: 1
-                  | Average: 0.074
+                  | Count: 1 (2-3x) ~0.074
           ali:item aether:regeneration_stone x1
             | Chance: 40.17%
             | Chance per roll: 18.75%
-            | Count: 1
-            | Average: 0.47
+            | Count: 1 (2-3x) ~0.47
           ali:item aether:lightning_sword x1 {Damage:0}
             | Chance: 28.22%
             | Chance per roll: 12.5%
-            | Count: 1
-            | Average: 0.31
+            | Count: 1 (2-3x) ~0.31
           ali:item aether:holy_sword x1 {Damage:0}
             | Chance: 28.22%
             | Chance per roll: 12.5%
-            | Count: 1
-            | Average: 0.31
+            | Count: 1 (2-3x) ~0.31
           ali:item aether:invisibility_cloak x1
             | Chance: 14.86%
             | Chance per roll: 6.25%
-            | Count: 1
-            | Average: 0.16
+            | Count: 1 (2-3x) ~0.16
   ali:loot_pool
     | Selects random entry
     | Rolls: 2 to 3
@@ -195,8 +180,7 @@ ali:loot_table
           ali:item aether:golden_gummy_swet x1-4
             | Chance: 96.09%
             | Chance per roll: 75%
-            | Count: max(0; U[1; 4])
-            | Average: 4.69
+            | Count: 1 to 4 (2-3x) ~4.69  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -204,8 +188,7 @@ ali:loot_table
           ali:item aether:blue_gummy_swet x1-4
             | Chance: 50.78%
             | Chance per roll: 25%
-            | Count: max(0; U[1; 4])
-            | Average: 1.56
+            | Count: 1 to 4 (2-3x) ~1.56  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -225,28 +208,23 @@ ali:loot_table
           ali:item aether:valkyrie_helmet x1 {Damage:0}
             | Chance: 9.98%
             | Chance per roll: 1.31%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (6-10x) ~0.1
           ali:item aether:valkyrie_chestplate x1 {Damage:0}
             | Chance: 9.98%
             | Chance per roll: 1.31%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (6-10x) ~0.1
           ali:item aether:valkyrie_leggings x1 {Damage:0}
             | Chance: 9.98%
             | Chance per roll: 1.31%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (6-10x) ~0.1
           ali:item aether:valkyrie_boots x1 {Damage:0}
             | Chance: 9.98%
             | Chance per roll: 1.31%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (6-10x) ~0.1
           ali:item aether:valkyrie_gloves x1 {Damage:0}
             | Chance: 9.98%
             | Chance per roll: 1.31%
-            | Count: 1
-            | Average: 0.1
+            | Count: 1 (6-10x) ~0.1
           ali:reference
             | Selects all entries
             | Chance: 7.57%
@@ -259,8 +237,7 @@ ali:loot_table
                 ali:item aether:valkyrie_cape x1
                   | Chance: 7.57%
                   | Chance per roll: 0.98%
-                  | Count: 1
-                  | Average: 0.078
+                  | Count: 1 (6-10x) ~0.078
                   | ----- Predicates -----
                   | Config Enabled:
                   |   -> Config: [Loot, Valkyrie Cape in loot]
@@ -271,8 +248,7 @@ ali:loot_table
                 ali:item aether:golden_feather x1
                   | Chance: 7.57%
                   | Chance per roll: 0.98%
-                  | Count: 1
-                  | Average: 0.078
+                  | Count: 1 (6-10x) ~0.078
                   | ----- Predicates -----
                   | Config Enabled:
                   |   -> Config: [Loot, Golden Feather in loot]
@@ -283,33 +259,27 @@ ali:loot_table
           ali:item aether:valkyrie_pickaxe x1 {Damage:0}
             | Chance: 7.57%
             | Chance per roll: 0.98%
-            | Count: 1
-            | Average: 0.078
+            | Count: 1 (6-10x) ~0.078
           ali:item aether:valkyrie_axe x1 {Damage:0}
             | Chance: 7.57%
             | Chance per roll: 0.98%
-            | Count: 1
-            | Average: 0.078
+            | Count: 1 (6-10x) ~0.078
           ali:item aether:valkyrie_shovel x1 {Damage:0}
             | Chance: 7.57%
             | Chance per roll: 0.98%
-            | Count: 1
-            | Average: 0.078
+            | Count: 1 (6-10x) ~0.078
           ali:item aether:valkyrie_hoe x1 {Damage:0}
             | Chance: 5.11%
             | Chance per roll: 0.65%
-            | Count: 1
-            | Average: 0.052
+            | Count: 1 (6-10x) ~0.052
     ali:item aether:enchanted_dart_shooter x1
       | Chance: 52.1%
       | Chance per roll: 8.89%
-      | Count: 1
-      | Average: 0.71
+      | Count: 1 (6-10x) ~0.71
     ali:item aether:enchanted_berry x2-8
       | Chance: 52.1%
       | Chance per roll: 8.89%
-      | Count: max(0; U[2; 8])
-      | Average: 3.56
+      | Count: 2 to 8 (6-10x) ~3.56  [max(0; U[2; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
@@ -317,8 +287,7 @@ ali:loot_table
     ali:item aether:blue_berry x2-10
       | Chance: 52.1%
       | Chance per roll: 8.89%
-      | Count: max(0; U[2; 10])
-      | Average: 4.27
+      | Count: 2 to 10 (6-10x) ~4.27  [max(0; U[2; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 10
@@ -326,23 +295,19 @@ ali:loot_table
     ali:item aether:invisibility_cloak x1
       | Chance: 42.14%
       | Chance per roll: 6.67%
-      | Count: 1
-      | Average: 0.53
+      | Count: 1 (6-10x) ~0.53
     ali:item aether:poison_dart_shooter x1
       | Chance: 42.14%
       | Chance per roll: 6.67%
-      | Count: 1
-      | Average: 0.53
+      | Count: 1 (6-10x) ~0.53
     ali:item minecraft:saddle x1
       | Chance: 42.14%
       | Chance per roll: 6.67%
-      | Count: 1
-      | Average: 0.53
+      | Count: 1 (6-10x) ~0.53
     ali:item aether:golden_amber x1-4
       | Chance: 42.14%
       | Chance per roll: 6.67%
-      | Count: max(0; U[1; 4])
-      | Average: 1.33
+      | Count: 1 to 4 (6-10x) ~1.33  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -350,8 +315,7 @@ ali:loot_table
     ali:item aether:zanite_gemstone x1-4
       | Chance: 42.14%
       | Chance per roll: 6.67%
-      | Count: max(0; U[1; 4])
-      | Average: 1.33
+      | Count: 1 to 4 (6-10x) ~1.33  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -359,23 +323,19 @@ ali:loot_table
     ali:item aether:lightning_sword x1 {Damage:0}
       | Chance: 30.35%
       | Chance per roll: 4.44%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (6-10x) ~0.36
     ali:item aether:holy_sword x1 {Damage:0}
       | Chance: 30.35%
       | Chance per roll: 4.44%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (6-10x) ~0.36
     ali:item minecraft:golden_sword x1 {Damage:0}
       | Chance: 30.35%
       | Chance per roll: 4.44%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (6-10x) ~0.36
     ali:item minecraft:iron_sword x1 {Damage:0}
       | Chance: 30.35%
       | Chance per roll: 4.44%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (6-10x) ~0.36
     ali:reference
       | Selects all entries
       | Chance: 23.67%
@@ -388,65 +348,52 @@ ali:loot_table
           ali:item aether:gravitite_helmet x1 {Damage:0}
             | Chance: 3.5%
             | Chance per roll: 0.44%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (6-10x) ~0.036
           ali:item aether:gravitite_chestplate x1 {Damage:0}
             | Chance: 3.5%
             | Chance per roll: 0.44%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (6-10x) ~0.036
           ali:item aether:gravitite_leggings x1 {Damage:0}
             | Chance: 3.5%
             | Chance per roll: 0.44%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (6-10x) ~0.036
           ali:item aether:gravitite_boots x1 {Damage:0}
             | Chance: 3.5%
             | Chance per roll: 0.44%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (6-10x) ~0.036
           ali:item aether:gravitite_gloves x1 {Damage:0}
             | Chance: 3.5%
             | Chance per roll: 0.44%
-            | Count: 1
-            | Average: 0.036
+            | Count: 1 (6-10x) ~0.036
           ali:item aether:gravitite_sword x1 {Damage:0}
             | Chance: 2.63%
             | Chance per roll: 0.33%
-            | Count: 1
-            | Average: 0.027
+            | Count: 1 (6-10x) ~0.027
           ali:item aether:gravitite_axe x1 {Damage:0}
             | Chance: 2.63%
             | Chance per roll: 0.33%
-            | Count: 1
-            | Average: 0.027
+            | Count: 1 (6-10x) ~0.027
           ali:item aether:gravitite_pickaxe x1 {Damage:0}
             | Chance: 2.63%
             | Chance per roll: 0.33%
-            | Count: 1
-            | Average: 0.027
+            | Count: 1 (6-10x) ~0.027
           ali:item aether:gravitite_ore x1
             | Chance: 0.89%
             | Chance per roll: 0.11%
-            | Count: 1
-            | Average: 0.0089
+            | Count: 1 (6-10x) ~0.0089
     ali:item aether:regeneration_stone x1
       | Chance: 23.67%
       | Chance per roll: 3.33%
-      | Count: 1
-      | Average: 0.27
+      | Count: 1 (6-10x) ~0.27
     ali:item aether:angelic_stone x1
       | Chance: 16.41%
       | Chance per roll: 2.22%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (6-10x) ~0.18
     ali:item aether:music_disc_aether_tune x1
       | Chance: 8.54%
       | Chance per roll: 1.11%
-      | Count: 1
-      | Average: 0.089
+      | Count: 1 (6-10x) ~0.089
     ali:item aether:music_disc_ascending_dawn x1
       | Chance: 8.54%
       | Chance per roll: 1.11%
-      | Count: 1
-      | Average: 0.089
+      | Count: 1 (6-10x) ~0.089

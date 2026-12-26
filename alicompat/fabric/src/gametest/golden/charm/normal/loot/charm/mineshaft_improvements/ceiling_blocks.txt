@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:lantern x1 {"minecraft:block_state":{hanging:"true"}}
-      | Count: 1
-      | Average: 2
+      | Count: 1 (2x) ~2
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:

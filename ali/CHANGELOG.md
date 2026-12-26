@@ -9,11 +9,17 @@
 - Looting bonus shown only in advanced tooltips
 - Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
 - Fixed randomly enchanted loot shown with enchantments the game would not pick
+- Block state properties and predicates with a single entry are shown on the same line as their header
 - Reading a loot table through the plugin API no longer hides its page
 - Added a plugin API call for reading a loot table the plugin rolls itself
 - Fixed global loot modifiers of some mods shown on no page or on every page
 - Fixed a LootJS version ALI cannot read crashing the game
 - Mobs sharing a loot table each get their own page
+- Count shows the number of rolls and the average instead of a separate Average row
+- Numbers no longer show their most likely value
+- Block state conditions on a block's own loot table no longer repeat the block
+- Added a plugin API call telling whether a block owns the loot table being read
+- Fixed entity tag conditions not telling any of, all of and none of apart
 
 ## [3.0.0]
 

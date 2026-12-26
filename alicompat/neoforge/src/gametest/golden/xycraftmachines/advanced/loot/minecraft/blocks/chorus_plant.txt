@@ -6,12 +6,11 @@ ali:loot_table
     ali:modified
       | Selects only first successful entry
       ali:item minecraft:popped_chorus_fruit x0-1
-        | Count: max(0; U[0; 1])
+        | Count: 0 to 1  [max(0; U[0; 1])]
         | ----- Predicates -----
         | Match Tool:
         |   -> Components:
-        |     -> Expected Components:
-        |       -> xycraft_machines:auto_smelt
+        |     -> Expected Components: xycraft_machines:auto_smelt
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 0 to 1
@@ -22,16 +21,14 @@ ali:loot_table
         |   -> 0%
         |     -> Match Tool:
         |       -> Components:
-        |         -> Expected Components:
-        |           -> xycraft_machines:auto_smelt
+        |         -> Expected Components: xycraft_machines:auto_smelt
         |   -> otherwise 100%
-        | Count: max(0; U[0; 1])
+        | Count: 0 to 1  [max(0; U[0; 1])]
         | Average:
         |   -> 0
         |     -> Match Tool:
         |       -> Components:
-        |         -> Expected Components:
-        |           -> xycraft_machines:auto_smelt
+        |         -> Expected Components: xycraft_machines:auto_smelt
         |   -> otherwise 0.5
         | ----- Modifiers -----
         | Set Count:

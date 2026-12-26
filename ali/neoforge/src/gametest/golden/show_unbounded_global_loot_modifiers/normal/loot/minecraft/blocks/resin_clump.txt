@@ -6,60 +6,36 @@ ali:loot_table
     ali:item minecraft:resin_clump x0-6
       | Count: 0 to 6
       |   -> Match Block:
-      |     -> Block: Resin Clump
-      |     -> Properties:
-      |       -> down: true
+      |     -> Properties: down: true
       |   -> Match Block:
-      |     -> Block: Resin Clump
-      |     -> Properties:
-      |       -> up: true
+      |     -> Properties: up: true
       |   -> Match Block:
-      |     -> Block: Resin Clump
-      |     -> Properties:
-      |       -> north: true
+      |     -> Properties: north: true
       |   -> Match Block:
-      |     -> Block: Resin Clump
-      |     -> Properties:
-      |       -> south: true
+      |     -> Properties: south: true
       |   -> Match Block:
-      |     -> Block: Resin Clump
-      |     -> Properties:
-      |       -> west: true
+      |     -> Properties: west: true
       |   -> Match Block:
-      |     -> Block: Resin Clump
-      |     -> Properties:
-      |       -> east: true
+      |     -> Properties: east: true
       | Average:
       |   -> 1
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> down: true
+      |       -> Properties: down: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> up: true
+      |       -> Properties: up: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> north: true
+      |       -> Properties: north: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> south: true
+      |       -> Properties: south: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> west: true
+      |       -> Properties: west: true
       |   -> otherwise 1
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> east: true
+      |       -> Properties: east: true
       |   -> otherwise 0
       | ----- Modifiers -----
       | Set Count:
@@ -67,49 +43,37 @@ ali:loot_table
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> down: true
+      |       -> Properties: down: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> up: true
+      |       -> Properties: up: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> north: true
+      |       -> Properties: north: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> south: true
+      |       -> Properties: south: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> west: true
+      |       -> Properties: west: true
       | Set Count:
       |   -> Count: 1
       |   -> Add: True
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Resin Clump
-      |       -> Properties:
-      |         -> east: true
+      |       -> Properties: east: true
       | Explosion Decay
   ali:item minecraft:diamond x1
     | Chance: 1%

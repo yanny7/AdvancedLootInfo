@@ -12,9 +12,7 @@ ali:loot_table
     | Rolls: 2 to 4
     ali:item minecraft:string x1-4
       | Chance: 85.42%
-      | Count: 1 to 4
-      | Average: 3.75
+      | Count: 1 to 4 (2-4x) ~3.75
     ali:item minecraft:cobweb x1-2
       | Chance: 85.42%
-      | Count: 1 to 2
-      | Average: 2.25
+      | Count: 1 to 2 (2-4x) ~2.25

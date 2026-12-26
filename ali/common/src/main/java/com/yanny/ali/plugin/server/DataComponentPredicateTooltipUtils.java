@@ -97,6 +97,6 @@ public class DataComponentPredicateTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getAnyValueTooltip(IServerUtils utils, AnyValue predicate) {
-        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.type()).build(Lang.Value.TYPE)), Lang.Branch.PREDICATE);
+        return TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, predicate.type()).build(Lang.Value.TYPE)).mergeable(), Lang.Branch.PREDICATE);
     }
 }

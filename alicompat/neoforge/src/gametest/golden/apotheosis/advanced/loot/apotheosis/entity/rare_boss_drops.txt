@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item apotheosis:gem x1
       | Quality: 1
-      | Chance: 40.91%
-      |   -> luck: max(0; 45 + floor(luck)) ÷ (max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)) + 35)
+      | Chance: 40.91%  [max(0; 45 + floor(luck)) ÷ (max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)) + 35)]
       |   -> Bad Luck: 40.74%
       |   -> Luck 1: 41.07%
       |   -> Luck 2: 41.23%
@@ -15,8 +14,7 @@ ali:loot_table
       | Count: 1
     ali:item apotheosis:sigil_of_malice x1
       | Quality: 1
-      | Chance: 27.27%
-      |   -> luck: max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + max(0; 45 + floor(luck)) + 35)
+      | Chance: 27.27%  [max(0; 30 + floor(luck)) ÷ (max(0; 30 + floor(luck)) + max(0; 45 + floor(luck)) + 35)]
       |   -> Bad Luck: 26.85%
       |   -> Luck 1: 27.68%
       |   -> Luck 2: 28.07%
@@ -25,23 +23,20 @@ ali:loot_table
       | Count: 1
     ali:empty
       | Drops nothing
-      | Chance: 18.18%
-      |   -> luck: 20 ÷ (35 + max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)))
+      | Chance: 18.18%  [20 ÷ (35 + max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)))]
       |   -> Bad Luck: 18.52%
       |   -> Luck 1: 17.86%
       |   -> Luck 2: 17.54%
       |   -> Luck 3: 17.24%
       |   -> Luck 4: 16.95%
     ali:item #apotheosis:boss_music_discs x1
-      | Chance: 13.64%
-      |   -> luck: 300% × 5 ÷ (35 + max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)))
+      | Chance: 13.64%  [300% × 5 ÷ (35 + max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)))]
       |   -> Bad Luck: 13.89%
       |   -> Luck 1: 13.39%
       |   -> Luck 2: 13.16%
       |   -> Luck 3: 12.93%
       |   -> Luck 4: 12.71%
-      | Chance per item: 4.55%
-      |   -> luck: 5 ÷ (35 + max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)))
+      | Chance per item: 4.55%  [5 ÷ (35 + max(0; 45 + floor(luck)) + max(0; 30 + floor(luck)))]
       |   -> Bad Luck: 4.63%
       |   -> Luck 1: 4.46%
       |   -> Luck 2: 4.39%

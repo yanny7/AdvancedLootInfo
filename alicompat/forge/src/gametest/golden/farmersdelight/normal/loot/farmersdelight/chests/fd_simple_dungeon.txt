@@ -8,12 +8,10 @@ ali:loot_table
       | Chance: 76.56%
     ali:item farmersdelight:tomato_seeds x2-4
       | Chance: 48.73%
-      | Count: 2 to 4
-      | Average: 1.88
+      | Count: 2 to 4 (1-4x) ~1.88
     ali:item farmersdelight:cabbage_seeds x2-4
       | Chance: 48.73%
-      | Count: 2 to 4
-      | Average: 1.88
+      | Count: 2 to 4 (1-4x) ~1.88
   ali:loot_pool
     | Selects random entry
     | Rolls: 3
@@ -22,5 +20,4 @@ ali:loot_table
       | Chance: 96.3%
     ali:item farmersdelight:rope x2-12
       | Chance: 70.37%
-      | Count: 2 to 12
-      | Average: 7
+      | Count: 2 to 12 (3x) ~7

@@ -10,9 +10,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Apple Pie
-      |   -> Properties:
-      |     -> bites: 0
+      |   -> Properties: bites: 0
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4
@@ -27,9 +25,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Apple Pie
-      |   -> Properties:
-      |     -> bites: 1
+      |   -> Properties: bites: 1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3
@@ -44,9 +40,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Apple Pie
-      |   -> Properties:
-      |     -> bites: 2
+      |   -> Properties: bites: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
@@ -61,9 +55,7 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Knives
       | Match Block:
-      |   -> Block: Apple Pie
-      |   -> Properties:
-      |     -> bites: 3
+      |   -> Properties: bites: 3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

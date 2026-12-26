@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item irons_spellbooks:arcane_essence x0-4
       | Chance: 25%
-      | Count: max(0; U[0; 4])
-      | Average: 0.5
+      | Count: 0 to 4 ~0.5  [max(0; U[0; 4])]
       | ----- Predicates -----
       | Random Chance:
       |   -> Probability: 0.25
@@ -40,7 +39,7 @@ ali:loot_table
       |   -> Probability: 0.35
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.15; 0.65)
+      |   -> Quality: 0.15 to 0.65  [U[0.15; 0.65)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:reference
@@ -139,8 +138,7 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x1-8
       | Chance: 36%
       | Chance per roll: 20%
-      | Count: max(0; U[1; 8])
-      | Average: 1.8
+      | Count: 1 to 8 (2x) ~1.8  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -148,8 +146,7 @@ ali:loot_table
     ali:item minecraft:cobweb x1-4
       | Chance: 36%
       | Chance per roll: 20%
-      | Count: max(0; U[1; 4])
-      | Average: 1
+      | Count: 1 to 4 (2x) ~1  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -157,8 +154,7 @@ ali:loot_table
     ali:item minecraft:bone x2-5
       | Chance: 36%
       | Chance per roll: 20%
-      | Count: max(0; U[2; 5])
-      | Average: 1.4
+      | Count: 2 to 5 (2x) ~1.4  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -166,8 +162,7 @@ ali:loot_table
     ali:item minecraft:emerald x1-3
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 3])
-      | Average: 0.4
+      | Count: 1 to 3 (2x) ~0.4  [max(0; U[1; 3])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 3
@@ -175,13 +170,11 @@ ali:loot_table
     ali:item minecraft:diamond x1
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: 1
-      | Average: 0.2
+      | Count: 1 (2x) ~0.2
     ali:item minecraft:iron_ingot x1-4
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 4])
-      | Average: 0.5
+      | Count: 1 to 4 (2x) ~0.5  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -189,8 +182,7 @@ ali:loot_table
     ali:item minecraft:chain x1-5
       | Chance: 19%
       | Chance per roll: 10%
-      | Count: max(0; U[1; 5])
-      | Average: 0.6
+      | Count: 1 to 5 (2x) ~0.6  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -215,7 +207,7 @@ ali:loot_table
       |   -> Probability: 0.35
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.75)
+      |   -> Quality: 0.2 to 0.75  [U[0.2; 0.75)]
       |   -> Applicable Spells:
       |     -> Force: False
       | Enchant With Levels:
@@ -229,7 +221,7 @@ ali:loot_table
       |   -> Probability: 0.35
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.75)
+      |   -> Quality: 0.2 to 0.75  [U[0.2; 0.75)]
       |   -> Applicable Spells:
       |     -> Force: False
     ali:item irons_spellbooks:rotten_spell_book x1 {"irons_spellbooks:spell_container":{data:[],maxSpells:8,mustEquip:1b,spellWheel:1b}}
@@ -246,7 +238,7 @@ ali:loot_table
       |   -> Probability: 0.35
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.75)
+      |   -> Quality: 0.2 to 0.75  [U[0.2; 0.75)]
       |   -> Applicable Spells:
       |     -> Force: False
       | Enchant With Levels:

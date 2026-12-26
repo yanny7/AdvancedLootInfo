@@ -5,29 +5,22 @@ ali:loot_table
     | Rolls: 2 to 3
     ali:item kaleidoscope_cookery:seafood_miso_soup x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36
     ali:item kaleidoscope_cookery:chicken_and_mushroom_stew x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36
     ali:item kaleidoscope_cookery:pork_bone_soup x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36
     ali:item kaleidoscope_cookery:braised_beef_with_potatoes x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36
     ali:item kaleidoscope_cookery:beef_meatball_soup x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36
     ali:item kaleidoscope_cookery:egg_fried_rice x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36
     ali:item kaleidoscope_cookery:slime_ball_meal x1
       | Chance: 31.78%
-      | Count: 1
-      | Average: 0.36
+      | Count: 1 (2-3x) ~0.36

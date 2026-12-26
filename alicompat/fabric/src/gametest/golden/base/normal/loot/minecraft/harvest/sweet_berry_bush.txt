@@ -8,11 +8,9 @@ ali:loot_table
       | ----- Predicates -----
       | Match Block:
       |   -> Block: Sweet Berry Bush
-      |   -> Properties:
-      |     -> age: 3
+      |   -> Properties: age: 3
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:sweet_berries x1-2
-      | Count: 1 to 2
-      | Average: 1.5
+      | Count: 1 to 2 ~1.5

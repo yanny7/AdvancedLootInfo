@@ -65,6 +65,6 @@ public class HeightProviderTooltipUtils {
             case RELATIVE_TO_SEA_LEVEL -> Lang.Value.RELATIVE_TO_SEA_LEVEL;
         };
 
-        return array((b) -> b.add(utils.getValueTooltip(utils, anchor.offset()).build(key)));
+        return array((b) -> b.add(utils.getValueTooltip(utils, anchor.offset()).build(key))).mergeable();
     }
 }

@@ -5,13 +5,11 @@ owner hybrid_aquatic:coconut_crab
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:coconut_crab_claw x1-2
-      | Count: 1 to 2
-      | Average: 1.5
+      | Count: 1 to 2 ~1.5
       | ----- Modifiers -----
       | Furnace Smelt
       |   -> Predicates:
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True

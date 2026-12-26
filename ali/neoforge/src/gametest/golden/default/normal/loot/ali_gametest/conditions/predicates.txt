@@ -16,10 +16,8 @@ ali:loot_table
       | Entity Properties:
       |   -> Target: This Entity
       |   -> Predicate:
-      |     -> Entity Types:
-      |       -> Tag: minecraft:skeletons
-      |     -> Flags:
-      |       -> Is Baby: False
+      |     -> Entity Types: Tag: minecraft:skeletons
+      |     -> Flags: Is Baby: False
       |     -> Effects:
       |       -> Poison
       |         -> Amplifier: ≥ 1
@@ -35,8 +33,7 @@ ali:loot_table
       | ----- Predicates -----
       | Location Check:
       |   -> Location:
-      |     -> Position:
-      |       -> Y: 60 to 80
+      |     -> Position: Y: 60 to 80
       |     -> Biome: Desert
       |   -> Offset: [X: 0, Y: 1, Z: 0]
     ali:item minecraft:cyan_dye x1
@@ -94,8 +91,7 @@ ali:loot_table
       | ----- Predicates -----
       | Match Block:
       |   -> Block: Wheat Crops
-      |   -> Properties:
-      |     -> age: 7
+      |   -> Properties: age: 7
     ali:item minecraft:magenta_dye x1
       | Chance: 90.33%
       |   -> Looting I: 89.4%
@@ -185,10 +181,8 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
-      |         -> Flags:
-      |           -> Is Baby: False
+      |         -> Entity Types: Tag: minecraft:skeletons
+      |         -> Flags: Is Baby: False
       |         -> Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
@@ -201,8 +195,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Location Check:
       |       -> Location:
-      |         -> Position:
-      |           -> Y: 60 to 80
+      |         -> Position: Y: 60 to 80
       |         -> Biome: Desert
       |       -> Offset: [X: 0, Y: 1, Z: 0]
       |     -> Looting I: 4.8%
@@ -248,8 +241,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Match Block:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting I: 4.8%
       |     -> Looting II: 4.77%
       |     -> Looting III: 4.73%
@@ -317,10 +309,8 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Types:
-      |           -> Tag: minecraft:skeletons
-      |         -> Flags:
-      |           -> Is Baby: False
+      |         -> Entity Types: Tag: minecraft:skeletons
+      |         -> Flags: Is Baby: False
       |         -> Effects:
       |           -> Poison
       |             -> Amplifier: ≥ 1
@@ -333,8 +323,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Location Check:
       |       -> Location:
-      |         -> Position:
-      |           -> Y: 60 to 80
+      |         -> Position: Y: 60 to 80
       |         -> Biome: Desert
       |       -> Offset: [X: 0, Y: 1, Z: 0]
       |     -> Looting I: 5.8%
@@ -380,8 +369,7 @@ ali:loot_table
       |   -> otherwise 4.83%
       |     -> Match Block:
       |       -> Block: Wheat Crops
-      |       -> Properties:
-      |         -> age: 7
+      |       -> Properties: age: 7
       |     -> Looting I: 5.8%
       |     -> Looting II: 6.77%
       |     -> Looting III: 7.73%

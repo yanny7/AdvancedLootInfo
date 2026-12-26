@@ -7,9 +7,7 @@ ali:loot_table
       | Count:
       |   -> 3
       |     -> Match Block:
-      |       -> Block: Cocoa
-      |       -> Properties:
-      |         -> age: 2
+      |       -> Properties: age: 2
       |   -> otherwise 1
       | ----- Modifiers -----
       | Set Count:
@@ -17,7 +15,5 @@ ali:loot_table
       |   -> Add: False
       |   -> Predicates:
       |     -> Match Block:
-      |       -> Block: Cocoa
-      |       -> Properties:
-      |         -> age: 2
+      |       -> Properties: age: 2
       | Explosion Decay

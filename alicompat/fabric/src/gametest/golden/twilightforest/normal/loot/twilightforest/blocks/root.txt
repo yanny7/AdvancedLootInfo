@@ -14,7 +14,6 @@ ali:loot_table
         |       -> Enchantment: Silk Touch
         |       -> Level: ≥ 1
       ali:item minecraft:stick x3-5
-        | Count: 3 to 5
-        | Average: 4
+        | Count: 3 to 5 ~4
         | ----- Modifiers -----
         | Explosion Decay

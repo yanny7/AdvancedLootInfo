@@ -65,9 +65,7 @@ ali:loot_table
       |   -> Potion: Potion of Slowness
     ali:item minecraft:fire_charge x1-3
       | Chance: 20%
-      | Count: 1 to 3
-      | Average: 0.4
+      | Count: 1 to 3 ~0.4
     ali:item minecraft:wind_charge x1-3
       | Chance: 20%
-      | Count: 1 to 3
-      | Average: 0.4
+      | Count: 1 to 3 ~0.4

@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:emerald x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:quartz x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item minecraft:cobweb x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -54,8 +49,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -63,8 +57,7 @@ ali:loot_table
     ali:item minecraft:iron_nugget x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -72,8 +65,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -81,8 +73,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -90,8 +81,7 @@ ali:loot_table
     ali:item ad_astra:moon_sand x1
       | Chance: 79.85%
       | Chance per roll: 20%
-      | Count: 1
-      | Average: 1.5
+      | Count: 1 (5-10x) ~1.5
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -102,8 +92,7 @@ ali:loot_table
     ali:item minecraft:diamond x1
       | Chance: 73.27%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 1.25
+      | Count: 1 (5-10x) ~1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -111,8 +100,7 @@ ali:loot_table
     ali:item minecraft:emerald x1
       | Chance: 73.27%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 1.25
+      | Count: 1 (5-10x) ~1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -120,8 +108,7 @@ ali:loot_table
     ali:item minecraft:gold_nugget x1
       | Chance: 73.27%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 1.25
+      | Count: 1 (5-10x) ~1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -129,8 +116,7 @@ ali:loot_table
     ali:item minecraft:redstone x1
       | Chance: 73.27%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 1.25
+      | Count: 1 (5-10x) ~1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -138,8 +124,7 @@ ali:loot_table
     ali:item minecraft:cobweb x1
       | Chance: 73.27%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 1.25
+      | Count: 1 (5-10x) ~1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -147,8 +132,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x1
       | Chance: 73.27%
       | Chance per roll: 16.67%
-      | Count: 1
-      | Average: 1.25
+      | Count: 1 (5-10x) ~1.25
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

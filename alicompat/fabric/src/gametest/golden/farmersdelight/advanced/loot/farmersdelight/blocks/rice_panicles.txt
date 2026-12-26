@@ -9,9 +9,7 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Rice Panicles
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | Match Tool:
         |   -> Items:
         |     -> Tag: Knives
@@ -21,9 +19,7 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Match Block:
-        |   -> Block: Rice Panicles
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | ----- Modifiers -----
         | Explosion Decay
   ali:loot_pool
@@ -36,6 +32,4 @@ ali:loot_table
       |   -> Items:
       |     -> Tag: Straw Harvesters
       | Match Block:
-      |   -> Block: Rice Panicles
-      |   -> Properties:
-      |     -> age: 3
+      |   -> Properties: age: 3

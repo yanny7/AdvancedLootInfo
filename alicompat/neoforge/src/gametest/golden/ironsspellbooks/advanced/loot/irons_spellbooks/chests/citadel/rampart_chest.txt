@@ -26,7 +26,7 @@ ali:loot_table
       |   -> Chance: 0.25
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[1%; 23%)
+      |   -> Damage: 1% to 23%  [U[1%; 23%)]
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
@@ -39,14 +39,13 @@ ali:loot_table
       |   -> Chance: 0.55
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 40%)
+      |   -> Damage: 10% to 40%  [U[10%; 40%)]
       |   -> Add: False
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:lantern x0-8
-      | Count: max(0; U[0; 8])
-      | Average: 4
+      | Count: 0 to 8 ~4  [max(0; U[0; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 8
@@ -57,8 +56,7 @@ ali:loot_table
     ali:item minecraft:soul_sand x4-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[4; 8])
-      | Average: 4.5
+      | Count: 4 to 8 (3x) ~4.5  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -66,8 +64,7 @@ ali:loot_table
     ali:item minecraft:bone x4-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[4; 8])
-      | Average: 4.5
+      | Count: 4 to 8 (3x) ~4.5  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -75,8 +72,7 @@ ali:loot_table
     ali:item minecraft:flint x4-8
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[4; 8])
-      | Average: 4.5
+      | Count: 4 to 8 (3x) ~4.5  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -84,8 +80,7 @@ ali:loot_table
     ali:item irons_spellbooks:arcane_essence x2-5
       | Chance: 57.81%
       | Chance per roll: 25%
-      | Count: max(0; U[2; 5])
-      | Average: 2.63
+      | Count: 2 to 5 (3x) ~2.63  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -95,16 +90,14 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:emerald x4-8
       | Chance: 25%
-      | Count: max(0; U[4; 8])
-      | Average: 1.5
+      | Count: 4 to 8 ~1.5  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:diamond x1-2
       | Chance: 25%
-      | Count: max(0; U[1; 2])
-      | Average: 0.38
+      | Count: 1 to 2 ~0.38  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -123,7 +116,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0.2; 0.5)
+      |   -> Quality: 0.2 to 0.5  [U[0.2; 0.5)]
       |   -> Applicable Spells:
       |     -> School: Fire
       |     -> Force: False
@@ -135,16 +128,14 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:emerald x4-8
       | Chance: 3.7%
-      | Count: max(0; U[4; 8])
-      | Average: 0.22
+      | Count: 4 to 8 ~0.22  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
       |   -> Add: False
     ali:item minecraft:diamond x1-2
       | Chance: 3.7%
-      | Count: max(0; U[1; 2])
-      | Average: 0.056
+      | Count: 1 to 2 ~0.056  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

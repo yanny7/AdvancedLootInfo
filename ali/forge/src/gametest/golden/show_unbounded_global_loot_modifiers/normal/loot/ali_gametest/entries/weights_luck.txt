@@ -16,13 +16,12 @@ ali:loot_table
       |   -> Luck 2: 74.96%
       |   -> Luck 3: 62.84%
       |   -> Luck 4: 40.52%
-      | Count: 1
-      | Average: 1.25
-      |   -> Bad Luck: 0.75
-      |   -> Luck 1: 1.33
-      |   -> Luck 2: 1.2
-      |   -> Luck 3: 0.91
-      |   -> Luck 4: 0.5
+      | Count: 1 (0-7x) ~1.25
+      |   -> Bad Luck: 1 ~0.75
+      |   -> Luck 1: 1 ~1.33
+      |   -> Luck 2: 1 ~1.2
+      |   -> Luck 3: 1 ~0.91
+      |   -> Luck 4: 1 ~0.5
     ali:item minecraft:gold_ingot x1
       | Quality: 1
       | Chance: 50.5%
@@ -31,13 +30,12 @@ ali:loot_table
       |   -> Luck 2: 81.03%
       |   -> Luck 3: 88.84%
       |   -> Luck 4: 93.59%
-      | Count: 1
-      | Average: 0.63
-      |   -> Bad Luck: 0.25
-      |   -> Luck 1: 1
-      |   -> Luck 2: 1.4
-      |   -> Luck 3: 1.82
-      |   -> Luck 4: 2.25
+      | Count: 1 (0-7x) ~0.63
+      |   -> Bad Luck: 1 ~0.25
+      |   -> Luck 1: 1 ~1
+      |   -> Luck 2: 1 ~1.4
+      |   -> Luck 3: 1 ~1.82
+      |   -> Luck 4: 1 ~2.25
     ali:item minecraft:diamond x1
       | Quality: 3
       | Chance: 11.99%
@@ -46,17 +44,15 @@ ali:loot_table
       |   -> Luck 2: 81.03%
       |   -> Luck 3: 94.56%
       |   -> Luck 4: 98.88%
-      | Count: 1
-      | Average: 0.13
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.67
-      |   -> Luck 2: 1.4
-      |   -> Luck 3: 2.27
-      |   -> Luck 4: 3.25
+      | Count: 1 (0-7x) ~0.13
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.67
+      |   -> Luck 2: 1 ~1.4
+      |   -> Luck 3: 1 ~2.27
+      |   -> Luck 4: 1 ~3.25
     ali:item minecraft:bedrock x1
       | Chance: 0%
-      | Count: 1
-      | Average: 0
+      | Count: 1 (0-7x) ~0
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

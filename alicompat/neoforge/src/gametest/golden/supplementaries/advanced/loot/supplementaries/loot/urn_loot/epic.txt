@@ -8,7 +8,7 @@ ali:loot_table
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
-      | Count: max(0; U[10; 64])
+      | Count: 10 to 64  [max(0; U[10; 64])]
       | Average:
       |   -> 6.17
       |     -> Data Conditions
@@ -22,7 +22,7 @@ ali:loot_table
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
-      | Count: max(0; U[5; 8])
+      | Count: 5 to 8  [max(0; U[5; 8])]
       | Average:
       |   -> 1.08
       |     -> Data Conditions
@@ -36,7 +36,7 @@ ali:loot_table
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
-      | Count: max(0; U[1; 4])
+      | Count: 1 to 4  [max(0; U[1; 4])]
       | Average:
       |   -> 0.42
       |     -> Data Conditions
@@ -50,7 +50,7 @@ ali:loot_table
       |   -> 16.67%
       |     -> Data Conditions
       |   -> otherwise 20%
-      | Count: max(0; U[4; 12])
+      | Count: 4 to 12  [max(0; U[4; 12])]
       | Average:
       |   -> 1.33
       |     -> Data Conditions
@@ -76,7 +76,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
       | Set Damage:
-      |   -> Damage: U[30%; 80%)
+      |   -> Damage: 30% to 80%  [U[30%; 80%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Enchantments:
@@ -94,7 +94,7 @@ ali:loot_table
       |   -> Options:
       |     -> Tag: minecraft:on_random_loot
       | Set Damage:
-      |   -> Damage: U[30%; 80%)
+      |   -> Damage: 30% to 80%  [U[30%; 80%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Enchantments:

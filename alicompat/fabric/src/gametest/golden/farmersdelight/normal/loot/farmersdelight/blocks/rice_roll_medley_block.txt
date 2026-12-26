@@ -7,9 +7,7 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Match Block:
-      |   -> Block: Rice Roll Medley
-      |   -> Properties:
-      |     -> servings: 8
+      |   -> Properties: servings: 8
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -18,6 +16,4 @@ ali:loot_table
       | ----- Predicates -----
       | Inverted:
       |   -> Match Block:
-      |     -> Block: Rice Roll Medley
-      |     -> Properties:
-      |       -> servings: 8
+      |     -> Properties: servings: 8

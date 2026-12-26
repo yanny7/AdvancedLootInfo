@@ -7,9 +7,7 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Match Block:
-      |   -> Block: Oak Leaves
-      |   -> Properties:
-      |     -> uncovered: true
+      |   -> Properties: uncovered: true
       | Any Of:
       |   -> Can Item Perform Ability:
       |     -> shears_dig
@@ -26,9 +24,7 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Match Block:
-      |   -> Block: Oak Leaves
-      |   -> Properties:
-      |     -> uncovered: false
+      |   -> Properties: uncovered: false
       | Any Of:
       |   -> Can Item Perform Ability:
       |     -> shears_dig
@@ -62,9 +58,7 @@ ali:loot_table
         |             -> Level: ≥ 1
         | Survives Explosion
         | Match Block:
-        |   -> Block: Oak Leaves
-        |   -> Properties:
-        |     -> uncovered: true
+        |   -> Properties: uncovered: true
       ali:item minecraft:oak_sapling x1
         | Chance: 10%
         |   -> Fortune I: 20%
@@ -107,9 +101,7 @@ ali:loot_table
         |             -> Level: ≥ 1
         | Survives Explosion
         | Match Block:
-        |   -> Block: Oak Leaves
-        |   -> Properties:
-        |     -> uncovered: true
+        |   -> Properties: uncovered: true
       ali:item minecraft:apple x1
         | Chance: 5%
         |   -> Fortune I: 6.25%
@@ -136,11 +128,10 @@ ali:loot_table
       |   -> Fortune I: 2.22%
       |   -> Fortune II: 2.5%
       |   -> Fortune III: 3.33%
-      | Count: 1 to 2
-      | Average: 0.03
-      |   -> Fortune I: 0.033
-      |   -> Fortune II: 0.038
-      |   -> Fortune III: 0.05
+      | Count: 1 to 2 ~0.03
+      |   -> Fortune I: 1 to 2 ~0.033
+      |   -> Fortune II: 1 to 2 ~0.038
+      |   -> Fortune III: 1 to 2 ~0.05
       | ----- Predicates -----
       | Inverted:
       |   -> Any Of:

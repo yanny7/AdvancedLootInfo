@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1 to 3
     ali:item minecraft:blue_wool x1
-      | Count: 1
-      | Average: 2
+      | Count: 1 (1-3x) ~2
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

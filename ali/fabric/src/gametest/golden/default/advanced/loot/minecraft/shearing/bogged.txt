@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:brown_mushroom x1
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:red_mushroom x1
       | Chance: 75%
       | Chance per roll: 50%
-      | Count: 1
-      | Average: 1
+      | Count: 1 (2x) ~1
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1

@@ -7,8 +7,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
         | Chance: 7.92%
-        | Count: 1
-        | Average: 0.081
+        | Count: 1 (2-3x) ~0.081
       ali:item minecraft:iron_pickaxe x1 {Damage:0}
         | Chance: 4.31%
         | Count: 1
@@ -20,8 +19,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_sword x1 {Damage:0}
         | Chance: 7.92%
-        | Count: 1
-        | Average: 0.081
+        | Count: 1 (2-3x) ~0.081
       ali:item minecraft:iron_sword x1 {Damage:0}
         | Chance: 4.31%
         | Count: 1
@@ -33,8 +31,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_chestplate x1 {Damage:0}
         | Chance: 7.92%
-        | Count: 1
-        | Average: 0.081
+        | Count: 1 (2-3x) ~0.081
       ali:item minecraft:iron_chestplate x1 {Damage:0}
         | Chance: 4.31%
         | Count: 1
@@ -46,8 +43,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_helmet x1 {Damage:0}
         | Chance: 7.92%
-        | Count: 1
-        | Average: 0.081
+        | Count: 1 (2-3x) ~0.081
       ali:item minecraft:iron_helmet x1 {Damage:0}
         | Chance: 4.31%
         | Count: 1
@@ -59,8 +55,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_leggings x1 {Damage:0}
         | Chance: 7.92%
-        | Count: 1
-        | Average: 0.081
+        | Count: 1 (2-3x) ~0.081
       ali:item minecraft:iron_leggings x1 {Damage:0}
         | Chance: 4.31%
         | Count: 1
@@ -72,8 +67,7 @@ ali:loot_table
       | Selects only first successful entry
       ali:item minecraft:iron_boots x1 {Damage:0}
         | Chance: 7.92%
-        | Count: 1
-        | Average: 0.081
+        | Count: 1 (2-3x) ~0.081
       ali:item minecraft:iron_boots x1 {Damage:0}
         | Chance: 4.31%
         | Count: 1
@@ -83,60 +77,46 @@ ali:loot_table
         |   -> Max Rarity: apotheosis:rare
     ali:item minecraft:bread x1-3
       | Chance: 33.17%
-      | Count: 1 to 3
-      | Average: 0.75
+      | Count: 1 to 3 (2-3x) ~0.75
     ali:item minecraft:apple x1-3
       | Chance: 33.17%
-      | Count: 1 to 3
-      | Average: 0.75
+      | Count: 1 to 3 (2-3x) ~0.75
     ali:item minecraft:ender_pearl x1
       | Chance: 23.05%
-      | Count: 1
-      | Average: 0.25
+      | Count: 1 (2-3x) ~0.25
     ali:item minecraft:iron_ingot x1-5
       | Chance: 23.05%
-      | Count: 1 to 5
-      | Average: 0.75
+      | Count: 1 to 5 (2-3x) ~0.75
     ali:item minecraft:gold_ingot x1-3
       | Chance: 12.01%
-      | Count: 1 to 3
-      | Average: 0.25
+      | Count: 1 to 3 (2-3x) ~0.25
     ali:item minecraft:redstone x4-9
       | Chance: 12.01%
-      | Count: 4 to 9
-      | Average: 0.81
+      | Count: 4 to 9 (2-3x) ~0.81
     ali:item minecraft:diamond x1-3
       | Chance: 7.32%
-      | Count: 1 to 3
-      | Average: 0.15
+      | Count: 1 to 3 (2-3x) ~0.15
     ali:item minecraft:golden_apple x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:saddle x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:iron_horse_armor x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:golden_horse_armor x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:diamond_horse_armor x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:music_disc_otherside x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
     ali:item minecraft:enchanted_book x1
       | Chance: 2.48%
-      | Count: 1
-      | Average: 0.025
+      | Count: 1 (2-3x) ~0.025
       | ----- Modifiers -----
       | Enchant With Levels:
       |   -> Levels: 30

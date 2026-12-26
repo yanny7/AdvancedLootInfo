@@ -14,7 +14,7 @@ ali:loot_table
       | Count: 1
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[10%; 50%)
+      |   -> Damage: 10% to 50%  [U[10%; 50%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Enchantments:
@@ -26,7 +26,7 @@ ali:loot_table
       |   -> Modifiers:
       |     -> Attribute: Attack Damage
       |     -> Operation: Add Value
-      |     -> Amount: U[1; 5)
+      |     -> Amount: 1 to 5  [U[1; 5)]
       |     -> Id: ali_gametest:gametest
       |     -> Equipment Slot: Main Hand
       |   -> Replace: True
@@ -96,8 +96,7 @@ ali:loot_table
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Flags:
-      |           -> Is On Fire: True
+      |         -> Flags: Is On Fire: True
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

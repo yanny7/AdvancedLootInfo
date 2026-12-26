@@ -175,8 +175,7 @@ ali:trade
         |     -> Components:
         |       -> Partial Matchers:
         |         -> minecraft:map_id
-        |           -> Predicate:
-        |             -> Type: minecraft:map_id
+        |           -> Predicate: Type: minecraft:map_id
         |   -> On Fail:
         |     -> Discard Item:
     ali:items_to_items
@@ -200,8 +199,7 @@ ali:trade
         |     -> Components:
         |       -> Partial Matchers:
         |         -> minecraft:map_id
-        |           -> Predicate:
-        |             -> Type: minecraft:map_id
+        |           -> Predicate: Type: minecraft:map_id
         |   -> On Fail:
         |     -> Discard Item:
     ali:items_to_items
@@ -225,8 +223,7 @@ ali:trade
         |     -> Components:
         |       -> Partial Matchers:
         |         -> minecraft:map_id
-        |           -> Predicate:
-        |             -> Type: minecraft:map_id
+        |           -> Predicate: Type: minecraft:map_id
         |   -> On Fail:
         |     -> Discard Item:
   ali:trade_level
