@@ -11,8 +11,7 @@ ali:loot_table
           | Selects all entries
           ali:loot_pool
             | Selects random entry
-            | Rolls: 1
-            |   -> luck: max(0; 1 + floor(U[0; 1) × luck))
+            | Rolls: 1  [max(0; 1 + floor(U[0; 1) × luck))]
             |   -> Bad Luck: 0 to 1
             |   -> Luck 1: 1
             |   -> Luck 2: 1 to 2
@@ -25,13 +24,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -42,13 +40,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -59,13 +56,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -76,13 +72,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -93,13 +88,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -110,13 +104,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -127,13 +120,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -144,13 +136,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -161,13 +152,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -178,13 +168,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -195,13 +184,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -212,13 +200,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -229,13 +216,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -246,13 +232,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -263,13 +248,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -280,13 +264,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes
@@ -297,13 +280,12 @@ ali:loot_table
               |   -> Luck 2: 8.65%
               |   -> Luck 3: 11.31%
               |   -> Luck 4: 13.87%
-              | Count: 1
-              | Average: 0.059
-              |   -> Bad Luck: 0
-              |   -> Luck 1: 0.059
-              |   -> Luck 2: 0.088
-              |   -> Luck 3: 0.12
-              |   -> Luck 4: 0.15
+              | Count: 1 (0-4x) ~0.059
+              |   -> Bad Luck: 1 ~0
+              |   -> Luck 1: 1 ~0.059
+              |   -> Luck 2: 1 ~0.088
+              |   -> Luck 3: 1 ~0.12
+              |   -> Luck 4: 1 ~0.15
               | ----- Predicates -----
               | Match Tool:
               |   -> Tag: minecraft:axes

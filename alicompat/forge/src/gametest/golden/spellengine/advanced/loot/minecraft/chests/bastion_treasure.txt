@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:netherite_ingot x1
       | Chance: 38.59%
       | Chance per roll: 15%
-      | Count: 1
-      | Average: 0.45
+      | Count: 1 (3x) ~0.45
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:ancient_debris x1
       | Chance: 27.1%
       | Chance per roll: 10%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (3x) ~0.3
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:netherite_scrap x1
       | Chance: 22.13%
       | Chance per roll: 8%
-      | Count: 1
-      | Average: 0.24
+      | Count: 1 (3x) ~0.24
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -33,83 +30,72 @@ ali:loot_table
     ali:item minecraft:diamond_sword x1 {Damage:0}
       | Chance: 16.94%
       | Chance per roll: 6%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3x) ~0.18
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[80%; 100%)
+      |   -> Damage: 80% to 100%  [U[80%; 100%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_chestplate x1 {Damage:0}
       | Chance: 16.94%
       | Chance per roll: 6%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3x) ~0.18
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[80%; 100%)
+      |   -> Damage: 80% to 100%  [U[80%; 100%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_helmet x1 {Damage:0}
       | Chance: 16.94%
       | Chance per roll: 6%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3x) ~0.18
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[80%; 100%)
+      |   -> Damage: 80% to 100%  [U[80%; 100%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_leggings x1 {Damage:0}
       | Chance: 16.94%
       | Chance per roll: 6%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3x) ~0.18
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[80%; 100%)
+      |   -> Damage: 80% to 100%  [U[80%; 100%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_boots x1 {Damage:0}
       | Chance: 16.94%
       | Chance per roll: 6%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3x) ~0.18
       | ----- Modifiers -----
       | Set Damage:
-      |   -> Damage: U[80%; 100%)
+      |   -> Damage: 80% to 100%  [U[80%; 100%)]
       |   -> Add: False
       | Enchant Randomly:
     ali:item minecraft:diamond_sword x1 {Damage:0}
       | Chance: 16.94%
       | Chance per roll: 6%
-      | Count: 1
-      | Average: 0.18
+      | Count: 1 (3x) ~0.18
     ali:item minecraft:diamond_chestplate x1 {Damage:0}
       | Chance: 14.26%
       | Chance per roll: 5%
-      | Count: 1
-      | Average: 0.15
+      | Count: 1 (3x) ~0.15
     ali:item minecraft:diamond_helmet x1 {Damage:0}
       | Chance: 14.26%
       | Chance per roll: 5%
-      | Count: 1
-      | Average: 0.15
+      | Count: 1 (3x) ~0.15
     ali:item minecraft:diamond_boots x1 {Damage:0}
       | Chance: 14.26%
       | Chance per roll: 5%
-      | Count: 1
-      | Average: 0.15
+      | Count: 1 (3x) ~0.15
     ali:item minecraft:diamond_leggings x1 {Damage:0}
       | Chance: 14.26%
       | Chance per roll: 5%
-      | Count: 1
-      | Average: 0.15
+      | Count: 1 (3x) ~0.15
     ali:item minecraft:diamond x2-6
       | Chance: 14.26%
       | Chance per roll: 5%
-      | Count: max(0; U[2; 6])
-      | Average: 0.6
+      | Count: 2 to 6 (3x) ~0.6  [max(0; U[2; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 6
@@ -117,8 +103,7 @@ ali:loot_table
     ali:item minecraft:ancient_debris x2
       | Chance: 11.53%
       | Chance per roll: 4%
-      | Count: 2
-      | Average: 0.24
+      | Count: 2 (3x) ~0.24
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2
@@ -126,8 +111,7 @@ ali:loot_table
     ali:item minecraft:enchanted_golden_apple x1
       | Chance: 5.88%
       | Chance per roll: 2%
-      | Count: 1
-      | Average: 0.06
+      | Count: 1 (3x) ~0.06
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
@@ -138,8 +122,7 @@ ali:loot_table
     ali:item minecraft:spectral_arrow x12-25
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[12; 25])
-      | Average: 7.19
+      | Count: 12 to 25 (3-4x) ~7.19  [max(0; U[12; 25])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 12 to 25
@@ -147,8 +130,7 @@ ali:loot_table
     ali:item minecraft:gold_block x2-5
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[2; 5])
-      | Average: 1.36
+      | Count: 2 to 5 (3-4x) ~1.36  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -156,8 +138,7 @@ ali:loot_table
     ali:item minecraft:iron_block x2-5
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[2; 5])
-      | Average: 1.36
+      | Count: 2 to 5 (3-4x) ~1.36  [max(0; U[2; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 5
@@ -165,8 +146,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x3-9
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[3; 9])
-      | Average: 2.33
+      | Count: 3 to 9 (3-4x) ~2.33  [max(0; U[3; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 9
@@ -174,8 +154,7 @@ ali:loot_table
     ali:item minecraft:iron_ingot x3-9
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[3; 9])
-      | Average: 2.33
+      | Count: 3 to 9 (3-4x) ~2.33  [max(0; U[3; 9])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 9
@@ -183,8 +162,7 @@ ali:loot_table
     ali:item minecraft:crying_obsidian x3-5
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[3; 5])
-      | Average: 1.56
+      | Count: 3 to 5 (3-4x) ~1.56  [max(0; U[3; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 5
@@ -192,8 +170,7 @@ ali:loot_table
     ali:item minecraft:quartz x8-23
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[8; 23])
-      | Average: 6.03
+      | Count: 8 to 23 (3-4x) ~6.03  [max(0; U[8; 23])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 23
@@ -201,8 +178,7 @@ ali:loot_table
     ali:item minecraft:gilded_blackstone x5-15
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[5; 15])
-      | Average: 3.89
+      | Count: 5 to 15 (3-4x) ~3.89  [max(0; U[5; 15])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 15
@@ -210,8 +186,7 @@ ali:loot_table
     ali:item minecraft:magma_cream x3-8
       | Chance: 33.67%
       | Chance per roll: 11.11%
-      | Count: max(0; U[3; 8])
-      | Average: 2.14
+      | Count: 3 to 8 (3-4x) ~2.14  [max(0; U[3; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 8
@@ -232,8 +207,7 @@ ali:loot_table
       | Count: 1
   ali:loot_pool
     | Selects random entry
-    | Rolls: max(0; binom(1; 50%))
-    |   -> luck: max(0; binom(1; 50%) + floor(0.2 × luck))
+    | Rolls: 0 to 1  [max(0; binom(1; 50%) + floor(0.2 × luck))]
     |   -> Bad Luck: 0
     |   -> Luck 1: 0 to 1
     |   -> Luck 2: 0 to 1
@@ -247,15 +221,14 @@ ali:loot_table
       |   -> Luck 3: 50%
       |   -> Luck 4: 50%
       | Chance per roll: 100%
-      | Count: 1
-      | Average: 0.5
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.5
-      |   -> Luck 2: 0.5
-      |   -> Luck 3: 0.5
-      |   -> Luck 4: 0.5
+      | Count: 1 (0-1x) ~0.5
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.5
+      |   -> Luck 2: 1 ~0.5
+      |   -> Luck 3: 1 ~0.5
+      |   -> Luck 4: 1 ~0.5
       | ----- Modifiers -----
       | Spell Bind Randomly:
-      |   -> Tier: U[3; 4)
+      |   -> Tier: 3 to 4  [U[3; 4)]
       |   -> Spell Pool: spell_engine:treasure
       |   -> Count: 1

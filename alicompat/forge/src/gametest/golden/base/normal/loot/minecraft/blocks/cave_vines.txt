@@ -7,6 +7,4 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Cave Vines
-      |   -> Properties:
-      |     -> berries: true
+      |   -> Properties: berries: true

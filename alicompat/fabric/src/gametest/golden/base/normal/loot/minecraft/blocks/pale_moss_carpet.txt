@@ -7,8 +7,6 @@ ali:loot_table
       | Count: 1
       | ----- Predicates -----
       | Block State Property:
-      |   -> Block: Pale Moss Carpet
-      |   -> Properties:
-      |     -> bottom: true
+      |   -> Properties: bottom: true
       | ----- Modifiers -----
       | Explosion Decay

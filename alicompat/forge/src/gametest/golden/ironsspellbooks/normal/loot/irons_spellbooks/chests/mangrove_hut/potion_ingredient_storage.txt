@@ -5,19 +5,16 @@ ali:loot_table
     | Rolls: 10
     ali:item minecraft:glass_bottle x1
       | Chance: 100%
-      | Count: 1
-      | Average: 7.69
+      | Count: 1 (10x) ~7.69
     ali:item minecraft:potion x1 {Potion:"minecraft:water"}
       | Chance: 88.18%
-      | Count: 1
-      | Average: 1.92
+      | Count: 1 (10x) ~1.92
       | ----- Modifiers -----
       | Set Potion:
       |   -> Potion: Water Bottle
     ali:item minecraft:emerald x1
       | Chance: 32.44%
-      | Count: 1
-      | Average: 0.38
+      | Count: 1 (10x) ~0.38
   ali:loot_pool
     | Selects random entry
     | Rolls: 0 to 2
@@ -39,78 +36,67 @@ ali:loot_table
                 | Rolls: 1
                 ali:item minecraft:potion x1 {Potion:"minecraft:fire_resistance"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Fire Resistance
                 ali:item minecraft:potion x1 {Potion:"minecraft:healing"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Healing
                 ali:item minecraft:potion x1 {Potion:"minecraft:strong_healing"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Healing
                 ali:item minecraft:potion x1 {Potion:"minecraft:weakness"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Weakness
                 ali:item minecraft:potion x1 {Potion:"minecraft:leaping"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Leaping
                 ali:item minecraft:potion x1 {Potion:"minecraft:swiftness"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Swiftness
                 ali:item minecraft:potion x1 {Potion:"minecraft:long_swiftness"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Swiftness
                 ali:item minecraft:potion x1 {Potion:"minecraft:strength"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Strength
                 ali:item minecraft:potion x1 {Potion:"minecraft:regeneration"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Regeneration
                 ali:item minecraft:potion x1 {Potion:"irons_spellbooks:instant_mana_one"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Mana
                 ali:item minecraft:potion x1 {Potion:"irons_spellbooks:instant_mana_two"}
                   | Chance: 5.94%
-                  | Count: 1
-                  | Average: 0.061
+                  | Count: 1 (0-2x) ~0.061
                   | ----- Modifiers -----
                   | Set Potion:
                   |   -> Potion: Potion of Mana
@@ -124,29 +110,22 @@ ali:loot_table
                 | Rolls: 1
                 ali:item irons_spellbooks:evasion_elixir x1
                   | Chance: 6.52%
-                  | Count: 1
-                  | Average: 0.067
+                  | Count: 1 (0-2x) ~0.067
                 ali:item irons_spellbooks:oakskin_elixir x1
                   | Chance: 6.52%
-                  | Count: 1
-                  | Average: 0.067
+                  | Count: 1 (0-2x) ~0.067
                 ali:item irons_spellbooks:invisibility_elixir x1
                   | Chance: 6.52%
-                  | Count: 1
-                  | Average: 0.067
+                  | Count: 1 (0-2x) ~0.067
                 ali:item irons_spellbooks:greater_evasion_elixir x1
                   | Chance: 3.3%
-                  | Count: 1
-                  | Average: 0.033
+                  | Count: 1 (0-2x) ~0.033
                 ali:item irons_spellbooks:greater_oakskin_elixir x1
                   | Chance: 3.3%
-                  | Count: 1
-                  | Average: 0.033
+                  | Count: 1 (0-2x) ~0.033
                 ali:item irons_spellbooks:greater_invisibility_elixir x1
                   | Chance: 3.3%
-                  | Count: 1
-                  | Average: 0.033
+                  | Count: 1 (0-2x) ~0.033
                 ali:item irons_spellbooks:greater_healing_potion x1
                   | Chance: 3.3%
-                  | Count: 1
-                  | Average: 0.033
+                  | Count: 1 (0-2x) ~0.033

@@ -12,5 +12,5 @@ ali:loot_table
     |   -> Only Compatible: True
     |   -> Include Additional Cost Component: False
     | Set Damage:
-    |   -> Damage: U[30%; 90%)
+    |   -> Damage: 30% to 90%  [U[30%; 90%)]
     |   -> Add: False

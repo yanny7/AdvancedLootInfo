@@ -9,8 +9,6 @@ ali:loot_table
         | Count: 1
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Diorite
-        |   -> Properties:
-        |     -> uncovered: true
+        |   -> Properties: uncovered: true
       ali:item minecraft:diorite x1
         | Count: 1

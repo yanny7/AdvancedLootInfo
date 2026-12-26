@@ -19,52 +19,39 @@ owner minecraft:zombified_piglin
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:rotten_flesh x0-4
-      | Count: max(0; U[0; 1])
-      |   -> Looting LVL: max(0; U[0; 1]) + round(LVL × U[0; 1))
-      |   -> Looting I: 0 to 2  ~1 (50%)
-      |   -> Looting II: 0 to 3  ~1 to 2 (38%)
-      |   -> Looting III: 0 to 4  ~2 (33%)
+      | Count: 0 to 1 ~0.5  [max(0; U[0; 1]) + round(LVL × U[0; 1))]
+      |   -> Looting I: 0 to 2 ~1
+      |   -> Looting II: 0 to 3 ~1.5
+      |   -> Looting III: 0 to 4 ~2
       |   [chart 0..1 0-1 base=true modes=[false, false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000,0.0000 | 0..2 0-2 base=false modes=[false, true, false, false, false] heights=0.5000,1.0000,0.5000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false] heights=0.2500,0.7500,0.7500,0.2500,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false] heights=0.1667,0.5000,0.6667,0.5000,0.1667]
-      | Average: 0.5
-      |   -> Looting LVL: 0.5 + LVL × 0.5
-      |   -> Looting I: 1
-      |   -> Looting II: 1.5
-      |   -> Looting III: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
       |   -> Add: False
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Count: U[0; 1)
+      |   -> Count: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:gold_nugget x0-4
-      | Count: max(0; U[0; 1])
-      |   -> Looting LVL: max(0; U[0; 1]) + round(LVL × U[0; 1))
-      |   -> Looting I: 0 to 2  ~1 (50%)
-      |   -> Looting II: 0 to 3  ~1 to 2 (38%)
-      |   -> Looting III: 0 to 4  ~2 (33%)
+      | Count: 0 to 1 ~0.5  [max(0; U[0; 1]) + round(LVL × U[0; 1))]
+      |   -> Looting I: 0 to 2 ~1
+      |   -> Looting II: 0 to 3 ~1.5
+      |   -> Looting III: 0 to 4 ~2
       |   [chart 0..1 0-1 base=true modes=[false, false, false, false, false] heights=1.0000,1.0000,0.0000,0.0000,0.0000 | 0..2 0-2 base=false modes=[false, true, false, false, false] heights=0.5000,1.0000,0.5000,0.0000,0.0000 | 0..3 0-3 base=false modes=[false, true, true, false, false] heights=0.2500,0.7500,0.7500,0.2500,0.0000 | 0..4 0-4 base=false modes=[false, false, true, false, false] heights=0.1667,0.5000,0.6667,0.5000,0.1667]
-      | Average: 0.5
-      |   -> Looting LVL: 0.5 + LVL × 0.5
-      |   -> Looting I: 1
-      |   -> Looting II: 1.5
-      |   -> Looting III: 2
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 0 to 1
       |   -> Add: False
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Count: U[0; 1)
+      |   -> Count: 0 to 1  [U[0; 1)]
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:gold_ingot x1
-      | Chance: 2.5%
-      |   -> Looting LVL: [2.5%][LVL] | 3.5% + 1% × (LVL − 100%)
+      | Chance: 2.5%  [[2.5%][LVL] | 3.5% + 1% × (LVL − 100%)]
       |   -> Looting I: 3.5%
       |   -> Looting II: 4.5%
       |   -> Looting III: 5.5%
@@ -72,8 +59,7 @@ owner minecraft:zombified_piglin
       | ----- Predicates -----
       | Killed by player
       | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.025
-      |     -> Looting LVL: [0.025][LVL] | 0.035 + 0.01 × (LVL − 1)
+      |   -> Chance: 0.025  [[0.025][LVL] | 0.035 + 0.01 × (LVL − 1)]
       |     -> Looting I: 0.035
       |     -> Looting II: 0.045
       |     -> Looting III: 0.055
@@ -83,16 +69,14 @@ owner minecraft:zombified_piglin
     ali:alternatives
       | Selects only first successful entry
       ali:item minecraft:golden_sword x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -100,8 +84,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Sword
+        |       -> Main Hand: Item: Golden Sword
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -110,19 +93,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_axe x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -130,8 +111,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Golden Axe
+        |       -> Main Hand: Item: Golden Axe
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -140,19 +120,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:crossbow x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -160,8 +138,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Crossbow
+        |       -> Main Hand: Item: Crossbow
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -170,19 +147,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:warped_fungus_on_a_stick x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -190,8 +165,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Main Hand:
-        |         -> Item: Warped Fungus on a Stick
+        |       -> Main Hand: Item: Warped Fungus on a Stick
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -200,19 +174,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.25
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_helmet x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -220,8 +192,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Head:
-        |         -> Item: Golden Helmet
+        |       -> Head: Item: Golden Helmet
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -230,19 +201,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_chestplate x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -250,8 +219,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Chest:
-        |         -> Item: Golden Chestplate
+        |       -> Chest: Item: Golden Chestplate
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -260,19 +228,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_leggings x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -280,8 +246,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Legs:
-        |         -> Item: Golden Leggings
+        |       -> Legs: Item: Golden Leggings
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -290,19 +255,17 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
       ali:item minecraft:golden_boots x1
-        | Chance: 8.5%
-        |   -> Looting LVL: [8.5%][LVL] | 9.5% + 1% × (LVL − 100%)
+        | Chance: 8.5%  [[8.5%][LVL] | 9.5% + 1% × (LVL − 100%)]
         |   -> Looting I: 9.5%
         |   -> Looting II: 10.5%
         |   -> Looting III: 11.5%
         | Count: 1
         | ----- Predicates -----
         | Random Chance With Enchanted Bonus:
-        |   -> Chance: 0.085
-        |     -> Looting LVL: [0.085][LVL] | 0.095 + 0.01 × (LVL − 1)
+        |   -> Chance: 0.085  [[0.085][LVL] | 0.095 + 0.01 × (LVL − 1)]
         |     -> Looting I: 0.095
         |     -> Looting II: 0.1
         |     -> Looting III: 0.11
@@ -310,8 +273,7 @@ owner minecraft:zombified_piglin
         |   -> Target: This Entity
         |   -> Predicate:
         |     -> Entity Equipment:
-        |       -> Feet:
-        |         -> Item: Golden Boots
+        |       -> Feet: Item: Golden Boots
         | ----- Modifiers -----
         | Enchant Randomly:
         |   -> Only Compatible: True
@@ -320,7 +282,7 @@ owner minecraft:zombified_piglin
         |     -> Random Chance:
         |       -> Chance: 0.5
         | Set Damage:
-        |   -> Damage: U[0%; 100%)
+        |   -> Damage: 0% to 100%  [U[0%; 100%)]
         |   -> Add: False
   ali:item apotheosis:gem x1
     | Chance: 4%

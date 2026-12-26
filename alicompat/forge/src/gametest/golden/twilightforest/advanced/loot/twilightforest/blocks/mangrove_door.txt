@@ -8,6 +8,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Mangrove Door
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower

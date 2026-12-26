@@ -4,11 +4,10 @@ ali:loot_table
     | Selects random entry
     | Rolls: 2
     ali:item irons_spellbooks:scroll x1
-      | Count: 1
-      | Average: 2
+      | Count: 1 (2x) ~2
       | ----- Modifiers -----
       | Randomize Spell:
-      |   -> Quality: U[0; 0.75)
+      |   -> Quality: 0 to 0.75  [U[0; 0.75)]
       |   -> Applicable Spells:
       |     -> School: Ice
       |     -> Force: False
@@ -35,8 +34,7 @@ ali:loot_table
     ali:item minecraft:snowball x1-2
       | Chance: 99.56%
       | Chance per roll: 50%
-      | Count: max(0; U[1; 2])
-      | Average: 6.75
+      | Count: 1 to 2 (6-12x) ~6.75  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -44,8 +42,7 @@ ali:loot_table
     ali:item minecraft:ice x2-4
       | Chance: 99.56%
       | Chance per roll: 50%
-      | Count: max(0; U[2; 4])
-      | Average: 13.5
+      | Count: 2 to 4 (6-12x) ~13.5  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4

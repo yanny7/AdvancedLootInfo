@@ -76,13 +76,12 @@ ali:loot_table
       | Count: 1
   ali:loot_pool
     | Selects random entry
-    | Rolls: max(0; binom(1; 25%))  ~0 (75%)
-    |   -> luck: max(0; binom(1; 25%) + floor(0.2 × luck))
+    | Rolls: 0 to 1  [max(0; binom(1; 25%) + floor(0.2 × luck))]
     |   -> Bad Luck: 0
-    |   -> Luck 1: 0 to 1  ~0 (75%)
-    |   -> Luck 2: 0 to 1  ~0 (75%)
-    |   -> Luck 3: 0 to 1  ~0 (75%)
-    |   -> Luck 4: 0 to 1  ~0 (75%)
+    |   -> Luck 1: 0 to 1
+    |   -> Luck 2: 0 to 1
+    |   -> Luck 3: 0 to 1
+    |   -> Luck 4: 0 to 1
     |   [chart 0..1 0-1 base=true modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333 | 0..1 0-1 base=false modes=[true, false] heights=1.0000,0.3333]
     ali:item spell_engine:spell_scroll x1
       | Chance: 25%
@@ -92,15 +91,14 @@ ali:loot_table
       |   -> Luck 3: 25%
       |   -> Luck 4: 25%
       | Chance per roll: 100%
-      | Count: 1
-      | Average: 0.25
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.25
-      |   -> Luck 2: 0.25
-      |   -> Luck 3: 0.25
-      |   -> Luck 4: 0.25
+      | Count: 1 (0-1x) ~0.25
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.25
+      |   -> Luck 2: 1 ~0.25
+      |   -> Luck 3: 1 ~0.25
+      |   -> Luck 4: 1 ~0.25
       | ----- Modifiers -----
       | Spell Bind Randomly:
-      |   -> Tier: U[3; 4)
+      |   -> Tier: 3 to 4  [U[3; 4)]
       |   -> Spell Pool: spell_engine:treasure
       |   -> Count: 1

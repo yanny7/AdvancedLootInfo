@@ -5,20 +5,16 @@ ali:loot_table
     | Rolls: 2 to 4
     ali:item undergarden:raw_dweller_meat x1-8
       | Chance: 51.95%
-      | Count: 1 to 8
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3
     ali:item minecraft:leather x1-8
       | Chance: 51.95%
-      | Count: 1 to 8
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3
     ali:item minecraft:bone x1-8
       | Chance: 51.95%
-      | Count: 1 to 8
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3
     ali:item undergarden:droopvine_item x1-8
       | Chance: 51.95%
-      | Count: 1 to 8
-      | Average: 3
+      | Count: 1 to 8 (2-4x) ~3
     ali:empty
       | Drops nothing
       | Chance: 29.44%
@@ -27,20 +23,16 @@ ali:loot_table
     | Rolls: 1 to 2
     ali:item minecraft:stick x1-16
       | Chance: 38.78%
-      | Count: 1 to 16
-      | Average: 3.64
+      | Count: 1 to 16 (1-2x) ~3.64
     ali:item undergarden:ancient_root x1-16
       | Chance: 38.78%
-      | Count: 1 to 16
-      | Average: 3.64
+      | Count: 1 to 16 (1-2x) ~3.64
     ali:item undergarden:ancient_root_planks x1-16
       | Chance: 38.78%
-      | Count: 1 to 16
-      | Average: 3.64
+      | Count: 1 to 16 (1-2x) ~3.64
     ali:item undergarden:denizen_totem x1-4
       | Chance: 20.41%
-      | Count: 1 to 4
-      | Average: 0.54
+      | Count: 1 to 4 (1-2x) ~0.54
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

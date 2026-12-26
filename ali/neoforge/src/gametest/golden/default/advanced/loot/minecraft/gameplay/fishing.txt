@@ -7,21 +7,18 @@ ali:loot_table
       | Selects all entries
       | Quality: -1
       | Chance:
-      |   -> 85%
+      |   -> 85%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)))]
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
-      |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)))
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 85.15%
       |     -> Luck 1: 84.85%
       |     -> Luck 2: 84.69%
       |     -> Luck 3: 84.54%
       |     -> Luck 4: 84.38%
-      |   -> otherwise 89.47%
-      |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)))
+      |   -> otherwise 89.47%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)))]
       |     -> Bad Luck: 87.76%
       |     -> Luck 1: 91.3%
       |     -> Luck 2: 93.26%
@@ -34,21 +31,18 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:cod x1
             | Chance:
-            |   -> 51%
+            |   -> 51%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 60%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 60%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 51.09%
             |     -> Luck 1: 50.91%
             |     -> Luck 2: 50.82%
             |     -> Luck 3: 50.72%
             |     -> Luck 4: 50.63%
-            |   -> otherwise 53.68%
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 60%
+            |   -> otherwise 53.68%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 60%]
             |     -> Bad Luck: 52.65%
             |     -> Luck 1: 54.78%
             |     -> Luck 2: 55.96%
@@ -57,21 +51,18 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:salmon x1
             | Chance:
-            |   -> 21.25%
+            |   -> 21.25%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 25%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 25%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 21.29%
             |     -> Luck 1: 21.21%
             |     -> Luck 2: 21.17%
             |     -> Luck 3: 21.13%
             |     -> Luck 4: 21.09%
-            |   -> otherwise 22.37%
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 25%
+            |   -> otherwise 22.37%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 25%]
             |     -> Bad Luck: 21.94%
             |     -> Luck 1: 22.83%
             |     -> Luck 2: 23.31%
@@ -80,21 +71,18 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:pufferfish x1
             | Chance:
-            |   -> 11.05%
+            |   -> 11.05%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 13%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 13%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 11.07%
             |     -> Luck 1: 11.03%
             |     -> Luck 2: 11.01%
             |     -> Luck 3: 10.99%
             |     -> Luck 4: 10.97%
-            |   -> otherwise 11.63%
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 13%
+            |   -> otherwise 11.63%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 13%]
             |     -> Bad Luck: 11.41%
             |     -> Luck 1: 11.87%
             |     -> Luck 2: 12.12%
@@ -103,21 +91,18 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:tropical_fish x1
             | Chance:
-            |   -> 1.7%
+            |   -> 1.7%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 2%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck))) × 2%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.7%
             |     -> Luck 1: 1.7%
             |     -> Luck 2: 1.69%
             |     -> Luck 3: 1.69%
             |     -> Luck 4: 1.69%
-            |   -> otherwise 1.79%
-            |     -> luck: max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 2%
+            |   -> otherwise 1.79%  [max(0; 85 + floor(−1 × luck)) ÷ (max(0; 85 + floor(−1 × luck)) + max(0; 10 + floor(−2 × luck))) × 2%]
             |     -> Bad Luck: 1.76%
             |     -> Luck 1: 1.83%
             |     -> Luck 2: 1.87%
@@ -128,21 +113,18 @@ ali:loot_table
       | Selects all entries
       | Quality: -2
       | Chance:
-      |   -> 10%
+      |   -> 10%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck)))]
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
       |         -> Entity Sub Predicate:
-      |           -> Fishing Hook:
-      |             -> Is In Open Water: True
-      |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck)))
+      |           -> Fishing Hook: Is In Open Water: True
       |     -> Bad Luck: 11.88%
       |     -> Luck 1: 8.08%
       |     -> Luck 2: 6.12%
       |     -> Luck 3: 4.12%
       |     -> Luck 4: 2.08%
-      |   -> otherwise 10.53%
-      |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck)))
+      |   -> otherwise 10.53%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck)))]
       |     -> Bad Luck: 12.24%
       |     -> Luck 1: 8.7%
       |     -> Luck 2: 6.74%
@@ -155,7 +137,7 @@ ali:loot_table
           | Rolls: 1
           ali:item minecraft:lily_pad x1
             | Chance:
-            |   -> 1.55%
+            |   -> 1.55%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 15.45%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -167,42 +149,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 15.45%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.84%
             |     -> Luck 1: 1.25%
             |     -> Luck 2: 0.95%
             |     -> Luck 3: 0.64%
             |     -> Luck 4: 0.32%
-            |   -> otherwise 1.63%
+            |   -> otherwise 1.63%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 15.45%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 15.45%
             |     -> Bad Luck: 1.89%
             |     -> Luck 1: 1.34%
             |     -> Luck 2: 1.04%
             |     -> Luck 3: 0.72%
             |     -> Luck 4: 0.37%
-            |   -> otherwise 1.7%
+            |   -> otherwise 1.7%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 17%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 17%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 2.02%
             |     -> Luck 1: 1.37%
             |     -> Luck 2: 1.04%
             |     -> Luck 3: 0.7%
             |     -> Luck 4: 0.35%
-            |   -> otherwise 1.79%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 17%
+            |   -> otherwise 1.79%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 17%]
             |     -> Bad Luck: 2.08%
             |     -> Luck 1: 1.48%
             |     -> Luck 2: 1.15%
@@ -211,7 +187,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:leather_boots x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -223,42 +199,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -267,11 +237,11 @@ ali:loot_table
             | Count: 1
             | ----- Modifiers -----
             | Set Damage:
-            |   -> Damage: U[0%; 90%)
+            |   -> Damage: 0% to 90%  [U[0%; 90%)]
             |   -> Add: False
           ali:item minecraft:leather x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -283,42 +253,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -327,7 +291,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:bone x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -339,42 +303,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -383,7 +341,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:potion x1 {"minecraft:potion_contents":{potion:"minecraft:water"}}
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -395,42 +353,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -442,7 +394,7 @@ ali:loot_table
             |   -> Potion: Water Bottle
           ali:item minecraft:bowl x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -454,42 +406,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -498,7 +444,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:tripwire_hook x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -510,42 +456,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -554,7 +494,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:rotten_flesh x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -566,42 +506,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.42%
             |     -> Luck 4: 0.22%
-            |   -> otherwise 1%
+            |   -> otherwise 1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.19%
             |     -> Luck 1: 0.81%
             |     -> Luck 2: 0.61%
             |     -> Luck 3: 0.41%
             |     -> Luck 4: 0.21%
-            |   -> otherwise 1.05%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%
+            |   -> otherwise 1.05%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 10%]
             |     -> Bad Luck: 1.22%
             |     -> Luck 1: 0.87%
             |     -> Luck 2: 0.67%
@@ -610,21 +544,18 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:bamboo x1
             | Chance:
-            |   -> 0.91%
+            |   -> 0.91%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 1.08%
             |     -> Luck 1: 0.73%
             |     -> Luck 2: 0.56%
             |     -> Luck 3: 0.37%
             |     -> Luck 4: 0.19%
-            |   -> otherwise 0.96%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%
+            |   -> otherwise 0.96%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 9.09%]
             |     -> Bad Luck: 1.11%
             |     -> Luck 1: 0.79%
             |     -> Luck 2: 0.61%
@@ -640,7 +571,7 @@ ali:loot_table
             |       -> Bamboo Jungle
           ali:item minecraft:string x1
             | Chance:
-            |   -> 0.45%
+            |   -> 0.45%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -652,42 +583,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.54%
             |     -> Luck 1: 0.37%
             |     -> Luck 2: 0.28%
             |     -> Luck 3: 0.19%
             |     -> Luck 4: 0.095%
-            |   -> otherwise 0.48%
+            |   -> otherwise 0.48%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
             |     -> Bad Luck: 0.56%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
             |     -> Luck 3: 0.21%
             |     -> Luck 4: 0.11%
-            |   -> otherwise 0.5%
+            |   -> otherwise 0.5%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.59%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
             |     -> Luck 3: 0.21%
             |     -> Luck 4: 0.1%
-            |   -> otherwise 0.53%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |   -> otherwise 0.53%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%]
             |     -> Bad Luck: 0.61%
             |     -> Luck 1: 0.43%
             |     -> Luck 2: 0.34%
@@ -696,7 +621,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:stick x1
             | Chance:
-            |   -> 0.45%
+            |   -> 0.45%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -708,42 +633,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.54%
             |     -> Luck 1: 0.37%
             |     -> Luck 2: 0.28%
             |     -> Luck 3: 0.19%
             |     -> Luck 4: 0.095%
-            |   -> otherwise 0.48%
+            |   -> otherwise 0.48%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 4.55%
             |     -> Bad Luck: 0.56%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
             |     -> Luck 3: 0.21%
             |     -> Luck 4: 0.11%
-            |   -> otherwise 0.5%
+            |   -> otherwise 0.5%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.59%
             |     -> Luck 1: 0.4%
             |     -> Luck 2: 0.31%
             |     -> Luck 3: 0.21%
             |     -> Luck 4: 0.1%
-            |   -> otherwise 0.53%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%
+            |   -> otherwise 0.53%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 5%]
             |     -> Bad Luck: 0.61%
             |     -> Luck 1: 0.43%
             |     -> Luck 2: 0.34%
@@ -752,7 +671,7 @@ ali:loot_table
             | Count: 1
           ali:item minecraft:fishing_rod x1
             | Chance:
-            |   -> 0.18%
+            |   -> 0.18%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1.82%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -764,42 +683,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1.82%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.22%
             |     -> Luck 1: 0.15%
             |     -> Luck 2: 0.11%
             |     -> Luck 3: 0.075%
             |     -> Luck 4: 0.038%
-            |   -> otherwise 0.19%
+            |   -> otherwise 0.19%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1.82%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1.82%
             |     -> Bad Luck: 0.22%
             |     -> Luck 1: 0.16%
             |     -> Luck 2: 0.12%
             |     -> Luck 3: 0.085%
             |     -> Luck 4: 0.044%
-            |   -> otherwise 0.2%
+            |   -> otherwise 0.2%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 2%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 2%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.24%
             |     -> Luck 1: 0.16%
             |     -> Luck 2: 0.12%
             |     -> Luck 3: 0.082%
             |     -> Luck 4: 0.042%
-            |   -> otherwise 0.21%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 2%
+            |   -> otherwise 0.21%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 2%]
             |     -> Bad Luck: 0.24%
             |     -> Luck 1: 0.17%
             |     -> Luck 2: 0.13%
@@ -808,11 +721,11 @@ ali:loot_table
             | Count: 1
             | ----- Modifiers -----
             | Set Damage:
-            |   -> Damage: U[0%; 90%)
+            |   -> Damage: 0% to 90%  [U[0%; 90%)]
             |   -> Add: False
           ali:item minecraft:ink_sac x10
             | Chance:
-            |   -> 0.091%
+            |   -> 0.091%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.91%]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -824,42 +737,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.91%
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.11%
             |     -> Luck 1: 0.073%
             |     -> Luck 2: 0.056%
             |     -> Luck 3: 0.037%
             |     -> Luck 4: 0.019%
-            |   -> otherwise 0.096%
+            |   -> otherwise 0.096%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.91%]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.91%
             |     -> Bad Luck: 0.11%
             |     -> Luck 1: 0.079%
             |     -> Luck 2: 0.061%
             |     -> Luck 3: 0.042%
             |     -> Luck 4: 0.022%
-            |   -> otherwise 0.1%
+            |   -> otherwise 0.1%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1%]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1%
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.12%
             |     -> Luck 1: 0.081%
             |     -> Luck 2: 0.061%
             |     -> Luck 3: 0.041%
             |     -> Luck 4: 0.021%
-            |   -> otherwise 0.11%
-            |     -> luck: max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1%
+            |   -> otherwise 0.11%  [max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 1%]
             |     -> Bad Luck: 0.12%
             |     -> Luck 1: 0.087%
             |     -> Luck 2: 0.067%
@@ -867,7 +774,7 @@ ali:loot_table
             |     -> Luck 4: 0.024%
             | Count: 10
             | Average:
-            |   -> 0.0091
+            |   -> 0.0091  [10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091]
             |     -> All Of:
             |       -> Location Check:
             |         -> Location:
@@ -879,42 +786,36 @@ ali:loot_table
             |         -> Target: This Entity
             |         -> Predicate:
             |           -> Entity Sub Predicate:
-            |             -> Fishing Hook:
-            |               -> Is In Open Water: True
-            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
+            |             -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.011
             |     -> Luck 1: 0.0073
             |     -> Luck 2: 0.0056
             |     -> Luck 3: 0.0037
             |     -> Luck 4: 0.0019
-            |   -> otherwise 0.0096
+            |   -> otherwise 0.0096  [10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091]
             |     -> Location Check:
             |       -> Location:
             |         -> Biomes:
             |           -> Jungle
             |           -> Sparse Jungle
             |           -> Bamboo Jungle
-            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.0091
             |     -> Bad Luck: 0.011
             |     -> Luck 1: 0.0079
             |     -> Luck 2: 0.0061
             |     -> Luck 3: 0.0042
             |     -> Luck 4: 0.0022
-            |   -> otherwise 0.01
+            |   -> otherwise 0.01  [10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01]
             |     -> Entity Properties:
             |       -> Target: This Entity
             |       -> Predicate:
             |         -> Entity Sub Predicate:
-            |           -> Fishing Hook:
-            |             -> Is In Open Water: True
-            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 5 + floor(2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |           -> Fishing Hook: Is In Open Water: True
             |     -> Bad Luck: 0.012
             |     -> Luck 1: 0.0081
             |     -> Luck 2: 0.0061
             |     -> Luck 3: 0.0041
             |     -> Luck 4: 0.0021
-            |   -> otherwise 0.011
-            |     -> luck: 10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01
+            |   -> otherwise 0.011  [10 × max(0; 10 + floor(−2 × luck)) ÷ (max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 0.01]
             |     -> Bad Luck: 0.012
             |     -> Luck 1: 0.0087
             |     -> Luck 2: 0.0067
@@ -927,8 +828,7 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Quality: 2
-      | Chance: 5%
-      |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck)))
+      | Chance: 5%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck)))]
       |   -> Bad Luck: 2.97%
       |   -> Luck 1: 7.07%
       |   -> Luck 2: 9.18%
@@ -940,8 +840,7 @@ ali:loot_table
           | Selects random entry
           | Rolls: 1
           ali:item minecraft:name_tag x1
-            | Chance: 0.83%
-            |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            | Chance: 0.83%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%]
             |   -> Bad Luck: 0.5%
             |   -> Luck 1: 1.18%
             |   -> Luck 2: 1.53%
@@ -953,11 +852,9 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item minecraft:saddle x1
-            | Chance: 0.83%
-            |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            | Chance: 0.83%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%]
             |   -> Bad Luck: 0.5%
             |   -> Luck 1: 1.18%
             |   -> Luck 2: 1.53%
@@ -969,11 +866,9 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
           ali:item minecraft:bow x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.83%
-            |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            | Chance: 0.83%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%]
             |   -> Bad Luck: 0.5%
             |   -> Luck 1: 1.18%
             |   -> Luck 2: 1.53%
@@ -985,11 +880,10 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
-            |   -> Damage: U[0%; 25%)
+            |   -> Damage: 0% to 25%  [U[0%; 25%)]
             |   -> Add: False
             | Enchant With Levels:
             |   -> Levels: 30
@@ -997,8 +891,7 @@ ali:loot_table
             |     -> Tag: minecraft:on_random_loot
             |   -> Include Additional Cost Component: False
           ali:item minecraft:fishing_rod x1 {"minecraft:enchantment_glint_override":1b}
-            | Chance: 0.83%
-            |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            | Chance: 0.83%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%]
             |   -> Bad Luck: 0.5%
             |   -> Luck 1: 1.18%
             |   -> Luck 2: 1.53%
@@ -1010,11 +903,10 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Set Damage:
-            |   -> Damage: U[0%; 25%)
+            |   -> Damage: 0% to 25%  [U[0%; 25%)]
             |   -> Add: False
             | Enchant With Levels:
             |   -> Levels: 30
@@ -1022,8 +914,7 @@ ali:loot_table
             |     -> Tag: minecraft:on_random_loot
             |   -> Include Additional Cost Component: False
           ali:item minecraft:enchanted_book x1
-            | Chance: 0.83%
-            |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            | Chance: 0.83%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%]
             |   -> Bad Luck: 0.5%
             |   -> Luck 1: 1.18%
             |   -> Luck 2: 1.53%
@@ -1035,8 +926,7 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
             | ----- Modifiers -----
             | Enchant With Levels:
             |   -> Levels: 30
@@ -1044,8 +934,7 @@ ali:loot_table
             |     -> Tag: minecraft:on_random_loot
             |   -> Include Additional Cost Component: False
           ali:item minecraft:nautilus_shell x1
-            | Chance: 0.83%
-            |   -> luck: max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%
+            | Chance: 0.83%  [max(0; 5 + floor(2 × luck)) ÷ (max(0; 5 + floor(2 × luck)) + max(0; 10 + floor(−2 × luck)) + max(0; 85 + floor(−1 × luck))) × 16.67%]
             |   -> Bad Luck: 0.5%
             |   -> Luck 1: 1.18%
             |   -> Luck 2: 1.53%
@@ -1057,7 +946,6 @@ ali:loot_table
             |   -> Target: This Entity
             |   -> Predicate:
             |     -> Entity Sub Predicate:
-            |       -> Fishing Hook:
-            |         -> Is In Open Water: True
+            |       -> Fishing Hook: Is In Open Water: True
   ali:item minecraft:nautilus_shell x1
     | Count: 1

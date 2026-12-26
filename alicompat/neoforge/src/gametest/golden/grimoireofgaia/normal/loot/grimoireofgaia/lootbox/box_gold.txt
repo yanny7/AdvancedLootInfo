@@ -4,8 +4,7 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:gold_ingot x1-9
-      | Count: 1 to 9
-      | Average: 5
+      | Count: 1 to 9 ~5
   ali:loot_pool
     | Selects random entry
     | Rolls: 1

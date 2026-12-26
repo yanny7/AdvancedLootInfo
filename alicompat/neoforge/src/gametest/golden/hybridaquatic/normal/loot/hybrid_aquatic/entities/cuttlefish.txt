@@ -15,13 +15,11 @@ owner hybrid_aquatic:cuttlefish
     | Selects random entry
     | Rolls: 1
     ali:item hybrid_aquatic:raw_tentacle x1-3
-      | Count: 1 to 3
-      | Average: 2
+      | Count: 1 to 3 ~2
       | ----- Modifiers -----
       | Furnace Smelt
       |   -> Predicates:
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True

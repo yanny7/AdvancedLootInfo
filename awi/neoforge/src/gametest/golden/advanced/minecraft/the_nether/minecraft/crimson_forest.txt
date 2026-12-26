@@ -64,8 +64,7 @@ awi:biome minecraft:crimson_forest
       |   -> Spring:
       |     -> State:
       |       -> Fluid: minecraft:lava
-      |       -> Properties:
-      |         -> falling: true
+      |       -> Properties: falling: true
       |     -> Requires Block Below: False
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -76,13 +75,11 @@ awi:biome minecraft:crimson_forest
       |       -> 8
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       awi:block minecraft:lava
     awi:placed_feature minecraft:patch_fire
-      | Attempts Per Chunk: U[0; 5] × 96
+      | Attempts Per Chunk: 0 to 480  [U[0; 5] × 96]
       | Height: 4 to 123
       | Configured Feature:
       |   -> Feature: minecraft:simple_block
@@ -105,19 +102,17 @@ awi:biome minecraft:crimson_forest
       |       -> 0 to 5
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       |   -> Count Placement:
       |     -> Count:
       |       -> 96
       |   -> Random Offset:
       |     -> XZ Spread:
-      |       -> trapezoid(−7; 7; 0)  ~0 (13%)
+      |       -> −7 to 7  ~0 (13%)  [trapezoid(−7; 7; 0)]
       |         [chart 0..14 −7-7 base=true modes=[false, false, false, false, false, false, false, true, false, false, false, false, false, false, false] heights=0.1250,0.2500,0.3750,0.5000,0.6250,0.7500,0.8750,1.0000,0.8750,0.7500,0.6250,0.5000,0.3750,0.2500,0.1250]
       |     -> Y Spread:
-      |       -> trapezoid(−3; 3; 0)  ~0 (25%)
+      |       -> −3 to 3  ~0 (25%)  [trapezoid(−3; 3; 0)]
       |         [chart 0..6 −3-3 base=true modes=[false, false, false, true, false, false, false] heights=0.2500,0.5000,0.7500,1.0000,0.7500,0.5000,0.2500]
       |   -> Block Predicate Filter:
       |     -> All Of:
@@ -129,7 +124,7 @@ awi:biome minecraft:crimson_forest
       |           -> Offset: [0,-1,0]
       awi:block minecraft:fire
     awi:placed_feature minecraft:glowstone_extra
-      | Attempts Per Chunk: biased(0; 9)  ~0 (29%)
+      | Attempts Per Chunk: 0 to 9  ~0 (29%)  [biased(0; 9)]
       |   [chart 0..9 0-9 base=true modes=[true, false, false, false, false, false, false, false, false, false] heights=1.0000,0.6586,0.4879,0.3741,0.2887,0.2204,0.1635,0.1148,0.0721,0.0341]
       | Height: 4 to 123
       | Configured Feature:
@@ -138,14 +133,12 @@ awi:biome minecraft:crimson_forest
       | Placement:
       |   -> Count Placement:
       |     -> Count:
-      |       -> biased(0; 9)  ~0 (29%)
+      |       -> 0 to 9  ~0 (29%)  [biased(0; 9)]
       |         [chart 0..9 0-9 base=true modes=[true, false, false, false, false, false, false, false, false, false] heights=1.0000,0.6586,0.4879,0.3741,0.2887,0.2204,0.1635,0.1148,0.0721,0.0341]
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 4
-      |       -> Max:
-      |         -> Below Top: 4
+      |       -> Min: Above Bottom: 4
+      |       -> Max: Below Top: 4
       awi:block minecraft:glowstone
     awi:placed_feature minecraft:glowstone
       | Attempts Per Chunk: 10
@@ -159,10 +152,8 @@ awi:biome minecraft:crimson_forest
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 0
       awi:block minecraft:glowstone
     awi:placed_feature minecraft:ore_magma
       | Attempts Per Chunk: 4
@@ -173,8 +164,7 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Magma Block
+      |       -> State: Block: Magma Block
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -184,10 +174,8 @@ awi:biome minecraft:crimson_forest
       |       -> 4
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 27
-      |       -> Max:
-      |         -> Absolute Y: 36
+      |       -> Min: Absolute Y: 27
+      |       -> Max: Absolute Y: 36
       awi:block minecraft:magma_block
     awi:placed_feature minecraft:spring_closed
       | Attempts Per Chunk: 16
@@ -197,8 +185,7 @@ awi:biome minecraft:crimson_forest
       |   -> Spring:
       |     -> State:
       |       -> Fluid: minecraft:lava
-      |       -> Properties:
-      |         -> falling: true
+      |       -> Properties: falling: true
       |     -> Requires Block Below: False
       |     -> Rock Count: 5
       |     -> Hole Count: 0
@@ -209,10 +196,8 @@ awi:biome minecraft:crimson_forest
       |       -> 16
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 10
-      |       -> Max:
-      |         -> Below Top: 10
+      |       -> Min: Above Bottom: 10
+      |       -> Max: Below Top: 10
       awi:block minecraft:lava
     awi:placed_feature minecraft:ore_gravel_nether
       | Attempts Per Chunk: 2
@@ -223,8 +208,7 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Gravel
+      |       -> State: Block: Gravel
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -234,10 +218,8 @@ awi:biome minecraft:crimson_forest
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 5
-      |       -> Max:
-      |         -> Absolute Y: 41
+      |       -> Min: Absolute Y: 5
+      |       -> Max: Absolute Y: 41
       awi:block minecraft:gravel
     awi:placed_feature minecraft:ore_blackstone
       | Attempts Per Chunk: 2
@@ -248,8 +230,7 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 33
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Blackstone
+      |       -> State: Block: Blackstone
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -259,10 +240,8 @@ awi:biome minecraft:crimson_forest
       |       -> 2
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 5
-      |       -> Max:
-      |         -> Absolute Y: 31
+      |       -> Min: Absolute Y: 5
+      |       -> Max: Absolute Y: 31
       awi:block minecraft:blackstone
     awi:placed_feature minecraft:ore_gold_nether
       | Attempts Per Chunk: 10
@@ -273,8 +252,7 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 10
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Nether Gold Ore
+      |       -> State: Block: Nether Gold Ore
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -284,10 +262,8 @@ awi:biome minecraft:crimson_forest
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 10
-      |       -> Max:
-      |         -> Below Top: 10
+      |       -> Min: Above Bottom: 10
+      |       -> Max: Below Top: 10
       awi:block minecraft:nether_gold_ore
     awi:placed_feature minecraft:ore_quartz_nether
       | Attempts Per Chunk: 16
@@ -298,8 +274,7 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 0.0
       |     -> Size: 14
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Nether Quartz Ore
+      |       -> State: Block: Nether Quartz Ore
       |       -> Target:
       |         -> Block Match:
       |           -> Block: Netherrack
@@ -309,13 +284,11 @@ awi:biome minecraft:crimson_forest
       |       -> 16
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 10
-      |       -> Max:
-      |         -> Below Top: 10
+      |       -> Min: Above Bottom: 10
+      |       -> Max: Below Top: 10
       awi:block minecraft:nether_quartz_ore
     awi:placed_feature minecraft:ore_ancient_debris_large
-      | Height: trapezoid(8; 24; 0)  ~16 (11%)
+      | Height: 8 to 24  ~16 (11%)  [trapezoid(8; 24; 0)]
       |   [chart 0..16 8-24 base=true modes=[false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false] heights=0.1111,0.2222,0.3333,0.4444,0.5556,0.6667,0.7778,0.8889,1.0000,0.8889,0.7778,0.6667,0.5556,0.4444,0.3333,0.2222,0.1111]
       | Configured Feature:
       |   -> Feature: minecraft:scattered_ore
@@ -323,18 +296,15 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 1.0
       |     -> Size: 3
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Ancient Debris
+      |       -> State: Block: Ancient Debris
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_nether
       | Placement:
       |   -> Height Range Placement:
       |     -> Trapezoid:
-      |       -> Min:
-      |         -> Absolute Y: 8
-      |       -> Max:
-      |         -> Absolute Y: 24
+      |       -> Min: Absolute Y: 8
+      |       -> Max: Absolute Y: 24
       |       -> Plateau: 0
       awi:block minecraft:ancient_debris
     awi:placed_feature minecraft:ore_debris_small
@@ -345,32 +315,28 @@ awi:biome minecraft:crimson_forest
       |     -> Discard Chance On Air Exposure: 1.0
       |     -> Size: 2
       |     -> Target States:
-      |       -> State:
-      |         -> Block: Ancient Debris
+      |       -> State: Block: Ancient Debris
       |       -> Target:
       |         -> Tag Match:
       |           -> Tag: minecraft:base_stone_nether
       | Placement:
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 8
-      |       -> Max:
-      |         -> Below Top: 8
+      |       -> Min: Above Bottom: 8
+      |       -> Max: Below Top: 8
       awi:block minecraft:ancient_debris
   awi:generation_step 9
     | Generation Step: Vegetation Decoration
     awi:placed_feature minecraft:spring_lava
       | Attempts Per Chunk: 20
-      | Height: very_biased(0; 119; 8)  ~0 to 7 (4%)
+      | Height: 0 to 125  ~0 to 7 (4%)  [very_biased(0; 119; 8)]
       |   [chart 0..62 0-125 base=true modes=[true, true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false] heights=1.0000,1.0000,1.0000,1.0000,0.8911,0.7700,0.6691,0.5828,0.5105,0.4514,0.4021,0.3602,0.3242,0.2929,0.2655,0.2412,0.2196,0.2003,0.1829,0.1672,0.1530,0.1401,0.1284,0.1177,0.1078,0.0988,0.0905,0.0829,0.0759,0.0694,0.0634,0.0579,0.0528,0.0481,0.0437,0.0397,0.0360,0.0325,0.0293,0.0264,0.0237,0.0212,0.0188,0.0167,0.0148,0.0130,0.0113,0.0098,0.0085,0.0072,0.0061,0.0051,0.0042,0.0034,0.0027,0.0021,0.0016,0.0011,0.0008,0.0005,0.0003,0.0001,0.0000]
       | Configured Feature:
       |   -> Feature: minecraft:spring_feature
       |   -> Spring:
       |     -> State:
       |       -> Fluid: minecraft:lava
-      |       -> Properties:
-      |         -> falling: true
+      |       -> Properties: falling: true
       |     -> Requires Block Below: True
       |     -> Rock Count: 4
       |     -> Hole Count: 1
@@ -389,10 +355,8 @@ awi:biome minecraft:crimson_forest
       |       -> 20
       |   -> Height Range Placement:
       |     -> Very Biased To Bottom:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 8
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 8
       |       -> Inner: 8
       awi:block minecraft:lava
     awi:placed_feature minecraft:brown_mushroom_normal
@@ -405,8 +369,7 @@ awi:biome minecraft:crimson_forest
       |     -> Schedule Tick: False
       |     -> To Place:
       |       -> Simple:
-      |         -> State:
-      |           -> Block: Brown Mushroom
+      |         -> State: Block: Brown Mushroom
       | Placement:
       |   -> Rarity Filter:
       |     -> Chance: 256
@@ -417,10 +380,10 @@ awi:biome minecraft:crimson_forest
       |       -> 96
       |   -> Random Offset:
       |     -> XZ Spread:
-      |       -> trapezoid(−7; 7; 0)  ~0 (13%)
+      |       -> −7 to 7  ~0 (13%)  [trapezoid(−7; 7; 0)]
       |         [chart 0..14 −7-7 base=true modes=[false, false, false, false, false, false, false, true, false, false, false, false, false, false, false] heights=0.1250,0.2500,0.3750,0.5000,0.6250,0.7500,0.8750,1.0000,0.8750,0.7500,0.6250,0.5000,0.3750,0.2500,0.1250]
       |     -> Y Spread:
-      |       -> trapezoid(−3; 3; 0)  ~0 (25%)
+      |       -> −3 to 3  ~0 (25%)  [trapezoid(−3; 3; 0)]
       |         [chart 0..6 −3-3 base=true modes=[false, false, false, true, false, false, false] heights=0.2500,0.5000,0.7500,1.0000,0.7500,0.5000,0.2500]
       |   -> Block Predicate Filter:
       |     -> Matching Block Tag:
@@ -436,8 +399,7 @@ awi:biome minecraft:crimson_forest
       |     -> Schedule Tick: False
       |     -> To Place:
       |       -> Simple:
-      |         -> State:
-      |           -> Block: Red Mushroom
+      |         -> State: Block: Red Mushroom
       | Placement:
       |   -> Rarity Filter:
       |     -> Chance: 512
@@ -448,10 +410,10 @@ awi:biome minecraft:crimson_forest
       |       -> 96
       |   -> Random Offset:
       |     -> XZ Spread:
-      |       -> trapezoid(−7; 7; 0)  ~0 (13%)
+      |       -> −7 to 7  ~0 (13%)  [trapezoid(−7; 7; 0)]
       |         [chart 0..14 −7-7 base=true modes=[false, false, false, false, false, false, false, true, false, false, false, false, false, false, false] heights=0.1250,0.2500,0.3750,0.5000,0.6250,0.7500,0.8750,1.0000,0.8750,0.7500,0.6250,0.5000,0.3750,0.2500,0.1250]
       |     -> Y Spread:
-      |       -> trapezoid(−3; 3; 0)  ~0 (25%)
+      |       -> −3 to 3  ~0 (25%)  [trapezoid(−3; 3; 0)]
       |         [chart 0..6 −3-3 base=true modes=[false, false, false, true, false, false, false] heights=0.2500,0.5000,0.7500,1.0000,0.7500,0.5000,0.2500]
       |   -> Block Predicate Filter:
       |     -> Matching Block Tag:
@@ -469,10 +431,8 @@ awi:biome minecraft:crimson_forest
       |       -> 10
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Above Bottom: 0
-      |       -> Max:
-      |         -> Below Top: 0
+      |       -> Min: Above Bottom: 0
+      |       -> Max: Below Top: 0
       awi:block minecraft:nether_wart_block
       awi:block minecraft:weeping_vines
       awi:block minecraft:weeping_vines_plant
@@ -484,16 +444,12 @@ awi:biome minecraft:crimson_forest
       | Configured Feature:
       |   -> Feature: minecraft:huge_fungus
       |   -> Huge Fungus:
-      |     -> Valid Base State:
-      |       -> Block: Crimson Nylium
+      |     -> Valid Base State: Block: Crimson Nylium
       |     -> Stem State:
       |       -> Block: Crimson Stem
-      |       -> Properties:
-      |         -> axis: y
-      |     -> Hat State:
-      |       -> Block: Nether Wart Block
-      |     -> Decor State:
-      |       -> Block: Shroomlight
+      |       -> Properties: axis: y
+      |     -> Hat State: Block: Nether Wart Block
+      |     -> Decor State: Block: Shroomlight
       |     -> Replaceable Blocks:
       |       -> Matching Blocks:
       |         -> Blocks:
@@ -581,16 +537,13 @@ awi:biome minecraft:crimson_forest
       |           -> Items:
       |             -> Entry:
       |               -> Weight: 87
-      |               -> Value:
-      |                 -> Block: Crimson Roots
+      |               -> Value: Block: Crimson Roots
       |             -> Entry:
       |               -> Weight: 11
-      |               -> Value:
-      |                 -> Block: Crimson Fungus
+      |               -> Value: Block: Crimson Fungus
       |             -> Entry:
       |               -> Weight: 1
-      |               -> Value:
-      |                 -> Block: Warped Fungus
+      |               -> Value: Block: Warped Fungus
       |     -> Spread Width: 8
       |     -> Spread Height: 4
       | Placement:

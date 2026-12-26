@@ -70,8 +70,7 @@ public class TreeDecoratorTooltipTest {
                 "    -> Simple:",
                 "      -> State:",
                 "        -> Block: Podzol",
-                "        -> Properties:",
-                "          -> snowy: false"
+                "        -> Properties: snowy: false"
         ));
     }
 

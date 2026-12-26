@@ -1,7 +1,7 @@
 ali:trade
   ali:trade_level
     | Level: 1
-    | Randomly Selects min(U[5; 8); 4) Of These Trades
+    | Randomly Selects 4  [min(U[5; 8); 4)] Of These Trades
     ali:items_to_items
       | Uses: 16
       | XP: 4
@@ -28,7 +28,7 @@ ali:trade
       ali:item minecraft:nether_wart x2
   ali:trade_level
     | Level: 2
-    | Randomly Selects min(U[3; 5); 5) Of These Trades
+    | Randomly Selects 3 to 5  [min(U[3; 5); 5)] Of These Trades
     ali:items_to_items
       | Uses: 2
       | XP: 10
@@ -61,7 +61,7 @@ ali:trade
       ali:item minecraft:experience_bottle x1
   ali:trade_level
     | Level: 3
-    | Randomly Selects min(U[2; 3); 7) Of These Trades
+    | Randomly Selects 2 to 3  [min(U[2; 3); 7)] Of These Trades
     ali:items_to_items
       | Uses: 12
       | XP: 200
@@ -106,7 +106,7 @@ ali:trade
       ali:item minecraft:music_disc_tears x1
   ali:trade_level
     | Level: 4
-    | Randomly Selects min(U[1; 2); 12) Of These Trades
+    | Randomly Selects 1 to 2  [min(U[1; 2); 12)] Of These Trades
     ali:items_to_items
       | Uses: 4
       | XP: 50

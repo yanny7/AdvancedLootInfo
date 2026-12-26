@@ -8,7 +8,8 @@ description: Write or update one ALICompat compatibility shim for a target mod â
 Takes one target mod from nothing to compiling code. Read `alicompat/CLAUDE.md` first â€” "Adding a
 target mod", "Writing a shim" and "Translations" are the contract, and this skill only adds the parts
 that document does not: how to get the target's bytecode, how to decide what is worth registering,
-and the traps that cost a compile round-trip.
+and the traps that cost a compile round-trip. Load the `compat-tools` skill for what `check_versions.py` and
+its compat scan report.
 
 `references/patterns.md` next to this file indexes every shim already in the repo by the hook it
 registers. Open the one whose shape matches the target before deriving anything from a decompile;

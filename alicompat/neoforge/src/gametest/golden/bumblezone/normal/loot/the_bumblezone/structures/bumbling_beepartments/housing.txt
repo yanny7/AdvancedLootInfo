@@ -5,12 +5,10 @@ ali:loot_table
     | Rolls: 1 to 3
     ali:item minecraft:honey_bottle x1-2
       | Chance: 59.1%
-      | Count: 1 to 2
-      | Average: 1.15
+      | Count: 1 to 2 (1-3x) ~1.15
     ali:item the_bumblezone:honey_crystal x1-6
       | Chance: 39.46%
-      | Count: 1 to 6
-      | Average: 1.62
+      | Count: 1 to 6 (1-3x) ~1.62
     ali:reference
       | Selects all entries
       | Chance: 27.73%
@@ -22,19 +20,16 @@ ali:loot_table
           ali:item #minecraft:flowers x1
             | Chance: 27.73%
             | Chance per item: 1.18%
-            | Count: 1
-            | Average: 0.31
+            | Count: 1 (1-3x) ~0.31
             | ----- Modifiers -----
             | Tag Item Removals:
             |   -> Tag: Disallowed Bumblezone Structure Flower Loots
     ali:item the_bumblezone:bee_stinger x1-2
       | Chance: 27.73%
-      | Count: 1 to 2
-      | Average: 0.46
+      | Count: 1 to 2 (1-3x) ~0.46
     ali:item the_bumblezone:bee_soup x1
       | Chance: 14.61%
-      | Count: 1
-      | Average: 0.15
+      | Count: 1 (1-3x) ~0.15
   ali:loot_pool
     | Selects random entry
     | Rolls: 1
@@ -58,13 +53,12 @@ ali:loot_table
       |   -> Luck 2: 54.8%
       |   -> Luck 3: 64.35%
       |   -> Luck 4: 71.54%
-      | Count: 1
-      | Average: 0.24
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.48
-      |   -> Luck 2: 0.7
-      |   -> Luck 3: 0.91
-      |   -> Luck 4: 1.11
+      | Count: 1 (0-5x) ~0.24
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.48
+      |   -> Luck 2: 1 ~0.7
+      |   -> Luck 3: 1 ~0.91
+      |   -> Luck 4: 1 ~1.11
     ali:item the_bumblezone:honey_compass x1 {"the_bumblezone:honey_compass_base_data":{compassType:"",customDescription:"item.the_bumblezone.honey_compass_lesser_mystery_structure_description",customName:"item.the_bumblezone.honey_compass_lesser_mystery_structure"},"the_bumblezone:honey_compass_state_data":{isFailed:0b,isLoading:0b,locatedSpecialStructure:0b,locked:1b}}
       | Quality: 1
       | Chance: 2.44%
@@ -73,13 +67,12 @@ ali:loot_table
       |   -> Luck 2: 19.5%
       |   -> Luck 3: 31.7%
       |   -> Luck 4: 44.51%
-      | Count: 1
-      | Average: 0.024
-      |   -> Bad Luck: 0
-      |   -> Luck 1: 0.095
-      |   -> Luck 2: 0.21
-      |   -> Luck 3: 0.36
-      |   -> Luck 4: 0.56
+      | Count: 1 (0-5x) ~0.024
+      |   -> Bad Luck: 1 ~0
+      |   -> Luck 1: 1 ~0.095
+      |   -> Luck 2: 1 ~0.21
+      |   -> Luck 3: 1 ~0.36
+      |   -> Luck 4: 1 ~0.56
       | ----- Modifiers -----
       | Set Components:
       |   -> Components:

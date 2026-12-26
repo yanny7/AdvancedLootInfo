@@ -30,8 +30,6 @@ awi:biome minecraft:small_end_islands
       |         [chart 0..1 1-2 base=true modes=[true, false] heights=1.0000,0.3333]
       |   -> Height Range Placement:
       |     -> Uniform:
-      |       -> Min:
-      |         -> Absolute Y: 55
-      |       -> Max:
-      |         -> Absolute Y: 70
+      |       -> Min: Absolute Y: 55
+      |       -> Max: Absolute Y: 70
       awi:block minecraft:end_stone

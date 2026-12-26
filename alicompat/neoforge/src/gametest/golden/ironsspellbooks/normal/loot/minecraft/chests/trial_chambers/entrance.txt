@@ -5,24 +5,19 @@ ali:loot_table
     | Rolls: 2 to 3
     ali:item minecraft:wooden_axe x1
       | Chance: 55.08%
-      | Count: 1
-      | Average: 0.69
+      | Count: 1 (2-3x) ~0.69
     ali:item minecraft:honeycomb x2-8
       | Chance: 55.08%
-      | Count: 2 to 8
-      | Average: 3.47
+      | Count: 2 to 8 (2-3x) ~3.47
     ali:item minecraft:arrow x5-10
       | Chance: 55.08%
-      | Count: 5 to 10
-      | Average: 5.21
+      | Count: 5 to 10 (2-3x) ~5.21
     ali:item minecraft:stick x2-5
       | Chance: 31%
-      | Count: 2 to 5
-      | Average: 1.22
+      | Count: 2 to 5 (2-3x) ~1.22
     ali:item minecraft:trial_key x1
       | Chance: 6.79%
-      | Count: 1
-      | Average: 0.069
+      | Count: 1 (2-3x) ~0.069
   ali:reference
     | Selects all entries
     | ----- Predicates -----
@@ -42,8 +37,7 @@ ali:loot_table
         | Rolls: 2
         ali:item irons_spellbooks:arcane_essence x1-4
           | Chance: 33.6%
-          | Count: 1 to 4
-          | Average: 1.4
+          | Count: 1 to 4 (2x) ~1.4
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -56,8 +50,7 @@ ali:loot_table
           |     -> minecraft:chests/trial_chambers/intersection_barrel
         ali:item irons_spellbooks:magic_cloth x1
           | Chance: 12.6%
-          | Count: 1
-          | Average: 0.14
+          | Count: 1 (2x) ~0.14
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -86,8 +79,7 @@ ali:loot_table
           |     -> minecraft:chests/trial_chambers/intersection_barrel
         ali:item irons_spellbooks:scroll x1
           | Chance: 32.81%
-          | Count: 1
-          | Average: 0.38
+          | Count: 1 (2x) ~0.38
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -316,8 +308,7 @@ ali:loot_table
               | Rolls: 1
               ali:item irons_spellbooks:evasion_elixir x1
                 | Chance: 3.8%
-                | Count: 1
-                | Average: 0.04
+                | Count: 1 (2x) ~0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -330,8 +321,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:oakskin_elixir x1
                 | Chance: 3.8%
-                | Count: 1
-                | Average: 0.04
+                | Count: 1 (2x) ~0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -344,8 +334,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:invisibility_elixir x1
                 | Chance: 3.8%
-                | Count: 1
-                | Average: 0.04
+                | Count: 1 (2x) ~0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -358,8 +347,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:greater_evasion_elixir x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -372,8 +360,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:greater_oakskin_elixir x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -386,8 +373,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:greater_invisibility_elixir x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -400,8 +386,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:greater_healing_potion x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -438,8 +423,7 @@ ali:loot_table
               | Rolls: 1
               ali:item irons_spellbooks:uncommon_ink x1
                 | Chance: 18.89%
-                | Count: 1
-                | Average: 0.3
+                | Count: 1 (1-4x) ~0.3
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -452,8 +436,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:common_ink x1
                 | Chance: 13.68%
-                | Count: 1
-                | Average: 0.18
+                | Count: 1 (1-4x) ~0.18
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -466,8 +449,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:rare_ink x1
                 | Chance: 7.9%
-                | Count: 1
-                | Average: 0.091
+                | Count: 1 (1-4x) ~0.091
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -480,8 +462,7 @@ ali:loot_table
                 |     -> minecraft:chests/trial_chambers/intersection_barrel
               ali:item irons_spellbooks:epic_ink x1
                 | Chance: 4.25%
-                | Count: 1
-                | Average: 0.046
+                | Count: 1 (1-4x) ~0.046
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:

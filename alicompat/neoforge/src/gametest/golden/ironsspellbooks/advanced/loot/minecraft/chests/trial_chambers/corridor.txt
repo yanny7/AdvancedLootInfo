@@ -6,8 +6,7 @@ ali:loot_table
     ali:item minecraft:tuff x8-20
       | Chance: 28.39%
       | Chance per roll: 15.79%
-      | Count: max(0; U[8; 20])
-      | Average: 4.42
+      | Count: 8 to 20 (1-3x) ~4.42  [max(0; U[8; 20])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 8 to 20
@@ -15,32 +14,29 @@ ali:loot_table
     ali:item minecraft:stone_axe x1
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: 1
-      | Average: 0.21
+      | Count: 1 (1-3x) ~0.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
       | Set Damage:
-      |   -> Damage: U[15%; 80%)
+      |   -> Damage: 15% to 80%  [U[15%; 80%)]
       |   -> Add: False
     ali:item minecraft:stone_pickaxe x1
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: 1
-      | Average: 0.21
+      | Count: 1 (1-3x) ~0.21
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
       | Set Damage:
-      |   -> Damage: U[15%; 80%)
+      |   -> Damage: 15% to 80%  [U[15%; 80%)]
       |   -> Add: False
     ali:item minecraft:ender_pearl x1-2
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: max(0; U[1; 2])
-      | Average: 0.32
+      | Count: 1 to 2 (1-3x) ~0.32  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -48,8 +44,7 @@ ali:loot_table
     ali:item minecraft:bamboo_hanging_sign x1-4
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: max(0; U[1; 4])
-      | Average: 0.53
+      | Count: 1 to 4 (1-3x) ~0.53  [max(0; U[1; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 4
@@ -57,8 +52,7 @@ ali:loot_table
     ali:item minecraft:bamboo_planks x3-6
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: max(0; U[3; 6])
-      | Average: 0.95
+      | Count: 3 to 6 (1-3x) ~0.95  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -66,8 +60,7 @@ ali:loot_table
     ali:item minecraft:scaffolding x2-10
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: max(0; U[2; 10])
-      | Average: 1.26
+      | Count: 2 to 10 (1-3x) ~1.26  [max(0; U[2; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 10
@@ -75,8 +68,7 @@ ali:loot_table
     ali:item minecraft:torch x3-6
       | Chance: 19.61%
       | Chance per roll: 10.53%
-      | Count: max(0; U[3; 6])
-      | Average: 0.95
+      | Count: 3 to 6 (1-3x) ~0.95  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -84,14 +76,13 @@ ali:loot_table
     ali:item minecraft:iron_axe x1 {"minecraft:enchantment_glint_override":1b}
       | Chance: 10.16%
       | Chance per roll: 5.26%
-      | Count: 1
-      | Average: 0.11
+      | Count: 1 (1-3x) ~0.11
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1
       |   -> Add: False
       | Set Damage:
-      |   -> Damage: U[40%; 90%)
+      |   -> Damage: 40% to 90%  [U[40%; 90%)]
       |   -> Add: False
       | Enchant Randomly:
       |   -> Enchantments:
@@ -100,8 +91,7 @@ ali:loot_table
     ali:item minecraft:honeycomb x2-8
       | Chance: 10.16%
       | Chance per roll: 5.26%
-      | Count: max(0; U[2; 8])
-      | Average: 0.53
+      | Count: 2 to 8 (1-3x) ~0.53  [max(0; U[2; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 8
@@ -125,8 +115,7 @@ ali:loot_table
         | Rolls: 2
         ali:item irons_spellbooks:arcane_essence x1-4
           | Chance: 33.6%
-          | Count: max(0; U[1; 4])
-          | Average: 1.4
+          | Count: 1 to 4 (2x) ~1.4  [max(0; U[1; 4])]
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -145,8 +134,7 @@ ali:loot_table
           |   -> Add: False
         ali:item irons_spellbooks:magic_cloth x1
           | Chance: 12.6%
-          | Count: 1
-          | Average: 0.14
+          | Count: 1 (2x) ~0.14
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -179,8 +167,7 @@ ali:loot_table
           |   -> Chance: 0.75
         ali:item irons_spellbooks:scroll x1
           | Chance: 32.81%
-          | Count: 1
-          | Average: 0.38
+          | Count: 1 (2x) ~0.38
           | ----- Predicates -----
           | Any Of:
           |   -> Loot Table Id:
@@ -195,7 +182,7 @@ ali:loot_table
           |   -> Chance: 0.75
           | ----- Modifiers -----
           | Randomize Spell:
-          |   -> Quality: U[0; 0.7)
+          |   -> Quality: 0 to 0.7  [U[0; 0.7)]
           |   -> Applicable Spells:
           |     -> Force: False
       ali:loot_pool
@@ -439,8 +426,7 @@ ali:loot_table
               | Rolls: 1
               ali:item irons_spellbooks:evasion_elixir x1
                 | Chance: 3.8%
-                | Count: 1
-                | Average: 0.04
+                | Count: 1 (2x) ~0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -455,8 +441,7 @@ ali:loot_table
                 |   -> Chance: 0.2
               ali:item irons_spellbooks:oakskin_elixir x1
                 | Chance: 3.8%
-                | Count: 1
-                | Average: 0.04
+                | Count: 1 (2x) ~0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -471,8 +456,7 @@ ali:loot_table
                 |   -> Chance: 0.2
               ali:item irons_spellbooks:invisibility_elixir x1
                 | Chance: 3.8%
-                | Count: 1
-                | Average: 0.04
+                | Count: 1 (2x) ~0.04
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -487,8 +471,7 @@ ali:loot_table
                 |   -> Chance: 0.2
               ali:item irons_spellbooks:greater_evasion_elixir x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -503,8 +486,7 @@ ali:loot_table
                 |   -> Chance: 0.2
               ali:item irons_spellbooks:greater_oakskin_elixir x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -519,8 +501,7 @@ ali:loot_table
                 |   -> Chance: 0.2
               ali:item irons_spellbooks:greater_invisibility_elixir x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -535,8 +516,7 @@ ali:loot_table
                 |   -> Chance: 0.2
               ali:item irons_spellbooks:greater_healing_potion x1
                 | Chance: 1.95%
-                | Count: 1
-                | Average: 0.02
+                | Count: 1 (2x) ~0.02
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -577,8 +557,7 @@ ali:loot_table
               | Rolls: 1
               ali:item irons_spellbooks:uncommon_ink x1
                 | Chance: 18.89%
-                | Count: 1
-                | Average: 0.3
+                | Count: 1 (1-4x) ~0.3
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -593,8 +572,7 @@ ali:loot_table
                 |   -> Chance: 0.25
               ali:item irons_spellbooks:common_ink x1
                 | Chance: 13.68%
-                | Count: 1
-                | Average: 0.18
+                | Count: 1 (1-4x) ~0.18
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -609,8 +587,7 @@ ali:loot_table
                 |   -> Chance: 0.25
               ali:item irons_spellbooks:rare_ink x1
                 | Chance: 7.9%
-                | Count: 1
-                | Average: 0.091
+                | Count: 1 (1-4x) ~0.091
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:
@@ -625,8 +602,7 @@ ali:loot_table
                 |   -> Chance: 0.25
               ali:item irons_spellbooks:epic_ink x1
                 | Chance: 4.25%
-                | Count: 1
-                | Average: 0.046
+                | Count: 1 (1-4x) ~0.046
                 | ----- Predicates -----
                 | Any Of:
                 |   -> Loot Table Id:

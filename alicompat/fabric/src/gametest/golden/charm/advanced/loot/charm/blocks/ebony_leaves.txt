@@ -17,8 +17,7 @@ ali:loot_table
         |         -> Enchantment: Silk Touch
         |         -> Level: ≥ 1
       ali:item charm:ebony_sapling x1
-        | Chance: 5%
-        |   -> Fortune LVL: [5%; 6.25%; 8.33%; 10%][min(LVL; 3)]
+        | Chance: 5%  [[5%; 6.25%; 8.33%; 10%][min(LVL; 3)]]
         |   -> Fortune I: 6.25%
         |   -> Fortune II: 8.33%
         |   -> Fortune III: 10%
@@ -27,8 +26,7 @@ ali:loot_table
         | Survives Explosion
         | Table Bonus:
         |   -> Enchantment: Fortune
-        |   -> Values: 5%
-        |     -> Fortune LVL: [5%; 6.25%; 8.33%; 10%][min(LVL; 3)]
+        |   -> Values: 5%  [[5%; 6.25%; 8.33%; 10%][min(LVL; 3)]]
         |     -> Fortune I: 6.25%
         |     -> Fortune II: 8.33%
         |     -> Fortune III: 10%

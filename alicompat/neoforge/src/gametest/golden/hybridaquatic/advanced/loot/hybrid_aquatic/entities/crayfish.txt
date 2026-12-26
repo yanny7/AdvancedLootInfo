@@ -12,11 +12,10 @@ owner hybrid_aquatic:crayfish
       |     -> Entity Properties:
       |       -> Target: This Entity
       |       -> Predicate:
-      |         -> Entity Flags:
-      |           -> Is On Fire: True
+      |         -> Entity Flags: Is On Fire: True
       | Enchanted Count Increase:
       |   -> Enchantment: Looting
-      |   -> Value: U[0; 1)
+      |   -> Value: 0 to 1  [U[0; 1)]
       | Set Count:
       |   -> Count: 1
       |   -> Add: False

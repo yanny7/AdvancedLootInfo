@@ -10,9 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Survives Explosion
         | Block State Property:
-        |   -> Block: Strung Mushrooms
-        |   -> Properties:
-        |     -> sheared: true
+        |   -> Properties: sheared: true
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 3

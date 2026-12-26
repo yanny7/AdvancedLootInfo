@@ -5,16 +5,14 @@ owner occultism:possessed_shulker
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:shulker_shell x1
-      | Chance: 25%
-      |   -> Looting LVL: [25%][LVL] | 35% + 10% × (LVL − 100%)
+      | Chance: 25%  [[25%][LVL] | 35% + 10% × (LVL − 100%)]
       |   -> Looting I: 35%
       |   -> Looting II: 45%
       |   -> Looting III: 55%
       | Count: 1
       | ----- Predicates -----
       | Random Chance With Enchanted Bonus:
-      |   -> Chance: 0.25
-      |     -> Looting LVL: [0.25][LVL] | 0.35 + 0.1 × (LVL − 1)
+      |   -> Chance: 0.25  [[0.25][LVL] | 0.35 + 0.1 × (LVL − 1)]
       |     -> Looting I: 0.35
       |     -> Looting II: 0.45
       |     -> Looting III: 0.55

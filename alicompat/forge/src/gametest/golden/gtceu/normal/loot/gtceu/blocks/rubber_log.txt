@@ -16,6 +16,4 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Rubber Log
-      |   -> Properties:
-      |     -> natural: true
+      |   -> Properties: natural: true

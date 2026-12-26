@@ -4,5 +4,4 @@ ali:loot_table
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:arrow x4-8
-      | Count: 4 to 8
-      | Average: 6
+      | Count: 4 to 8 ~6

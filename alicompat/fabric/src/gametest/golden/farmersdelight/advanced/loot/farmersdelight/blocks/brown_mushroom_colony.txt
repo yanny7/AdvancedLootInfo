@@ -9,9 +9,7 @@ ali:loot_table
         | Count: 2
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 0
+        |   -> Properties: age: 0
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 2
@@ -21,9 +19,7 @@ ali:loot_table
         | Count: 3
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 1
+        |   -> Properties: age: 1
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 3
@@ -33,9 +29,7 @@ ali:loot_table
         | Count: 4
         | ----- Predicates -----
         | Block State Property:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 2
+        |   -> Properties: age: 2
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 4
@@ -48,9 +42,7 @@ ali:loot_table
         |   -> Can Item Perform Ability:
         |     -> Shears Harvest
         | Block State Property:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | ----- Modifiers -----
         | Set Count:
         |   -> Count: 5
@@ -62,8 +54,6 @@ ali:loot_table
         | Can Item Perform Ability:
         |   -> Shears Harvest
         | Block State Property:
-        |   -> Block: Brown Mushroom Colony
-        |   -> Properties:
-        |     -> age: 3
+        |   -> Properties: age: 3
         | ----- Modifiers -----
         | Explosion Decay

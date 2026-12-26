@@ -12,8 +12,7 @@ ali:loot_table
           | ----- Predicates -----
           | Match Tool:
           |   -> Components:
-          |     -> Expected Components:
-          |       -> xycraft_machines:auto_smelt
+          |     -> Expected Components: xycraft_machines:auto_smelt
           | Match Tool:
           |   -> Components:
           |     -> Partial Matchers:
@@ -25,8 +24,7 @@ ali:loot_table
           |   -> 0%
           |     -> Match Tool:
           |       -> Components:
-          |         -> Expected Components:
-          |           -> xycraft_machines:auto_smelt
+          |         -> Expected Components: xycraft_machines:auto_smelt
           |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----
@@ -43,16 +41,14 @@ ali:loot_table
           | ----- Predicates -----
           | Match Tool:
           |   -> Components:
-          |     -> Expected Components:
-          |       -> xycraft_machines:auto_smelt
+          |     -> Expected Components: xycraft_machines:auto_smelt
           | Survives Explosion
         ali:item minecraft:cobblestone x1
           | Chance:
           |   -> 0%
           |     -> Match Tool:
           |       -> Components:
-          |         -> Expected Components:
-          |           -> xycraft_machines:auto_smelt
+          |         -> Expected Components: xycraft_machines:auto_smelt
           |   -> otherwise 100%
           | Count: 1
           | ----- Predicates -----

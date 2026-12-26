@@ -6,8 +6,7 @@ ali:loot_table
     ali:item ad_astra:moon_sand x10-30
       | Chance: 64.85%
       | Chance per roll: 18.18%
-      | Count: max(0; U[10; 30])
-      | Average: 20
+      | Count: 10 to 30 (3-8x) ~20  [max(0; U[10; 30])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 30
@@ -15,8 +14,7 @@ ali:loot_table
     ali:item minecraft:emerald x4-8
       | Chance: 53.94%
       | Chance per roll: 13.64%
-      | Count: max(0; U[4; 8])
-      | Average: 4.5
+      | Count: 4 to 8 (3-8x) ~4.5  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -24,8 +22,7 @@ ali:loot_table
     ali:item minecraft:ice x5-15
       | Chance: 40.01%
       | Chance per roll: 9.09%
-      | Count: max(0; U[5; 15])
-      | Average: 5
+      | Count: 5 to 15 (3-8x) ~5  [max(0; U[5; 15])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 15
@@ -33,8 +30,7 @@ ali:loot_table
     ali:item ad_astra:cheese x2-4
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[2; 4])
-      | Average: 0.75
+      | Count: 2 to 4 (3-8x) ~0.75  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -42,8 +38,7 @@ ali:loot_table
     ali:item ad_astra:raw_desh x5-10
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[5; 10])
-      | Average: 1.88
+      | Count: 5 to 10 (3-8x) ~1.88  [max(0; U[5; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -51,8 +46,7 @@ ali:loot_table
     ali:item minecraft:raw_iron x10-15
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[10; 15])
-      | Average: 3.13
+      | Count: 10 to 15 (3-8x) ~3.13  [max(0; U[10; 15])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 10 to 15
@@ -60,8 +54,7 @@ ali:loot_table
     ali:item ad_astra:ice_shard x15-20
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[15; 20])
-      | Average: 4.38
+      | Count: 15 to 20 (3-8x) ~4.38  [max(0; U[15; 20])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 15 to 20
@@ -69,8 +62,7 @@ ali:loot_table
     ali:item minecraft:rotten_flesh x5-10
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[5; 10])
-      | Average: 1.88
+      | Count: 5 to 10 (3-8x) ~1.88  [max(0; U[5; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -78,8 +70,7 @@ ali:loot_table
     ali:item minecraft:bone x4-8
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[4; 8])
-      | Average: 1.5
+      | Count: 4 to 8 (3-8x) ~1.5  [max(0; U[4; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 4 to 8
@@ -87,8 +78,7 @@ ali:loot_table
     ali:item minecraft:diamond x2-4
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[2; 4])
-      | Average: 0.75
+      | Count: 2 to 4 (3-8x) ~0.75  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
@@ -96,8 +86,7 @@ ali:loot_table
     ali:item minecraft:gold_ingot x3-6
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[3; 6])
-      | Average: 1.13
+      | Count: 3 to 6 (3-8x) ~1.13  [max(0; U[3; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 3 to 6
@@ -105,8 +94,7 @@ ali:loot_table
     ali:item minecraft:coal x5-10
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[5; 10])
-      | Average: 1.88
+      | Count: 5 to 10 (3-8x) ~1.88  [max(0; U[5; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -114,8 +102,7 @@ ali:loot_table
     ali:item minecraft:stick x5-10
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: max(0; U[5; 10])
-      | Average: 1.88
+      | Count: 5 to 10 (3-8x) ~1.88  [max(0; U[5; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 10
@@ -123,20 +110,17 @@ ali:loot_table
     ali:item minecraft:enchanted_book x1
       | Chance: 22.33%
       | Chance per roll: 4.55%
-      | Count: 1
-      | Average: 0.25
+      | Count: 1 (3-8x) ~0.25
       | ----- Modifiers -----
       | Enchant Randomly:
     ali:item minecraft:golden_apple x1
       | Chance: 16.17%
       | Chance per roll: 3.18%
-      | Count: 1
-      | Average: 0.17
+      | Count: 1 (3-8x) ~0.17
     ali:item minecraft:lapis_lazuli x6-12
       | Chance: 11.81%
       | Chance per roll: 2.27%
-      | Count: max(0; U[6; 12])
-      | Average: 1.13
+      | Count: 6 to 12 (3-8x) ~1.13  [max(0; U[6; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 12
@@ -144,8 +128,7 @@ ali:loot_table
     ali:item minecraft:redstone x6-12
       | Chance: 11.81%
       | Chance per roll: 2.27%
-      | Count: max(0; U[6; 12])
-      | Average: 1.13
+      | Count: 6 to 12 (3-8x) ~1.13  [max(0; U[6; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 6 to 12
@@ -153,8 +136,7 @@ ali:loot_table
     ali:item ad_astra:space_painting x1-2
       | Chance: 7.25%
       | Chance per roll: 1.36%
-      | Count: max(0; U[1; 2])
-      | Average: 0.11
+      | Count: 1 to 2 (3-8x) ~0.11  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

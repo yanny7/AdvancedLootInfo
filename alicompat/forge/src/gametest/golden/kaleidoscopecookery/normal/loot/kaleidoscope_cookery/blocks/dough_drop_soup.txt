@@ -10,9 +10,7 @@ ali:loot_table
         | ----- Predicates -----
         | Survives Explosion
         | Block State Property:
-        |   -> Block: Dough Drop Soup
-        |   -> Properties:
-        |     -> bites: 0
+        |   -> Properties: bites: 0
       ali:item minecraft:bowl x1
         | Count: 1
         | ----- Predicates -----

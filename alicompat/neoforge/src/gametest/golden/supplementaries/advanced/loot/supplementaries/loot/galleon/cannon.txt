@@ -5,8 +5,7 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:gunpowder x5-45
       | Chance: 87.5%
-      | Count: max(0; U[5; 45])
-      | Average: 21.88
+      | Count: 5 to 45 ~21.88  [max(0; U[5; 45])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 5 to 45
@@ -22,7 +21,7 @@ ali:loot_table
       |   -> 22.22%
       |     -> Data Conditions
       |   -> otherwise 66.67%
-      | Count: max(0; U[10; 40])
+      | Count: 10 to 40  [max(0; U[10; 40])]
       | Average:
       |   -> 5.56
       |     -> Data Conditions
@@ -33,8 +32,7 @@ ali:loot_table
       |   -> Add: False
     ali:item supplementaries:cannonball x7-16
       | Chance: 44.44%
-      | Count: max(0; U[7; 16])
-      | Average: 5.11
+      | Count: 7 to 16 ~5.11  [max(0; U[7; 16])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----
@@ -49,8 +47,7 @@ ali:loot_table
       |   -> otherwise 33.33%
     ali:item supplementaries:bomb x8-30
       | Chance: 22.22%
-      | Count: max(0; U[8; 30])
-      | Average: 4.22
+      | Count: 8 to 30 ~4.22  [max(0; U[8; 30])]
       | ----- Predicates -----
       | Data Conditions
       | ----- Modifiers -----

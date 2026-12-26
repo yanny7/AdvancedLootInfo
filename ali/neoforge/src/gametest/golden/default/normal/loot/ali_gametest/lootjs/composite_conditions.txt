@@ -16,5 +16,4 @@ ali:loot_table
     |     -> Value: 0 to 7
     | Inverted:
     |   -> Location Check:
-    |     -> Location:
-    |       -> Structure: minecraft:village_plains
+    |     -> Location: Structure: minecraft:village_plains

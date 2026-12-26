@@ -5,24 +5,21 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:cooked_beef x1-2
       | Chance: 30%
-      | Count: max(0; U[1; 2])
-      | Average: 0.45
+      | Count: 1 to 2 ~0.45  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:baked_potato x2-4
       | Chance: 30%
-      | Count: max(0; U[2; 4])
-      | Average: 0.9
+      | Count: 2 to 4 ~0.9  [max(0; U[2; 4])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 4
       |   -> Add: False
     ali:item minecraft:golden_carrot x1-2
       | Chance: 20%
-      | Count: max(0; U[1; 2])
-      | Average: 0.3
+      | Count: 1 to 2 ~0.3  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2

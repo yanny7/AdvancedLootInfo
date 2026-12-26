@@ -30,10 +30,8 @@ owner minecraft:tropical_fish
     |   -> Entity Properties:
     |     -> Target: This Entity
     |     -> Predicate:
-    |       -> Entity Types:
-    |         -> Tag: supplementaries:ash_blacklist
+    |       -> Entity Types: Tag: supplementaries:ash_blacklist
     | Entity Properties:
     |   -> Target: This Entity
     |   -> Predicate:
-    |     -> Entity Flags:
-    |       -> Is On Fire: True
+    |     -> Entity Flags: Is On Fire: True

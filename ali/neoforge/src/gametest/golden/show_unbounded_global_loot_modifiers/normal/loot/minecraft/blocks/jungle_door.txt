@@ -8,9 +8,7 @@ ali:loot_table
       | ----- Predicates -----
       | Survives Explosion
       | Block State Property:
-      |   -> Block: Jungle Door
-      |   -> Properties:
-      |     -> half: lower
+      |   -> Properties: half: lower
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

@@ -5,8 +5,7 @@ owner occultism:possessed_shulker
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:shulker_shell x1
-      | Chance: 25%
-      |   -> Looting LVL: 25% + LVL × 10%
+      | Chance: 25%  [25% + LVL × 10%]
       |   -> Looting I: 35%
       |   -> Looting II: 45%
       |   -> Looting III: 55%
@@ -24,8 +23,7 @@ owner occultism:possessed_shulker
     | Selects random entry
     | Rolls: 1
     ali:item minecraft:spire_armor_trim_smithing_template x1
-      | Chance: 10%
-      |   -> Looting LVL: 10% + LVL × 10%
+      | Chance: 10%  [10% + LVL × 10%]
       |   -> Looting I: 20%
       |   -> Looting II: 30%
       |   -> Looting III: 40%

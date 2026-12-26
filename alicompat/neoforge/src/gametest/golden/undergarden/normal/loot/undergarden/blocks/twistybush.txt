@@ -11,7 +11,6 @@ ali:loot_table
         | Can Item Perform Ability:
         |   -> shears_dig
       ali:item undergarden:twistytwig x0-2
-        | Count: 0 to 2
-        | Average: 1
+        | Count: 0 to 2 ~1
         | ----- Modifiers -----
         | Explosion Decay

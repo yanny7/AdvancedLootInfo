@@ -6,16 +6,14 @@ ali:loot_table
     ali:item minecraft:potion x1 {Potion:"minecraft:water"}
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (4x) ~0.3
       | ----- Modifiers -----
       | Set Nbt:
       |   -> Tag: {Potion:"minecraft:water"}
     ali:item minecraft:rotten_flesh x1-6
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 6])
-      | Average: 1.05
+      | Count: 1 to 6 (4x) ~1.05  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -23,8 +21,7 @@ ali:loot_table
     ali:item minecraft:poisonous_potato x1-2
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 2])
-      | Average: 0.45
+      | Count: 1 to 2 (4x) ~0.45  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
@@ -32,8 +29,7 @@ ali:loot_table
     ali:item minecraft:wheat x1-6
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 6])
-      | Average: 1.05
+      | Count: 1 to 6 (4x) ~1.05  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -41,8 +37,7 @@ ali:loot_table
     ali:item minecraft:potato x1-6
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 6])
-      | Average: 1.05
+      | Count: 1 to 6 (4x) ~1.05  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -50,8 +45,7 @@ ali:loot_table
     ali:item minecraft:carrot x1-6
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 6])
-      | Average: 1.05
+      | Count: 1 to 6 (4x) ~1.05  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -59,8 +53,7 @@ ali:loot_table
     ali:item minecraft:melon_slice x1-6
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 6])
-      | Average: 1.05
+      | Count: 1 to 6 (4x) ~1.05  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -68,13 +61,11 @@ ali:loot_table
     ali:item minecraft:water_bucket x1
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (4x) ~0.3
     ali:item minecraft:torch x1-12
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 12])
-      | Average: 1.95
+      | Count: 1 to 12 (4x) ~1.95  [max(0; U[1; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -82,18 +73,15 @@ ali:loot_table
     ali:item minecraft:mushroom_stew x1
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (4x) ~0.3
     ali:item minecraft:milk_bucket x1
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: 1
-      | Average: 0.3
+      | Count: 1 (4x) ~0.3
     ali:item minecraft:sweet_berries x2-7
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[2; 7])
-      | Average: 1.35
+      | Count: 2 to 7 (4x) ~1.35  [max(0; U[2; 7])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 2 to 7
@@ -101,8 +89,7 @@ ali:loot_table
     ali:item minecraft:melon_seeds x1-5
       | Chance: 26.79%
       | Chance per roll: 7.5%
-      | Count: max(0; U[1; 5])
-      | Average: 0.9
+      | Count: 1 to 5 (4x) ~0.9  [max(0; U[1; 5])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 5
@@ -119,8 +106,7 @@ ali:loot_table
           ali:item minecraft:poppy x1-4
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 4])
-            | Average: 0.025
+            | Count: 1 to 4 (4x) ~0.025  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -128,8 +114,7 @@ ali:loot_table
           ali:item minecraft:dandelion x1-4
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 4])
-            | Average: 0.025
+            | Count: 1 to 4 (4x) ~0.025  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -137,8 +122,7 @@ ali:loot_table
           ali:item minecraft:feather x1-3
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 3])
-            | Average: 0.02
+            | Count: 1 to 3 (4x) ~0.02  [max(0; U[1; 3])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 3
@@ -146,8 +130,7 @@ ali:loot_table
           ali:item minecraft:wheat_seeds x1-2
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 2])
-            | Average: 0.015
+            | Count: 1 to 2 (4x) ~0.015  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -155,8 +138,7 @@ ali:loot_table
           ali:item minecraft:flint x1-2
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 2])
-            | Average: 0.015
+            | Count: 1 to 2 (4x) ~0.015  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -164,8 +146,7 @@ ali:loot_table
           ali:item minecraft:cactus x1-2
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 2])
-            | Average: 0.015
+            | Count: 1 to 2 (4x) ~0.015  [max(0; U[1; 2])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 2
@@ -173,8 +154,7 @@ ali:loot_table
           ali:item minecraft:sugar_cane x1-4
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 4])
-            | Average: 0.025
+            | Count: 1 to 4 (4x) ~0.025  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -182,8 +162,7 @@ ali:loot_table
           ali:item minecraft:sand x1-4
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: max(0; U[1; 4])
-            | Average: 0.025
+            | Count: 1 to 4 (4x) ~0.025  [max(0; U[1; 4])]
             | ----- Modifiers -----
             | Set Count:
             |   -> Count: 1 to 4
@@ -191,21 +170,18 @@ ali:loot_table
           ali:item minecraft:flower_pot x1
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: 1
-            | Average: 0.01
+            | Count: 1 (4x) ~0.01
           ali:item minecraft:bone_meal x1
             | Chance: 1%
             | Chance per roll: 0.25%
-            | Count: 1
-            | Average: 0.01
+            | Count: 1 (4x) ~0.01
   ali:loot_pool
     | Selects random entry
     | Rolls: 2
     ali:item minecraft:bread x1-8
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 8])
-      | Average: 1.5
+      | Count: 1 to 8 (2x) ~1.5  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -213,8 +189,7 @@ ali:loot_table
     ali:item minecraft:cooked_beef x1-6
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 6])
-      | Average: 1.17
+      | Count: 1 to 6 (2x) ~1.17  [max(0; U[1; 6])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 6
@@ -222,8 +197,7 @@ ali:loot_table
     ali:item minecraft:cooked_porkchop x1-8
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 8])
-      | Average: 1.5
+      | Count: 1 to 8 (2x) ~1.5  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -231,8 +205,7 @@ ali:loot_table
     ali:item minecraft:baked_potato x1-8
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 8])
-      | Average: 1.5
+      | Count: 1 to 8 (2x) ~1.5  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -240,8 +213,7 @@ ali:loot_table
     ali:item minecraft:cooked_chicken x1-10
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 10])
-      | Average: 1.83
+      | Count: 1 to 10 (2x) ~1.83  [max(0; U[1; 10])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 10
@@ -249,8 +221,7 @@ ali:loot_table
     ali:item minecraft:cooked_cod x1-8
       | Chance: 30.56%
       | Chance per roll: 16.67%
-      | Count: max(0; U[1; 8])
-      | Average: 1.5
+      | Count: 1 to 8 (2x) ~1.5  [max(0; U[1; 8])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 8
@@ -260,16 +231,14 @@ ali:loot_table
     | Rolls: 1
     ali:item minecraft:glistering_melon_slice x1-12
       | Chance: 16.48%
-      | Count: max(0; U[1; 12])
-      | Average: 1.07
+      | Count: 1 to 12 ~1.07  [max(0; U[1; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
       |   -> Add: False
     ali:item minecraft:apple x1-12
       | Chance: 16.48%
-      | Count: max(0; U[1; 12])
-      | Average: 1.07
+      | Count: 1 to 12 ~1.07  [max(0; U[1; 12])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 12
@@ -282,16 +251,14 @@ ali:loot_table
       | Count: 1
     ali:item minecraft:golden_apple x1-2
       | Chance: 5.49%
-      | Count: max(0; U[1; 2])
-      | Average: 0.082
+      | Count: 1 to 2 ~0.082  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
       |   -> Add: False
     ali:item minecraft:golden_carrot x1-2
       | Chance: 5.49%
-      | Count: max(0; U[1; 2])
-      | Average: 0.082
+      | Count: 1 to 2 ~0.082  [max(0; U[1; 2])]
       | ----- Modifiers -----
       | Set Count:
       |   -> Count: 1 to 2
