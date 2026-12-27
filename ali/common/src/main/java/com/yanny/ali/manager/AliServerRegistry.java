@@ -127,7 +127,7 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
 
     public void setCurrentBlock(@Nullable Block block) {
         if (currentBlock != block) {
-            ScanCache.clear();
+            ScanCache.setBlock(block);
         }
 
         currentBlock = block;

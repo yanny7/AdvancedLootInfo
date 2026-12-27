@@ -42,8 +42,6 @@ import java.util.stream.Stream;
 public class NodeUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
     private static final Set<String> FAILED_MODIFICATIONS = new HashSet<>();
-    private static final Set<Class<?>> ITEM_ENTRIES = Set.of(LootItem.class, TagEntry.class, EmptyLootItem.class, DynamicLoot.class);
-    private static final Set<Class<?>> COMPOSITE_ENTRIES = Set.of(AlternativesEntry.class, SequentialEntry.class, EntryGroup.class);
     private static final ThreadLocal<Set<ResourceLocation>> EXPANDING_TABLES = ThreadLocal.withInitial(HashSet::new);
 
     @NotNull
@@ -94,18 +92,6 @@ public class NodeUtils {
         List<LootModel.Pool> pools = utils.getLootPools(table).stream().map((p) -> getPoolModel(utils, p, allFunctions, conditions)).toList();
 
         return new LootModel.Table(pools, (children) -> new LootTableNode(children, TooltipUtils.getLootTableTooltip().build()));
-    }
-
-    public static boolean canReferenceTables(IServerUtils utils, LootTable table) {
-        return utils.getLootPools(table).stream().flatMap((p) -> Arrays.stream(p.entries)).anyMatch(NodeUtils::canReferenceTables);
-    }
-
-    private static boolean canReferenceTables(LootPoolEntryContainer entry) {
-        if (COMPOSITE_ENTRIES.contains(entry.getClass())) {
-            return Arrays.stream(((CompositeEntryBase) entry).children).anyMatch(NodeUtils::canReferenceTables);
-        }
-
-        return !ITEM_ENTRIES.contains(entry.getClass());
     }
 
     @NotNull

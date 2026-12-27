@@ -832,15 +832,13 @@ public abstract class AbstractServer {
                                                                     Map<LootTable, LootModel.Table> models) {
         Set<ResourceLocation> referenced = new HashSet<>(serverRegistry.getLootTableReferences());
 
-        Stream.concat(lootTables.entrySet().stream(), fakeLootTables.entrySet().stream())
-                .filter((e) -> NodeUtils.canReferenceTables(serverRegistry, e.getValue()))
-                .forEach((entry) -> {
-                    TooltipContext.set(entry.getKey());
-                    serverRegistry.setCurrentBlock(getOnlyBlock(blocksByLootTable, entry.getKey()));
-                    collectReferences(models.computeIfAbsent(entry.getValue(), (t) -> NodeUtils.getTableModel(serverRegistry, t, List.of(), List.of())), referenced);
-                    serverRegistry.clearCurrentBlock();
-                    TooltipContext.clear();
-                });
+        Stream.concat(lootTables.entrySet().stream(), fakeLootTables.entrySet().stream()).forEach((entry) -> {
+            TooltipContext.set(entry.getKey());
+            serverRegistry.setCurrentBlock(getOnlyBlock(blocksByLootTable, entry.getKey()));
+            collectReferences(models.computeIfAbsent(entry.getValue(), (t) -> NodeUtils.getTableModel(serverRegistry, t, List.of(), List.of())), referenced);
+            serverRegistry.clearCurrentBlock();
+            TooltipContext.clear();
+        });
 
         return referenced;
     }
