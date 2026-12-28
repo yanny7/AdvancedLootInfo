@@ -34,8 +34,7 @@ public class SpawnInfo {
             .thenComparing(Spawn::weight, Comparator.reverseOrder())
             .thenComparing(Spawn::minCount)
             .thenComparing(Spawn::maxCount)
-            .thenComparing(Spawn::cost, Comparator.nullsFirst(Comparator.comparingDouble(MobSpawnSettings.MobSpawnCost::getCharge)
-                    .thenComparingDouble(MobSpawnSettings.MobSpawnCost::getEnergyBudget)));
+            .thenComparing(Spawn::cost, Comparator.nullsFirst(Comparator.comparingDouble(SpawnCost::charge).thenComparingDouble(SpawnCost::energyBudget)));
     private static final Comparator<Map.Entry<Spawn, SortedSet<ResourceLocation>>> GROUP_ORDER =
             Comparator.<Map.Entry<Spawn, SortedSet<ResourceLocation>>>comparingInt((e) -> -e.getValue().size()).thenComparing((e) -> e.getValue().first())
                     .thenComparing(Map.Entry::getKey, SPAWN_ORDER);
@@ -193,7 +192,7 @@ public class SpawnInfo {
                     continue;
                 }
 
-                entries.add(new Entry(data.type, new Spawn(category, data.getWeight().asInt(), data.minCount, data.maxCount, settings.getMobSpawnCost(data.type))));
+                entries.add(new Entry(data.type, new Spawn(category, data.getWeight().asInt(), data.minCount, data.maxCount, toSpawnCost(settings.getMobSpawnCost(data.type)))));
             }
         }
 
@@ -288,7 +287,7 @@ public class SpawnInfo {
         builder.add(TooltipBuilder.number(NumberExpr.uniformInt(spawn.minCount(), spawn.maxCount())).build(CoreLang.Spawn.GROUP_SIZE));
 
         if (spawn.cost() != null) {
-            builder.add(TooltipBuilder.value(NumberText.formatNumber(spawn.cost().getCharge(), Locale.ROOT), NumberText.formatNumber(spawn.cost().getEnergyBudget(), Locale.ROOT)).build(CoreLang.Spawn.SPAWN_COST));
+            builder.add(TooltipBuilder.value(NumberText.formatNumber(spawn.cost().charge(), Locale.ROOT), NumberText.formatNumber(spawn.cost().energyBudget(), Locale.ROOT)).build(CoreLang.Spawn.SPAWN_COST));
         }
 
         return builder;
@@ -309,7 +308,14 @@ public class SpawnInfo {
         return biomes.stream().flatMap((b) -> b.unwrapKey().stream()).map(ResourceKey::location).collect(Collectors.toCollection(TreeSet::new));
     }
 
-    private record Spawn(MobCategory category, int weight, int minCount, int maxCount, @Nullable MobSpawnSettings.MobSpawnCost cost) {}
+    @Nullable
+    private static SpawnCost toSpawnCost(@Nullable MobSpawnSettings.MobSpawnCost cost) {
+        return cost != null ? new SpawnCost(cost.getCharge(), cost.getEnergyBudget()) : null;
+    }
+
+    private record Spawn(MobCategory category, int weight, int minCount, int maxCount, @Nullable SpawnCost cost) {}
+
+    private record SpawnCost(double charge, double energyBudget) {}
 
     private record Entry(EntityType<?> type, Spawn spawn) {}
 }

@@ -10,6 +10,7 @@
 - Fixed the range of a uniform number whose minimum is above its maximum
 - Fixed the average of a uniform number whose minimum and maximum are the same random number
 - Fixed spawn groups of a mob changing places between server starts
+- Fixed biomes with the same spawn and spawn cost of a mob showing as separate groups
 - Mouse wheel over a recipe that has nothing to scroll turns the page of the recipe viewer
 
 ## [1.7.0]
