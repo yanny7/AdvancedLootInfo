@@ -114,6 +114,7 @@
   "ali.enum.name_source.killer_player": "Killer Player",
   "ali.enum.name_source.this": "This Entity",
   "ali.error.detail_not_available": "Detail Not Available",
+  "ali.error.missing_reference": "Missing Reference:",
   "ali.error.modified_item": "Modified dynamically!",
   "ali.error.recursive_reference": "Recursive Reference:",
   "ali.number.var.luck": "luck",

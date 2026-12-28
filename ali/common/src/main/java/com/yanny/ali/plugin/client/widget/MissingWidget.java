@@ -11,6 +11,7 @@ import com.yanny.ali.api.IWidgetUtils;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.client.TooltipUtils;
 import com.yanny.ali.plugin.client.WidgetUtils;
+import com.yanny.ali.plugin.common.nodes.MissingReferenceNode;
 import net.minecraft.network.chat.Component;
 import org.jetbrains.annotations.NotNull;
 
@@ -28,7 +29,10 @@ public class MissingWidget implements IWidget {
         components = new ArrayList<>();
         widget = WidgetUtils.getMissingWidget(rect);
 
-        components.add(TooltipLine.text(Component.translatable(Lang.Group.MISSING.singular())));
+        if (!(entry instanceof MissingReferenceNode)) {
+            components.add(TooltipLine.text(Component.translatable(Lang.Group.MISSING.singular())));
+        }
+
         components.addAll(CoreTooltipUtils.toLines(entry.getTooltip(), 0, false, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions()));
     }
 

@@ -9,8 +9,9 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Chance: 50%
-      ali:missing
-        | Loot Table: ali_gametest:does_not_exist
+      ali:missing_reference
+        | Missing Reference:
+        |   -> Loot Table: ali_gametest:does_not_exist
   ali:item minecraft:diamond x1
     | Chance: 1%
     | Count: 1

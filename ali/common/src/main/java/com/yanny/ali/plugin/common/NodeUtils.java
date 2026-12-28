@@ -309,15 +309,13 @@ public class NodeUtils {
         LootTable lootTable = utils.getReferencedLootTable(table);
 
         if (lootTable == null) {
-            return Either.right(new MissingNode(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)));
+            return Either.right(getMissingReferenceNode(utils, table, Lang.Error.MISSING_REFERENCE));
         }
 
         Set<ResourceLocation> expanding = EXPANDING_TABLES.get();
 
         if (!expanding.add(table)) {
-            TooltipNode tooltip = TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)), Lang.Error.RECURSIVE_REFERENCE).build();
-
-            return Either.right(new MissingNode(tooltip));
+            return Either.right(getMissingReferenceNode(utils, table, Lang.Error.RECURSIVE_REFERENCE));
         }
 
         boolean nested = expanding.size() > 1;
@@ -331,6 +329,11 @@ public class NodeUtils {
         } finally {
             expanding.remove(table);
         }
+    }
+
+    @NotNull
+    private static IDataNode getMissingReferenceNode(IServerUtils utils, ResourceLocation table, Lang.Error reason) {
+        return new MissingReferenceNode(TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)), reason).build());
     }
 
     public static float toFloat(NumberExpr chance) {
