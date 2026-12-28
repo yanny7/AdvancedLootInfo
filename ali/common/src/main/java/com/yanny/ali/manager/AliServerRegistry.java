@@ -17,6 +17,7 @@ import com.yanny.ali.Utils;
 import com.yanny.ali.api.*;
 import com.yanny.ali.configuration.AliConfig;
 import com.yanny.ali.plugin.common.NodeUtils;
+import com.yanny.ali.plugin.common.ScanCache;
 import com.yanny.ali.plugin.common.nodes.MissingNode;
 import com.yanny.ali.plugin.common.trades.TradeNode;
 import com.yanny.ali.plugin.glm.*;
@@ -138,11 +139,15 @@ public class AliServerRegistry extends CoreServerRegistry<AliConfig, AliCommonRe
     }
 
     public void setCurrentBlock(@Nullable Block block) {
+        if (currentBlock != block) {
+            ScanCache.setBlock(block);
+        }
+
         currentBlock = block;
     }
 
     public void clearCurrentBlock() {
-        currentBlock = null;
+        setCurrentBlock(null);
     }
 
     @Override

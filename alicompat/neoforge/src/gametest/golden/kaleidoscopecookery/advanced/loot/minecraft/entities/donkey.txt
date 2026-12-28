@@ -24,5 +24,6 @@ owner minecraft:donkey
       |   -> Value: 0 to 1  [U[0; 1)]
   ali:reference
     | Selects all entries
-    ali:missing
-      | Loot Table: kaleidoscope_cookery:donkey
+    ali:missing_reference
+      | Missing Reference:
+      |   -> Loot Table: kaleidoscope_cookery:donkey

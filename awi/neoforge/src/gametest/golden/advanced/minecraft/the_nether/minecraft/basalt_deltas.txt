@@ -302,7 +302,7 @@ awi:biome minecraft:basalt_deltas
       |         -> State: Block: Brown Mushroom
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 2
+      |     -> Chance: 1 in 2
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 0
@@ -334,7 +334,7 @@ awi:biome minecraft:basalt_deltas
       |         -> State: Block: Red Mushroom
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 2
+      |     -> Chance: 1 in 2
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 0

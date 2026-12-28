@@ -6,13 +6,13 @@ owner hybrid_aquatic:sixgill_shark
     |     -> + Lukewarm Trench
     |     -> + Trench
     |       -> Category: hybrid_aquatic:shark
-    |       -> Weight: 1
+    |       -> Weight: 3
     |       -> Group size: 1
     |       -> Spawn cost: charge 0.4, budget 0.8
     |     -> + Lukewarm Trench
     |     -> + Trench
     |       -> Category: hybrid_aquatic:shark
-    |       -> Weight: 3
+    |       -> Weight: 1
     |       -> Group size: 1
     |       -> Spawn cost: charge 0.4, budget 0.8
     |     -> + Warm Trench

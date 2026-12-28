@@ -9,5 +9,6 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Chance: 50%
-      ali:missing
-        | Loot Table: ali_gametest:does_not_exist
+      ali:missing_reference
+        | Missing Reference:
+        |   -> Loot Table: ali_gametest:does_not_exist

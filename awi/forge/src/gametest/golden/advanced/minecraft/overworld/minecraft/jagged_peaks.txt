@@ -79,7 +79,7 @@ awi:biome minecraft:jagged_peaks
       |         -> State: Block: Stone
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 0
@@ -119,7 +119,7 @@ awi:biome minecraft:jagged_peaks
       |         -> State: Block: Stone
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 200
+      |     -> Chance: 1 in 200
       |   -> Heightmap Placement:
       |     -> Heightmap: Highest Block, Plants Included
       awi:block minecraft:stone
@@ -195,7 +195,7 @@ awi:biome minecraft:jagged_peaks
       |     -> Invalid Blocks Threshold: 1
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 24
+      |     -> Chance: 1 in 24
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 6
@@ -307,7 +307,7 @@ awi:biome minecraft:jagged_peaks
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -350,7 +350,7 @@ awi:biome minecraft:jagged_peaks
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -393,7 +393,7 @@ awi:biome minecraft:jagged_peaks
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -804,7 +804,7 @@ awi:biome minecraft:jagged_peaks
       |             -> Tag: minecraft:deepslate_ore_replaceables
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Trapezoid:
       |       -> Min: Above Bottom: -80

@@ -7,6 +7,7 @@ import com.yanny.aci.tooltip.TooltipBuilder;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.language.Lang;
+import com.yanny.ali.plugin.common.ScanCache;
 import net.minecraft.advancements.criterion.*;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
@@ -36,21 +37,21 @@ import java.util.function.BiFunction;
 
 public class GenericTooltipUtils {
     @NotNull
-    public static TooltipBuilder getConditionsSectionTooltip(IServerUtils utils, List<LootItemCondition> conditions) {
-        if (!conditions.isEmpty()) {
-            return getSectionTooltip(utils.getValueTooltip(utils, conditions).build(), Lang.Utils.DELIMITER_CONDITIONS);
+    public static TooltipNode getConditionsSectionTooltip(IServerUtils utils, List<LootItemCondition> conditions) {
+        if (conditions.isEmpty()) {
+            return TooltipNode.empty();
         }
 
-        return TooltipBuilder.empty();
+        return ScanCache.section(conditions, () -> getSectionTooltip(utils.getValueTooltip(utils, conditions).build(), Lang.Utils.DELIMITER_CONDITIONS).build());
     }
 
     @NotNull
-    public static TooltipBuilder getFunctionsSectionTooltip(IServerUtils utils, List<LootItemFunction> functions) {
-        if (!functions.isEmpty()) {
-            return getSectionTooltip(utils.getValueTooltip(utils, functions).build(), Lang.Utils.DELIMITER_FUNCTIONS);
+    public static TooltipNode getFunctionsSectionTooltip(IServerUtils utils, List<LootItemFunction> functions) {
+        if (functions.isEmpty()) {
+            return TooltipNode.empty();
         }
 
-        return TooltipBuilder.empty();
+        return ScanCache.section(functions, () -> getSectionTooltip(utils.getValueTooltip(utils, functions).build(), Lang.Utils.DELIMITER_FUNCTIONS).build());
     }
 
     /**

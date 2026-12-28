@@ -300,6 +300,7 @@
   "awi.property.value.chance_of_spread_radius_3": "Chance Of Spread Radius 3: %s",
   "awi.property.value.chance_of_spreading": "Chance Of Spreading: %s",
   "awi.property.value.chance_of_taller_dripstone": "Chance Of Taller Dripstone: %s",
+  "awi.property.value.chance_one_in": "Chance: 1 in %s",
   "awi.property.value.chance_radius": "Chance Radius: %s",
   "awi.property.value.charge_count": "Charge Count: %s",
   "awi.property.value.continuation": "  %s",

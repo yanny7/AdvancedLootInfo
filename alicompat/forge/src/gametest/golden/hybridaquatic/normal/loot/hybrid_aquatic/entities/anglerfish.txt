@@ -9,8 +9,8 @@ owner hybrid_aquatic:anglerfish
     |     -> + Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 3
-    |       -> Group size: 1 to 2
+    |       -> Weight: 5
+    |       -> Group size: 1
     |       -> Spawn cost: charge 0.1, budget 0.3
     |     -> + Cold Trench
     |     -> + Frozen Trench
@@ -18,8 +18,8 @@ owner hybrid_aquatic:anglerfish
     |     -> + Trench
     |     -> + Warm Trench
     |       -> Category: hybrid_aquatic:fish
-    |       -> Weight: 5
-    |       -> Group size: 1
+    |       -> Weight: 3
+    |       -> Group size: 1 to 2
     |       -> Spawn cost: charge 0.1, budget 0.3
   ali:loot_pool
     | Selects random entry

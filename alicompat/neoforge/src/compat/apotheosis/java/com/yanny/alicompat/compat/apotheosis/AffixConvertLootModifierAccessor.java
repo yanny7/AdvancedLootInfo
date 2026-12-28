@@ -66,7 +66,7 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
             return Collections.emptyList();
         }
 
-        return Collections.singletonList(new Modification.Replace(Prob.and(List.of(NodeUtils.getProbability(utils, conditions), Prob.constant(entry.chance()))),
+        return Collections.singletonList(new Modification.Replace(NodeUtils.getProbability(utils, conditions), Prob.constant(entry.chance()),
                 (itemStack) -> !LootCategory.forItem(itemStack).isNone(),
                 (src, itemChance) -> getNode(utils, conditions, entry, src, itemChance)));
     }

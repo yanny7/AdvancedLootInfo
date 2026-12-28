@@ -48,7 +48,7 @@ public class HAGlobalLootModifierAccessor extends BaseAccessor<HAGlobalLootModif
         Prob replaced = Prob.constant(1 - parent.getChance());
 
         return Optional.of(GlobalLootModifierUtils.getLootModifier(utils, parent, Arrays.asList(conditions),
-                (page, c) -> List.of(new Modification.Replace(Prob.and(List.of(NodeUtils.getProbability(utils, c), replaced)),
+                (page, c) -> List.of(new Modification.Replace(NodeUtils.getProbability(utils, c), replaced,
                         (itemStack) -> itemStack.is(parent.getItemTag()),
                         (original, chance) -> getTablesNode(utils, c, original, chance)))));
     }
@@ -81,7 +81,7 @@ public class HAGlobalLootModifierAccessor extends BaseAccessor<HAGlobalLootModif
             return new LootModel.SubTable(subTable.guard(), subTable.weight(), scaled(subTable.table(), factor), subTable.id(),
                     (chance, node) -> subTable.factory().create(scaled(chance, factor), node));
         } else if (model instanceof LootModel.Modified modified) {
-            return new LootModel.Modified(modified.guard(), (LootModel.Leaf) scaled(modified.effect(), factor), scaled(modified.original(), factor), modified.factory());
+            return new LootModel.Modified(modified.guard(), modified.event(), (LootModel.Leaf) scaled(modified.effect(), factor), scaled(modified.original(), factor), modified.factory());
         }
 
         LootModel.Composite composite = (LootModel.Composite) model;

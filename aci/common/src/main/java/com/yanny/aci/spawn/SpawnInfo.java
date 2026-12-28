@@ -34,8 +34,15 @@ public class SpawnInfo {
     private static final int MAX_INCLUDED_BIOMES = 10;
     private static final Comparator<Entry> ENTRY_ORDER = Comparator.<Entry, MobCategory>comparing((e) -> e.spawn().category())
             .thenComparing((e) -> BuiltInRegistries.ENTITY_TYPE.getKey(e.type()));
+    private static final Comparator<Spawn> SPAWN_ORDER = Comparator.comparing(Spawn::category)
+            .thenComparing(Spawn::weight, Comparator.reverseOrder())
+            .thenComparing(Spawn::minCount)
+            .thenComparing(Spawn::maxCount)
+            .thenComparing(Spawn::cost, Comparator.nullsFirst(Comparator.comparingDouble(MobSpawnSettings.MobSpawnCost::charge)
+                    .thenComparingDouble(MobSpawnSettings.MobSpawnCost::energyBudget)));
     private static final Comparator<Map.Entry<Spawn, SortedSet<Identifier>>> GROUP_ORDER =
-            Comparator.<Map.Entry<Spawn, SortedSet<Identifier>>>comparingInt((e) -> -e.getValue().size()).thenComparing((e) -> e.getValue().first());
+            Comparator.<Map.Entry<Spawn, SortedSet<Identifier>>>comparingInt((e) -> -e.getValue().size()).thenComparing((e) -> e.getValue().first())
+                    .thenComparing(Map.Entry::getKey, SPAWN_ORDER);
 
     private final Logger logger;
     private final boolean showInGameNames;
