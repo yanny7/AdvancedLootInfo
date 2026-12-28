@@ -140,7 +140,7 @@ public class PlacementModifierTooltipTest {
     public void testRarityFilterTooltip() {
         assertTooltip(PlacementModifierTooltipUtils.getRarityFilterTooltip(UTILS, RarityFilter.onAverageOnceEvery(20)).build(), List.of(
                 "Rarity Filter:",
-                "  -> Chance: 20"
+                "  -> Chance: 1 in 20"
         ));
     }
 

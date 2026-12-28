@@ -9,6 +9,7 @@
 - Fixed blocks missing from features that reach them through deeply nested helper methods
 - Fabric refuses EMI and REI versions older than the supported ones
 - Block states and height anchors with a single entry are shown on the same line as their header
+- Rarity filter shows its chance as 1 in N
 
 ## [1.4.0]
 
