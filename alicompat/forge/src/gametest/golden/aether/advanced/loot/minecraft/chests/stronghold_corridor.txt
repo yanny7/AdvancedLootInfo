@@ -10,7 +10,7 @@ ali:loot_table
         |   -> 12.01%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 9%
+        |   -> otherwise 9.1%
         | Chance per roll:
         |   -> 5%
         |     -> Loot Table Id:
@@ -23,7 +23,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.094
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3%
+        | Chance: 3.09%
         | Chance per roll: 1.25%
         | Count: 1
         | ----- Predicates -----
@@ -39,7 +39,7 @@ ali:loot_table
         |   -> 12.01%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 9%
+        |   -> otherwise 9.1%
         | Chance per roll:
         |   -> 5%
         |     -> Loot Table Id:
@@ -52,7 +52,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.094
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3%
+        | Chance: 3.09%
         | Chance per roll: 1.25%
         | Count: 1
         | ----- Predicates -----
@@ -68,7 +68,7 @@ ali:loot_table
         |   -> 12.01%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 9%
+        |   -> otherwise 9.1%
         | Chance per roll:
         |   -> 5%
         |     -> Loot Table Id:
@@ -81,7 +81,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.094
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3%
+        | Chance: 3.09%
         | Chance per roll: 1.25%
         | Count: 1
         | ----- Predicates -----
@@ -97,7 +97,7 @@ ali:loot_table
         |   -> 12.01%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 9%
+        |   -> otherwise 9.1%
         | Chance per roll:
         |   -> 5%
         |     -> Loot Table Id:
@@ -110,7 +110,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.094
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3%
+        | Chance: 3.09%
         | Chance per roll: 1.25%
         | Count: 1
         | ----- Predicates -----
