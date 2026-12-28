@@ -91,7 +91,7 @@ awi:biome minecraft:cherry_grove
       |         -> State: Block: Stone
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 0
@@ -131,7 +131,7 @@ awi:biome minecraft:cherry_grove
       |         -> State: Block: Stone
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 200
+      |     -> Chance: 1 in 200
       |   -> Heightmap Placement:
       |     -> Heightmap: Highest Block, Plants Included
       awi:block minecraft:stone
@@ -207,7 +207,7 @@ awi:biome minecraft:cherry_grove
       |     -> Invalid Blocks Threshold: 1
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 24
+      |     -> Chance: 1 in 24
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 6
@@ -319,7 +319,7 @@ awi:biome minecraft:cherry_grove
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -362,7 +362,7 @@ awi:biome minecraft:cherry_grove
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -405,7 +405,7 @@ awi:biome minecraft:cherry_grove
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -787,7 +787,7 @@ awi:biome minecraft:cherry_grove
       |             -> Tag: minecraft:deepslate_ore_replaceables
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Trapezoid:
       |       -> Min: Above Bottom: -80
@@ -1220,7 +1220,7 @@ awi:biome minecraft:cherry_grove
       |     -> Below Noise: 0
       |     -> Above Noise: 7
       |   -> Rarity Filter:
-      |     -> Chance: 32
+      |     -> Chance: 1 in 32
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:tall_grass

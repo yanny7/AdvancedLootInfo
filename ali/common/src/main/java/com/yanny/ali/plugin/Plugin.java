@@ -19,6 +19,7 @@ import com.yanny.ali.plugin.client.widget.trades.TradeWidget;
 import com.yanny.ali.plugin.common.chance.ChanceEvaluator;
 import com.yanny.ali.plugin.common.EntityUtils;
 import com.yanny.ali.plugin.common.NodeUtils;
+import com.yanny.ali.plugin.common.ScanCache;
 import com.yanny.ali.plugin.common.nodes.*;
 import com.yanny.ali.plugin.common.trades.*;
 import com.yanny.ali.plugin.glm.GlobalLootModifierUtils;
@@ -86,6 +87,7 @@ public class Plugin implements IPlugin {
         registry.registerWidget(ModifiedNode.ID, ModifiedWidget::new);
         registry.registerWidget(GlobalLootModifierNode.ID, GlobalLootModifierWidget::new);
         registry.registerWidget(MissingNode.ID, MissingWidget::new);
+        registry.registerWidget(MissingReferenceNode.ID, MissingWidget::new);
 
         registry.registerWidget(TradeNode.ID, TradeWidget::new);
         registry.registerWidget(TradeLevelNode.ID, TradeLevelWidget::new);
@@ -106,6 +108,7 @@ public class Plugin implements IPlugin {
         registry.registerDataNode(ModifiedNode.ID, ModifiedNode::new);
         registry.registerDataNode(GlobalLootModifierNode.ID, GlobalLootModifierNode::new);
         registry.registerDataNode(MissingNode.ID, MissingNode::new);
+        registry.registerDataNode(MissingReferenceNode.ID, MissingReferenceNode::new);
 
         registry.registerDataNode(TradeNode.ID, TradeNode::new);
         registry.registerDataNode(TradeLevelNode.ID, TradeLevelNode::new);
@@ -124,6 +127,7 @@ public class Plugin implements IPlugin {
         registry.registerCacheCleaner(GlobalLootModifierUtils::clearCaches);
         registry.registerCacheCleaner(TooltipUtils::clearCaches);
         registry.registerCacheCleaner(ChanceEvaluator::clearCaches);
+        registry.registerCacheCleaner(ScanCache::clear);
 
         registry.registerNumberProvider(ConstantValue.class, Plugin::convertConstant);
         registry.registerNumberProvider(UniformGenerator.class, Plugin::convertUniform, Plugin::convertIntUniform);

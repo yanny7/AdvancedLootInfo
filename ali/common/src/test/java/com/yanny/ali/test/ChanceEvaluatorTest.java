@@ -140,7 +140,7 @@ public class ChanceEvaluatorTest {
         Prob killed = killed();
         LootModel.Leaf removed = leaf(killed, 3, 1);
         LootModel.Leaf stone = leaf(Prob.ALWAYS, 3, 1);
-        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, removed, stone, (m, o) -> null);
+        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, killed, removed, stone, (m, o) -> null);
         LootModel.Leaf apple = leaf(Prob.ALWAYS, 1, 1);
         Results results = evaluate(pool(Prob.ALWAYS, modified, apple));
 
@@ -255,7 +255,7 @@ public class ChanceEvaluatorTest {
         LootModel.Leaf sibling = leaf(killed, 1, 1);
         LootModel.Leaf removed = leaf(explosion, 1, 1);
         LootModel.Leaf unchanged = leaf(Prob.ALWAYS, 1, 1);
-        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, removed, unchanged, (m, o) -> null);
+        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, explosion, removed, unchanged, (m, o) -> null);
         Results results = evaluate(pool(Prob.ALWAYS, sibling, modified));
 
         assertBranches(results.chance(unchanged), List.of(0.0, 0.5, 0.0), 1);
@@ -467,16 +467,67 @@ public class ChanceEvaluatorTest {
     }
 
     @Test
-    public void modifiedLeafInRolledPool() {
-        LootModel.Leaf effect = leaf(Prob.constant(0.5), 1, 1);
+    public void modifierEventIsDrawnOncePerLoot() {
+        Prob event = Prob.constant(0.5);
+        LootModel.Leaf effect = leaf(event, 1, 1);
         LootModel.Leaf original = leaf(Prob.ALWAYS, 1, 1);
-        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, effect, original, (m, o) -> null);
+        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, event, effect, original, (m, o) -> null);
         LootModel.Leaf stone = leaf(Prob.ALWAYS, 1, 1);
         Chances chances = ChanceEvaluator.evaluate(table(rolled(LootCount.of(NumberExpr.constant(2)), modified, stone)));
 
-        assertConstant(0.4375, chances.chance(effect).chance());
-        assertConstant(0.4375, chances.chance(original).chance());
+        assertConstant(0.375, chances.chance(effect).chance());
+        assertConstant(0.25, chances.chance(effect).perRoll());
+        assertConstant(0.375, chances.chance(original).chance());
+        assertConstant(0.25, chances.chance(original).perRoll());
         assertConstant(0.75, chances.chance(stone).chance());
+    }
+
+    @Test
+    public void replacementConditionIsDrawnPerStack() {
+        Prob event = Prob.constant(0.5);
+        LootModel.Leaf effect = leaf(Prob.and(List.of(event, Prob.constant(0.5))), 1, 1);
+        LootModel.Leaf original = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, event, effect, original, (m, o) -> null);
+        Chances chances = ChanceEvaluator.evaluate(table(rolled(LootCount.of(NumberExpr.constant(2)), modified)));
+
+        assertConstant(0.375, chances.chance(effect).chance());
+        assertConstant(0.875, chances.chance(original).chance());
+    }
+
+    @Test
+    public void unknownChanceMakesItsAlternativeUnknown() {
+        Prob unknown = Prob.chance(NumberExpr.opaque("test:score"));
+        Prob event = Prob.constant(0.5);
+
+        for (int rolls = 1; rolls <= 2; rolls++) {
+            LootModel.Leaf first = leaf(unknown, 1, 1);
+            LootModel.Leaf second = leaf(Prob.ALWAYS, 1, 1);
+            LootModel.Composite alternatives = new LootModel.Composite(LootModel.Mode.FIRST, Prob.ALWAYS, List.of(first, second), (c) -> null);
+            LootModel.Leaf effect = leaf(Prob.and(List.of(event, unknown)), 1, 1);
+            LootModel.Leaf original = leaf(Prob.ALWAYS, 1, 1);
+            LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, event, effect, original, (m, o) -> null);
+            LootCount count = LootCount.of(NumberExpr.constant(rolls));
+            Chances chances = ChanceEvaluator.evaluate(table(rolled(count, alternatives), rolled(count, modified)));
+
+            for (LootModel.Leaf leaf : List.of(first, second, effect, original)) {
+                assertInstanceOf(NumberExpr.Opaque.class, chances.chance(leaf).chance().value());
+            }
+        }
+    }
+
+    @Test
+    public void modifierEventsOfOneItemAreDrawnSeparately() {
+        Prob event = Prob.constant(0.5);
+        LootModel.Leaf first = leaf(event, 1, 1);
+        LootModel.Leaf second = leaf(event, 1, 1);
+        LootModel.Leaf original = leaf(Prob.ALWAYS, 1, 1);
+        LootModel.Modified inner = new LootModel.Modified(Prob.ALWAYS, event, second, original, (m, o) -> null);
+        LootModel.Modified outer = new LootModel.Modified(Prob.ALWAYS, event, first, inner, (m, o) -> null);
+        Chances chances = ChanceEvaluator.evaluate(table(rolled(LootCount.of(NumberExpr.constant(3)), outer)));
+
+        assertConstant(0.5, chances.chance(first).chance());
+        assertConstant(0.25, chances.chance(second).chance());
+        assertConstant(0.25, chances.chance(original).chance());
     }
 
     @Test

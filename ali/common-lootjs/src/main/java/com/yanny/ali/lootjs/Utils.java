@@ -405,7 +405,7 @@ public class Utils {
         } else if (model instanceof LootModel.SubTable subTable) {
             return new LootModel.SubTable(Prob.ALWAYS, subTable.weight(), subTable.table(), subTable.id(), subTable.factory());
         } else if (model instanceof LootModel.Modified modified) {
-            return new LootModel.Modified(Prob.ALWAYS, modified.effect(), modified.original(), modified.factory());
+            return new LootModel.Modified(Prob.ALWAYS, modified.event(), modified.effect(), modified.original(), modified.factory());
         }
 
         return model;

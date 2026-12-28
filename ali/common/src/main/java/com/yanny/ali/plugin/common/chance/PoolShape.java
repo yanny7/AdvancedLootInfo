@@ -86,6 +86,10 @@ final class PoolShape {
         } else {
             List<LootModel> children = ModelAnalysis.children(entry);
 
+            if (entry instanceof LootModel.Modified modified) {
+                parts.add(modified.event());
+            }
+
             parts.add(ModelAnalysis.mode(entry));
             parts.add(children.size());
             children.forEach(this::addEntry);

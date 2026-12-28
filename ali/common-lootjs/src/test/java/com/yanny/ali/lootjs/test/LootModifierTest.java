@@ -254,6 +254,13 @@ public class LootModifierTest {
     }
 
     @Test
+    public void testReplaceActionLimitsPreservedCountToStackOfReplacement() {
+        Modification.Replace replace = (Modification.Replace) modifications(replaceLootAction(itemEntry(Items.ENDER_PEARL), true)).get(0);
+
+        Assertions.assertEquals("16", slot((ItemStackNode) replace.factory().create(itemNode(40), CERTAIN)));
+    }
+
+    @Test
     public void testReplaceActionWithConditionsSplitsChance() {
         LootTableNode node = apply(diamondTable(), modifications(
                 wrap(LootItemRandomChanceCondition.randomChance(0.25F).build()),

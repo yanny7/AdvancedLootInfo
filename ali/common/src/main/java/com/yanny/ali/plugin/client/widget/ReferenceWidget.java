@@ -7,7 +7,6 @@ import com.yanny.aci.tooltip.TooltipLine;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IWidgetUtils;
 import com.yanny.ali.api.ListNode;
-import com.yanny.ali.plugin.common.nodes.ReferenceNode;
 import net.minecraft.client.gui.GuiGraphics;
 import org.jetbrains.annotations.NotNull;
 
@@ -19,7 +18,9 @@ public class ReferenceWidget implements IWidget {
 
     public ReferenceWidget(IWidgetUtils utils, IDataNode entry, RelativeRect rect, int maxWidth) {
         if (entry instanceof ListNode listNode && !listNode.nodes().isEmpty()) {
-            widget = new LootTableWidget(utils, ((ReferenceNode) entry).nodes().get(0), rect, maxWidth, entry);
+            IDataNode table = listNode.nodes().get(0);
+
+            widget = new LootTableWidget(utils, table instanceof ListNode ? table : entry, rect, maxWidth, entry);
         } else {
             widget = new MissingWidget(rect);
         }

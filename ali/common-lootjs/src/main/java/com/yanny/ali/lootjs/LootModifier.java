@@ -94,13 +94,20 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 LootEntry entry = lootAction.getLootEntry();
                 Either<ItemStack, TagKey<? extends ItemLike>> replacement = Utils.getEntryItem(entry);
                 List<LootItemFunction> entryFunctions = Utils.resolveEntryFunctions(functions, entry);
-                NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, replacement, node.getCount(), entryFunctions).value() : null;
+                NumberExpr preservedCount = null;
+
+                if (lootAction.getPreserveCount()) {
+                    NumberExpr count = replacement != null ? NodeUtils.stackLimit(node.getCount(), NodeUtils.getCountLimit(replacement)) : node.getCount();
+
+                    preservedCount = getCount(utils, replacement, count, entryFunctions).value();
+                }
+
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
                 return Utils.getEntry(utils, entry, new LootChance(chance.chance(), chance.perRoll(), null, null), functions, allConditions, preservedCount);
             };
 
-            modifications.add(new Modification.Replace(Prob.and(List.of(event, Utils.getEntryProbability(utils, lootAction.getLootEntry()))), lootAction.getPredicate(), factory));
+            modifications.add(new Modification.Replace(event, Utils.getEntryProbability(utils, lootAction.getLootEntry()), lootAction.getPredicate(), factory));
         } else if (action instanceof ModifyLootAction modifyLootAction) {
             MixinModifyLootAction lootAction = (MixinModifyLootAction) modifyLootAction;
             Modification.Factory factory = (c, chance) -> {

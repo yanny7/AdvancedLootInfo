@@ -293,13 +293,34 @@ public sealed interface NumberExpr {
     default Set<Var> vars() {
         Set<Var> vars = new LinkedHashSet<>();
 
-        transform((e) -> {
-            if (e instanceof Var v) {
-                vars.add(v);
-            }
-            return e;
-        });
+        collectVars(vars);
         return vars;
+    }
+
+    private void collectVars(Set<Var> vars) {
+        if (this instanceof Var v) {
+            vars.add(v);
+        } else if (this instanceof Range r) {
+            if (r.min != null) {
+                r.min.collectVars(vars);
+            }
+            if (r.max != null) {
+                r.max.collectVars(vars);
+            }
+        } else if (this instanceof Lookup l) {
+            l.index.collectVars(vars);
+            l.values.forEach((v) -> v.collectVars(vars));
+            if (l.fallback != null) {
+                l.fallback.collectVars(vars);
+            }
+        } else if (this instanceof Fn f) {
+            f.args.forEach((a) -> a.collectVars(vars));
+        } else if (this instanceof Cond c) {
+            c.branches.forEach((b) -> b.value.collectVars(vars));
+            c.otherwise.collectVars(vars);
+        } else if (this instanceof Weighted w) {
+            w.entries.forEach((e) -> e.value.collectVars(vars));
+        }
     }
 
     @NotNull

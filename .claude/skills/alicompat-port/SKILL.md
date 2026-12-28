@@ -119,7 +119,7 @@ for a list, such as the golden files, split it by whether the conflict has our v
 
 ```bash
 git diff --name-only --diff-filter=U -- '*/golden/*' | sort > "$S/conflicts.txt"
-git ls-files -u -- '*/golden/*' | awk -F'\t' '{split($1, a, " "); if (a[3] == 2) print $2}' | sort > "$S/ours.txt"
+git ls-files -u -- '*/golden/*' | sed -n 's/^[0-9]* [0-9a-f]* 2\t//p' | sort > "$S/ours.txt"
 comm -23 "$S/conflicts.txt" "$S/ours.txt" > "$S/deleted.txt"
 xargs -r -a "$S/ours.txt" git checkout --ours -- && xargs -r -a "$S/ours.txt" git add --
 xargs -r -a "$S/deleted.txt" git rm -q --

@@ -98,7 +98,8 @@ import static org.mockito.Mockito.mock;
         ChanceModelTest.class,
         ChanceEvaluatorTest.class,
         ModificationTest.class,
-        CurrentBlockTest.class
+        CurrentBlockTest.class,
+        ScanCacheTest.class
 })
 public class TooltipTestSuite {
     public static IServerUtils UTILS;
