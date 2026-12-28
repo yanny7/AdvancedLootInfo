@@ -73,7 +73,7 @@ final class NumericRun {
         double perStack = probability(modified.effect().guard()) / event;
         double result = 0;
 
-        if (target == modified.effect() || perStack < 1) {
+        if (target == modified.effect() || perStack < 1 || Double.isNaN(perStack)) {
             drawn.put(modified.effect(), perStack);
             result += event * once(target, modifications, index + 1, drawn, factor, high);
         }
@@ -297,7 +297,7 @@ final class NumericRun {
         double guard = guard(entry);
         Map<State, Double> result = new HashMap<>();
 
-        if (guard < 1) {
+        if (guard < 1 || Double.isNaN(guard)) {
             result.put(new State(false, false, 0), 1 - guard);
         }
 

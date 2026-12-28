@@ -26,6 +26,7 @@
 - Faster loot scan with many similar loot tables
 - Faster loot scan with loot tables shared by many others
 - Fixed drop chances of loot that a random global loot modifier or LootJS script changes in tables with several rolls
+- Fixed loot that drops only when an unknown chance fails showing 0%
 - Fixed LootJS replaced loot showing more items than fit in a stack of the replacement
 - Fixed missing and recursive loot table references showing as an empty group
 - Fixed advanced tooltips of unsupported loot and trades not showing the class

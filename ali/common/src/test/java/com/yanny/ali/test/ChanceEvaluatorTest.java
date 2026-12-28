@@ -495,6 +495,27 @@ public class ChanceEvaluatorTest {
     }
 
     @Test
+    public void unknownChanceMakesItsAlternativeUnknown() {
+        Prob unknown = Prob.chance(NumberExpr.opaque("test:score"));
+        Prob event = Prob.constant(0.5);
+
+        for (int rolls = 1; rolls <= 2; rolls++) {
+            LootModel.Leaf first = leaf(unknown, 1, 1);
+            LootModel.Leaf second = leaf(Prob.ALWAYS, 1, 1);
+            LootModel.Composite alternatives = new LootModel.Composite(LootModel.Mode.FIRST, Prob.ALWAYS, List.of(first, second), (c) -> null);
+            LootModel.Leaf effect = leaf(Prob.and(List.of(event, unknown)), 1, 1);
+            LootModel.Leaf original = leaf(Prob.ALWAYS, 1, 1);
+            LootModel.Modified modified = new LootModel.Modified(Prob.ALWAYS, event, effect, original, (m, o) -> null);
+            LootCount count = LootCount.of(NumberExpr.constant(rolls));
+            Chances chances = ChanceEvaluator.evaluate(table(rolled(count, alternatives), rolled(count, modified)));
+
+            for (LootModel.Leaf leaf : List.of(first, second, effect, original)) {
+                assertInstanceOf(NumberExpr.Opaque.class, chances.chance(leaf).chance().value());
+            }
+        }
+    }
+
+    @Test
     public void modifierEventsOfOneItemAreDrawnSeparately() {
         Prob event = Prob.constant(0.5);
         LootModel.Leaf first = leaf(event, 1, 1);
