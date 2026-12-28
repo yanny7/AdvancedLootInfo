@@ -10,7 +10,7 @@ ali:loot_table
         |   -> 14.94%
         |     -> Loot Table Id:
         |       -> aether:chests/dungeon/gold/gold_dungeon_reward
-        |   -> otherwise 11.35%
+        |   -> otherwise 11.2%
         | Chance per roll:
         |   -> 7.87%
         |     -> Loot Table Id:
@@ -23,7 +23,7 @@ ali:loot_table
         |       -> aether:chests/dungeon/gold/gold_dungeon_reward
         |   -> otherwise 0.12
       ali:item aether:chainmail_gloves x1 {Damage:0}
-        | Chance: 3.89%
+        | Chance: 3.73%
         | Chance per roll: 1.97%
         | Count: 1
         | ----- Predicates -----

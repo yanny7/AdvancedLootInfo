@@ -10,7 +10,7 @@ ali:loot_table
         |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 19.87%
+        |   -> otherwise 19.23%
         | Count: 1 (3-8x)
         | Average:
         |   -> 0.29
@@ -18,7 +18,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.22
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 7.07%
+        | Chance: 6.41%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -31,7 +31,7 @@ ali:loot_table
         |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 19.87%
+        |   -> otherwise 19.23%
         | Count: 1 (3-8x)
         | Average:
         |   -> 0.29
@@ -39,7 +39,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.22
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 7.07%
+        | Chance: 6.41%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -52,7 +52,7 @@ ali:loot_table
         |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 19.87%
+        |   -> otherwise 19.23%
         | Count: 1 (3-8x)
         | Average:
         |   -> 0.29
@@ -60,7 +60,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.22
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 7.07%
+        | Chance: 6.41%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
@@ -73,7 +73,7 @@ ali:loot_table
         |   -> 25.64%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 19.87%
+        |   -> otherwise 19.23%
         | Count: 1 (3-8x)
         | Average:
         |   -> 0.29
@@ -81,7 +81,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.22
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 7.07%
+        | Chance: 6.41%
         | Count: 1
         | ----- Predicates -----
         | Inverted:

@@ -10,7 +10,7 @@ ali:loot_table
         |   -> 23.24%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 17.95%
+        |   -> otherwise 17.43%
         | Chance per roll:
         |   -> 3.49%
         |     -> Loot Table Id:
@@ -27,7 +27,7 @@ ali:loot_table
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 6.35%
+        | Chance: 5.81%
         | Chance per roll: 0.87%
         | Count: 1
         | ----- Predicates -----

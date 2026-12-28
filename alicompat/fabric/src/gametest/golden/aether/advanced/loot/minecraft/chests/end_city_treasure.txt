@@ -10,7 +10,7 @@ ali:loot_table
         |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 10.11%
+        |   -> otherwise 9.96%
         | Chance per roll:
         |   -> 3.53%
         |     -> Loot Table Id:
@@ -27,7 +27,7 @@ ali:loot_table
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3.48%
+        | Chance: 3.32%
         | Chance per roll: 0.88%
         | Count: 1
         | ----- Predicates -----
@@ -47,7 +47,7 @@ ali:loot_table
         |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 10.11%
+        |   -> otherwise 9.96%
         | Chance per roll:
         |   -> 3.53%
         |     -> Loot Table Id:
@@ -64,7 +64,7 @@ ali:loot_table
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3.48%
+        | Chance: 3.32%
         | Chance per roll: 0.88%
         | Count: 1
         | ----- Predicates -----
@@ -84,7 +84,7 @@ ali:loot_table
         |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 10.11%
+        |   -> otherwise 9.96%
         | Chance per roll:
         |   -> 3.53%
         |     -> Loot Table Id:
@@ -101,7 +101,7 @@ ali:loot_table
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3.48%
+        | Chance: 3.32%
         | Chance per roll: 0.88%
         | Count: 1
         | ----- Predicates -----
@@ -121,7 +121,7 @@ ali:loot_table
         |   -> 13.28%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 10.11%
+        |   -> otherwise 9.96%
         | Chance per roll:
         |   -> 3.53%
         |     -> Loot Table Id:
@@ -138,7 +138,7 @@ ali:loot_table
         |   -> Levels: 20 to 39
         |   -> Treasure: True
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 3.48%
+        | Chance: 3.32%
         | Chance per roll: 0.88%
         | Count: 1
         | ----- Predicates -----

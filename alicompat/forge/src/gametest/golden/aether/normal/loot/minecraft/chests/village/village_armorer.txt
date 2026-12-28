@@ -10,7 +10,7 @@ ali:loot_table
         |   -> 31.81%
         |     -> Loot Table Id:
         |       -> aether:chests/ruined_portal
-        |   -> otherwise 24.85%
+        |   -> otherwise 23.86%
         | Count: 1 (1-5x)
         | Average:
         |   -> 0.38
@@ -18,7 +18,7 @@ ali:loot_table
         |       -> aether:chests/ruined_portal
         |   -> otherwise 0.28
       ali:item aether:iron_gloves x1 {Damage:0}
-        | Chance: 8.99%
+        | Chance: 7.95%
         | Count: 1
         | ----- Predicates -----
         | Inverted:
