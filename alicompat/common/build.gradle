@@ -33,7 +33,3 @@ dependencies {
     testImplementation project(path: ":aci:common", configuration: "testArtifacts")
     testImplementation project(path: ":ali:common", configuration: "testArtifacts")
 }
-
-test {
-    useJUnitPlatform()
-}

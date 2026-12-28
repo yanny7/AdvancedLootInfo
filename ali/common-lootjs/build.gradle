@@ -39,7 +39,3 @@ configurations {
     testCompileClasspath.extendsFrom compileClasspath
     testRuntimeClasspath.extendsFrom compileClasspath
 }
-
-test {
-    useJUnitPlatform()
-}
