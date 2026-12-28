@@ -44,9 +44,3 @@ sourceSets {
         }
     }
 }
-
-test {
-    useJUnitPlatform {
-        includeEngines 'junit-platform-suite'
-    }
-}

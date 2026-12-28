@@ -22,6 +22,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.util.Util;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
@@ -44,6 +45,7 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 import java.util.*;
 import java.util.function.Function;
+import java.util.stream.Stream;
 
 public class TooltipUtils {
     public static final Identifier LUCK = Utils.modLoc("luck");
@@ -51,6 +53,11 @@ public class TooltipUtils {
     public static final Identifier ENVIRONMENT_ATTRIBUTE = Utils.modLoc("environment_attribute");
     public static final Identifier ENCHANTMENT_LEVEL = Utils.modLoc("enchantment_level");
     public static final Identifier MAX_STACK = Utils.modLoc("max_stack");
+    private static final Map<EnchantedItem, List<Holder<Enchantment>>> COMPATIBLE_ENCHANTMENTS = new HashMap<>();
+
+    public static void clearCaches() {
+        COMPATIBLE_ENCHANTMENTS.clear();
+    }
 
     public static ItemStack getItemStack(IServerUtils utils, ItemStack itemStack, List<LootItemFunction> functions) {
         for (LootItemFunction function : functions) {
@@ -279,11 +286,7 @@ public class TooltipUtils {
         if (function.predicates.isEmpty()) {
             boolean isBook = itemStack.is(Items.BOOK);
             boolean compatible = !isBook && function.onlyCompatible;
-            ItemStack finalItemStack = itemStack;
-            List<Holder<Enchantment>> candidates = function.options.map(HolderSet::stream)
-                    .orElseGet(() -> utils.lookupProvider().lookupOrThrow(Registries.ENCHANTMENT).listElements().map(Function.identity()))
-                    .filter((ref) -> !compatible || ref.value().canEnchant(finalItemStack))
-                    .toList();
+            List<Holder<Enchantment>> candidates = compatible ? getCompatibleEnchantments(utils, function, itemStack) : getEnchantments(utils, function).toList();
 
             if (!candidates.isEmpty()) {
                 Holder<Enchantment> first = candidates.getFirst();
@@ -593,6 +596,18 @@ public class TooltipUtils {
         return TooltipBuilder.number(rolls.value(), rolls.conditions()).key(Lang.Description.ROLLS);
     }
 
+    @NotNull
+    private static Stream<Holder<Enchantment>> getEnchantments(IServerUtils utils, EnchantRandomlyFunction function) {
+        return function.options.map(HolderSet::stream)
+                .orElseGet(() -> utils.lookupProvider().lookupOrThrow(Registries.ENCHANTMENT).listElements().map(Function.identity()));
+    }
+
+    @NotNull
+    private static List<Holder<Enchantment>> getCompatibleEnchantments(IServerUtils utils, EnchantRandomlyFunction function, ItemStack itemStack) {
+        return COMPATIBLE_ENCHANTMENTS.computeIfAbsent(new EnchantedItem(itemStack.getItem(), function.options),
+                (k) -> getEnchantments(utils, function).filter((ref) -> ref.value().canEnchant(itemStack)).toList());
+    }
+
     private static TooltipBuilder getElementTooltip(IServerUtils utils, JsonElement element) {
         if (element.isJsonObject()) {
             return TooltipBuilder.array((b) -> element.getAsJsonObject().asMap().forEach((key, e) -> b.add(getElementTooltip(utils, e).rawKey(key))));
@@ -641,5 +656,8 @@ public class TooltipUtils {
         }
 
         return itemAttributeModifiers;
+    }
+
+    private record EnchantedItem(Item item, Optional<HolderSet<Enchantment>> options) {
     }
 }

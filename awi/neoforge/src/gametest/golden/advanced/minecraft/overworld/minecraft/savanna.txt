@@ -123,7 +123,7 @@ awi:biome minecraft:savanna
       |             -> Tag: minecraft:lava_pool_stone_cannot_replace
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 0
@@ -175,7 +175,7 @@ awi:biome minecraft:savanna
       |             -> Tag: minecraft:lava_pool_stone_cannot_replace
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 200
+      |     -> Chance: 1 in 200
       |   -> Heightmap Placement:
       |     -> Heightmap: Highest Block, Plants Included
       awi:block minecraft:stone
@@ -253,7 +253,7 @@ awi:biome minecraft:savanna
       |     -> Invalid Blocks Threshold: 1
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 24
+      |     -> Chance: 1 in 24
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 6
@@ -365,7 +365,7 @@ awi:biome minecraft:savanna
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -408,7 +408,7 @@ awi:biome minecraft:savanna
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -451,7 +451,7 @@ awi:biome minecraft:savanna
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -862,7 +862,7 @@ awi:biome minecraft:savanna
       |             -> Tag: minecraft:deepslate_ore_replaceables
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Trapezoid:
       |       -> Min: Above Bottom: -80
@@ -1212,7 +1212,7 @@ awi:biome minecraft:savanna
       |           -> Properties: half: lower
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 5
+      |     -> Chance: 1 in 5
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
@@ -1417,7 +1417,7 @@ awi:biome minecraft:savanna
       |               -> Value: Block: Dandelion
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 16
+      |     -> Chance: 1 in 16
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
@@ -1478,7 +1478,7 @@ awi:biome minecraft:savanna
       |         -> State: Block: Brown Mushroom
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 256
+      |     -> Chance: 1 in 256
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
@@ -1508,7 +1508,7 @@ awi:biome minecraft:savanna
       |         -> State: Block: Red Mushroom
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 512
+      |     -> Chance: 1 in 512
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
@@ -1538,7 +1538,7 @@ awi:biome minecraft:savanna
       |         -> State: Block: Pumpkin
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 300
+      |     -> Chance: 1 in 300
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
@@ -1582,7 +1582,7 @@ awi:biome minecraft:savanna
       |     -> Prioritize Tip: False
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
