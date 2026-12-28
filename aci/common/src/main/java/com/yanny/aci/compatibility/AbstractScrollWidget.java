@@ -79,6 +79,8 @@ public abstract class AbstractScrollWidget {
 
             if (Screen.hasShiftDown() && horizontalScrollbar) {
                 scrollOffsetX = applyScroll(scrollOffsetX, getHiddenAmountX(), scrollDeltaY);
+            } else if (getHiddenAmountY() == 0) {
+                return false;
             } else {
                 scrollOffsetY = applyScroll(scrollOffsetY, getHiddenAmountY(), scrollDeltaY);
             }

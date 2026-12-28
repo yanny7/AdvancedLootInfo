@@ -114,6 +114,32 @@ public class NumberExprTest {
     }
 
     @Test
+    public void testUniformWithMinimumAboveMaximum() {
+        assertEquals(constant(5), uniformInt(5, 3));
+        assertEquals(constant(5), uniformFloat(5, 3));
+    }
+
+    @Test
+    public void testUniformDrawsEqualRandomEndsSeparately() {
+        NumberExpr end = uniformInt(0, 1);
+        NumberExpr level = uniformInt(LOOTING, LOOTING);
+
+        assertEquals(0.625, mean(uniformInt(end, end)), 1e-9);
+        assertEquals(0.625, mean(fn(UNIFORM_FLOAT, end, end)), 1e-9);
+        assertEquals(NumberInterval.closed(0, 1), uniformInt(end, end).bounds());
+        assertEquals(constant(2), bindLevels(level, 2));
+    }
+
+    @Test
+    public void testUniformBoundsWithRandomMinimum() {
+        assertEquals(NumberInterval.closed(1, 5), uniformInt(uniformInt(1, 5), constant(3)).bounds());
+        assertEquals(NumberInterval.closed(1, 9), uniformInt(uniformInt(1, 5), constant(9)).bounds());
+        assertEquals(NumberInterval.closed(1, 5), fn(UNIFORM_FLOAT, uniformInt(1, 5), constant(3)).bounds());
+        assertEquals(new NumberInterval(1, 9, true, false), fn(UNIFORM_FLOAT, uniformInt(1, 5), constant(9)).bounds());
+        assertEquals(new NumberInterval(1, 5, true, false), fn(UNIFORM_FLOAT, uniformFloat(1, 5), constant(5)).bounds());
+    }
+
+    @Test
     public void testLooting() {
         NumberExpr count = add(uniformInt(0, 2), fn(ROUND, mul(LOOTING, uniformFloat(0, 1))));
 

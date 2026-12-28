@@ -106,6 +106,7 @@
   "ali.enum.rarity.rare": "Rare",
   "ali.enum.rarity.uncommon": "Uncommon",
   "ali.error.detail_not_available": "Detail Not Available",
+  "ali.error.missing_reference": "Missing Reference:",
   "ali.error.modified_item": "Modified dynamically!",
   "ali.error.recursive_reference": "Recursive Reference:",
   "ali.number.var.enchantment_level": "LVL",

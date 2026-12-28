@@ -103,5 +103,6 @@ ali:loot_table
     ali:reference
       | Selects all entries
       | Chance: 50%
-      ali:missing
-        | Loot Table: irons_spellbooks:chests/citadel/citadel_tomes
+      ali:missing_reference
+        | Missing Reference:
+        |   -> Loot Table: irons_spellbooks:chests/citadel/citadel_tomes

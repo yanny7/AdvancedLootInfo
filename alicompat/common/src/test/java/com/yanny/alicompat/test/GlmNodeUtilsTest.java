@@ -77,7 +77,7 @@ public class GlmNodeUtilsTest {
         LootTableNode node = build(table(Items.STONE), GlmNodeUtils.addTable(UTILS, List.of(), ResourceLocation.fromNamespaceAndPath("alicompat_test", "missing")));
         ReferenceNode reference = assertInstanceOf(ReferenceNode.class, node.nodes().get(1));
 
-        assertInstanceOf(MissingNode.class, reference.nodes().getFirst());
+        assertInstanceOf(MissingReferenceNode.class, reference.nodes().getFirst());
     }
 
     @Test
