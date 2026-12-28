@@ -145,7 +145,7 @@ public class LootJsUtilsTest {
     }
 
     private static boolean matches(LootType type, String path) {
-        return Utils.typePredicate(type).test(ResourceLocation.withDefaultNamespace(path));
+        return Utils.typePredicate(UTILS, type).test(ResourceLocation.withDefaultNamespace(path));
     }
 
     private static String slot(IItemNode node) {

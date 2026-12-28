@@ -27,6 +27,7 @@
 - Fixed loot that drops only when an unknown chance fails showing 0%
 - Fixed missing and recursive loot table references showing as an empty group
 - Fixed advanced tooltips of unsupported loot and trades not showing the class
+- Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
 
 ## [3.0.0]
 

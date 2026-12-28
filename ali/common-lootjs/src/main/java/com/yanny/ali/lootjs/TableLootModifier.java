@@ -22,7 +22,7 @@ public class TableLootModifier extends AbstractLootModifier<ResourceLocation> {
             if (filter instanceof LootTableFilter.ByIdFilter(IdFilter idFilter)) {
                 predicates.add(idFilter);
             } else if (filter instanceof LootTableFilter.ByLootType(LootType type)) {
-                predicates.add(Utils.typePredicate(type));
+                predicates.add(Utils.typePredicate(utils, type));
             }
         }
     }
@@ -31,7 +31,7 @@ public class TableLootModifier extends AbstractLootModifier<ResourceLocation> {
         super(utils, modifier);
 
         for (LootType type : typeFiltered.types()) {
-            predicates.add(Utils.typePredicate(type));
+            predicates.add(Utils.typePredicate(utils, type));
         }
     }
 

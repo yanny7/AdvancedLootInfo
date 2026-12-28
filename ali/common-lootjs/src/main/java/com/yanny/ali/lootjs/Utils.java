@@ -24,11 +24,13 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.entries.LootPoolSingletonContainer;
 import net.minecraft.world.level.storage.loot.entries.TagEntry;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -68,20 +70,15 @@ public class Utils {
     }
 
     @NotNull
-    public static Predicate<ResourceLocation> typePredicate(LootType type) {
-        return switch (type) {
-            case UNKNOWN, VAULT, ADVANCEMENT_REWARD, ADVANCEMENT_ENTITY, ADVANCEMENT_LOCATION,
-                 COMMAND, SELECTOR -> (r) -> false;
-            case BLOCK, BLOCK_USE -> (r) -> r.getPath().startsWith("blocks/");
-            case CHEST -> (r) -> r.getPath().startsWith("chests/");
-            case FISHING -> (r) -> r.getPath().startsWith("gameplay/fishing");
-            case ENTITY -> (r) -> r.getPath().startsWith("entities/");
-            case EQUIPMENT -> (r) -> r.getPath().startsWith("equipment/");
-            case ARCHAEOLOGY -> (r) -> r.getPath().startsWith("archaeology/");
-            case GIFT -> (r) -> r.getPath().endsWith("_gift");
-            case PIGLIN_BARTER -> (r) -> r.getPath().endsWith("_bartering");
-            case SHEARING -> (r) -> r.getPath().startsWith("shearing/");
-            case GENERIC -> (r) -> true;
+    public static Predicate<ResourceLocation> typePredicate(IServerUtils utils, LootType type) {
+        return (location) -> {
+            LootTable table = utils.getLootTable(Either.left(location));
+
+            if (table == null || table.getParamSet() == LootContextParamSets.ALL_PARAMS) {
+                return matchesPath(type, location.getPath());
+            }
+
+            return type == LootType.getLootType(table.getParamSet());
         };
     }
 
@@ -165,5 +162,22 @@ public class Utils {
     @NotNull
     private static IDataNode getEmptyNode(IServerUtils utils, LootChance chance, List<LootItemFunction> functions, List<LootItemCondition> conditions) {
         return new EmptyNode(NodeUtils.toFloat(chance.chance().value()), TooltipUtils.getEmptyTooltip(utils, LootPoolSingletonContainer.DEFAULT_QUALITY, chance, functions, conditions).build());
+    }
+
+    private static boolean matchesPath(LootType type, String path) {
+        return switch (type) {
+            case UNKNOWN, VAULT, ADVANCEMENT_REWARD, ADVANCEMENT_ENTITY, ADVANCEMENT_LOCATION,
+                 COMMAND, SELECTOR -> false;
+            case BLOCK, BLOCK_USE -> path.startsWith("blocks/");
+            case CHEST -> path.startsWith("chests/");
+            case FISHING -> path.startsWith("gameplay/fishing");
+            case ENTITY -> path.startsWith("entities/");
+            case EQUIPMENT -> path.startsWith("equipment/");
+            case ARCHAEOLOGY -> path.startsWith("archaeology/");
+            case GIFT -> path.endsWith("_gift");
+            case PIGLIN_BARTER -> path.endsWith("_bartering");
+            case SHEARING -> path.startsWith("shearing/");
+            case GENERIC -> true;
+        };
     }
 }
