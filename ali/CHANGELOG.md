@@ -28,6 +28,7 @@
 - Fixed drop chances of loot that a random global loot modifier or LootJS script changes in tables with several rolls
 - Fixed LootJS replaced loot showing more items than fit in a stack of the replacement
 - Fixed missing and recursive loot table references showing as an empty group
+- Fixed advanced tooltips of unsupported loot and trades not showing the class
 
 ## [3.0.0]
 
