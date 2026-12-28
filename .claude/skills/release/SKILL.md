@@ -15,12 +15,14 @@ Numbering a release on `master` also checks that its `minecraft_version` is offe
 
 `scripts/upload.py` pushes built jars to Modrinth and CurseForge; it reads mod metadata from `gradle.properties`. Treat running it as a release action, not something to invoke incidentally. ACI is published as its own project and must go out **before** ALI/AWI, which declare it as a required dependency. ALICompat is not published from this branch, so `upload.py` and its generated run configurations cover ACI, ALI and AWI only.
 
-Files are uploaded as beta. `scripts/promote.py` switches the already published beta files of a mod version to release on both sites once the version has been out for at least 3 days without a serious bug — a major rework for at least one weekend. One run covers the files of every Minecraft version and all four mods, ACI first, with versions taken from `gradle.properties` unless `--version` names one for a single mod. It lists the files and changes nothing until `yes` is typed; like `upload.py`, it is a release action. It reads the same environment variables as `upload.py`:
+Files are uploaded as beta. `scripts/promote.py` switches the already published beta files of a mod version to release on both sites once the version has been out for at least 3 days without a serious bug — a major rework for at least one weekend. One run covers the files of every Minecraft version and all four mods, ACI first, with versions taken from `gradle.properties` unless `--version` names one for a single mod. Once a `## []` section is open, the property names the unreleased version, so run the script once per mod, ACI first, with `--version` set to the topmost `## [X.Y.Z]` of that mod's `CHANGELOG.md`. It lists the files and changes nothing until `yes` is typed; like `upload.py`, it is a release action. It reads the same environment variables as `upload.py`:
 ```
 python3 scripts/promote.py --dry-run
 python3 scripts/promote.py --mod-id aci --target curseforge --minecraft-version 26.4
 python3 scripts/promote.py --mod-id ali --version 3.0.0
 ```
+
+The CurseForge API keeps reporting promoted files as beta for at least several minutes, not all of them switching at once, and a rerun in that time sends the same files again. Check the result on the CurseForge website or wait for the API before running the script again.
 
 ## Deprecations queued for removal
 
