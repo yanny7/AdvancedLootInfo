@@ -94,6 +94,7 @@ subprojects {
 
                 "minecraft_version"            : minecraft_version,
                 "minecraft_version_range"      : minecraft_version_range,
+                "minecraft_version_range_fabric": minecraft_version_range_fabric,
 
                 "forge_version"                : forge_version,
                 "forge_loader_version_range"   : forge_loader_version_range,

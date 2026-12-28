@@ -25,7 +25,7 @@
     "depends": {
         "fabricloader": "*",
         "fabric-api": "*",
-        "minecraft": "${minecraft_version}",
+        "minecraft": "${minecraft_version_range_fabric}",
         "java": ">=17",
         "aci": "${aci_version_range_fabric}",
         "ali": "${alicompat_ali_version_range_fabric}"

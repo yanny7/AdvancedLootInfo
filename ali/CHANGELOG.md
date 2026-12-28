@@ -20,6 +20,7 @@
 - Block state conditions on a block's own loot table no longer repeat the block
 - Added a plugin API call telling whether a block owns the loot table being read
 - Fixed entity tag conditions not telling any of, all of and none of apart
+- Added support for Minecraft 26.4.1
 
 ## [3.0.0]
 
