@@ -8,6 +8,7 @@
 - Added `TooltipBuilder.rolls` and `TooltipBuilder.average` to number tooltips
 - Added `NumberOptions.showMostLikely` to hide the most likely value of a number
 - Fixed the range of a uniform number whose minimum is above its maximum
+- Fixed spawn groups of a mob changing places between server starts
 
 ## [1.7.0]
 
