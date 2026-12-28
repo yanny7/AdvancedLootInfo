@@ -18,7 +18,7 @@ awi:biome minecraft:end_highlands
       |     -> Exact: True
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 700
+      |     -> Chance: 1 in 700
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Offset:

@@ -264,7 +264,7 @@ awi:biome minecraft:nether_wastes
       |     -> Schedule Tick: False
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 2
+      |     -> Chance: 1 in 2
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 0
@@ -298,7 +298,7 @@ awi:biome minecraft:nether_wastes
       |     -> Schedule Tick: False
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 2
+      |     -> Chance: 1 in 2
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 0
@@ -527,7 +527,7 @@ awi:biome minecraft:nether_wastes
       |     -> Schedule Tick: False
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 256
+      |     -> Chance: 1 in 256
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:
@@ -559,7 +559,7 @@ awi:biome minecraft:nether_wastes
       |     -> Schedule Tick: False
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 512
+      |     -> Chance: 1 in 512
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:

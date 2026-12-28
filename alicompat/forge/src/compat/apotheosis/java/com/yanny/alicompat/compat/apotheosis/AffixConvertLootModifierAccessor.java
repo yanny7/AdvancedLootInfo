@@ -49,7 +49,7 @@ public class AffixConvertLootModifierAccessor extends BaseAccessor<AffixConvertL
                 (page, c) -> {
                     float chance = ApotheosisUtils.chance(AdventureConfig.AFFIX_CONVERT_LOOT_RULES, page.tableId());
 
-                    return List.of(new Modification.Replace(Prob.and(List.of(NodeUtils.getProbability(utils, c), Prob.constant(chance))),
+                    return List.of(new Modification.Replace(NodeUtils.getProbability(utils, c), Prob.constant(chance),
                             (itemStack) -> !LootCategory.forItem(itemStack).isNone(),
                             (src, itemChance) -> getNode(utils, chance, c, src, itemChance)));
                 }));

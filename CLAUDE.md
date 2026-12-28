@@ -108,8 +108,6 @@ Run all tests (JUnit 5 via `junit-platform-suite`, in `common` modules only — 
 ./gradlew :alicompat:common:test
 ```
 
-`ali:common`, `awi:common` and `alicompat:common` declare `includeEngines 'junit-platform-suite'`, so a `--tests` filter matches only `@Suite` classes there (`--tests "com.yanny.ali.test.TooltipTestSuite"`); a filter naming an individual test class fails with `No tests found for given includes`. `aci:common` uses a plain `useJUnitPlatform()`, so a single class does work there.
-
 AWI's base-layout scan and feature bytecode scan are guarded by golden files instead of unit assertions, with three opt-in switches that all go through the suite (see `awi/CLAUDE.md`'s test-harness section):
 ```
 ./gradlew :awi:common:test --tests "com.yanny.awi.test.TooltipTestSuite" -Dawi.baselayout.regenerate=true
@@ -119,7 +117,7 @@ AWI's base-layout scan and feature bytecode scan are guarded by golden files ins
 
 `aci:common` has its own small suite (`CoreTestSuite`) covering the mod-agnostic machinery — anything shared by both mods is tested there once rather than twice in ALI and AWI. It deliberately needs no Minecraft bootstrap, so it runs in a couple of seconds.
 
-Tests are organized behind JUnit Platform `@Suite`/`@SelectClasses` runners (`TooltipTestSuite` in each mod's `common` test tree) that bootstrap Minecraft's registries/resources (`Bootstrap.bootStrap()`, `SharedConstants.setVersion(...)`) once before delegating to individual `@Test` classes — run the suite class, not only an individual test class, if a test depends on that shared bootstrap state.
+Tests are organized behind JUnit Platform `@Suite`/`@SelectClasses` runners (`TooltipTestSuite` in each mod's `common` test tree) that bootstrap Minecraft's registries/resources (`Bootstrap.bootStrap()`, `SharedConstants.setVersion(...)`) once before delegating to individual `@Test` classes — run the suite class, not only an individual test class, if a test depends on that shared bootstrap state. A plain `test` run goes through the suites only, so a new test class has to be listed in its module's suite; with `--tests` a class of a `common` module can also be run on its own.
 
 An expected multi-line text result — a tooltip passed to `assertTooltip`, or any other list of rendered lines — is written one line per source line, each string on its own line inside `List.of(...)`, so the expectation reads like the tooltip itself.
 

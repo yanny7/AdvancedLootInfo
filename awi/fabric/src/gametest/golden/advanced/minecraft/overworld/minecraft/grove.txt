@@ -116,7 +116,7 @@ awi:biome minecraft:grove
       |             -> Tag: minecraft:lava_pool_stone_cannot_replace
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 0
@@ -167,7 +167,7 @@ awi:biome minecraft:grove
       |             -> Tag: minecraft:lava_pool_stone_cannot_replace
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 200
+      |     -> Chance: 1 in 200
       |   -> Heightmap Placement:
       |     -> Heightmap: Highest Block, Plants Included
       awi:block minecraft:lava
@@ -244,7 +244,7 @@ awi:biome minecraft:grove
       |     -> Invalid Blocks Threshold: 1
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 24
+      |     -> Chance: 1 in 24
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 6
@@ -351,7 +351,7 @@ awi:biome minecraft:grove
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -392,7 +392,7 @@ awi:biome minecraft:grove
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -433,7 +433,7 @@ awi:biome minecraft:grove
       |     -> Discard Chance On Air Exposure: 0.0
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -1190,7 +1190,7 @@ awi:biome minecraft:grove
       |     -> Discard Chance On Air Exposure: 0.7
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Trapezoid:
       |       -> Min: Above Bottom: -80
@@ -1940,7 +1940,7 @@ awi:biome minecraft:grove
       |     -> Schedule Tick: False
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 300
+      |     -> Chance: 1 in 300
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       |   -> Count Placement:

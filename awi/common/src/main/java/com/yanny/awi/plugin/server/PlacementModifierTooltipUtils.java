@@ -97,7 +97,7 @@ public class PlacementModifierTooltipUtils {
 
     @NotNull
     public static TooltipBuilder getRarityFilterTooltip(IServerUtils utils, RarityFilter placement) {
-        return array((b) -> b.add(utils.getValueTooltip(utils, placement.chance).build(Lang.Value.CHANCE)), Lang.PlacementModifier.RARITY_FILTER);
+        return array((b) -> b.add(utils.getValueTooltip(utils, placement.chance).build(Lang.Value.CHANCE_ONE_IN)), Lang.PlacementModifier.RARITY_FILTER);
     }
 
     @NotNull

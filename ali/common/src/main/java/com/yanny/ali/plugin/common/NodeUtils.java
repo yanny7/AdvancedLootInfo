@@ -272,7 +272,7 @@ public class NodeUtils {
         } else if (entry instanceof LootModel.Composite composite) {
             return new LootModel.Composite(composite.mode(), composite.guard(), modifyEntries(utils, composite.children(), modification, target), composite.factory());
         } else if (entry instanceof LootModel.Modified modified) {
-            return new LootModel.Modified(modified.guard(), modified.effect(), modifyEntry(utils, modified.original(), modification, target), modified.factory());
+            return new LootModel.Modified(modified.guard(), modified.event(), modified.effect(), modifyEntry(utils, modified.original(), modification, target), modified.factory());
         }
 
         LootModel.SubTable subTable = (LootModel.SubTable) entry;
@@ -286,13 +286,14 @@ public class NodeUtils {
     @NotNull
     private static LootModel modifyLeaf(IServerUtils utils, LootModel.Leaf leaf, Modification modification) {
         LootModel.Leaf original = new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.count(), leaf.factory());
-        boolean always = modification.event().equals(Prob.ALWAYS);
+        Prob guard = modification instanceof Modification.Replace replace ? Prob.and(List.of(replace.event(), replace.perStack())) : modification.event();
+        boolean always = guard.equals(Prob.ALWAYS);
         LootModel.Leaf effect;
 
         if (modification instanceof Modification.Replace replace) {
             Modification.Factory factory = replace.factory();
 
-            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, null, (chance) -> {
+            effect = new LootModel.Leaf(guard, leaf.weight(), leaf.multiplicity(), null, null, (chance) -> {
                 IDataNode node = leaf.factory().create(chance);
 
                 if (node == null) {
@@ -307,10 +308,10 @@ public class NodeUtils {
                 }
             });
         } else {
-            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, null, (chance) -> null);
+            effect = new LootModel.Leaf(guard, leaf.weight(), leaf.multiplicity(), null, null, (chance) -> null);
         }
 
-        return new LootModel.Modified(leaf.guard(), effect, original, (modified, unchanged) -> {
+        return new LootModel.Modified(leaf.guard(), modification.event(), effect, original, (modified, unchanged) -> {
             if (always || unchanged == null) {
                 return modified;
             } else if (modified == null) {
@@ -372,22 +373,31 @@ public class NodeUtils {
         LootTable lootTable = utils.getReferencedLootTable(Either.left(table));
 
         if (lootTable == null) {
-            return Either.right(new MissingNode(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)));
+            return Either.right(getMissingReferenceNode(utils, table, Lang.Error.MISSING_REFERENCE));
         }
 
         Set<Identifier> expanding = EXPANDING_TABLES.get();
 
         if (!expanding.add(table)) {
-            TooltipNode tooltip = TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)), Lang.Error.RECURSIVE_REFERENCE).build();
-
-            return Either.right(new MissingNode(tooltip));
+            return Either.right(getMissingReferenceNode(utils, table, Lang.Error.RECURSIVE_REFERENCE));
         }
 
+        boolean nested = expanding.size() > 1;
+
         try {
-            return Either.left(getTableModel(utils, lootTable, functions, conditions));
+            if (nested) {
+                return Either.left(getTableModel(utils, lootTable, functions, conditions));
+            }
+
+            return Either.left(ScanCache.subTable(table, functions, conditions, () -> getTableModel(utils, lootTable, functions, conditions)));
         } finally {
             expanding.remove(table);
         }
+    }
+
+    @NotNull
+    private static IDataNode getMissingReferenceNode(IServerUtils utils, Identifier table, Lang.Error reason) {
+        return new MissingReferenceNode(TooltipBuilder.array((b) -> b.add(utils.getValueTooltip(utils, table).build(Lang.Value.LOOT_TABLE)), reason).build());
     }
 
     public static float toFloat(NumberExpr chance) {
@@ -474,6 +484,10 @@ public class NodeUtils {
 
     @Nullable
     public static NumberInterval getCountLimit(Either<ItemStack, TagKey<? extends ItemLike>> item) {
+        if (item.left().isPresent()) {
+            return getCountLimit(item.left().get());
+        }
+
         int maxStackSize = resolveItems(item).stream().mapToInt(ItemStack::getMaxStackSize).max().orElse(0);
 
         return maxStackSize > 0 ? NumberInterval.closed(0, maxStackSize) : null;
