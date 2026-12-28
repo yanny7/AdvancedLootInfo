@@ -27,6 +27,6 @@ ali:loot_table
                 ali:reference
                   | Selects all entries
                   | Chance: 25%
-                  ali:missing
+                  ali:missing_reference
                     | Recursive Reference:
                     |   -> Loot Table: ali_gametest:references/cycle_a

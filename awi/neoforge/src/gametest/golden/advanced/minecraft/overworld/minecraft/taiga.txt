@@ -107,7 +107,7 @@ awi:biome minecraft:taiga
       |         -> State: Block: Stone
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 0
@@ -147,7 +147,7 @@ awi:biome minecraft:taiga
       |         -> State: Block: Stone
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 200
+      |     -> Chance: 1 in 200
       |   -> Heightmap Placement:
       |     -> Heightmap: Highest Block, Plants Included
       awi:block minecraft:stone
@@ -223,7 +223,7 @@ awi:biome minecraft:taiga
       |     -> Invalid Blocks Threshold: 1
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 24
+      |     -> Chance: 1 in 24
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 6
@@ -335,7 +335,7 @@ awi:biome minecraft:taiga
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -378,7 +378,7 @@ awi:biome minecraft:taiga
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -421,7 +421,7 @@ awi:biome minecraft:taiga
       |           -> Tag: minecraft:base_stone_overworld
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Absolute Y: 64
@@ -832,7 +832,7 @@ awi:biome minecraft:taiga
       |             -> Tag: minecraft:deepslate_ore_replaceables
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 9
+      |     -> Chance: 1 in 9
       |   -> Height Range Placement:
       |     -> Trapezoid:
       |       -> Min: Above Bottom: -80
@@ -1193,7 +1193,7 @@ awi:biome minecraft:taiga
       |             -> Block: Air
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 5
+      |     -> Chance: 1 in 5
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:large_fern
@@ -1381,7 +1381,7 @@ awi:biome minecraft:taiga
       |             -> Block: Air
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 32
+      |     -> Chance: 1 in 32
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:poppy
@@ -1444,7 +1444,7 @@ awi:biome minecraft:taiga
       |             -> Block: Air
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 4
+      |     -> Chance: 1 in 4
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:brown_mushroom
@@ -1472,7 +1472,7 @@ awi:biome minecraft:taiga
       |             -> Block: Air
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 256
+      |     -> Chance: 1 in 256
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:red_mushroom
@@ -1505,7 +1505,7 @@ awi:biome minecraft:taiga
       |                 -> Offset: [0,-1,0]
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 300
+      |     -> Chance: 1 in 300
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:pumpkin
@@ -1570,7 +1570,7 @@ awi:biome minecraft:taiga
       |                     -> Offset: [0,-1,-1]
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 6
+      |     -> Chance: 1 in 6
       |   -> Heightmap Placement:
       |     -> Heightmap: Ground or Water Surface
       awi:block minecraft:sugar_cane
@@ -1663,7 +1663,7 @@ awi:biome minecraft:taiga
       |                 -> Offset: [0,-1,0]
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 32
+      |     -> Chance: 1 in 32
       |   -> Heightmap Placement:
       |     -> Heightmap: Highest Block, Plants Included
       awi:block minecraft:sweet_berry_bush

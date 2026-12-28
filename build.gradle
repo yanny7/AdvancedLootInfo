@@ -10,6 +10,7 @@ architectury {
 
 def platforms = enabled_platforms.split(",")
 def viewers = ["emi", "jei", "rei"]
+def selectsTests = gradle.startParameter.taskRequests.any { it.args.any { arg -> arg.startsWith("--tests") } }
 
 // Architectury Loom 1.13.466+ remaps a Forge jar statically if any mixin config lacks a refmap, breaking EMI's targets
 def patchEmiForgeMixinConfig = { Project project ->
@@ -60,6 +61,14 @@ subprojects {
         minecraft "com.mojang:minecraft:${minecraft_version}"
         mappings loom.officialMojangMappings()
         annotationProcessor project(":processor")
+    }
+
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform {
+            if (!selectsTests) {
+                includeEngines "junit-platform-suite"
+            }
+        }
     }
 
     ext {

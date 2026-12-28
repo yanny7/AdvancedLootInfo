@@ -23,7 +23,11 @@ public sealed interface Modification permits Modification.Add, Modification.Remo
 
     record Remove(Prob event, Predicate<ItemStack> target) implements Modification {}
 
-    record Replace(Prob event, Predicate<ItemStack> target, Factory factory) implements Modification {}
+    record Replace(Prob event, Prob perStack, Predicate<ItemStack> target, Factory factory) implements Modification {
+        public Replace(Prob event, Predicate<ItemStack> target, Factory factory) {
+            this(event, Prob.ALWAYS, target, factory);
+        }
+    }
 
     interface Factory {
         @Nullable

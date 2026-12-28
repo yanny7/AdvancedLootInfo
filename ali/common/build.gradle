@@ -49,7 +49,3 @@ sourceSets {
         }
     }
 }
-
-test {
-    useJUnitPlatform()
-}

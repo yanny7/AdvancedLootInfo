@@ -20,22 +20,45 @@ public final class ChanceEvaluator {
     private static final double TOLERANCE = 1e-9;
     private static final int MAX_COMBINED_ATOMS = 4;
     private static final String UNKNOWN = Utils.modLoc("unknown_chance").toString();
+    private static final Map<PoolShape.Key, List<LootChance>> KNOWN_CHANCES = new HashMap<>();
 
     private final ModelAnalysis analysis;
     private final Map<Key, NumericRun> evaluated = new HashMap<>();
+    private final Map<LootModel.Pool, Map<NumericRun.ShareKey, Map<LootModel.Candidate, Double>>> shareCache = new IdentityHashMap<>();
     private final Map<FormulaKey, NumberExpr> formulas = new HashMap<>();
+    private final Map<Measure, List<NumberExpr.Var>> measured = new EnumMap<>(Measure.class);
 
-    private ChanceEvaluator(LootModel.Table table) {
-        analysis = new ModelAnalysis(table);
+    private ChanceEvaluator(LootModel.Pool pool, List<TooltipNode> atoms, List<NumberExpr.Var> variables) {
+        analysis = new ModelAnalysis(pool, atoms, variables);
+    }
+
+    public static void clearCaches() {
+        KNOWN_CHANCES.clear();
     }
 
     @NotNull
     public static Chances evaluate(LootModel.Table table) {
-        ChanceEvaluator evaluator = new ChanceEvaluator(table);
+        List<PoolShape> shapes = table.pools().stream().map(PoolShape::new).toList();
+        Set<TooltipNode> atoms = new LinkedHashSet<>();
+        Set<NumberExpr.Var> variables = new LinkedHashSet<>();
         Map<LootModel.Candidate, LootChance> chances = new IdentityHashMap<>();
 
-        for (LootModel.Candidate target : evaluator.analysis.targets()) {
-            chances.put(target, evaluator.chance(target));
+        for (PoolShape shape : shapes) {
+            atoms.addAll(shape.atoms());
+            shape.chanceVariables().stream().filter(ModelAnalysis::isStepped).forEach(variables::add);
+        }
+
+        for (PoolShape shape : shapes) {
+            List<LootModel.Candidate> candidates = shape.candidates();
+            List<LootChance> known = KNOWN_CHANCES.computeIfAbsent(shape.key(atoms, variables), (k) -> {
+                ChanceEvaluator evaluator = new ChanceEvaluator(shape.pool(), k.atoms(), k.variables());
+
+                return candidates.stream().map(evaluator::chance).toList();
+            });
+
+            for (int i = 0; i < known.size(); i++) {
+                chances.put(candidates.get(i), known.get(i));
+            }
         }
 
         return new Chances(chances);
@@ -44,6 +67,7 @@ public final class ChanceEvaluator {
     @NotNull
     private LootChance chance(LootModel.Candidate target) {
         formulas.clear();
+        measured.clear();
 
         TargetInfo info = analysis.info(target);
         int multiplicity = target instanceof LootModel.Leaf leaf ? leaf.multiplicity() : 1;
@@ -66,7 +90,7 @@ public final class ChanceEvaluator {
             return null;
         }
 
-        return NumberExpr.mul(info.pools().stream().map((p) -> p.rolls().value()).toArray(NumberExpr[]::new));
+        return NumberExpr.mul(info.pools().stream().map((p) -> p.pool().rolls().value()).toArray(NumberExpr[]::new));
     }
 
     private static boolean repeats(LootCount chance, LootCount count) {
@@ -149,13 +173,24 @@ public final class ChanceEvaluator {
 
     @NotNull
     private List<NumberExpr.Var> variables(LootModel.Candidate target, Measure measure) {
-        List<NumberExpr.Var> variables = new ArrayList<>(analysis.variables());
+        List<NumberExpr.Var> used = analysis.rolledVariables(target);
 
-        if (measure == Measure.AVERAGE && target instanceof LootModel.Leaf leaf && leaf.count() != null) {
-            for (NumberExpr.Var variable : leaf.count().value().vars()) {
-                if (ModelAnalysis.isStepped(variable) && !variables.contains(variable)) {
-                    variables.add(variable);
-                }
+        if (measure != Measure.AVERAGE || !(target instanceof LootModel.Leaf leaf) || leaf.count() == null) {
+            return used;
+        }
+
+        Set<NumberExpr.Var> counted = leaf.count().value().vars();
+        List<NumberExpr.Var> variables = new ArrayList<>();
+
+        for (NumberExpr.Var variable : analysis.variables()) {
+            if (used.contains(variable) || counted.contains(variable)) {
+                variables.add(variable);
+            }
+        }
+
+        for (NumberExpr.Var variable : counted) {
+            if (ModelAnalysis.isStepped(variable) && !variables.contains(variable)) {
+                variables.add(variable);
             }
         }
 
@@ -231,7 +266,7 @@ public final class ChanceEvaluator {
             }
         }
 
-        List<NumberExpr.Var> variables = variables(target, measure);
+        List<NumberExpr.Var> variables = measured.computeIfAbsent(measure, (m) -> variables(target, m));
         NumberExpr table = valueTable(variables, measure != Measure.AVERAGE, (values) -> value(target, scenario, measure, factor, variables, values));
 
         if (measure == Measure.AVERAGE && hasAnyVariable(table)) {
@@ -253,10 +288,10 @@ public final class ChanceEvaluator {
             return null;
         }
 
-        NumericRun run = evaluate(scenario, new double[analysis.variables().size()]);
+        NumericRun run = evaluate(scenario, List.of(), new double[0]);
         NumberExpr count = run.resolve(target.count(), List.of(), new double[0]);
         NumberExpr meanCount = Expectation.mean(count);
-        NumberExpr meanRolls = Expectation.mean(run.resolve(info.pools().get(0).rolls(), List.of(), new double[0]));
+        NumberExpr meanRolls = Expectation.mean(run.resolve(info.pools().get(0).pool().rolls(), List.of(), new double[0]));
 
         if (meanCount == null || meanRolls == null) {
             return null;
@@ -265,8 +300,10 @@ public final class ChanceEvaluator {
         NumberExpr roll = formula(target, scenario, factor);
 
         if (roll == null) {
-            roll = valueTable(analysis.variables(), true, (values) -> {
-                double chance = evaluate(scenario, values).fold(target, factor, false).roll();
+            List<NumberExpr.Var> variables = analysis.chanceVariables(target);
+
+            roll = valueTable(variables, true, (values) -> {
+                double chance = evaluate(scenario, variables, values).fold(target, factor, false).roll();
 
                 return new double[]{chance, chance};
             });
@@ -296,7 +333,7 @@ public final class ChanceEvaluator {
     }
 
     private double[] value(LootModel.Candidate target, Set<Integer> scenario, Measure measure, int factor, List<NumberExpr.Var> variables, double[] values) {
-        NumericRun run = evaluate(scenario, Arrays.copyOf(values, analysis.variables().size()));
+        NumericRun run = evaluate(scenario, variables, values);
         NumericRun.Fold low = run.fold(target, factor, false);
         NumericRun.Fold high = run.fold(target, factor, true);
 
@@ -325,7 +362,9 @@ public final class ChanceEvaluator {
 
     @Nullable
     private NumberExpr derive(LootModel.Candidate target, Set<Integer> scenario, int factor) {
-        if (!analysis.info(target).isInnerSingleRoll()) {
+        List<NumberExpr.Var> variables = analysis.chanceVariables(target);
+
+        if (variables.isEmpty() || !analysis.info(target).isInnerSingleRoll()) {
             return null;
         }
 
@@ -353,7 +392,7 @@ public final class ChanceEvaluator {
         if (picked != null) {
             NumberExpr formula = product(own, factor == 1 ? picked : NumberExpr.mul(NumberExpr.constant(factor), picked));
 
-            if (hasVariables(formula) && matches(target, scenario, factor, formula, new double[analysis.variables().size()], 0)) {
+            if (hasVariables(formula) && matches(target, scenario, factor, formula, variables, new double[variables.size()], 0)) {
                 return formula;
             }
         }
@@ -362,8 +401,8 @@ public final class ChanceEvaluator {
             return null;
         }
 
-        NumberExpr conditional = valueTable(analysis.variables(), true, (values) -> {
-            double chance = factor * new NumericRun(analysis, scenario, values, forced).chain(target);
+        NumberExpr conditional = valueTable(variables, true, (values) -> {
+            double chance = factor * NumericRun.forced(analysis, scenario, allValues(variables, values), forced).conditional(target);
 
             return new double[]{chance, chance};
         });
@@ -374,7 +413,7 @@ public final class ChanceEvaluator {
 
         NumberExpr formula = product(own, conditional);
 
-        return matches(target, scenario, factor, formula, new double[analysis.variables().size()], 0) ? formula : null;
+        return matches(target, scenario, factor, formula, variables, new double[variables.size()], 0) ? formula : null;
     }
 
     @NotNull
@@ -400,20 +439,19 @@ public final class ChanceEvaluator {
         return expr.vars().stream().mapToInt(analysis.variables()::indexOf).filter((i) -> i >= 0).min().orElse(Integer.MAX_VALUE);
     }
 
-    private boolean matches(LootModel.Candidate target, Set<Integer> scenario, int factor, NumberExpr formula, double[] values, int index) {
-        if (index == analysis.variables().size()) {
-            double chance = evaluate(scenario, values).fold(target, factor, false).roll();
-            double value = new NumericRun(analysis, scenario, values, Map.of()).value(formula);
+    private boolean matches(LootModel.Candidate target, Set<Integer> scenario, int factor, NumberExpr formula, List<NumberExpr.Var> variables, double[] values, int index) {
+        if (index == variables.size()) {
+            NumericRun run = evaluate(scenario, variables, values);
 
-            return Math.abs(chance - value) <= TOLERANCE;
+            return Math.abs(run.fold(target, factor, false).roll() - run.value(formula)) <= TOLERANCE;
         }
 
-        NumberExpr.Var variable = analysis.variables().get(index);
+        NumberExpr.Var variable = variables.get(index);
 
         for (int value = (int) variable.min(); value <= variable.max(); value++) {
             values[index] = value;
 
-            if (!matches(target, scenario, factor, formula, values, index + 1)) {
+            if (!matches(target, scenario, factor, formula, variables, values, index + 1)) {
                 return false;
             }
         }
@@ -463,15 +501,25 @@ public final class ChanceEvaluator {
     }
 
     @NotNull
-    private NumericRun evaluate(Set<Integer> scenario, double[] values) {
-        Key key = new Key(scenario, Arrays.stream(values).boxed().toList());
+    private NumericRun evaluate(Set<Integer> scenario, List<NumberExpr.Var> variables, double[] values) {
+        double[] allValues = allValues(variables, values);
+        Key key = new Key(scenario, Arrays.stream(allValues).boxed().toList());
 
-        return evaluated.computeIfAbsent(key, (k) -> {
-            NumericRun run = new NumericRun(analysis, scenario, values.clone(), Map.of());
+        return evaluated.computeIfAbsent(key, (k) -> NumericRun.cached(analysis, scenario, allValues, shareCache));
+    }
 
-            run.table(analysis.table());
-            return run;
-        });
+    private double[] allValues(List<NumberExpr.Var> variables, double[] values) {
+        double[] result = new double[analysis.variables().size()];
+
+        for (int i = 0; i < variables.size(); i++) {
+            int index = analysis.variables().indexOf(variables.get(i));
+
+            if (index >= 0) {
+                result[index] = values[i];
+            }
+        }
+
+        return result;
     }
 
     private record Key(Set<Integer> scenario, List<Double> values) {

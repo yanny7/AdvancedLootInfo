@@ -715,6 +715,7 @@ public final class Lang {
 
     public enum Error implements ITooltipKey {
         DETAIL_NOT_AVAILABLE("detail_not_available", "Detail Not Available"),
+        MISSING_REFERENCE("missing_reference", "Missing Reference:"),
         MODIFIED_ITEM("modified_item", "Modified dynamically!"),
         RECURSIVE_REFERENCE("recursive_reference", "Recursive Reference:"),
         ;

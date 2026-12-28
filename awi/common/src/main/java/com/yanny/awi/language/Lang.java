@@ -135,6 +135,7 @@ public final class Lang {
         CENTER_X("center_x", "Center X: %s"),
         CENTER_Z("center_z", "Center Z: %s"),
         CHANCE("chance", "Chance: %s"),
+        CHANCE_ONE_IN("chance_one_in", "Chance: 1 in %s"),
         CHANCE_OF_DIRECTIONAL_SPREAD("chance_of_directional_spread", "Chance Of Directional Spread: %s"),
         CHANCE_OF_SPREADING("chance_of_spreading", "Chance Of Spreading: %s"),
         CHANCE_OF_SPREAD_RADIUS_2("chance_of_spread_radius_2", "Chance Of Spread Radius 2: %s"),

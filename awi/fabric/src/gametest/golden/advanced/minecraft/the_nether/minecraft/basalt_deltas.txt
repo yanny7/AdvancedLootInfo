@@ -311,7 +311,7 @@ awi:biome minecraft:basalt_deltas
       |             -> Block: Air
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 2
+      |     -> Chance: 1 in 2
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 0
@@ -341,7 +341,7 @@ awi:biome minecraft:basalt_deltas
       |             -> Block: Air
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 2
+      |     -> Chance: 1 in 2
       |   -> Height Range Placement:
       |     -> Uniform:
       |       -> Min: Above Bottom: 0
