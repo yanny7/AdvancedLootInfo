@@ -26,6 +26,7 @@
 - Faster loot scan with many similar loot tables
 - Faster loot scan with loot tables shared by many others
 - Fixed drop chances of loot that a random global loot modifier or LootJS script changes in tables with several rolls
+- Fixed LootJS replaced loot showing more items than fit in a stack of the replacement
 
 ## [3.0.0]
 

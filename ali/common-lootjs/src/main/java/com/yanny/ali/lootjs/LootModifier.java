@@ -95,7 +95,12 @@ public abstract class LootModifier<T> implements ILootModifier<T> {
                 LootEntry entry = lootAction.getLootEntry();
                 Either<ItemStack, TagKey<? extends ItemLike>> replacement = Either.left(((MixinLootEntry) entry).getItemStack());
                 List<LootItemFunction> entryFunctions = Utils.resolveFilteredFunctions(functions, replacement);
-                NumberExpr preservedCount = lootAction.getPreserveCount() ? getCount(utils, replacement, node.getCount(), entryFunctions).value() : null;
+                NumberExpr preservedCount = null;
+
+                if (lootAction.getPreserveCount()) {
+                    preservedCount = getCount(utils, replacement, NodeUtils.stackLimit(node.getCount(), NodeUtils.getCountLimit(replacement)), entryFunctions).value();
+                }
+
                 List<LootItemCondition> allConditions = Stream.concat(conditions.stream(), node.getConditions().stream()).toList();
 
                 return Utils.getEntry(utils, entry, new LootChance(chance.chance(), chance.perRoll(), null, null), functions, allConditions, preservedCount);
