@@ -319,8 +319,10 @@ public class NodeUtils {
             return Either.right(new MissingNode(tooltip));
         }
 
+        boolean nested = expanding.size() > 1;
+
         try {
-            if (expanding.size() > 1) {
+            if (nested) {
                 return Either.left(getTableModel(utils, lootTable, functions, conditions));
             }
 
