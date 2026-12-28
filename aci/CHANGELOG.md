@@ -9,6 +9,7 @@
 - Added `NumberOptions.showMostLikely` to hide the most likely value of a number
 - Fixed the range of a uniform number whose minimum is above its maximum
 - Fixed spawn groups of a mob changing places between server starts
+- Mouse wheel over a recipe that has nothing to scroll turns the page of the recipe viewer
 
 ## [1.7.0]
 
