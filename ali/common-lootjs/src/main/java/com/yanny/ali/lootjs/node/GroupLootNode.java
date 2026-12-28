@@ -4,6 +4,7 @@ import com.almostreliable.lootjs.core.ILootHandler;
 import com.almostreliable.lootjs.loot.action.AddLootAction;
 import com.almostreliable.lootjs.loot.action.GroupedLootAction;
 import com.almostreliable.lootjs.loot.action.WeightedAddLootAction;
+import com.yanny.aci.CommonLogUtils;
 import com.yanny.aci.api.NumberExpr;
 import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IClientUtils;
@@ -24,6 +25,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.storage.loot.functions.LootItemFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import org.jetbrains.annotations.NotNull;
+import org.slf4j.Logger;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -31,6 +33,8 @@ import java.util.stream.Stream;
 
 public class GroupLootNode extends ListNode {
     public static final ResourceLocation ID = new ResourceLocation(LootJsPlugin.ID, "grouped_loot");
+
+    private static final Logger LOGGER = CommonLogUtils.getLogger(com.yanny.ali.Utils.MOD_ID);
 
     private final TooltipNode tooltip;
 
@@ -87,6 +91,8 @@ public class GroupLootNode extends ListNode {
                 content = AddLootNode.getModel(utils, addLootAction, entryFunctions, entryConditions);
             } else if (entry instanceof WeightedAddLootAction weightedAddLootAction) {
                 content = WeightedAddLootNode.getModel(utils, weightedAddLootAction, entryFunctions, entryConditions);
+            } else {
+                LOGGER.warn("Skipping loot action {} inside a LootJS pool, only added loot is shown there", entry.getClass().getCanonicalName());
             }
 
             if (content != null) {

@@ -30,6 +30,7 @@
 - Fixed missing and recursive loot table references showing as an empty group
 - Fixed advanced tooltips of unsupported loot and trades not showing the class
 - Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
+- Loot that a LootJS script changes inside a pool is reported in the log
 
 ## [3.0.0]
 
