@@ -120,6 +120,17 @@ public class NumberExprTest {
     }
 
     @Test
+    public void testUniformDrawsEqualRandomEndsSeparately() {
+        NumberExpr end = uniformInt(0, 1);
+        NumberExpr level = uniformInt(LOOTING, LOOTING);
+
+        assertEquals(0.625, mean(uniformInt(end, end)), 1e-9);
+        assertEquals(0.625, mean(fn(UNIFORM_FLOAT, end, end)), 1e-9);
+        assertEquals(NumberInterval.closed(0, 1), uniformInt(end, end).bounds());
+        assertEquals(constant(2), bindLevels(level, 2));
+    }
+
+    @Test
     public void testUniformBoundsWithRandomMinimum() {
         assertEquals(NumberInterval.closed(1, 5), uniformInt(uniformInt(1, 5), constant(3)).bounds());
         assertEquals(NumberInterval.closed(1, 9), uniformInt(uniformInt(1, 5), constant(9)).bounds());
