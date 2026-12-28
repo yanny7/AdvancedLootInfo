@@ -262,7 +262,7 @@ def resolve(client: CurseForge, maven: Maven, entry: dict, pinned: dict):
     current = pinned.get(entry["key"])
     picked = maven.pick(entry)
 
-    if matches and picked and not newer_than_file(picked["version"], matches[0][2], client.minecraft_version):
+    if matches and picked and not newer_than_file(picked["version"], matches[0][2], client.minecraft_versions):
         picked = None
 
     if not matches and not picked:
@@ -294,9 +294,9 @@ def resolve(client: CurseForge, maven: Maven, entry: dict, pinned: dict):
     return result
 
 
-def newer_than_file(version: str, file: dict, minecraft_version: str):
+def newer_than_file(version: str, file: dict, minecraft_versions: list):
     """Whether a maven version is newer than the version a CurseForge file name carries; an unparsable name keeps the file."""
-    found = [found for found in re.findall(r"\d+(?:\.\d+)+", file["fileName"]) if found != minecraft_version]
+    found = [found for found in re.findall(r"\d+(?:\.\d+)+", file["fileName"]) if found not in minecraft_versions]
     return bool(found) and version_key(version) > version_key(found[-1])
 
 

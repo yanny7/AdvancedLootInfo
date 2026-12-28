@@ -139,6 +139,17 @@ def _version_tokens(text: str):
     return [(0, int(token)) if token.isdigit() else (1, token) for token in re.findall(r"\d+|[A-Za-z]+", text)]
 
 
+def compatible_versions(minecraft_version: str):
+    """This Minecraft version, then the earlier patches of the same drop: 26.4.2 takes files for 26.4.1 and 26.4 too."""
+    match = re.fullmatch(r"([2-9]\d\.\d+)\.(\d+)", minecraft_version)
+
+    if not match:
+        return [minecraft_version]
+
+    drop, patch = match.group(1), int(match.group(2))
+    return [f"{drop}.{number}" for number in range(patch, 0, -1)] + [drop]
+
+
 def maven_file(repo, coordinates: list):
     return {"repo": repo, "coordinates": coordinates, "version": coordinates[0].rsplit(":", 1)[1],
             "displayName": ", ".join(coordinates)}
@@ -147,7 +158,7 @@ def maven_file(repo, coordinates: list):
 class Maven:
     def __init__(self, minecraft_version: str, loader: str):
         self.session = requests.Session()
-        self.minecraft_version = minecraft_version
+        self.minecraft_versions = compatible_versions(minecraft_version)
         self.loader = loader
         self.version_cache = {}
 
@@ -167,17 +178,19 @@ class Maven:
         return [source for source in entry.get("maven", []) if self.loader in source["loaders"]]
 
     def pick(self, entry: dict):
-        """The newest version naming this Minecraft version, or of artifacts named after it, that every artifact of the first such source has."""
-        pattern = re.compile(rf"(?<![\d.]){re.escape(self.minecraft_version)}(?![\d.])")
+        """The newest version naming this Minecraft version, or of artifacts named after it, that every artifact of the first such source has.
+        An earlier patch of the same drop is looked for only when no source has one."""
+        for minecraft_version in self.minecraft_versions:
+            pattern = re.compile(rf"(?<![\d.]){re.escape(minecraft_version)}(?![\d.])")
 
-        for source in self.sources(entry):
-            shared = set.intersection(*(self.versions(source["repo"], artifact) for artifact in source["artifacts"]))
-            named = all(pattern.search(artifact) for artifact in source["artifacts"])
-            matching = [version for version in shared if named or pattern.search(version)]
+            for source in self.sources(entry):
+                shared = set.intersection(*(self.versions(source["repo"], artifact) for artifact in source["artifacts"]))
+                named = all(pattern.search(artifact) for artifact in source["artifacts"])
+                matching = [version for version in shared if named or pattern.search(version)]
 
-            if matching:
-                version = max(matching, key=version_key)
-                return maven_file(source["repo"], [f"{artifact}:{version}" for artifact in source["artifacts"]])
+                if matching:
+                    version = max(matching, key=version_key)
+                    return maven_file(source["repo"], [f"{artifact}:{version}" for artifact in source["artifacts"]])
 
         return None
 
@@ -228,7 +241,7 @@ class CurseForge:
     def __init__(self, api_key: str, minecraft_version: str, loader: str):
         self.session = requests.Session()
         self.session.headers.update({"x-api-key": api_key, "Accept": "application/json"})
-        self.minecraft_version = minecraft_version
+        self.minecraft_versions = compatible_versions(minecraft_version)
         self.loader = loader
         self.file_cache = {}
         self.mod_cache = {}
@@ -266,24 +279,23 @@ class CurseForge:
         return self.pick_tagged_file(project_id) or self.pick_untagged_file(project_id) or self.pick_snapshot_file(project_id)
 
     def pick_snapshot_file(self, project_id: int):
-        params = {
-            "gameVersion": f"{self.minecraft_version}-snapshot",
-            "modLoaderType": MOD_LOADER_TYPE[self.loader],
-            "pageSize": 50,
-        }
-        return self.newest(("snapshot", project_id), f"/mods/{project_id}/files", params)
+        return self.newest_of_drop("snapshot", project_id, {"modLoaderType": MOD_LOADER_TYPE[self.loader]}, suffix="-snapshot")
 
     def pick_tagged_file(self, project_id: int):
-        params = {
-            "gameVersion": self.minecraft_version,
-            "modLoaderType": MOD_LOADER_TYPE[self.loader],
-            "pageSize": 50,
-        }
-        return self.newest(("tagged", project_id), f"/mods/{project_id}/files", params)
+        return self.newest_of_drop("tagged", project_id, {"modLoaderType": MOD_LOADER_TYPE[self.loader]})
 
     def pick_untagged_file(self, project_id: int):
-        params = {"gameVersion": self.minecraft_version, "pageSize": 50}
-        return self.newest(("untagged", project_id), f"/mods/{project_id}/files", params, self.tagged_with_other_loader)
+        return self.newest_of_drop("untagged", project_id, {}, reject=self.tagged_with_other_loader)
+
+    def newest_of_drop(self, kind: str, project_id: int, params: dict, suffix="", reject=None):
+        for minecraft_version in self.minecraft_versions:
+            query = {"gameVersion": f"{minecraft_version}{suffix}", "pageSize": 50, **params}
+            file = self.newest((kind, project_id, minecraft_version), f"/mods/{project_id}/files", query, reject)
+
+            if file:
+                return file
+
+        return None
 
     def newest(self, cache_key, path: str, params: dict, reject=None):
         if cache_key in self.file_cache:
