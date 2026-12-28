@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.Set;
 
 record TargetInfo(Prob path, Set<TooltipNode> owned, Set<TooltipNode> events, Set<TooltipNode> reachable, Set<TooltipNode> siblings, List<Step> steps,
-                  List<PathPool> pools) {
+                  List<PathPool> pools, List<LootModel.Modified> modifications) {
     boolean isSingleRoll() {
         return pools.stream().allMatch(PathPool::isSingleRoll);
     }

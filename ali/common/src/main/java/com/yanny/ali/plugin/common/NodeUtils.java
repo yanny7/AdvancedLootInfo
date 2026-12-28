@@ -209,7 +209,7 @@ public class NodeUtils {
         } else if (entry instanceof LootModel.Composite composite) {
             return new LootModel.Composite(composite.mode(), composite.guard(), modifyEntries(utils, composite.children(), modification, target), composite.factory());
         } else if (entry instanceof LootModel.Modified modified) {
-            return new LootModel.Modified(modified.guard(), modified.effect(), modifyEntry(utils, modified.original(), modification, target), modified.factory());
+            return new LootModel.Modified(modified.guard(), modified.event(), modified.effect(), modifyEntry(utils, modified.original(), modification, target), modified.factory());
         }
 
         LootModel.SubTable subTable = (LootModel.SubTable) entry;
@@ -223,13 +223,14 @@ public class NodeUtils {
     @NotNull
     private static LootModel modifyLeaf(IServerUtils utils, LootModel.Leaf leaf, Modification modification) {
         LootModel.Leaf original = new LootModel.Leaf(Prob.ALWAYS, leaf.weight(), leaf.multiplicity(), leaf.item(), leaf.count(), leaf.factory());
-        boolean always = modification.event().equals(Prob.ALWAYS);
+        Prob guard = modification instanceof Modification.Replace replace ? Prob.and(List.of(replace.event(), replace.perStack())) : modification.event();
+        boolean always = guard.equals(Prob.ALWAYS);
         LootModel.Leaf effect;
 
         if (modification instanceof Modification.Replace replace) {
             Modification.Factory factory = replace.factory();
 
-            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, null, (chance) -> {
+            effect = new LootModel.Leaf(guard, leaf.weight(), leaf.multiplicity(), null, null, (chance) -> {
                 IDataNode node = leaf.factory().create(chance);
 
                 if (node == null) {
@@ -244,10 +245,10 @@ public class NodeUtils {
                 }
             });
         } else {
-            effect = new LootModel.Leaf(modification.event(), leaf.weight(), leaf.multiplicity(), null, null, (chance) -> null);
+            effect = new LootModel.Leaf(guard, leaf.weight(), leaf.multiplicity(), null, null, (chance) -> null);
         }
 
-        return new LootModel.Modified(leaf.guard(), effect, original, (modified, unchanged) -> {
+        return new LootModel.Modified(leaf.guard(), modification.event(), effect, original, (modified, unchanged) -> {
             if (always || unchanged == null) {
                 return modified;
             } else if (modified == null) {

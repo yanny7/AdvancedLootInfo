@@ -47,7 +47,46 @@ final class NumericRun {
 
     @NotNull
     Fold fold(LootModel.Candidate target, int factor, boolean high) {
-        return fold(analysis.info(target).pools(), 0, true, factor, high);
+        TargetInfo info = analysis.info(target);
+        Fold fold = fold(info.pools(), 0, true, factor, high);
+
+        if (info.isSingleRoll()) {
+            return fold;
+        }
+
+        List<LootModel.Modified> drawnOnce = info.modifications().stream().filter((m) -> isRandom(probability(m.event()))).toList();
+
+        if (drawnOnce.isEmpty()) {
+            return fold;
+        }
+
+        return new Fold(fold.roll(), once(target, drawnOnce, 0, new IdentityHashMap<>(forced), factor, high), fold.expected());
+    }
+
+    private double once(LootModel.Candidate target, List<LootModel.Modified> modifications, int index, Map<Guarded, Double> drawn, int factor, boolean high) {
+        if (index == modifications.size()) {
+            return forced(analysis, scenario, values, drawn).fold(analysis.info(target).pools(), 0, true, factor, high).once();
+        }
+
+        LootModel.Modified modified = modifications.get(index);
+        double event = probability(modified.event());
+        double perStack = probability(modified.effect().guard()) / event;
+        double result = 0;
+
+        if (target == modified.effect() || perStack < 1) {
+            drawn.put(modified.effect(), perStack);
+            result += event * once(target, modifications, index + 1, drawn, factor, high);
+        }
+        if (target != modified.effect()) {
+            drawn.put(modified.effect(), 0.0);
+            result += (1 - event) * once(target, modifications, index + 1, drawn, factor, high);
+        }
+
+        return result;
+    }
+
+    private static boolean isRandom(double probability) {
+        return probability > 0 && probability < 1;
     }
 
     @NotNull

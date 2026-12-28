@@ -111,7 +111,8 @@ final class ModelAnalysis {
                     targetReach,
                     poolAtoms,
                     steps(entryChain, preceding),
-                    pathPools(entryChain, candidate)
+                    pathPools(entryChain, candidate),
+                    entryChain.stream().filter(LootModel.Modified.class::isInstance).map(LootModel.Modified.class::cast).toList()
             ));
 
             if (candidate instanceof LootModel.SubTable subTable) {

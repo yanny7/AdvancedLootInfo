@@ -47,11 +47,11 @@ public sealed interface LootModel extends Guarded {
         }
     }
 
-    record Modified(Prob guard, Leaf effect, LootModel original, ModifiedFactory factory) implements LootModel {
+    record Modified(Prob guard, Prob event, Leaf effect, LootModel original, ModifiedFactory factory) implements LootModel {
         @NotNull
         @Override
         public Modified copy() {
-            return new Modified(guard, effect.copy(), original.copy(), factory);
+            return new Modified(guard, event, effect.copy(), original.copy(), factory);
         }
     }
 
