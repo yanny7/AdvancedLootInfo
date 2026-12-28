@@ -198,7 +198,7 @@ It runs **on the server thread**, once at server start (see the root `CLAUDE.md`
 
 ## Test harness
 
-`awi/common`'s test task declares `includeEngines 'junit-platform-suite'`, so **`TooltipTestSuite` is the only runnable entry point** — a `--tests` filter naming an individual class fails with `No tests found`, and a class missing from its `@SelectClasses` cannot be run at all. Every opt-in switch below therefore goes through the suite (see the repo-root `CLAUDE.md` for the exact commands). The three switches are forwarded to the test JVM from `awi/common/build.gradle`.
+A plain `test` run of `awi/common` goes through `TooltipTestSuite` only, so a class missing from its `@SelectClasses` runs only when `--tests` names it. Every opt-in switch below goes through the suite (see the repo-root `CLAUDE.md` for the exact commands). The three switches are forwarded to the test JVM from `awi/common/build.gradle`.
 
 The base-layout scan is empirical, so it is guarded by a golden file rather than by unit assertions. Both base-layout tests build the world from vanilla data without a server: `VanillaRegistries.createWorldLookup()` (`RegistryAccess.BUILTIN` on `1.19.2`) supplies the worldgen registries (including `MATERIAL_RULE`/`MATERIAL_CONDITION`, which the specializer's codec round trip resolves references against), the vanilla `WorldPreset` supplies real `LevelStem`s, and `RegistryAccess.ImmutableRegistryAccess` wraps a copy of NOISE alone — the only registry the scan itself asks for, now that the material-rule context needs no chunk. Shared setup lives in `test/utils/BaseLayoutTestUtils`.
 

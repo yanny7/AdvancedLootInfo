@@ -19,6 +19,15 @@
 - Numbers no longer show their most likely value
 - Block state conditions on a block's own loot table no longer repeat the block
 - Added a plugin API call telling whether a block owns the loot table being read
+- Faster loot scan with many randomly enchanted items
+- Faster loot scan with large and nested loot tables
+- Faster loot scan with many similar loot tables
+- Faster loot scan with loot tables shared by many others
+- Fixed drop chances of loot that a random global loot modifier or LootJS script changes in tables with several rolls
+- Fixed loot that drops only when an unknown chance fails showing 0%
+- Fixed missing and recursive loot table references showing as an empty group
+- Fixed advanced tooltips of unsupported loot and trades not showing the class
+- Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
 - Fixed entity tag conditions not telling any of, all of and none of apart
 - Added support for Minecraft 26.4.1
 

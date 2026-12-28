@@ -21,7 +21,7 @@ awi:biome minecraft:small_end_islands
       |   -> None Feature:
       | Placement:
       |   -> Rarity Filter:
-      |     -> Chance: 14
+      |     -> Chance: 1 in 14
       |   -> Count Placement:
       |     -> Count:
       |       -> 1 to 2  ~1 (75%)

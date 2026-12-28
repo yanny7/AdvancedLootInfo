@@ -362,6 +362,7 @@
   "awi.property.value.chance_of_spread_radius_3": "Chance Of Spread Radius 3: %s",
   "awi.property.value.chance_of_spreading": "Chance Of Spreading: %s",
   "awi.property.value.chance_of_taller_generation": "Chance Of Taller Generation: %s",
+  "awi.property.value.chance_one_in": "Chance: 1 in %s",
   "awi.property.value.chance_to_continue": "Chance To Continue: %s",
   "awi.property.value.charge_count": "Charge Count: %s",
   "awi.property.value.column_surface_search_range": "Column Surface Search Range: %s",

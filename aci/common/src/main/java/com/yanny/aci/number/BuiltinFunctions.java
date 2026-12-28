@@ -93,14 +93,14 @@ public final class BuiltinFunctions {
                     return total != null ? total.affine(1.0 / a.size(), 0) : null;
                 }));
         register(NumberFunction.builder(UNIFORM_INT).arity(2)
-                .simplify((a) -> a.getFirst().equals(a.get(1)) ? a.getFirst() : null)
+                .simplify((a) -> isConstantNotAbove(a.get(1), a.getFirst()) ? a.getFirst() : null)
                 .simple((a) -> a.stream().allMatch(NumberExpr.Const.class::isInstance))
-                .bounds((a) -> NumberInterval.closed(a.getFirst().lo(), a.get(1).hi()))
+                .bounds((a) -> NumberInterval.closed(a.getFirst().lo(), Math.max(a.getFirst().hi(), a.get(1).hi())))
                 .distributionOfParameters((p) -> NumberDistribution.uniformInt((long) p[0], (long) p[1]))
                 .format((a, f) -> interval(UNIFORM_INT, f, true)));
         register(NumberFunction.builder(UNIFORM_FLOAT).arity(2)
-                .simplify((a) -> a.getFirst().equals(a.get(1)) ? a.getFirst() : null)
-                .bounds((a) -> new NumberInterval(a.getFirst().lo(), a.get(1).hi(), a.getFirst().loClosed(), false))
+                .simplify((a) -> isConstantNotAbove(a.get(1), a.getFirst()) ? a.getFirst() : null)
+                .bounds((a) -> uniformFloatBounds(a.getFirst(), a.get(1)))
                 .distributionOfParameters((p) -> NumberDistribution.uniformFloat(p[0], p[1]))
                 .format((a, f) -> interval(UNIFORM_FLOAT, f, false)));
         register(NumberFunction.builder(BINOMIAL).arity(2).units(PLAIN, PERCENT)
@@ -160,6 +160,17 @@ public final class BuiltinFunctions {
 
     private static void register(NumberFunction.Builder builder) {
         NumberFunctions.register(builder.build());
+    }
+
+    private static boolean isConstantNotAbove(NumberExpr value, NumberExpr limit) {
+        return value instanceof NumberExpr.Const v && limit instanceof NumberExpr.Const l && v.value() <= l.value();
+    }
+
+    @NotNull
+    private static NumberInterval uniformFloatBounds(NumberInterval min, NumberInterval max) {
+        boolean minReachesTop = min.hi() >= max.hi();
+
+        return new NumberInterval(min.lo(), Math.max(min.hi(), max.hi()), min.loClosed(), minReachesTop && min.hiClosed());
     }
 
     @NotNull

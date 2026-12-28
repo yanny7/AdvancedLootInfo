@@ -5,11 +5,14 @@ import com.yanny.aci.api.RelativeRect;
 import com.yanny.aci.api.WidgetDirection;
 import com.yanny.aci.tooltip.CoreTooltipUtils;
 import com.yanny.aci.tooltip.TooltipLine;
+import com.yanny.aci.tooltip.TooltipNode;
 import com.yanny.ali.api.IDataNode;
 import com.yanny.ali.api.IWidgetUtils;
 import com.yanny.ali.language.Lang;
 import com.yanny.ali.plugin.client.TooltipUtils;
 import com.yanny.ali.plugin.client.WidgetUtils;
+import com.yanny.ali.plugin.common.nodes.MissingReferenceNode;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import org.jetbrains.annotations.NotNull;
@@ -18,24 +21,24 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class MissingWidget implements IWidget {
-    private final List<TooltipLine> components;
+    private final List<TooltipNode> tooltips;
+    private final boolean isUnsupported;
     private final RelativeRect bounds;
     private final IWidget widget;
 
     public MissingWidget(IWidgetUtils ignoredUtils, IDataNode entry, RelativeRect rect, int ignoredMaxWidth) {
         bounds = rect;
         bounds.setDimensions(18, 18);
-        components = new ArrayList<>();
+        tooltips = List.of(entry.getTooltip());
+        isUnsupported = !(entry instanceof MissingReferenceNode);
         widget = WidgetUtils.getMissingWidget(rect);
-
-        components.add(TooltipLine.text(Component.translatable(Lang.Group.MISSING.singular())));
-        components.addAll(CoreTooltipUtils.toLines(entry.getTooltip(), 0, false, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions()));
     }
 
     public MissingWidget(RelativeRect rect) {
         bounds = rect;
         bounds.setDimensions(18, 18);
-        components = List.of(TooltipLine.text(Component.translatable(Lang.Group.MISSING.singular())));
+        tooltips = List.of();
+        isUnsupported = true;
         widget = WidgetUtils.getMissingWidget(rect);
     }
 
@@ -54,7 +57,14 @@ public class MissingWidget implements IWidget {
     @NotNull
     @Override
     public List<TooltipLine> getTooltipLines(int mouseX, int mouseY) {
-        return components;
+        List<TooltipLine> lines = new ArrayList<>();
+
+        if (isUnsupported) {
+            lines.add(TooltipLine.text(Component.translatable(Lang.Group.MISSING.singular())));
+        }
+
+        lines.addAll(CoreTooltipUtils.toLines(tooltips, 0, Minecraft.getInstance().options.advancedItemTooltips, TooltipUtils.getStyle(), TooltipUtils.getNumberOptions()));
+        return lines;
     }
 
     @Override

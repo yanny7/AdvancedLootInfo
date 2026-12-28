@@ -7,16 +7,20 @@ import com.almostreliable.lootjs.core.filters.LootTableFilter;
 import com.almostreliable.lootjs.loot.modifier.LootAction;
 import com.almostreliable.lootjs.loot.modifier.LootModifier;
 import com.yanny.ali.api.ILootModifier;
+import com.yanny.ali.api.IServerUtils;
 import com.yanny.ali.lootjs.BlockLootModifier;
 import com.yanny.ali.lootjs.EntityLootModifier;
 import com.yanny.ali.lootjs.TableLootModifier;
 import dev.latvian.mods.kubejs.block.state.BlockStatePredicate;
 import net.minecraft.core.HolderSet;
 import net.minecraft.resources.Identifier;
+import net.minecraft.util.context.ContextKeySet;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
@@ -105,6 +109,37 @@ public class LootModifierScopeTest {
         Assertions.assertFalse(typeModifier().predicate(table("blocks/stone")));
     }
 
+    @Test
+    public void testTypeModifierMatchesDeclaredTypeOutsideVanillaFolders() {
+        IServerUtils utils = utilsWithTable(LootContextParamSets.CHEST);
+
+        Assertions.assertTrue(typeModifier(utils, LootType.CHEST).predicate(table("altar_reward")));
+        Assertions.assertFalse(typeModifier(utils, LootType.ENTITY).predicate(table("altar_reward")));
+    }
+
+    @Test
+    public void testTypeModifierPrefersDeclaredTypeOverPath() {
+        IServerUtils utils = utilsWithTable(LootContextParamSets.GIFT);
+
+        Assertions.assertTrue(typeModifier(utils, LootType.GIFT).predicate(table("chests/present")));
+        Assertions.assertFalse(typeModifier(utils, LootType.CHEST).predicate(table("chests/present")));
+    }
+
+    @Test
+    public void testTypeModifierGuessesTypeOfUntypedTableFromPath() {
+        IServerUtils utils = utilsWithTable(LootContextParamSets.ALL_PARAMS);
+
+        Assertions.assertTrue(typeModifier(utils, LootType.CHEST).predicate(table("chests/untyped")));
+        Assertions.assertFalse(typeModifier(utils, LootType.CHEST).predicate(table("untyped")));
+    }
+
+    private static IServerUtils utilsWithTable(ContextKeySet type) {
+        IServerUtils utils = Mockito.mock(IServerUtils.class);
+
+        Mockito.when(utils.getLootTable(Mockito.any())).thenReturn(LootTable.lootTable().setParamSet(type).build());
+        return utils;
+    }
+
     private static Predicate<BlockState> capturing(BlockStatePredicate predicate) {
         return predicate::test;
     }
@@ -140,6 +175,10 @@ public class LootModifierScopeTest {
     }
 
     private static TableLootModifier typeModifier(LootType... types) {
-        return new TableLootModifier(UTILS, modifier(), new LootModifier.TypeFiltered(types));
+        return typeModifier(UTILS, types);
+    }
+
+    private static TableLootModifier typeModifier(IServerUtils utils, LootType... types) {
+        return new TableLootModifier(utils, modifier(), new LootModifier.TypeFiltered(types));
     }
 }

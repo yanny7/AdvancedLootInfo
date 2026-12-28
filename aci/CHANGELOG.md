@@ -7,6 +7,10 @@
 - The formula of a number that depends on one enchantment shows its level instead of a separate row
 - Added `TooltipBuilder.rolls` and `TooltipBuilder.average` to number tooltips
 - Added `NumberOptions.showMostLikely` to hide the most likely value of a number
+- Fixed the range of a uniform number whose minimum is above its maximum
+- Fixed the average of a uniform number whose minimum and maximum are the same random number
+- Fixed spawn groups of a mob changing places between server starts
+- Mouse wheel over a recipe that has nothing to scroll turns the page of the recipe viewer
 - Added support for Minecraft 26.4.1
 
 ## [1.7.0]

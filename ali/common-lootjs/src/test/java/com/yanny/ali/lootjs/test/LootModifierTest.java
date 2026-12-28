@@ -145,8 +145,7 @@ public class LootModifierTest {
 
         assertTooltip(node(modifications, 0).getTooltip(), List.of(
                 "Chance: 25%",
-                "Count: 3",
-                "Average: 0.75",
+                "Count: 3 ~0.75",
                 "----- Predicates -----",
                 "Random Chance:",
                 "  -> Chance: 0.25",
