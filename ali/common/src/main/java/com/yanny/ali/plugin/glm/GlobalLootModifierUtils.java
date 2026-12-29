@@ -69,6 +69,7 @@ public class GlobalLootModifierUtils {
                 int explainedCount = 0;
                 Match result = Match.UNKNOWN;
                 boolean weak = true;
+                boolean constant = true;
 
                 for (int i = 0; i < order.length; i++) {
                     int index = order[i];
@@ -81,6 +82,7 @@ public class GlobalLootModifierUtils {
                     } else if (verdict.match() == Match.YES) {
                         result = Match.YES;
                         weak &= verdict.weak();
+                        constant &= verdict.constant();
                     }
 
                     if (index >= conditionOffset && verdict.explained()) {
@@ -89,7 +91,9 @@ public class GlobalLootModifierUtils {
                     }
                 }
 
-                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount), result == Match.YES && weak);
+                boolean bound = result == Match.YES;
+
+                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount), bound && weak, bound && constant);
             }
 
             @NotNull
@@ -220,7 +224,9 @@ public class GlobalLootModifierUtils {
         }
 
         if (predicate.subPredicate != EntitySubPredicate.ANY) {
-            parts.add(Objects.requireNonNullElse(utils.testEntitySubPredicate(utils, predicate.subPredicate, page), Verdict.UNKNOWN));
+            Verdict verdict = page.entityTypes().contains(EntityType.PLAYER) ? null : utils.testEntitySubPredicate(utils, predicate.subPredicate, page);
+
+            parts.add(Objects.requireNonNullElse(verdict, Verdict.UNKNOWN));
         }
 
         if (hasUntestableParts(predicate)) {
@@ -284,6 +290,7 @@ public class GlobalLootModifierUtils {
         boolean anyNo = false;
         boolean explained = true;
         boolean weak = true;
+        boolean constant = true;
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
@@ -296,13 +303,14 @@ public class GlobalLootModifierUtils {
             anyNo |= verdict.match() == Match.NO;
             explained &= verdict.explained();
             weak &= verdict.weak();
+            constant &= verdict.constant();
         }
 
         if (anyNo) {
             return Verdict.WEAK_NO;
         }
 
-        return allYes ? new Verdict(Match.YES, explained, weak) : Verdict.UNKNOWN;
+        return allYes ? new Verdict(Match.YES, explained, weak, constant) : Verdict.UNKNOWN;
     }
 
     @NotNull
@@ -315,6 +323,10 @@ public class GlobalLootModifierUtils {
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
+
+            if (verdict.constant()) {
+                return verdict;
+            }
 
             anyYes |= verdict.match() == Match.YES;
             anyWeak |= verdict.match() == Match.YES && verdict.weak();
