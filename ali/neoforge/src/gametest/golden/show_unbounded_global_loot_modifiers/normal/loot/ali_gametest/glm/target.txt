@@ -7,9 +7,6 @@ ali:loot_table
       | Count: 1
   ali:glm
     | Auto-detected: ali:gametest_unadapted
-    |   -> condition:
-    |     -> loot_table_id: ali_gametest:glm/target
-    |     -> type: neoforge:loot_table_id
     |   -> item: minecraft:stick
   ali:item minecraft:emerald x2
     | Count: 2

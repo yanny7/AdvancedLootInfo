@@ -25,6 +25,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.util.context.ContextKey;
 import net.minecraft.util.context.ContextKeySet;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
@@ -48,7 +49,7 @@ import java.util.stream.Stream;
 
 public class GlobalLootModifierUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
-    private static final String CONDITIONS_KEY = "conditions";
+    private static final String CONDITION_KEY = "condition";
     private static final Map<IGlobalLootModifierWrapper, Optional<TooltipNode>> SERIALIZED_TOOLTIPS = Collections.synchronizedMap(new IdentityHashMap<>());
 
     @NotNull
@@ -67,6 +68,7 @@ public class GlobalLootModifierUtils {
                 int explainedCount = 0;
                 Match result = Match.UNKNOWN;
                 boolean weak = true;
+                boolean constant = true;
 
                 for (int i = 0; i < order.length; i++) {
                     int index = order[i];
@@ -79,6 +81,7 @@ public class GlobalLootModifierUtils {
                     } else if (verdict.match() == Match.YES) {
                         result = Match.YES;
                         weak &= verdict.weak();
+                        constant &= verdict.constant();
                     }
 
                     if (index >= conditionOffset && verdict.explained()) {
@@ -87,7 +90,9 @@ public class GlobalLootModifierUtils {
                     }
                 }
 
-                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount), result == Match.YES && weak);
+                boolean bound = result == Match.YES;
+
+                return new PageMatch(result, getUnexplained(conditions, explained, explainedCount), bound && weak, bound && constant);
             }
 
             @NotNull
@@ -217,7 +222,9 @@ public class GlobalLootModifierUtils {
             if (part instanceof EntityTypePredicate type) {
                 parts.add(testEntityTypes(page, (e) -> type.matches(e.builtInRegistryHolder()), true));
             } else {
-                parts.add(Objects.requireNonNullElse(utils.testEntitySubPredicate(utils, part, page), Verdict.UNKNOWN));
+                Verdict verdict = page.entityTypes().contains(EntityTypes.PLAYER) ? null : utils.testEntitySubPredicate(utils, part, page);
+
+                parts.add(Objects.requireNonNullElse(verdict, Verdict.UNKNOWN));
             }
         }
 
@@ -235,10 +242,10 @@ public class GlobalLootModifierUtils {
             TooltipBuilder tooltip = utils.getValueTooltip(utils, modifier.getName()).add(CoreTooltipUtils.getClassTooltip(modifier.getLootModifier().getClass()));
             JsonElement json = modifier.serialize();
 
-            if (json instanceof JsonObject object && object.has(CONDITIONS_KEY)) {
+            if (json instanceof JsonObject object && object.has(CONDITION_KEY)) {
                 JsonObject copy = object.deepCopy();
 
-                copy.remove(CONDITIONS_KEY);
+                copy.remove(CONDITION_KEY);
                 json = copy;
             }
 
@@ -278,6 +285,7 @@ public class GlobalLootModifierUtils {
         boolean anyNo = false;
         boolean explained = true;
         boolean weak = true;
+        boolean constant = true;
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
@@ -290,13 +298,14 @@ public class GlobalLootModifierUtils {
             anyNo |= verdict.match() == Match.NO;
             explained &= verdict.explained();
             weak &= verdict.weak();
+            constant &= verdict.constant();
         }
 
         if (anyNo) {
             return Verdict.WEAK_NO;
         }
 
-        return allYes ? new Verdict(Match.YES, explained, weak) : Verdict.UNKNOWN;
+        return allYes ? new Verdict(Match.YES, explained, weak, constant) : Verdict.UNKNOWN;
     }
 
     @NotNull
@@ -309,6 +318,10 @@ public class GlobalLootModifierUtils {
 
         for (LootItemCondition term : terms) {
             Verdict verdict = utils.testPage(utils, term, page);
+
+            if (verdict.constant()) {
+                return verdict;
+            }
 
             anyYes |= verdict.match() == Match.YES;
             anyWeak |= verdict.match() == Match.YES && verdict.weak();

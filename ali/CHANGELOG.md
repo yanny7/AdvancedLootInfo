@@ -30,6 +30,7 @@
 - Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
 - Fixed entity tag conditions not telling any of, all of and none of apart
 - Added support for Minecraft 26.4.1
+- Fixed auto-detected global loot modifiers showing their conditions as raw data
 
 ## [3.0.0]
 
