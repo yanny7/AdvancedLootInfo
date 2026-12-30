@@ -302,7 +302,7 @@ public class GlobalLootModifierTest {
 
     @Test
     public void tautologyIsExplainedEverywhere() {
-        assertEquals(Verdict.yes(true), verdict(page(DUNGEON, LootContextParamSets.CHEST), new ModCondition()));
+        assertEquals(Verdict.ALWAYS, verdict(page(DUNGEON, LootContextParamSets.CHEST), new ModCondition()));
         assertEquals(List.of(), retained(page(DUNGEON, LootContextParamSets.CHEST), new ModCondition()));
     }
 
@@ -391,7 +391,7 @@ public class GlobalLootModifierTest {
     public void configValueIsAConstantOnEveryPage() {
         LootPage generic = page(DUNGEON, LootContextParamSets.ALL_PARAMS);
 
-        assertEquals(Verdict.yes(true), verdict(generic, new ConfigValueCondition(true)));
+        assertEquals(Verdict.ALWAYS, verdict(generic, new ConfigValueCondition(true)));
         assertEquals(Verdict.NO, verdict(generic, new ConfigValueCondition(false)));
         assertEquals(Verdict.NO, verdict(entityPage(EntityTypes.ZOMBIE), new ConfigValueCondition(false)));
         assertEquals(List.of("LootItemRandomChanceCondition"), retained(generic, new ConfigValueCondition(true), LootItemRandomChanceCondition.randomChance(0.5F).build()));
@@ -475,9 +475,26 @@ public class GlobalLootModifierTest {
 
         assertEquals(Verdict.UNKNOWN, verdict(block, anyOf(new ConfigChanceCondition(0.5F), new KilledByRealPlayerCondition())));
         assertEquals(Verdict.WEAK_NO, verdict(block, anyOf(new ConfigValueCondition(false), new KilledByRealPlayerCondition())));
-        assertEquals(Verdict.yes(false), verdict(block, anyOf(new ConfigValueCondition(true), new ConfigChanceCondition(0.5F))));
+        assertEquals(Verdict.ALWAYS, verdict(block, anyOf(new ConfigValueCondition(true), new ConfigChanceCondition(0.5F))));
         assertEquals(Verdict.yes(false), verdict(page(DUNGEON, LootContextParamSets.CHEST), anyOf(new ConfigValueCondition(false), new TableIdCondition(DUNGEON))));
         assertEquals(List.of("AnyOfCondition"), retained(page(DUNGEON, LootContextParamSets.CHEST), anyOf(new ConfigValueCondition(false), new TableIdCondition(DUNGEON))));
+    }
+
+    @Test
+    public void constantConditionBindsWeakerThanAnyOther() {
+        LootItemCondition enabled = new ConfigValueCondition(true);
+        LootItemCondition notDungeon = inverted(new TableIdCondition(DUNGEON));
+        LootPage chest = page(FORTRESS, LootContextParamSets.CHEST);
+
+        assertEquals(new PageMatch(Match.YES, List.of(), true, true), pageMatch(chest, enabled));
+        assertEquals(PageMatch.Strength.CONSTANT, pageMatch(chest, enabled, entity(EntityTypes.ZOMBIE)).strength());
+        assertEquals(PageMatch.Strength.CONSTANT, pageMatch(chest, allOf(enabled, enabled)).strength());
+        assertEquals(PageMatch.Strength.CONSTANT, pageMatch(chest, anyOf(enabled, new TableIdCondition(FORTRESS))).strength());
+        assertEquals(PageMatch.Strength.WEAK, pageMatch(chest, enabled, notDungeon).strength());
+        assertEquals(PageMatch.Strength.WEAK, pageMatch(chest, allOf(enabled, notDungeon)).strength());
+        assertEquals(PageMatch.Strength.STRONG, pageMatch(chest, enabled, new TableIdCondition(FORTRESS)).strength());
+        assertEquals(PageMatch.Strength.STRONG, pageMatch(entityPage(EntityTypes.ZOMBIE), enabled, entity(EntityTypes.ZOMBIE)).strength());
+        assertEquals(Match.NO, pageMatch(entityPage(EntityTypes.CREEPER), enabled, entity(EntityTypes.ZOMBIE)).match());
     }
 
     @Test
@@ -497,7 +514,7 @@ public class GlobalLootModifierTest {
         LootPage fortress = page(FORTRESS, LootContextParamSets.CHEST);
 
         assertEquals(new Verdict(Match.YES, false, false), verdict(fortress, allOf(notDungeon, new TableIdCondition(FORTRESS))));
-        assertEquals(new Verdict(Match.YES, true, true), verdict(fortress, allOf()));
+        assertEquals(Verdict.ALWAYS, verdict(fortress, allOf()));
         assertEquals(Verdict.WEAK_YES, verdict(fortress, allOf(notDungeon, notDungeon)));
         assertEquals(Verdict.WEAK_YES, verdict(fortress, anyOf(notDungeon, new TableIdCondition(FORTRESS))));
         assertEquals(Verdict.NO, verdict(fortress, inverted(allOf())));
@@ -565,6 +582,20 @@ public class GlobalLootModifierTest {
         assertEquals(Verdict.NO, GlobalLootModifierUtils.testBlocks(blockPage(Blocks.DIRT), Blocks.STONE::equals, true));
         assertEquals(Verdict.WEAK_NO, GlobalLootModifierUtils.testEntityTypes(chest, EntityTypes.BEE::equals, true));
         assertEquals(Verdict.NO, GlobalLootModifierUtils.testEntityTypes(entityPage(EntityTypes.ZOMBIE), EntityTypes.BEE::equals, true));
+    }
+
+    @Test
+    public void playerPageIsJudgedByItsEntityType() {
+        IServerUtils utils = serverUtils(List.of(), Verdict.yes(true));
+        LootPage player = entityPage(EntityTypes.PLAYER);
+        LootItemCondition enabled = new ConfigValueCondition(true);
+        LootItemCondition slime = entity(LootContext.EntityTarget.THIS, EntityPredicate.Builder.entity().cubeMob(CubeMobPredicate.sized(MinMaxBounds.Ints.atLeast(1))));
+
+        assertEquals(PageMatch.Strength.WEAK, pageMatch(player, enabled, inverted(entity(EntityTypes.IRON_GOLEM))).strength());
+        assertEquals(PageMatch.Strength.STRONG, pageMatch(player, enabled, entity(EntityTypes.PLAYER)).strength());
+        assertEquals(Match.NO, pageMatch(player, enabled, entity(EntityTypes.ZOMBIE)).match());
+        assertEquals(Verdict.UNKNOWN, utils.testPage(utils, slime, player));
+        assertEquals(Match.YES, utils.testPage(utils, slime, entityPage(EntityTypes.SLIME)).match());
     }
 
     @Test

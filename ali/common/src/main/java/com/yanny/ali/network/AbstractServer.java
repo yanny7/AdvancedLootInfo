@@ -40,6 +40,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.DefaultAttributes;
 import net.minecraft.world.entity.player.Player;
@@ -58,6 +59,7 @@ import org.jetbrains.annotations.Unmodifiable;
 import org.slf4j.Logger;
 
 import java.util.*;
+import java.util.function.BinaryOperator;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
@@ -514,7 +516,9 @@ public abstract class AbstractServer {
                         lootTableLootModifiers.stream().filter((m) -> predicateModifier(m, location)),
                         unboundedLootModifiers.stream()
                 ).toList();
-                LootPage page = new LootPage(location, lootTable.getParamSet(), Collections.emptyList(), Collections.emptyList(), Collections::emptyList);
+                boolean playerTable = EntityTypes.PLAYER.getDefaultLootTable().map(ResourceKey::identifier).filter(location::equals).isPresent();
+                List<EntityType<?>> entityTypes = playerTable ? List.of(EntityTypes.PLAYER) : List.of();
+                LootPage page = new LootPage(location, lootTable.getParamSet(), Collections.emptyList(), entityTypes, Collections::emptyList);
 
                 pages.add(new PendingPage(PageKind.GAMEPLAY, page, lootTable, lootModifiers));
             }
@@ -525,8 +529,7 @@ public abstract class AbstractServer {
 
     @NotNull
     private static Set<IPageLootModifier> evaluatePages(AliConfig config, List<PendingPage> pages, List<IPageLootModifier> pageLootModifiers) {
-        Set<IPageLootModifier> boundLootModifiers = Collections.newSetFromMap(new IdentityHashMap<>());
-        Set<IPageLootModifier> stronglyBoundLootModifiers = Collections.newSetFromMap(new IdentityHashMap<>());
+        Map<IPageLootModifier, PageMatch.Strength> strengths = new IdentityHashMap<>();
 
         for (PendingPage pending : pages) {
             for (IPageLootModifier modifier : pageLootModifiers) {
@@ -534,24 +537,18 @@ public abstract class AbstractServer {
 
                 if (match.match() == Match.YES) {
                     pending.boundLootModifiers().add(new MatchedModifier(modifier, match));
-                    boundLootModifiers.add(modifier);
-
-                    if (!match.weak()) {
-                        stronglyBoundLootModifiers.add(modifier);
-                    }
+                    strengths.merge(modifier, match.strength(), BinaryOperator.maxBy(Comparator.naturalOrder()));
                 } else if (match.match() == Match.UNKNOWN && config.showUnboundedGlobalLootModifiers) {
                     pending.unknownLootModifiers().add(new MatchedModifier(modifier, match));
                 }
             }
         }
 
-        if (!stronglyBoundLootModifiers.isEmpty()) {
-            for (PendingPage pending : pages) {
-                pending.boundLootModifiers().removeIf((m) -> m.match().weak() && stronglyBoundLootModifiers.contains(m.modifier()));
-            }
+        for (PendingPage pending : pages) {
+            pending.boundLootModifiers().removeIf((m) -> m.match().strength() != strengths.get(m.modifier()));
         }
 
-        return boundLootModifiers;
+        return strengths.keySet();
     }
 
     @NotNull
@@ -573,7 +570,7 @@ public abstract class AbstractServer {
                                                                Set<Object> attachedLootModifiers) {
         Map<Identifier, IDataNode> lootNodes = new HashMap<>();
         Map<IPageLootModifier, Integer> modifierOrder = new IdentityHashMap<>();
-        Map<IPageLootModifier, Boolean> stronglyBound = new IdentityHashMap<>();
+        Map<IPageLootModifier, PageMatch.Strength> strengths = new IdentityHashMap<>();
         int defaultDropLootTables = 0;
         int itemlessPages = 0;
 
@@ -605,7 +602,7 @@ public abstract class AbstractServer {
                 }
 
                 if (!lazyLootModifiers.isEmpty()) {
-                    lootModifiers = addLazyCandidates(pages, pending, lazyLootModifiers, modifierOrder, stronglyBound, lootModifiers, table, attachedLootModifiers);
+                    lootModifiers = addLazyCandidates(pages, pending, lazyLootModifiers, modifierOrder, strengths, lootModifiers, table, attachedLootModifiers);
                 }
 
                 IDataNode node = parseNode(serverRegistry, lootModifiers, table);
@@ -639,14 +636,14 @@ public abstract class AbstractServer {
 
     @NotNull
     private static List<Candidate> addLazyCandidates(List<PendingPage> pages, PendingPage pending, List<IPageLootModifier> lazyLootModifiers,
-                                                     Map<IPageLootModifier, Integer> modifierOrder, Map<IPageLootModifier, Boolean> stronglyBound,
+                                                     Map<IPageLootModifier, Integer> modifierOrder, Map<IPageLootModifier, PageMatch.Strength> strengths,
                                                      List<Candidate> candidates, PageTable table, Set<Object> attachedLootModifiers) {
         List<Candidate> lazyCandidates = new ArrayList<>();
 
         for (IPageLootModifier modifier : lazyLootModifiers) {
             PageMatch match = testModifier(modifier, pending.page());
 
-            if (match.match() == Match.YES && (!match.weak() || !isStronglyBound(pages, modifier, stronglyBound))) {
+            if (match.match() == Match.YES && (match.strength() == PageMatch.Strength.STRONG || match.strength() == getStrength(pages, modifier, strengths))) {
                 addCandidate(lazyCandidates, modifier, () -> modifier.getModifications(pending.page(), match), false);
             }
         }
@@ -662,8 +659,25 @@ public abstract class AbstractServer {
         return merged;
     }
 
-    private static boolean isStronglyBound(List<PendingPage> pages, IPageLootModifier modifier, Map<IPageLootModifier, Boolean> stronglyBound) {
-        return stronglyBound.computeIfAbsent(modifier, (m) -> pages.stream().map((p) -> testModifier(m, p.page())).anyMatch((match) -> match.match() == Match.YES && !match.weak()));
+    @NotNull
+    private static PageMatch.Strength getStrength(List<PendingPage> pages, IPageLootModifier modifier, Map<IPageLootModifier, PageMatch.Strength> strengths) {
+        return strengths.computeIfAbsent(modifier, (m) -> {
+            PageMatch.Strength strongest = PageMatch.Strength.CONSTANT;
+
+            for (PendingPage pending : pages) {
+                PageMatch match = testModifier(m, pending.page());
+
+                if (match.match() == Match.YES && match.strength().compareTo(strongest) > 0) {
+                    strongest = match.strength();
+
+                    if (strongest == PageMatch.Strength.STRONG) {
+                        break;
+                    }
+                }
+            }
+
+            return strongest;
+        });
     }
 
     @Nullable

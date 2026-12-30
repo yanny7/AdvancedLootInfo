@@ -1,0 +1,20 @@
+{
+  "type": "ali:gametest_add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:value_check",
+      "value": 1,
+      "range": {
+        "min": 0
+      }
+    },
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:entity_type": "minecraft:player"
+      }
+    }
+  ],
+  "item": "minecraft:emerald"
+}
