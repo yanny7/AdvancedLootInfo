@@ -49,7 +49,7 @@ import java.util.stream.Stream;
 
 public class GlobalLootModifierUtils {
     private static final Logger LOGGER = CommonLogUtils.getLogger(Utils.MOD_ID);
-    private static final String CONDITIONS_KEY = "conditions";
+    private static final String CONDITION_KEY = "condition";
     private static final Map<IGlobalLootModifierWrapper, Optional<TooltipNode>> SERIALIZED_TOOLTIPS = Collections.synchronizedMap(new IdentityHashMap<>());
 
     @NotNull
@@ -242,10 +242,10 @@ public class GlobalLootModifierUtils {
             TooltipBuilder tooltip = utils.getValueTooltip(utils, modifier.getName()).add(CoreTooltipUtils.getClassTooltip(modifier.getLootModifier().getClass()));
             JsonElement json = modifier.serialize();
 
-            if (json instanceof JsonObject object && object.has(CONDITIONS_KEY)) {
+            if (json instanceof JsonObject object && object.has(CONDITION_KEY)) {
                 JsonObject copy = object.deepCopy();
 
-                copy.remove(CONDITIONS_KEY);
+                copy.remove(CONDITION_KEY);
                 json = copy;
             }
 

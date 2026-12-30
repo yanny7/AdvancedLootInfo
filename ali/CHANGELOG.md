@@ -29,6 +29,7 @@
 - Fixed advanced tooltips of unsupported loot and trades not showing the class
 - Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
 - Fixed entity tag conditions not telling any of, all of and none of apart
+- Fixed auto-detected global loot modifiers showing their conditions as raw data
 
 ## [3.0.0]
 
