@@ -1,7 +1,9 @@
 package com.yanny.ali.plugin.glm;
 
+import com.yanny.ali.Utils;
 import com.yanny.ali.api.IServerUtils;
 import net.minecraft.core.HolderGetter;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.context.ContextKey;
@@ -19,17 +21,13 @@ import java.util.Set;
 
 final class LootContextProbe {
     private static final Trap TRAP = new Trap();
+    private static final Identifier UNKNOWN_TABLE = Utils.modLoc("unknown_table");
 
     @NotNull
     static Verdict probe(IServerUtils utils, LootItemCondition condition, LootPage page, List<ILootContextPreparer> preparers, HolderGetter.Provider lootData) {
         try {
             ParamMap params = new ParamMap(page);
-            ProbeContext context = new ProbeContext(params, lootData);
-
-            for (ILootContextPreparer preparer : preparers) {
-                preparer.prepare(utils, context, page);
-            }
-
+            ProbeContext context = createContext(utils, page, params, preparers, lootData);
             boolean result = condition.test(context);
 
             if (context.levelRead) {
@@ -37,13 +35,34 @@ final class LootContextProbe {
             }
 
             if (result) {
-                return Verdict.yes(true);
+                return !params.read && passesOnUnknownTable(utils, condition, page, preparers, lootData) ? Verdict.ALWAYS : Verdict.yes(true);
             }
 
             return params.disallowedRead ? Verdict.WEAK_NO : Verdict.NO;
         } catch (Throwable e) {
             return Verdict.UNKNOWN;
         }
+    }
+
+    private static boolean passesOnUnknownTable(IServerUtils utils, LootItemCondition condition, LootPage page, List<ILootContextPreparer> preparers, HolderGetter.Provider lootData) {
+        LootPage other = new LootPage(UNKNOWN_TABLE, page.paramSet(), page.blocks(), page.entityTypes(), page.samples());
+
+        try {
+            return condition.test(createContext(utils, other, new ParamMap(other), preparers, lootData));
+        } catch (Throwable e) {
+            return false;
+        }
+    }
+
+    @NotNull
+    private static ProbeContext createContext(IServerUtils utils, LootPage page, ParamMap params, List<ILootContextPreparer> preparers, HolderGetter.Provider lootData) {
+        ProbeContext context = new ProbeContext(params, lootData);
+
+        for (ILootContextPreparer preparer : preparers) {
+            preparer.prepare(utils, context, page);
+        }
+
+        return context;
     }
 
     private LootContextProbe() {}
@@ -71,6 +90,7 @@ final class LootContextProbe {
 
     private static final class ParamMap extends AbstractMap<ContextKey<?>, Object> {
         private final LootPage page;
+        private boolean read;
         private boolean disallowedRead;
 
         private ParamMap(LootPage page) {
@@ -79,6 +99,8 @@ final class LootContextProbe {
 
         @Override
         public boolean containsKey(Object key) {
+            read = true;
+
             return switch (GlobalLootModifierUtils.getParamState(page, (ContextKey<?>) key)) {
                 case DISALLOWED -> {
                     disallowedRead = true;
@@ -91,6 +113,8 @@ final class LootContextProbe {
 
         @Override
         public Object get(Object key) {
+            read = true;
+
             if (GlobalLootModifierUtils.getParamState(page, (ContextKey<?>) key) == ParamState.DISALLOWED) {
                 disallowedRead = true;
                 return null;
