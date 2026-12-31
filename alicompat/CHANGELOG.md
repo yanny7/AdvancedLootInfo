@@ -1,4 +1,4 @@
-## []
+## [1.4.2]
 
 - ALI versions older than 3.1.0 are refused
 
