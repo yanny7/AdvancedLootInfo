@@ -1,17 +1,17 @@
-## []
+## [1.8.0]
 
-- Fixed a config file that cannot be read being replaced with the defaults
-- Fixed a slow server sending its data to a joining player up to three times
-- Added `mergeable` to tooltip builders, showing a header and its only child on one line
+- Mouse wheel over a recipe that has nothing to scroll turns the page of the recipe viewer
 - Advanced tooltips show the value of a number before its formula
 - The formula of a number that depends on one enchantment shows its level instead of a separate row
+- Added `mergeable` to tooltip builders, showing a header and its only child on one line
 - Added `TooltipBuilder.rolls` and `TooltipBuilder.average` to number tooltips
 - Added `NumberOptions.showMostLikely` to hide the most likely value of a number
+- Fixed a config file that cannot be read being replaced with the defaults
+- Fixed a slow server sending its data to a joining player up to three times
 - Fixed the range of a uniform number whose minimum is above its maximum
 - Fixed the average of a uniform number whose minimum and maximum are the same random number
 - Fixed spawn groups of a mob changing places between server starts
 - Fixed biomes with the same spawn and spawn cost of a mob showing as separate groups
-- Mouse wheel over a recipe that has nothing to scroll turns the page of the recipe viewer
 
 ## [1.7.0]
 

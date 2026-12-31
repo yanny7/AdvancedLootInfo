@@ -1,15 +1,15 @@
-## []
+## [1.4.1]
 
+- EMI pages are as wide as in JEI and REI
+- Rarity filter shows its chance as 1 in N
+- Block states and height anchors with a single entry are shown on the same line as their header
+- Fabric refuses EMI and REI versions older than the supported ones
 - Fixed a failed worldgen scan crashing the server
-- Fixed EMI key binds not working on block slots
-- Fixed one broken biome leaving REI without the rest
 - Fixed features listing blocks they only test for
 - Fixed blocks missing from features that override a method of another feature
-- EMI pages are as wide as in JEI and REI
 - Fixed blocks missing from features that reach them through deeply nested helper methods
-- Fabric refuses EMI and REI versions older than the supported ones
-- Block states and height anchors with a single entry are shown on the same line as their header
-- Rarity filter shows its chance as 1 in N
+- Fixed one broken biome leaving REI without the rest
+- Fixed EMI key binds not working on block slots
 
 ## [1.4.0]
 
