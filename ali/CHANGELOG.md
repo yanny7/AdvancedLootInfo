@@ -1,36 +1,48 @@
-## []
+## [3.1.0]
 
-- Fixed a failed loot scan crashing the server or leaving recipe viewers empty
-- Fixed disabled entities shown on loot tables they share with other entities
-- Fixed EMI key binds not working on loot and trade slots
-- Fixed one broken loot table leaving EMI and REI without the rest
-- Fixed auto-detected tooltips missing when one of their fields cannot be read
-- EMI pages are as wide as in JEI and REI
-- Looting bonus shown only in advanced tooltips
-- Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
-- Fixed randomly enchanted loot shown with enchantments the game would not pick
-- Block state properties and predicates with a single entry are shown on the same line as their header
-- Reading a loot table through the plugin API no longer hides its page
-- Added a plugin API call for reading a loot table the plugin rolls itself
-- Fixed global loot modifiers of some mods shown on no page or on every page
-- Fixed a LootJS version ALI cannot read crashing the game
+- Added support for Minecraft 26.4.1
 - Mobs sharing a loot table each get their own page
 - Count shows the number of rolls and the average instead of a separate Average row
-- Numbers no longer show their most likely value
-- Block state conditions on a block's own loot table no longer repeat the block
-- Added a plugin API call telling whether a block owns the loot table being read
 - Faster loot scan with many randomly enchanted items
 - Faster loot scan with large and nested loot tables
 - Faster loot scan with many similar loot tables
 - Faster loot scan with loot tables shared by many others
+
+### Drop chances and counts
+
+- Numbers no longer show their most likely value
+- Looting bonus shown only in advanced tooltips
 - Fixed drop chances of loot that a random global loot modifier or LootJS script changes in tables with several rolls
 - Fixed loot that drops only when an unknown chance fails showing 0%
-- Fixed missing and recursive loot table references showing as an empty group
-- Fixed advanced tooltips of unsupported loot and trades not showing the class
-- Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
-- Fixed entity tag conditions not telling any of, all of and none of apart
-- Added support for Minecraft 26.4.1
+
+### Loot tables and global loot modifiers
+
+- Block state conditions on a block's own loot table no longer repeat the block
+- Fixed global loot modifiers of some mods shown on no page or on every page
 - Fixed auto-detected global loot modifiers showing their conditions as raw data
+- Fixed missing and recursive loot table references showing as an empty group
+- Fixed disabled entities shown on loot tables they share with other entities
+- Fixed loot enchanted with one specific enchantment shown unenchanted when the item cannot be enchanted in an enchanting table
+- Fixed randomly enchanted loot shown with enchantments the game would not pick
+- Fixed entity tag conditions not telling any of, all of and none of apart
+
+### LootJS
+
+- Fixed a LootJS version ALI cannot read crashing the game
+- Fixed LootJS modifications by loot type missing on tables outside the vanilla folders
+
+### Interface and other
+
+- EMI pages are as wide as in JEI and REI
+- Block state properties and predicates with a single entry are shown on the same line as their header
+- Fixed a failed loot scan crashing the server or leaving recipe viewers empty
+- Fixed one broken loot table leaving EMI and REI without the rest
+- Fixed EMI key binds not working on loot and trade slots
+- Fixed auto-detected tooltips missing when one of their fields cannot be read
+- Fixed advanced tooltips of unsupported loot and trades not showing the class
+- Added a plugin API call for reading a loot table the plugin rolls itself
+- Added a plugin API call telling whether a block owns the loot table being read
+- Reading a loot table through the plugin API no longer hides its page
 
 ## [3.0.0]
 

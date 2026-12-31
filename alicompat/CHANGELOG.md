@@ -1,7 +1,7 @@
-## []
+## [1.4.2]
 
-- ALI versions older than 3.1.0 are refused
 - Added support for Minecraft 26.4.1
+- ALI versions older than 3.1.0 are refused
 
 ## [1.4.1]
 
